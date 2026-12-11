@@ -23,10 +23,12 @@ def fingerprint(data):
 # (a dispatch, an issue); location_of() is where the repository is fetched from now.
 IDENTITY_OWNERS = {"mytop-project": "Droidtop", "enginehost-project": "Droidtop"}
 LOCATION_OWNERS = {"droidtop": "mytop-project"}
-# Enginehost's repositories move from mytop-project to Enginehost-project one at a time (tracker#986). A moved
-# repository keeps its "Droidtop/<name>" identity; only where it is fetched from changes. GitHub redirects release
-# downloads after a transfer but a dispatch names the new owner, so each moved repository is listed here.
-MOVED_REPOS = {"enginehost-love2d-plugin": "Enginehost-project"}
+# Enginehost's repositories moved from mytop-project to Enginehost-project on 2026-12-11 (tracker#986), the Love2D
+# core first. A moved repository keeps its "Droidtop/<name>" identity; only where it is fetched from changes. Every
+# Enginehost repository moved, so any official name starting "enginehost-" is fetched from Enginehost-project. A
+# dispatch names the new owner, which IDENTITY_OWNERS maps back to the identity.
+ENGINEHOST_PREFIX = "enginehost-"
+ENGINEHOST_OWNER = "Enginehost-project"
 
 
 def identity_repo(repo):
@@ -38,8 +40,8 @@ def location_of(repo):
     owner, _, name = repo.partition("/")
     if not name:
         return repo
-    if owner.lower() in ("droidtop", "mytop-project") and name.lower() in MOVED_REPOS:
-        return MOVED_REPOS[name.lower()] + "/" + name
+    if owner.lower() in ("droidtop", "mytop-project") and name.lower().startswith(ENGINEHOST_PREFIX):
+        return ENGINEHOST_OWNER + "/" + name
     return LOCATION_OWNERS.get(owner.lower(), owner) + "/" + name
 
 
