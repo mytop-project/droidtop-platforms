@@ -1,17 +1,19 @@
 name: Library specs tool
 
-# The tests of tools/library_specs.py, which library-specs.yml runs for every
-# program that calls it.
+# The tests of tools/library_specs.py, which library-specs.yml (a program's
+# side) and library-spec.yml (a library's side) run.
 on:
   push:
     paths:
       - "tools/library_specs.py"
       - "tools/test_library_specs.py"
+      - "tools/rust_public_api.py"
       - ".github/workflows/library-specs*.yml"
   pull_request:
     paths:
       - "tools/library_specs.py"
       - "tools/test_library_specs.py"
+      - "tools/rust_public_api.py"
       - ".github/workflows/library-specs*.yml"
 
 permissions:
@@ -26,3 +28,5 @@ jobs:
           persist-credentials: false
       - name: Unit tests
         run: python3 -m unittest discover -s tools -p 'test_library_specs.py' -v
+      - name: The Rust listing tool parses
+        run: python3 -m py_compile tools/rust_public_api.py

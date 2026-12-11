@@ -1,0 +1,93 @@
+name: Library spec
+
+# A shared library's own half of the spec check (the owner, 2026-12-11: "implement that library spec in EVERY library,
+# so anything that uses them can compare against the spec before deciding to change"). Each library publishes its
+# public interface as checked-in files, its spec:
+#
+#   - Kotlin/JVM modules: the binary-compatibility validator's dump, <module>/api/<module>.api (the library's own
+#     ./gradlew apiCheck keeps it current);
+#   - Android Binder interfaces: the .aidl files;
+#   - Rust crates: cargo-public-api's listing, <crate>/api/<lib name>.public-api.txt (this workflow keeps it current).
+#
+# This workflow checks that the Rust listings match the code, then applies the rules since the last release tag
+# (tools/library_specs.py rules): an AIDL interface only grows at the end, and any other breaking change needs a
+# breaking version. A program that uses the library compares two versions of the spec with library-specs.yml, with no
+# build. A library's CI calls this file as a job, pinned by commit, with the same commit as platforms-ref:
+#
+#   spec:
+#     uses: mytop-project/droidtop-platforms/.github/workflows/library-spec.yml@<sha>
+#     with:
+#       platforms-ref: <sha>
+#       rust: true            # the workspace has library crates
+#
+# and its release job needs it, so no release goes out without a current spec.
+on:
+  workflow_call:
+    inputs:
+      platforms-ref:
+        description: The droidtop-platforms commit to take the tools from; pass the one this file is pinned at.
+        type: string
+        default: main
+      rust:
+        description: Check the Rust crates' public API listings.
+        type: boolean
+        default: false
+      rust-packages:
+        description: The crates that publish a listing, space separated. Empty means every library crate not marked publish = false.
+        type: string
+        default: ""
+      apt-packages:
+        description: System packages the crates need to build their docs (as the library's own CI installs them).
+        type: string
+        default: ""
+
+permissions:
+  contents: read
+
+jobs:
+  spec:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: The spec tools
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          repository: mytop-project/droidtop-platforms
+          ref: ${{ inputs.platforms-ref }}
+          path: .platforms
+          sparse-checkout: tools
+          persist-credentials: false
+      - name: System packages
+        if: inputs.rust && inputs.apt-packages != ''
+        env:
+          PACKAGES: ${{ inputs.apt-packages }}
+        run: sudo apt-get update -q && sudo apt-get install -yq --no-install-recommends $PACKAGES
+      - name: The pinned nightly, named nightly (cargo-public-api always runs that name)
+        if: inputs.rust
+        run: |
+          set -eu
+          pinned=$(sed -n 's/^NIGHTLY = "\(.*\)"$/\1/p' .platforms/tools/rust_public_api.py)
+          rustup toolchain install "$pinned" --profile minimal
+          rustup toolchain uninstall nightly 2>/dev/null || true
+          rustup toolchain link nightly "$(rustc +"$pinned" --print sysroot)"
+          rustc +nightly -V
+      - uses: taiki-e/install-action@0e09747a63ae497bf945b3dcaf38fef0050d0109 # v2.62.0
+        if: inputs.rust
+        with:
+          tool: cargo-public-api@0.53.0
+      - name: The Rust API listings match the code
+        if: inputs.rust
+        env:
+          PACKAGES: ${{ inputs.rust-packages }}
+        run: |
+          set -eu
+          if [ -n "$PACKAGES" ]; then
+            python3 .platforms/tools/rust_public_api.py check --package $PACKAGES
+          else
+            python3 .platforms/tools/rust_public_api.py check
+          fi
+      - name: Since the last release, AIDL only grows and other breaks need a breaking version
+        run: python3 .platforms/tools/library_specs.py rules --library .

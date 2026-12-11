@@ -296,5 +296,185 @@ class ConsumerTests(Base):
             self.assertIn("No interface spec changed", f.read())
 
 
+
+RUST_V1 = """pub mod demo
+pub mod demo::store
+pub fn demo::open(path: &str) -> demo::store::Store
+pub fn demo::unused()
+pub struct demo::store::Store
+impl demo::store::Store
+pub fn demo::store::Store::get(&self, key: &str) -> core::option::Option<alloc::string::String>
+pub fn demo::store::Store::len(&self) -> usize
+impl demo::store::Backend for demo::store::Store
+pub trait demo::store::Backend
+pub fn demo::store::Backend::read(&self) -> u8
+pub enum demo::store::Mode
+pub demo::store::Mode::Fast
+pub demo::store::Mode::Safe
+"""
+
+
+class RustTests(unittest.TestCase):
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.lib = os.path.join(self.tmp.name, "lib")
+        self.app = os.path.join(self.tmp.name, "app")
+        os.makedirs(self.lib)
+        os.makedirs(self.app)
+        self.repo = Repo(self.lib)
+        self.repo.put({"demo/api/demo.public-api.txt": RUST_V1}, "v1")
+
+    def tearDown(self):
+        self.tmp.cleanup()
+
+    def v2(self, text):
+        self.repo.put({"demo/api/demo.public-api.txt": text}, "v2")
+
+    def source(self, text):
+        with open(os.path.join(self.app, "main.rs"), "w") as f:
+            f.write(text)
+
+    def consumer(self):
+        with redirect_stdout(io.StringIO()):
+            return ls.main(["consumer", "--library", self.lib, "--from", "v1", "--to", "v2", "--sources", self.app])
+
+    def test_parse_lines(self):
+        self.assertEqual(ls.parse_rust_line("pub fn demo::store::Store::get(&self) -> u8"),
+                         ("demo::store::Store", "fn", "get"))
+        self.assertEqual(ls.parse_rust_line("pub struct demo::store::Store"), ("demo::store::Store", "struct", None))
+        self.assertEqual(ls.parse_rust_line("pub fn demo::open(p: &str)"), ("demo::", "fn", "open"))
+        self.assertEqual(ls.parse_rust_line("pub demo::store::Mode::Fast"), ("demo::store::Mode", "field", "Fast"))
+        self.assertEqual(ls.parse_rust_line("impl demo::store::Backend for demo::store::Store"),
+                         ("impl", "demo::store::Backend", "demo::store::Store"))
+        self.assertIsNone(ls.parse_rust_line("impl demo::store::Store"))
+
+    def test_addition_is_not_breaking(self):
+        self.v2(RUST_V1 + "pub fn demo::store::Store::clear(&mut self)\n")
+        [c] = ls.diff(self.lib, "v1", "v2")
+        self.assertFalse(c.breaking)
+        self.assertFalse(c.abstract_addition)
+
+    def test_removed_method_breaks_a_caller(self):
+        self.v2(RUST_V1.replace("pub fn demo::store::Store::get(&self, key: &str) -> core::option::Option<alloc::string::String>\n", ""))
+        self.source("use demo::store::Store;\nfn f(s: &Store) { s.get(\"k\"); }\n")
+        self.assertEqual(self.consumer(), 1)
+
+    def test_removed_method_not_called_is_fine(self):
+        self.v2(RUST_V1.replace("pub fn demo::store::Store::len(&self) -> usize\n", ""))
+        self.source("use demo::store::Store;\nfn f(s: &Store) { s.get(\"k\"); }\n")
+        self.assertEqual(self.consumer(), 0)
+
+    def test_changed_signature_breaks(self):
+        self.v2(RUST_V1.replace("pub fn demo::open(path: &str)", "pub fn demo::open(path: &std::path::Path)"))
+        self.source("fn main() { let s = demo::open(\"x\"); }\n")
+        self.assertEqual(self.consumer(), 1)
+
+    def test_root_function_removed_unused(self):
+        self.v2(RUST_V1.replace("pub fn demo::unused()\n", ""))
+        self.source("fn main() { let s = demo::open(\"x\"); }\n")
+        self.assertEqual(self.consumer(), 0)
+
+    def test_other_crate_with_same_names_does_not_count(self):
+        self.v2(RUST_V1.replace("pub fn demo::store::Store::get(&self, key: &str) -> core::option::Option<alloc::string::String>\n", ""))
+        self.source("use other::Store;\nfn f(s: &Store) { s.get(\"k\"); }\n")
+        self.assertEqual(self.consumer(), 0)
+
+    def test_trait_method_added_breaks_implementer(self):
+        self.v2(RUST_V1 + "pub fn demo::store::Backend::write(&mut self, b: u8)\n")
+        [c] = ls.diff(self.lib, "v1", "v2")
+        self.assertTrue(c.abstract_addition)
+        self.source("use demo::store::Backend;\nstruct Mine;\nimpl Backend for Mine { fn read(&self) -> u8 { 0 } }\n")
+        self.assertEqual(self.consumer(), 1)
+
+    def test_trait_method_added_fine_for_caller(self):
+        self.v2(RUST_V1 + "pub fn demo::store::Backend::write(&mut self, b: u8)\n")
+        self.source("use demo::store::Backend;\nfn f(b: &dyn Backend) -> u8 { b.read() }\n")
+        self.assertEqual(self.consumer(), 0)
+
+    def test_removed_variant_breaks_user(self):
+        self.v2(RUST_V1.replace("pub demo::store::Mode::Safe\n", ""))
+        self.source("use demo::store::Mode;\nfn f() -> Mode { Mode::Safe }\n")
+        self.assertEqual(self.consumer(), 1)
+
+    def test_removed_type_breaks_user(self):
+        self.v2(RUST_V1.replace("pub enum demo::store::Mode\npub demo::store::Mode::Fast\npub demo::store::Mode::Safe\n", ""))
+        self.source("use demo::store::{Store, Mode};\nfn f() -> Mode { Mode::Fast }\n")
+        self.assertEqual(self.consumer(), 1)
+
+
+class RulesTests(unittest.TestCase):
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.lib = self.tmp.name
+        self.repo = Repo(self.lib)
+        self.repo.put({"Cargo.toml": '[workspace.package]\nversion = "0.3.0"\n', "ui/api/ui.api": API_V1,
+                       "aidl/dev/x/host/IBroker.aidl": AIDL_V1}, "v0.3.0")
+
+    def tearDown(self):
+        self.tmp.cleanup()
+
+    def commit(self, **files):
+        self.n = getattr(self, "n", 0) + 1
+        self.repo.put(files, f"work-{self.n}")
+
+    def run_rules(self):
+        return ls.rules(self.lib, "", "")
+
+    def test_nothing_changed(self):
+        self.commit()
+        self.assertEqual(self.run_rules()[0], 0)
+
+    def test_breaking_dump_change_needs_breaking_version(self):
+        self.commit(**{"ui/api/ui.api": API_V1.replace("\tpublic final fun render ()V\n", "")})
+        self.assertEqual(self.run_rules()[0], 1)
+        self.commit(**{"Cargo.toml": '[workspace.package]\nversion = "0.4.0"\n'})
+        self.assertEqual(self.run_rules()[0], 0)
+
+    def test_aidl_break_fails_whatever_the_version(self):
+        self.commit(**{"aidl/dev/x/host/IBroker.aidl": AIDL_V1.replace("    void ping();\n", ""),
+                       "Cargo.toml": '[workspace.package]\nversion = "1.0.0"\n'})
+        self.assertEqual(self.run_rules()[0], 1)
+
+    def test_newly_published_format_is_not_a_change(self):
+        self.commit(**{"demo/api/demo.public-api.txt": RUST_V1})
+        code, text = self.run_rules()
+        self.assertEqual(code, 0)
+        self.assertIn("published from here on", text)
+
+    def test_versions(self):
+        self.assertTrue(ls.is_breaking_version("v0.3.6", "0.4.0"))
+        self.assertFalse(ls.is_breaking_version("v0.3.6", "0.3.7"))
+        self.assertTrue(ls.is_breaking_version("v1.2.0", "2.0.0"))
+        self.assertFalse(ls.is_breaking_version("v1.2.0", "1.9.0"))
+        self.assertTrue(ls.is_breaking_version("v0.5.0-pre.1", "0.6.0"))
+
+    def test_gradle_version(self):
+        os.remove(os.path.join(self.lib, "Cargo.toml"))
+        with open(os.path.join(self.lib, "gradle.properties"), "w") as f:
+            f.write("org.gradle.jvmargs=-Xmx2g\nlib.version=0.1.4\n")
+        self.assertEqual(ls.library_version(self.lib), "0.1.4")
+
+
+class DepsTests(unittest.TestCase):
+    def test_cargo_git_dependencies(self):
+        with tempfile.TemporaryDirectory() as d:
+            Repo(d)
+            os.makedirs(os.path.join(d, "crates", "a"))
+            with open(os.path.join(d, "crates", "a", "Cargo.toml"), "w") as f:
+                f.write('[dependencies]\nnet-remote = { git = "https://github.com/mytop-project/mytop-net", tag = "v0.2.6" }\n'
+                        'x = { git = "https://github.com/someone/else", rev = "abc" }\n'
+                        'w = { git = "https://github.com/mytop-project/windowcast.git", rev = "7359936" }\n')
+            self.assertEqual(ls.deps(d), [{"repo": "mytop-project/mytop-net", "from": "v0.2.6", "submodule": ""},
+                                          {"repo": "mytop-project/windowcast", "from": "7359936", "submodule": ""}])
+
+
+class UnpublishedTests(Base):
+    def test_consumer_cannot_tell_for_a_new_format(self):
+        self.repo.put({"demo/api/demo.public-api.txt": RUST_V1}, "v2")
+        code, out = self.consumer()
+        self.assertEqual(code, 0)
+        self.assertIn("Can't tell for the Rust API listing", out)
+
+
 if __name__ == "__main__":
     unittest.main()

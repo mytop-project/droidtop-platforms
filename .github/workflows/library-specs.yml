@@ -16,35 +16,40 @@ name: Library specs
 #   permissions:
 #     contents: read
 #   jobs:
-#     mytop-plugins:
+#     libraries:
 #       uses: mytop-project/droidtop-platforms/.github/workflows/library-specs.yml@<sha>
 #       with:
-#         library: mytop-project/mytop-plugins
-#         submodule: vendor/mytop-plugins
 #         platforms-ref: <sha>
 #
-# It compares the commit the submodule pins with the library's newest release
-# tag (or the "to" input) and fails only when a breaking change touches what
-# the program uses; the step summary lists every change either way. Each
-# library's own CI keeps the other half: it refuses a breaking spec change
-# without a breaking version.
+# With no library named, it checks every mytop-project library the program uses:
+# each vendored submodule (its pinned commit) and each Cargo git dependency (its
+# tag or rev). For each it compares that pin with the library's newest release
+# tag (or "to") and fails only when a breaking change touches what the program
+# uses; the step summary lists every change either way, and says "can't tell"
+# where the pin predates the library's published spec. Name one library with
+# library and submodule (or from) to check only that one. Each library's own CI
+# keeps the other half (library-spec.yml).
 on:
   workflow_call:
     inputs:
       library:
-        description: The library's repository, owner/name. Must be readable with the run's token.
+        description: One library's repository, owner/name. Empty means every mytop-project library the program uses.
         type: string
-        required: true
+        default: ""
       submodule:
-        description: Where the program carries the library as a submodule; its pinned commit is the "from" side.
+        description: With library, where the program carries it as a submodule; its pinned commit is the "from" side.
         type: string
-        required: true
+        default: ""
+      from:
+        description: With library and no submodule, the revision the program uses (a tag or commit).
+        type: string
+        default: ""
       sources:
-        description: The program's source folders, space separated. The submodule is always left out.
+        description: The program's source folders, space separated. Vendored libraries are always left out.
         type: string
         default: "."
       to:
-        description: The library revision to compare with. Empty means its newest vX.Y.Z tag.
+        description: The library revision to compare with. Empty means each library's newest vX.Y.Z tag.
         type: string
         default: ""
       platforms-ref:
@@ -72,28 +77,56 @@ jobs:
           path: platforms
           sparse-checkout: tools
           persist-credentials: false
-      - name: Compare the pinned library with the newest release
+      - name: Compare each library the program uses with its newest release
         env:
           LIBRARY: ${{ inputs.library }}
           SUBMODULE: ${{ inputs.submodule }}
+          FROM: ${{ inputs.from }}
           SOURCES: ${{ inputs.sources }}
           TO: ${{ inputs.to }}
         run: |
-          set -euo pipefail
-          pin=$(git -C program ls-tree HEAD -- "$SUBMODULE" | awk '$2 == "commit" {print $3}')
-          if [ -z "$pin" ]; then echo "::error::$SUBMODULE is not a submodule in this repository"; exit 1; fi
-          lib=$RUNNER_TEMP/library
-          git init -q "$lib"
-          git -C "$lib" remote add origin "https://github.com/$LIBRARY"
-          # History and tags without file contents; git fetches the spec files it reads on demand.
-          git -C "$lib" fetch -q --filter=blob:none --tags origin "+refs/heads/*:refs/remotes/origin/*"
-          git -C "$lib" cat-file -e "$pin^{commit}" 2>/dev/null || git -C "$lib" fetch -q --filter=blob:none origin "$pin"
-          if [ -z "$TO" ]; then
-            TO=$(git -C "$lib" tag --list 'v[0-9]*.[0-9]*.[0-9]*' --sort=-v:refname | grep -E '^v[0-9]+\.[0-9]+\.[0-9]+$' | head -1)
-            [ -n "$TO" ] || { echo "::error::$LIBRARY has no vX.Y.Z tag"; exit 1; }
-          fi
-          from=$(git -C "$lib" describe --tags --exact-match "$pin" 2>/dev/null || echo "${pin:0:12}")
+          set -uo pipefail
+          tool=$PWD/platforms/tools/library_specs.py
           cd program
+          if [ -n "$LIBRARY" ]; then
+            if [ -n "$SUBMODULE" ]; then
+              FROM=$(git ls-tree HEAD -- "$SUBMODULE" | awk '$2 == "commit" {print $3}')
+              [ -n "$FROM" ] || { echo "::error::$SUBMODULE is not a submodule in this repository"; exit 1; }
+            fi
+            [ -n "$FROM" ] || { echo "::error::name the submodule or the revision the program uses (from)"; exit 1; }
+            jq -n --arg r "$LIBRARY" --arg f "$FROM" --arg s "$SUBMODULE" '[{repo: $r, from: $f, submodule: $s}]' > "$RUNNER_TEMP/deps.json"
+          else
+            python3 "$tool" deps --program . > "$RUNNER_TEMP/deps.json"
+          fi
+          excludes=$(jq -r '.[].submodule | select(. != "")' "$RUNNER_TEMP/deps.json")
+          [ -d vendor ] && excludes="$excludes vendor"
           read -r -a dirs <<< "$SOURCES"
-          python3 ../platforms/tools/library_specs.py consumer --library "$lib" --from "$pin" --to "$TO" \
-            --sources "${dirs[@]}" --exclude "$SUBMODULE" --title "$LIBRARY $from -> $TO"
+          [ "$(jq length "$RUNNER_TEMP/deps.json")" -gt 0 ] || { echo "No mytop-project library found." >> "$GITHUB_STEP_SUMMARY"; exit 0; }
+          failed=""; current=""; unreleased=""
+          while read -r repo from; do
+            lib=$RUNNER_TEMP/libs/${repo#*/}
+            git init -q "$lib"
+            git -C "$lib" remote add origin "https://github.com/$repo"
+            # History and tags without file contents; git fetches the spec files it reads on demand.
+            if ! git -C "$lib" fetch -q --filter=blob:none --tags origin "+refs/heads/*:refs/remotes/origin/*"; then
+              echo "::warning::could not fetch $repo"; echo "### $repo: could not fetch it" >> "$GITHUB_STEP_SUMMARY"; continue
+            fi
+            git -C "$lib" rev-parse -q --verify "$from^{commit}" >/dev/null || git -C "$lib" fetch -q --filter=blob:none origin "$from" || true
+            to=$TO
+            if [ -z "$to" ]; then
+              to=$(git -C "$lib" tag --list 'v[0-9]*' --sort=-v:refname | grep -E '^v[0-9]+\.[0-9]+\.[0-9]+$' | head -1)
+            fi
+            if [ -z "$to" ]; then unreleased="$unreleased ${repo#*/}"; continue; fi
+            if [ "$(git -C "$lib" rev-parse -q --verify "$from^{commit}")" = "$(git -C "$lib" rev-parse "$to^{commit}")" ]; then
+              current="$current ${repo#*/}"; continue
+            fi
+            name=$(git -C "$lib" describe --tags --exact-match "$from" 2>/dev/null || echo "${from:0:12}")
+            # shellcheck disable=SC2086
+            python3 "$tool" consumer --library "$lib" --from "$from" --to "$to" --sources "${dirs[@]}" \
+              --exclude $excludes --title "$repo $name -> $to" || failed="$failed $repo"
+          done < <(jq -r '.[] | "\(.repo) \(.from)"' "$RUNNER_TEMP/deps.json")
+          {
+            [ -z "$current" ] || echo "Already on the newest release:$current"
+            [ -z "$unreleased" ] || echo "No vX.Y.Z release to compare with:$unreleased"
+          } | tee -a "$GITHUB_STEP_SUMMARY"
+          if [ -n "$failed" ]; then echo "::error::moving to the newest release breaks this program for:$failed"; exit 1; fi

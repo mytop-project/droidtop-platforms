@@ -32,13 +32,15 @@ Name.Stub. Rust crates are not covered: cargo-semver-checks guards them inside e
 Run the tests: python3 -m unittest discover -s tools -p 'test_*.py'
 """
 import argparse
+import json
 import os
 import re
 import subprocess
 import sys
 from dataclasses import dataclass, field
 
-SOURCE_SUFFIXES = (".kt", ".kts", ".java", ".aidl")
+SOURCE_SUFFIXES = (".kt", ".kts", ".java", ".aidl", ".rs")
+RUST_SUFFIX = ".public-api.txt"
 
 
 def git(library, *args):
@@ -47,7 +49,8 @@ def git(library, *args):
 
 def spec_files(library, rev):
     names = git(library, "ls-tree", "-r", "--name-only", rev).splitlines()
-    return [n for n in names if (n.endswith(".api") and "/api/" in f"/{n}") or n.endswith(".aidl")]
+    return [n for n in names if (n.endswith(".api") and "/api/" in f"/{n}") or n.endswith(".aidl")
+            or (n.endswith(RUST_SUFFIX) and "/api/" in f"/{n}")]
 
 
 def read(library, rev, path):
@@ -216,6 +219,104 @@ def diff_aidl(path, old_text, new_text):
     return changes
 
 
+# --- Rust public API listings -----------------------------------------------------------------------------------
+# A crate's listing is cargo-public-api's output (--simplified), checked in as <crate>/api/<lib name>.public-api.txt:
+# one public item per line, by its full path ("pub fn my_crate::Client::new(...) -> Self", "pub struct
+# my_crate::Client", "impl my_crate::Source for my_crate::Disk"). Its "owner" here is the type a member belongs to, or,
+# for a free function, constant or macro, its module (as a Kotlin file facade).
+
+RUST_TYPE_KINDS = {"struct", "enum", "trait", "union", "type", "mod"}
+RUST_PATH = re.compile(r"(?<![\w:])([A-Za-z_]\w*(?:::[A-Za-z_]\w*)+)")
+
+
+def parse_rust_line(line):
+    """-> (owner, kind, member or None) for an item line; ("impl", trait, type) for a trait impl; None otherwise."""
+    line = re.sub(r"^(#\[[^\]]*\]\s*)+", "", line.strip())
+    if not line:
+        return None
+    if line.startswith("impl"):
+        m = re.match(r"impl(?:<.*?>)?\s+(?:!?\s*)?(.+?)\s+for\s+(.+)$", line)
+        if not m:
+            return None  # an inherent impl block line says nothing by itself
+        trait = RUST_PATH.search(m.group(1))
+        typ = RUST_PATH.search(m.group(2))
+        return ("impl", trait.group(1) if trait else m.group(1), typ.group(1) if typ else m.group(2))
+    if not line.startswith("pub"):
+        return None
+    head = line.split("(")[0].split("<")[0]
+    words = re.findall(r"[A-Za-z_]+", head.split("::")[0])
+    kind = next((w for w in words if w in RUST_TYPE_KINDS | {"fn", "const", "static", "macro", "use"}), "field")
+    m = RUST_PATH.search(line[len("pub"):])
+    if not m:
+        return None
+    path = m.group(1)
+    if kind in RUST_TYPE_KINDS:
+        return (path, kind, None)
+    segs = path.split("::")
+    owner = "::".join(segs[:-1])
+    return (owner if "::" in owner else owner + "::", kind, segs[-1])  # "my_crate::" owns the crate root's items
+
+
+def parse_rust(text):
+    """-> {owner: ApiClass}; header holds the owner's own declaration line, members every other line under it."""
+    owners = {}
+    kinds = {}
+    for raw in text.splitlines():
+        parsed = parse_rust_line(raw)
+        if not parsed:
+            continue
+        line = raw.strip()
+        if parsed[0] == "impl":
+            _, trait, typ = parsed
+            owners.setdefault(typ, ApiClass(typ, "")).members.append(line)
+            continue
+        owner, kind, member = parsed
+        if member is None:
+            owners.setdefault(owner, ApiClass(owner, "")).header = line
+            kinds[owner] = kind
+        else:
+            owners.setdefault(owner, ApiClass(owner, "")).members.append(line)
+    return owners, kinds
+
+
+def rust_member_names(line):
+    parsed = parse_rust_line(line)
+    if not parsed:
+        return set()
+    if parsed[0] == "impl":
+        return {parsed[1].split("::")[-1]}
+    return {parsed[2]} if parsed[2] else set()
+
+
+def diff_rust(path, old_text, new_text):
+    old, old_kinds = parse_rust(old_text)
+    new, new_kinds = parse_rust(new_text)
+    changes = []
+    for name, oc in old.items():
+        nc = new.get(name)
+        if nc is None or (oc.header and not nc.header):
+            members = set() if old_kinds.get(name, "mod") != "mod" else set().union(*map(rust_member_names, oc.members))
+            changes.append(Change(name, True, f"item removed: {name}", members=members, spec=path))
+            continue
+        if oc.header and oc.header != nc.header:
+            changes.append(Change(name, True, f"declaration changed: {oc.header} -> {nc.header}", spec=path))
+        removed = [m for m in oc.members if m not in nc.members]
+        if removed:
+            changes.append(Change(name, True, f"{len(removed)} item(s) removed or changed under {name}: "
+                                  + "; ".join(removed), members=set().union(*map(rust_member_names, removed)),
+                                  spec=path))
+        added = [m for m in nc.members if m not in oc.members]
+        if added:
+            trait = new_kinds.get(name) == "trait" and any(parse_rust_line(m)[1] == "fn" for m in added
+                                                             if parse_rust_line(m) and parse_rust_line(m)[0] != "impl")
+            changes.append(Change(name, False, f"{len(added)} item(s) added under {name}: " + "; ".join(added),
+                                  members=set().union(*map(rust_member_names, added)), abstract_addition=trait,
+                                  spec=path))
+    for name in new.keys() - old.keys():
+        changes.append(Change(name, False, f"item added: {name}", spec=path))
+    return changes
+
+
 def diff(library, from_rev, to_rev):
     old_files, new_files = set(spec_files(library, from_rev)), set(spec_files(library, to_rev))
     changes = []
@@ -224,7 +325,8 @@ def diff(library, from_rev, to_rev):
         new_text = read(library, to_rev, path) if path in new_files else ""
         if old_text == new_text:
             continue
-        changes += (diff_aidl if path.endswith(".aidl") else diff_api)(path, old_text, new_text)
+        kind = diff_aidl if path.endswith(".aidl") else diff_rust if path.endswith(RUST_SUFFIX) else diff_api
+        changes += kind(path, old_text, new_text)
     return changes
 
 
@@ -261,6 +363,8 @@ def is_facade(type_name):
 
 
 def uses(text, type_name):
+    if "::" in type_name:
+        return rust_uses(text, type_name)
     package, simple, refs, top = split_name(type_name)
     if is_facade(type_name):
         return bool(re.search(rf"^\s*(?:package\s+{re.escape(package)}\s*;?\s*$|import\s+{re.escape(package)}\.)",
@@ -270,6 +374,25 @@ def uses(text, type_name):
     in_scope = re.search(rf"^\s*package\s+{re.escape(package)}\s*;?\s*$", text, re.M) or \
         re.search(rf"^\s*import\s+{re.escape(package)}\.\*", text, re.M)
     return bool(in_scope) and any(re.search(rf"\b{re.escape(r)}\b", text) for r in refs)
+
+
+def rust_uses(text, owner):
+    """A Rust file uses an item when it names the crate and either spells the item's path or brings its name in."""
+    segs = [s for s in owner.split("::") if s]
+    crate = segs[0]
+    if not re.search(rf"\b{re.escape(crate)}::|\buse\s+{re.escape(crate)}\b", text):
+        return False
+    if owner in text:
+        return True
+    last = segs[-1]
+    if len(segs) == 1:
+        return True  # the crate root's free items: decided by the member names
+    return bool(re.search(rf"\b{re.escape(last)}\b", text))
+
+
+def rust_implements(text, owner):
+    name = re.escape(owner.split("::")[-1])
+    return bool(re.search(rf"\bimpl\b[^{{;]*?\b{name}\b(?:<[^{{;]*?>)?\s+for\b", text))
 
 
 def kotlin_supertypes(text):
@@ -301,6 +424,8 @@ def kotlin_supertypes(text):
 
 
 def implements(text, type_name):
+    if "::" in type_name:
+        return rust_implements(text, type_name)
     _, simple, refs, _ = split_name(type_name)
     name = re.escape(refs[-1])
     if re.search(rf"\b{name}\.Stub\s*\(", text) or re.search(rf"\bextends\s+(?:[\w.]+\.)?{name}\.Stub\b", text):
@@ -311,6 +436,8 @@ def implements(text, type_name):
 
 
 def mentions_member(text, type_name, names):
+    if "::" in type_name:
+        return any(re.search(rf"\b{re.escape(n)}\b", text) for n in names)
     _, simple, refs, _ = split_name(type_name)
     for n in names:
         if n == "<init>":
@@ -346,15 +473,141 @@ def judge(changes, files):
     return findings
 
 
+# --- What a revision publishes, and the version rule -------------------------------------------------------------
+
+FORMATS = {"Kotlin API dump": lambda n: n.endswith(".api"), "AIDL": lambda n: n.endswith(".aidl"),
+           "Rust API listing": lambda n: n.endswith(RUST_SUFFIX)}
+
+
+def format_of(path):
+    return next(name for name, test in FORMATS.items() if test(path))
+
+
+def unpublished(library, from_rev, to_rev):
+    """Spec formats TO has and FROM has none of: FROM predates them, so their changes can't be told."""
+    old = {format_of(n) for n in spec_files(library, from_rev)}
+    new = {format_of(n) for n in spec_files(library, to_rev)}
+    return sorted(new - old)
+
+
+def known_changes(library, from_rev, to_rev):
+    missing = unpublished(library, from_rev, to_rev)
+    return [c for c in diff(library, from_rev, to_rev) if format_of(c.spec) not in missing], missing
+
+
+def library_version(library):
+    """The version the next release will carry: the root Cargo.toml's ([workspace.package] or [package]), else
+    gradle.properties' lib.version, version or VERSION_NAME."""
+    cargo = os.path.join(library, "Cargo.toml")
+    if os.path.exists(cargo):
+        section = None
+        for line in open(cargo, encoding="utf-8"):
+            s = line.strip()
+            if s.startswith("["):
+                section = s
+            m = re.match(r'version\s*=\s*"([^"]+)"', s)
+            if m and section in ("[workspace.package]", "[package]"):
+                return m.group(1)
+    props = os.path.join(library, "gradle.properties")
+    if os.path.exists(props):
+        for key in ("lib.version", "version", "VERSION_NAME"):
+            for line in open(props, encoding="utf-8"):
+                m = re.match(rf"\s*{re.escape(key)}\s*=\s*(\S+)", line)
+                if m:
+                    return m.group(1)
+    return None
+
+
+def is_breaking_version(last, now):
+    def parts(v):
+        nums = re.findall(r"\d+", v.lstrip("v").split("-")[0])
+        return [int(x) for x in nums[:3]] + [0] * (3 - len(nums[:3]))
+    lmaj, lmin, _ = parts(last)
+    nmaj, nmin, _ = parts(now)
+    return nmaj > lmaj or (lmaj == 0 and nmaj == 0 and nmin > lmin)
+
+
+def rules(library, from_rev, version):
+    """A library's own CI: since its last release, an AIDL interface only grows at the end (always), and any other
+    breaking spec change needs a breaking version. -> (exit code, report)"""
+    if not from_rev:
+        run = subprocess.run(["git", "-C", library, "describe", "--tags", "--abbrev=0", "--match", "v[0-9]*", "HEAD"],
+                             capture_output=True, text=True)
+        from_rev = run.stdout.strip()
+    if not from_rev:
+        return 0, "### Library spec\n\nNothing released yet; nothing to compare.\n"
+    changes, missing = known_changes(library, from_rev, "HEAD")
+    lines = [f"### Library spec since {from_rev}", ""]
+    lines += [f"- {f} is published from here on; {from_rev} has none to compare with." for f in missing]
+    lines += [f"- {'BREAKING ' if c.breaking else ''}{c.what} ({c.spec})" for c in changes]
+    if not changes and not missing:
+        lines.append("- No spec changed.")
+    aidl = [c for c in changes if c.breaking and c.spec.endswith(".aidl")]
+    other = [c for c in changes if c.breaking and not c.spec.endswith(".aidl")]
+    code = 0
+    if aidl:
+        lines += ["", "**Fails:** an AIDL interface lost, moved or changed a method. Binder numbers methods by their "
+                  "place, so installed apps built against the old file would call the wrong one, whatever the version "
+                  "says. Add methods at the end, or add a new interface beside the old one."]
+        code = 1
+    version = version or library_version(library)
+    if other:
+        if version and is_breaking_version(from_rev, version):
+            lines += ["", f"Breaking changes since {from_rev}, and {version} is a breaking version: the CHANGELOG must "
+                      "say what broke."]
+        else:
+            lines += ["", f"**Fails:** breaking spec changes since {from_rev}, but the version ({version or 'unknown'})"
+                      " is not a breaking version after it (a new major, or in 0.x a new minor)."]
+            code = 1
+    return code, "\n".join(lines) + "\n"
+
+
+def deps(program):
+    """The mytop-project libraries a program uses: vendored submodules, and Cargo git dependencies.
+    -> [{"repo", "from", "submodule"}]"""
+    found = {}
+    gm = os.path.join(program, ".gitmodules")
+    if os.path.exists(gm):
+        cfg = subprocess.run(["git", "config", "-f", gm, "--get-regexp", r"^submodule\..*\.(path|url)$"],
+                             capture_output=True, text=True).stdout.splitlines()
+        subs = {}
+        for line in cfg:
+            key, value = line.split(" ", 1)
+            subs.setdefault(key.rsplit(".", 1)[0], {})[key.rsplit(".", 1)[1]] = value
+        for s in subs.values():
+            m = re.search(r"github\.com[/:]mytop-project/([\w.-]+?)(?:\.git)?/?$", s.get("url", ""))
+            if not m or "path" not in s:
+                continue
+            tree = git(program, "ls-tree", "HEAD", "--", s["path"]).split()
+            if len(tree) >= 3 and tree[1] == "commit":
+                found[f"mytop-project/{m.group(1)}"] = {"repo": f"mytop-project/{m.group(1)}", "from": tree[2],
+                                                        "submodule": s["path"]}
+    for root, subdirs, names in os.walk(program):
+        subdirs[:] = [d for d in subdirs if d not in (".git", "target", "build", "vendor", "node_modules")]
+        if "Cargo.toml" not in names:
+            continue
+        text = open(os.path.join(root, "Cargo.toml"), encoding="utf-8").read()
+        for m in re.finditer(r'git\s*=\s*"https://github\.com/mytop-project/([\w.-]+?)(?:\.git)?"([^}\n]*)', text):
+            ref = re.search(r'\b(?:tag|rev)\s*=\s*"([^"]+)"', m.group(2))
+            repo = f"mytop-project/{m.group(1)}"
+            if ref and repo not in found:
+                found[repo] = {"repo": repo, "from": ref.group(1), "submodule": ""}
+    return sorted(found.values(), key=lambda d: d["repo"])
+
+
 # --- Output ------------------------------------------------------------------------------------------------------
 
-def report(title, findings, root):
+def report(title, findings, root, missing=()):
     rel = lambda p: os.path.relpath(p, root)  # noqa: E731
     breaks = [f for f in findings if f.level == "breaks"]
     check = [f for f in findings if f.level == "check"]
     lines = [f"### {title}", ""]
+    for f in missing:
+        lines.append(f"Can't tell for the {f}: the pinned version predates it, so there is nothing to compare with.")
+    if missing:
+        lines.append("")
     if not findings:
-        lines.append("No interface spec changed.")
+        lines.append("No interface spec changed." if not missing else "Nothing else in the specs changed.")
     elif not breaks and not check:
         lines.append(f"Safe to move: none of the {len(findings)} spec change(s) touch what this program uses.")
     for label, group in (("Breaks this program", breaks),
@@ -383,6 +636,12 @@ def emit(text):
 def main(argv=None):
     p = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     sub = p.add_subparsers(dest="cmd", required=True)
+    r = sub.add_parser("rules", help="a library's own CI: AIDL only grows, other breaks need a breaking version")
+    r.add_argument("--library", default=".")
+    r.add_argument("--from", dest="from_rev", default="", help="default: the last vX.Y.Z tag before HEAD")
+    r.add_argument("--version", default="", help="default: read from Cargo.toml or gradle.properties")
+    d = sub.add_parser("deps", help="list the mytop-project libraries a program uses, as JSON")
+    d.add_argument("--program", default=".")
     for name in ("diff", "consumer"):
         s = sub.add_parser(name)
         s.add_argument("--library", required=True, help="a clone of the library with both revisions in it")
@@ -396,7 +655,14 @@ def main(argv=None):
                            help="folders to leave out, such as the library's own submodule")
             s.add_argument("--title", default="")
     a = p.parse_args(argv)
-    changes = diff(a.library, a.from_rev, a.to_rev)
+    if a.cmd == "rules":
+        code, text = rules(a.library, a.from_rev, a.version)
+        emit(text)
+        return code
+    if a.cmd == "deps":
+        print(json.dumps(deps(a.program), indent=1))
+        return 0
+    changes, missing = known_changes(a.library, a.from_rev, a.to_rev)
     if a.cmd == "diff":
         breaking = [c for c in changes if c.breaking]
         lines = [f"### Interface specs, {a.from_rev} -> {a.to_rev}", ""]
@@ -404,7 +670,9 @@ def main(argv=None):
         emit("\n".join(lines) + "\n")
         return 1 if a.fail_on_breaking and breaking else 0
     findings = judge(changes, load_sources(a.sources, a.exclude))
-    emit(report(a.title or f"{a.from_rev} -> {a.to_rev}", findings, os.getcwd()))
+    emit(report(a.title or f"{a.from_rev} -> {a.to_rev}", findings, os.getcwd(), missing))
+    for f in missing:
+        print(f"::warning::Can't tell for the {f}: {a.from_rev} predates it", file=sys.stderr)
     return 1 if any(f.level == "breaks" for f in findings) else 0
 
 
