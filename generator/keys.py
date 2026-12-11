@@ -21,8 +21,12 @@ def fingerprint(data):
 # document and v1 signing certificate names (https://github.com/droidtop/<name>), so nothing is re-signed and no
 # installed plugin looks new. identity_repo() turns a name in the new org into that identity where a name comes in
 # (a dispatch, an issue); location_of() is where the repository is fetched from now.
-IDENTITY_OWNERS = {"mytop-project": "Droidtop"}
+IDENTITY_OWNERS = {"mytop-project": "Droidtop", "enginehost-project": "Droidtop"}
 LOCATION_OWNERS = {"droidtop": "mytop-project"}
+# Enginehost's repositories move from mytop-project to Enginehost-project one at a time (tracker#986). A moved
+# repository keeps its "Droidtop/<name>" identity; only where it is fetched from changes. GitHub redirects release
+# downloads after a transfer but a dispatch names the new owner, so each moved repository is listed here.
+MOVED_REPOS = {"enginehost-love2d-plugin": "Enginehost-project"}
 
 
 def identity_repo(repo):
@@ -32,7 +36,11 @@ def identity_repo(repo):
 
 def location_of(repo):
     owner, _, name = repo.partition("/")
-    return LOCATION_OWNERS.get(owner.lower(), owner) + "/" + name if name else repo
+    if not name:
+        return repo
+    if owner.lower() in ("droidtop", "mytop-project") and name.lower() in MOVED_REPOS:
+        return MOVED_REPOS[name.lower()] + "/" + name
+    return LOCATION_OWNERS.get(owner.lower(), owner) + "/" + name
 
 
 def origin_of(repo):
