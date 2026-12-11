@@ -80,8 +80,12 @@ jobs:
           set -eu
           pinned=$(sed -n 's/^NIGHTLY = "\(.*\)"$/\1/p' .platforms/tools/rust_public_api.py)
           rustup toolchain install "$pinned" --profile minimal
+          # rustup won't link a custom toolchain under a channel's name, but it takes a toolchain folder named
+          # nightly-<host> that points at the pinned one.
+          host=$(rustc -vV | sed -n 's/^host: //p')
+          dir="${RUSTUP_HOME:-$HOME/.rustup}/toolchains"
           rustup toolchain uninstall nightly 2>/dev/null || true
-          rustup toolchain link nightly "$(rustc +"$pinned" --print sysroot)"
+          ln -sfn "$dir/$pinned-$host" "$dir/nightly-$host"
           rustc +nightly -V
       - uses: taiki-e/install-action@0e09747a63ae497bf945b3dcaf38fef0050d0109 # v2.62.0
         if: inputs.rust
