@@ -25,5 +25,21 @@ class OrgRenameTest(unittest.TestCase):
         self.assertEqual("someone/plugin", location_of("someone/plugin"))
 
 
+class EnginehostMoveTest(unittest.TestCase):
+    """tracker#986: Enginehost's repositories move to Enginehost-project; identities stay, locations move."""
+
+    def test_a_moved_repository_keeps_its_registered_identity(self):
+        self.assertEqual("Droidtop/enginehost-love2d-plugin", identity_repo("Enginehost-project/enginehost-love2d-plugin"))
+        self.assertEqual(OFFICIAL_OWNER, owner_of(identity_repo("enginehost-project/enginehost-love2d-plugin")))
+
+    def test_a_moved_repository_is_fetched_from_enginehost_project(self):
+        self.assertEqual("Enginehost-project/enginehost-love2d-plugin", location_of("Droidtop/enginehost-love2d-plugin"))
+        self.assertEqual("Enginehost-project/enginehost-love2d-plugin", location_of("mytop-project/enginehost-love2d-plugin"))
+
+    def test_a_repository_not_yet_moved_stays_in_mytop_project(self):
+        self.assertEqual("mytop-project/enginehost-renpy-plugin", location_of("Droidtop/enginehost-renpy-plugin"))
+        self.assertEqual("someone/enginehost-love2d-plugin", location_of("someone/enginehost-love2d-plugin"))
+
+
 if __name__ == "__main__":
     unittest.main()
