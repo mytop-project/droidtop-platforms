@@ -40,6 +40,14 @@ on:
         description: System packages the crates need to build their docs (as the library's own CI installs them).
         type: string
         default: ""
+      rust-dir:
+        description: The folder with the Cargo workspace or crate, when it isn't the repository root.
+        type: string
+        default: "."
+      submodules:
+        description: Check out submodules too (true or recursive), when a crate's build needs vendored sources.
+        type: string
+        default: "false"
 
 permissions:
   contents: read
@@ -51,6 +59,7 @@ jobs:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
           fetch-depth: 0
+          submodules: ${{ inputs.submodules }}
           persist-credentials: false
       - name: The spec tools
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
@@ -82,12 +91,15 @@ jobs:
         if: inputs.rust
         env:
           PACKAGES: ${{ inputs.rust-packages }}
+          RUST_DIR: ${{ inputs.rust-dir }}
         run: |
           set -eu
+          tool="$GITHUB_WORKSPACE/.platforms/tools/rust_public_api.py"
+          cd "$RUST_DIR"
           if [ -n "$PACKAGES" ]; then
-            python3 .platforms/tools/rust_public_api.py check --package $PACKAGES
+            python3 "$tool" check --package $PACKAGES
           else
-            python3 .platforms/tools/rust_public_api.py check
+            python3 "$tool" check
           fi
       - name: Since the last release, AIDL only grows and other breaks need a breaking version
         run: python3 .platforms/tools/library_specs.py rules --library .
