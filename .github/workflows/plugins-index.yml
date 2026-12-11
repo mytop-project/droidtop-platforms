@@ -9,10 +9,14 @@ name: Plugins index
 # catalog. This job does the listing once, with a token.
 on:
   schedule:
-    # Four times a day, so a release published without a dispatch is in the
-    # index within hours and `generatedAt` stays inside the window enginehost
-    # trusts.
-    - cron: "23 */6 * * *"
+    # Hourly: this is how a release gets in without a dispatch (a third party
+    # has no token, and an official repository's dispatch fails while its org
+    # lacks PLATFORMS_DISPATCH_TOKEN). Each run rebuilds from every registered
+    # and listed repository, so a release seen by both a dispatch and this run
+    # is listed once. GitHub runs schedules late or skips them under load (the
+    # six-hourly one ran once or twice a day), so hourly keeps the gap to a few
+    # hours at worst and `generatedAt` inside the window enginehost trusts.
+    - cron: "23 * * * *"
   # Each Droidtop plugin repository sends this after publishing a release
   # (plugins/README.md has the step). It names a repository to look at and
   # nothing else: what enters the index is what the generator verifies.
