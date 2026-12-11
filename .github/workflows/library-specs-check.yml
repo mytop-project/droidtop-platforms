@@ -1,0 +1,28 @@
+name: Library specs tool
+
+# The tests of tools/library_specs.py, which library-specs.yml runs for every
+# program that calls it.
+on:
+  push:
+    paths:
+      - "tools/library_specs.py"
+      - "tools/test_library_specs.py"
+      - ".github/workflows/library-specs*.yml"
+  pull_request:
+    paths:
+      - "tools/library_specs.py"
+      - "tools/test_library_specs.py"
+      - ".github/workflows/library-specs*.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - name: Unit tests
+        run: python3 -m unittest discover -s tools -p 'test_library_specs.py' -v

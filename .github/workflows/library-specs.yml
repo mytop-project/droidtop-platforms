@@ -1,0 +1,99 @@
+name: Library specs
+
+# Would moving a program to a library's newest release break it? Answered from
+# the library's checked-in interface specs (Kotlin API dumps, AIDL files) and a
+# text search of the program's sources, with no build (tools/library_specs.py).
+# A program that carries the library as a submodule calls this file, pinned by
+# commit, and passes the same commit as platforms-ref:
+#
+#   name: Library specs
+#   on:
+#     schedule:
+#       - cron: "17 6 * * *"
+#     workflow_dispatch:
+#     push:
+#       paths: ["vendor/**", ".github/workflows/library-specs.yml"]
+#   permissions:
+#     contents: read
+#   jobs:
+#     mytop-plugins:
+#       uses: mytop-project/droidtop-platforms/.github/workflows/library-specs.yml@<sha>
+#       with:
+#         library: mytop-project/mytop-plugins
+#         submodule: vendor/mytop-plugins
+#         platforms-ref: <sha>
+#
+# It compares the commit the submodule pins with the library's newest release
+# tag (or the "to" input) and fails only when a breaking change touches what
+# the program uses; the step summary lists every change either way. Each
+# library's own CI keeps the other half: it refuses a breaking spec change
+# without a breaking version.
+on:
+  workflow_call:
+    inputs:
+      library:
+        description: The library's repository, owner/name. Must be readable with the run's token.
+        type: string
+        required: true
+      submodule:
+        description: Where the program carries the library as a submodule; its pinned commit is the "from" side.
+        type: string
+        required: true
+      sources:
+        description: The program's source folders, space separated. The submodule is always left out.
+        type: string
+        default: "."
+      to:
+        description: The library revision to compare with. Empty means its newest vX.Y.Z tag.
+        type: string
+        default: ""
+      platforms-ref:
+        description: The droidtop-platforms commit to take tools/library_specs.py from; pass the one this file is pinned at.
+        type: string
+        default: main
+
+permissions:
+  contents: read
+
+jobs:
+  specs:
+    runs-on: ubuntu-latest
+    steps:
+      - name: The program (without its submodules)
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          path: program
+          persist-credentials: false
+      - name: The comparison tool
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          repository: mytop-project/droidtop-platforms
+          ref: ${{ inputs.platforms-ref }}
+          path: platforms
+          sparse-checkout: tools
+          persist-credentials: false
+      - name: Compare the pinned library with the newest release
+        env:
+          LIBRARY: ${{ inputs.library }}
+          SUBMODULE: ${{ inputs.submodule }}
+          SOURCES: ${{ inputs.sources }}
+          TO: ${{ inputs.to }}
+        run: |
+          set -euo pipefail
+          pin=$(git -C program ls-tree HEAD -- "$SUBMODULE" | awk '$2 == "commit" {print $3}')
+          if [ -z "$pin" ]; then echo "::error::$SUBMODULE is not a submodule in this repository"; exit 1; fi
+          lib=$RUNNER_TEMP/library
+          git init -q "$lib"
+          git -C "$lib" remote add origin "https://github.com/$LIBRARY"
+          # History and tags without file contents; git fetches the spec files it reads on demand.
+          git -C "$lib" fetch -q --filter=blob:none --tags origin "+refs/heads/*:refs/remotes/origin/*"
+          git -C "$lib" cat-file -e "$pin^{commit}" 2>/dev/null || git -C "$lib" fetch -q --filter=blob:none origin "$pin"
+          if [ -z "$TO" ]; then
+            TO=$(git -C "$lib" tag --list 'v[0-9]*.[0-9]*.[0-9]*' --sort=-v:refname | grep -E '^v[0-9]+\.[0-9]+\.[0-9]+$' | head -1)
+            [ -n "$TO" ] || { echo "::error::$LIBRARY has no vX.Y.Z tag"; exit 1; }
+          fi
+          from=$(git -C "$lib" describe --tags --exact-match "$pin" 2>/dev/null || echo "${pin:0:12}")
+          cd program
+          read -r -a dirs <<< "$SOURCES"
+          python3 ../platforms/tools/library_specs.py consumer --library "$lib" --from "$pin" --to "$TO" \
+            --sources "${dirs[@]}" --exclude "$SUBMODULE" --title "$LIBRARY $from -> $TO"
