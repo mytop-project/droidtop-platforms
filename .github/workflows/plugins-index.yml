@@ -71,7 +71,7 @@ jobs:
       - name: Check out Enginehost's signature tooling
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
-          repository: Droidtop/enginehost
+          repository: mytop-project/enginehost
           ref: bed4f8c3a300c5f8bc55dd4bd184e38ab9c7beda
           path: enginehost-tooling
           persist-credentials: false

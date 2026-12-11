@@ -25,7 +25,7 @@ name: Droidtop plugin bundle
 #         PLATFORMS_DISPATCH_TOKEN: ${{ secrets.PLATFORMS_DISPATCH_TOKEN }}
 #
 # Three jobs. `build` compiles the payload (manifest.json and classes.jar) with
-# the plugin's build.sh against mytop-project/droidtop's :plugin-host and uploads it
+# the plugin's build.sh against mytop-project/oniidroid's :plugin-host and uploads it
 # unsigned; it runs Gradle, kotlinc and the plugin's own scripts and never sees
 # the signing key. `sign` runs only first-party actions pinned by commit and the
 # plugin repository's own sign.sh, with the key; the payload is data it signs,
@@ -109,7 +109,7 @@ jobs:
       - name: Check out droidtop (for :plugin-host's own compiled API)
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
-          repository: mytop-project/droidtop
+          repository: mytop-project/oniidroid
           submodules: recursive
           fetch-depth: 1
           persist-credentials: false
