@@ -103,26 +103,35 @@ jobs:
           read -r -a dirs <<< "$SOURCES"
           [ "$(jq length "$RUNNER_TEMP/deps.json")" -gt 0 ] || { echo "No mytop-project library found." >> "$GITHUB_STEP_SUMMARY"; exit 0; }
           failed=""; current=""; unreleased=""
+          # Each library's tags come from ls-remote; only the two commits compared are fetched, without file contents
+          # (git fetches the spec files it reads on demand), so a large fork among the pins costs one listing.
+          tag_sha() { awk -v t="refs/tags/$1" '$2 == t "^{}" {p=$1} $2 == t {d=$1} END {print (p != "" ? p : d)}'; }
           while read -r repo from; do
-            lib=$RUNNER_TEMP/libs/${repo#*/}
-            git init -q "$lib"
-            git -C "$lib" remote add origin "https://github.com/$repo"
-            # History and tags without file contents; git fetches the spec files it reads on demand.
-            if ! git -C "$lib" fetch -q --filter=blob:none --tags origin "+refs/heads/*:refs/remotes/origin/*"; then
-              echo "::warning::could not fetch $repo"; echo "### $repo: could not fetch it" >> "$GITHUB_STEP_SUMMARY"; continue
+            if ! refs=$(git ls-remote --tags "https://github.com/$repo"); then
+              echo "::warning::could not reach $repo"; echo "### $repo: could not reach it" >> "$GITHUB_STEP_SUMMARY"; continue
             fi
-            git -C "$lib" rev-parse -q --verify "$from^{commit}" >/dev/null || git -C "$lib" fetch -q --filter=blob:none origin "$from" || true
             to=$TO
             if [ -z "$to" ]; then
-              to=$(git -C "$lib" tag --list 'v[0-9]*' --sort=-v:refname | grep -E '^v[0-9]+\.[0-9]+\.[0-9]+$' | head -1)
+              to=$(printf '%s\n' "$refs" | awk '{print $2}' | sed -n 's|^refs/tags/\(v[0-9]*\.[0-9]*\.[0-9]*\)$|\1|p' | sort -V | tail -n 1)
             fi
             if [ -z "$to" ]; then unreleased="$unreleased ${repo#*/}"; continue; fi
-            if [ "$(git -C "$lib" rev-parse -q --verify "$from^{commit}")" = "$(git -C "$lib" rev-parse "$to^{commit}")" ]; then
-              current="$current ${repo#*/}"; continue
+            to_sha=$to
+            if ! [[ "$to" =~ ^[0-9a-f]{40}$ ]]; then to_sha=$(printf '%s\n' "$refs" | tag_sha "$to"); fi
+            from_sha=$from
+            if ! [[ "$from" =~ ^[0-9a-f]{40}$ ]]; then from_sha=$(printf '%s\n' "$refs" | tag_sha "$from"); fi
+            if [ -z "$from_sha" ] || [ -z "$to_sha" ]; then
+              echo "::warning::$repo: no commit for $from or $to"; echo "### $repo: no commit for $from or $to" >> "$GITHUB_STEP_SUMMARY"; continue
             fi
-            name=$(git -C "$lib" describe --tags --exact-match "$from" 2>/dev/null || echo "${from:0:12}")
+            if [ "$from_sha" = "$to_sha" ]; then current="$current ${repo#*/}"; continue; fi
+            name=$(printf '%s\n' "$refs" | awk -v s="$from_sha" '$1 == s {sub("refs/tags/", "", $2); sub("\\^\\{\\}", "", $2); print $2; exit}')
+            [ -n "$name" ] || name=${from_sha:0:12}
+            lib=$RUNNER_TEMP/libs/${repo#*/}
+            git init -q "$lib"
+            if ! git -C "$lib" fetch -q --filter=blob:none --depth=1 "https://github.com/$repo" "$from_sha" "$to_sha"; then
+              echo "::warning::could not fetch $repo"; echo "### $repo: could not fetch $name or $to" >> "$GITHUB_STEP_SUMMARY"; continue
+            fi
             # shellcheck disable=SC2086
-            python3 "$tool" consumer --library "$lib" --from "$from" --to "$to" --sources "${dirs[@]}" \
+            python3 "$tool" consumer --library "$lib" --from "$from_sha" --to "$to_sha" --sources "${dirs[@]}" \
               --exclude $excludes --title "$repo $name -> $to" || failed="$failed $repo"
           done < <(jq -r '.[] | "\(.repo) \(.from)"' "$RUNNER_TEMP/deps.json")
           {

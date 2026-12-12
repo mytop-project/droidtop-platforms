@@ -475,6 +475,19 @@ class UnpublishedTests(Base):
         self.assertEqual(code, 0)
         self.assertIn("Can't tell for the Rust API listing", out)
 
+    def test_consumer_cannot_tell_when_no_version_publishes_a_spec(self):
+        bare = os.path.join(self.tmp.name, "bare")
+        os.makedirs(bare)
+        repo = Repo(bare)
+        repo.put({"README.md": "one\n"}, "v1")
+        repo.put({"README.md": "two\n"}, "v2")
+        out = io.StringIO()
+        with redirect_stdout(out):
+            code = ls.main(["consumer", "--library", bare, "--from", "v1", "--to", "v2", "--sources", self.app])
+        self.assertEqual(code, 0)
+        self.assertIn("Can't tell: this version publishes no interface spec yet", out.getvalue())
+        self.assertNotIn("No interface spec changed", out.getvalue())
+
 
 if __name__ == "__main__":
     unittest.main()

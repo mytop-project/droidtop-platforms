@@ -669,6 +669,11 @@ def main(argv=None):
         lines += [f"- {'BREAKING ' if c.breaking else ''}{c.what} ({c.spec})" for c in changes] or ["No change."]
         emit("\n".join(lines) + "\n")
         return 1 if a.fail_on_breaking and breaking else 0
+    if not spec_files(a.library, a.to_rev):
+        title = a.title or f"{a.from_rev} -> {a.to_rev}"
+        emit(f"### {title}\n\nCan't tell: this version publishes no interface spec yet, so there is nothing to compare.\n")
+        print(f"::warning::Can't tell: {a.to_rev} publishes no interface spec", file=sys.stderr)
+        return 0
     findings = judge(changes, load_sources(a.sources, a.exclude))
     emit(report(a.title or f"{a.from_rev} -> {a.to_rev}", findings, os.getcwd(), missing))
     for f in missing:
