@@ -168,11 +168,20 @@ jobs:
           cache-cleanup: on-success
           validate-wrappers: false
 
-      # droidtop's :net-core depends on the aria2 download engine, which is not in any public Maven
-      # repository: droidtop's own CI puts it in net-core/aria2-engine/repo with this script, checked
-      # against net-core/aria2-engine.pin, and so must this build (mytop-project/tracker#72).
-      - name: Fetch droidtop's aria2 download engine
-        run: bash build-scripts/fetch-aria2-engine.sh
+      # droidtop's :net-core depends on the aria2 download engine. A droidtop that carries
+      # build-scripts/fetch-aria2-engine.sh still takes it as a pinned AAR (mytop-project/tracker#72). A droidtop that
+      # carries vendor/mytop-android builds the engine from that submodule instead: libaria2 for each ABI, into
+      # .aria2-out, where the :aria2-engine module's CMake finds it (mytop-project/mytop-android build/build.sh).
+      - name: Get droidtop's aria2 download engine
+        run: |
+          set -eu
+          if [ -f build-scripts/fetch-aria2-engine.sh ]; then
+            bash build-scripts/fetch-aria2-engine.sh
+          else
+            for abi in arm64-v8a x86_64; do
+              [ -f ".aria2-out/$abi/prefix/lib/libaria2.a" ] || bash vendor/mytop-android/build/build.sh "$abi" ".aria2-out/$abi"
+            done
+          fi
 
       # droidtop's :plugin-host builds the SQLite amalgamation into its native library (a plugin's SQLite
       # is droidtop's own, mytop-project/tracker#741), which droidtop's own CI fetches with this script, checked
