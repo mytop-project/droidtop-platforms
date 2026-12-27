@@ -67,6 +67,35 @@ class Repo:
         sh(self.root, "git", "tag", tag)
 
 
+class ReleaseAncestorTests(unittest.TestCase):
+    pinned = "a" * 40
+    release = "b" * 40
+
+    def response(self, **changes):
+        result = {
+            "status": "behind", "ahead_by": 0, "behind_by": 5,
+            "base_commit": {"sha": self.pinned},
+            "merge_base_commit": {"sha": self.release},
+        }
+        result.update(changes)
+        return result
+
+    def test_exact_ancestor_only(self):
+        self.assertTrue(ls.release_is_ancestor(self.response(), self.pinned, self.release))
+
+    def test_forward_divergent_and_unknown_are_not_skipped(self):
+        for status in ("ahead", "diverged", "identical", None):
+            self.assertFalse(ls.release_is_ancestor(self.response(status=status), self.pinned, self.release))
+        self.assertFalse(ls.release_is_ancestor(self.response(ahead_by=1), self.pinned, self.release))
+        self.assertFalse(ls.release_is_ancestor(self.response(behind_by=0), self.pinned, self.release))
+        self.assertFalse(ls.release_is_ancestor(self.response(merge_base_commit={"sha": "c" * 40}),
+                                                self.pinned, self.release))
+        self.assertFalse(ls.release_is_ancestor(self.response(base_commit={"sha": "c" * 40}),
+                                                self.pinned, self.release))
+        for invalid in ({}, None, [], self.response(behind_by="5"), self.response(ahead_by=False)):
+            self.assertFalse(ls.release_is_ancestor(invalid, self.pinned, self.release))
+
+
 class Base(unittest.TestCase):
     def setUp(self):
         self.tmp = tempfile.TemporaryDirectory()
