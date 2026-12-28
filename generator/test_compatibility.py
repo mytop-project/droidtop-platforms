@@ -32,3 +32,16 @@ class CompatibilityTest(unittest.TestCase):
             self.assertNotIn("requires64Bit", evidence)
         self.assertEqual("play", gold["install"]["sources"][0]["kind"])
         self.assertEqual(gold["pkg"], gold["install"]["sources"][0]["id"])
+
+    def test_official_dolphin_android_release_requirements(self):
+        root = Path(__file__).resolve().parent.parent
+        for filename, system in (("esde-gc-dolphin.json", "gc"), ("esde-wii-dolphin.json", "wii")):
+            with self.subTest(system=system):
+                row = json.loads((root / "players" / filename).read_text())
+                self.assertEqual("org.dolphinemu.dolphinemu", row["pkg"])
+                self.assertEqual(system, row["systemId"])
+                evidence = row["compatibility"]
+                self.assertEqual([], compatibility_problems(evidence))
+                self.assertEqual(24, evidence["minAndroidApi"])
+                self.assertIs(True, evidence["requires64Bit"])
+                self.assertEqual("https://dolphin-emu.org/docs/faq/", evidence["source"])

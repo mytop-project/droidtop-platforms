@@ -8275,8 +8275,10 @@
     "v": 1,
     "scope": "platform",
     "recommended": true,
-    "reason": "Dedicated GameCube emulator; performance depends on the title and device.",
-    "source": "https://dolphin-emu.org/docs/faq/"
+    "reason": "Dedicated GameCube emulator. Current Android releases require Android 7 or later and a 64-bit system; performance depends on the title and device.",
+    "source": "https://dolphin-emu.org/docs/faq/",
+    "minAndroidApi": 24,
+    "requires64Bit": true
    }
   },
   {
@@ -9252,8 +9254,10 @@
     "v": 1,
     "scope": "platform",
     "recommended": true,
-    "reason": "Dedicated Wii emulator; performance and controller requirements vary by title.",
-    "source": "https://dolphin-emu.org/docs/faq/"
+    "reason": "Dedicated Wii emulator. Current Android releases require Android 7 or later and a 64-bit system; performance and controller requirements vary by title.",
+    "source": "https://dolphin-emu.org/docs/faq/",
+    "minAndroidApi": 24,
+    "requires64Bit": true
    }
   },
   {

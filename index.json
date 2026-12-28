@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-28T17:01:40Z",
+ "generatedAt": "2026-12-28T17:05:45Z",
  "collections": {
   "engines": {
    "key": "engines",
@@ -3426,7 +3426,7 @@
   {
    "path": "players/esde-gc-dolphin.json",
    "collection": "players",
-   "sha256": "a21531e6031d5b100bd3e9899edc7fcdae311e8b6fae2a96488add367b5d5ca8"
+   "sha256": "2a62ac5d8dcfc06736e1f9035f795431c7dbca7a9e42d34076c7bd4464a33537"
   },
   {
    "path": "players/esde-gmaster-mame4droid-current.json",
@@ -3601,7 +3601,7 @@
   {
    "path": "players/esde-wii-dolphin.json",
    "collection": "players",
-   "sha256": "cec574691cf2b362cb5f8b7d602718ee99e87acc68b7c07b19193a1a85aafc9d"
+   "sha256": "ce5ff6d1244ae895a6b6d36879199a3a9e522ad167d74832c4fcc80e2fa46c96"
   },
   {
    "path": "players/esde-windows-winnative.json",
