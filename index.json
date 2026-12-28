@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-28T05:30:27Z",
+ "generatedAt": "2026-12-28T17:01:40Z",
  "collections": {
   "engines": {
    "key": "engines",
@@ -1761,12 +1761,12 @@
   {
    "path": "players/psp-org-ppsspp-ppsspp-ppsspp.json",
    "collection": "players",
-   "sha256": "5abb9b61371549ad19abce519fea6a4d930ff116494e90a917b359ec1753322f"
+   "sha256": "76c8f2666a5e3864bdaad3f876ebe1e7272ca7ad9c19c8d70b579930513a6576"
   },
   {
    "path": "players/psp-org-ppsspp-ppssppgold-ppsspp-gold.json",
    "collection": "players",
-   "sha256": "1d4b2eb8367fd3631a15901b2a7fcbe7d9bf6b3a68105af8f5e8bb37b84e7dc9"
+   "sha256": "f8c9eca2b9f6936fd7e54e2788f13775ed3bdd6e7e64b6614b221cb33610f5a5"
   },
   {
    "path": "players/psp-org-ppsspp-ppsspplegacy-ppsspp-legacy.json",
@@ -3521,7 +3521,7 @@
   {
    "path": "players/esde-psp-ppsspp.json",
    "collection": "players",
-   "sha256": "7652c2ad45cd0d1d0a16361d41aa373b2f132a9edbcf9373727b11ea46894e15"
+   "sha256": "e44172bfe86577fcb299f10c7e8e101be9e59b5cc339ee38ce00017952f85c21"
   },
   {
    "path": "players/esde-psx-duckstation.json",

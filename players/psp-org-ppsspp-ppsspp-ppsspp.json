@@ -39,7 +39,7 @@
   "v": 1,
   "scope": "platform",
   "recommended": true,
-  "reason": "Official PSP emulator; the free and Gold builds have the same gameplay features.",
-  "source": "https://www.ppsspp.org/docs/getting-started/introduction/"
+  "reason": "Dedicated PSP emulator; the free edition has the same gameplay features as the optional paid Gold edition.",
+  "source": "https://www.ppsspp.org/docs/reference/whygold/"
  }
 }

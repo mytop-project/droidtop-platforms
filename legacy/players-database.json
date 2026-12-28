@@ -1487,8 +1487,8 @@
     "v": 1,
     "scope": "platform",
     "recommended": true,
-    "reason": "Official PSP emulator; the free and Gold builds have the same gameplay features.",
-    "source": "https://www.ppsspp.org/docs/getting-started/introduction/"
+    "reason": "Dedicated PSP emulator; the free edition has the same gameplay features as the optional paid Gold edition.",
+    "source": "https://www.ppsspp.org/docs/reference/whygold/"
    }
   },
   {
@@ -1508,6 +1508,13 @@
      }
     ],
     "source": "https://www.ppsspp.org/download/; https://play.google.com/store/apps/details?id=org.ppsspp.ppssppgold. ppsspp.org/download lists the Play id as the paid version; no APK or F-Droid for Gold."
+   },
+   "compatibility": {
+    "v": 1,
+    "scope": "platform",
+    "recommended": true,
+    "reason": "Dedicated PSP emulator; the paid Gold edition has the same gameplay features as the free edition, and is not required for play.",
+    "source": "https://www.ppsspp.org/docs/reference/whygold/"
    }
   },
   {
@@ -8742,7 +8749,7 @@
   {
    "id": "esde-psp-ppsspp",
    "systemId": "psp",
-   "label": "PPSSPP (Standalone)",
+   "label": "PPSSPP Gold (Standalone)",
    "pkg": "org.ppsspp.ppssppgold",
    "argumentsTemplate": "-n org.ppsspp.ppssppgold/org.ppsspp.ppsspp.PpssppActivity -a android.intent.action.VIEW -c android.intent.category.DEFAULT -d {file.uri}",
    "killPackageProcesses": false,
