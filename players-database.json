@@ -101,6 +101,13 @@
      }
     ],
     "source": "flyinghead/flycast README.md, Downloads and Install > Android (Google Play link, GitHub Releases, builds page)"
+   },
+   "compatibility": {
+    "v": 1,
+    "scope": "platform",
+    "recommended": true,
+    "reason": "Atomiswave emulator; the correct game set and firmware are required.",
+    "source": "https://github.com/flyinghead/flycast"
    }
   },
   {
@@ -257,6 +264,13 @@
      }
     ],
     "source": "flyinghead/flycast README.md, Downloads and Install > Android (Google Play link, GitHub Releases, builds page)"
+   },
+   "compatibility": {
+    "v": 1,
+    "scope": "platform",
+    "recommended": true,
+    "reason": "Dedicated Dreamcast emulator; results depend on the title and device.",
+    "source": "https://github.com/flyinghead/flycast"
    }
   },
   {
@@ -1028,6 +1042,13 @@
      }
     ],
     "source": "flyinghead/flycast README.md, Downloads and Install > Android (Google Play link, GitHub Releases, builds page)"
+   },
+   "compatibility": {
+    "v": 1,
+    "scope": "platform",
+    "recommended": true,
+    "reason": "NAOMI emulator; the correct game set and firmware are required.",
+    "source": "https://github.com/flyinghead/flycast"
    }
   },
   {
@@ -4001,6 +4022,15 @@
      }
     ],
     "source": "azahar-emu/azahar README.md, Installation > Android: the Vanilla variant from the Releases page, or Obtainium on https://github.com/azahar-emu/azahar"
+   },
+   "compatibility": {
+    "v": 1,
+    "scope": "platform",
+    "recommended": true,
+    "reason": "Nintendo 3DS emulator. Current Android builds require a 64-bit Android 10+ system; graphics and title performance vary.",
+    "source": "https://github.com/azahar-emu/azahar#minimum-requirements",
+    "minAndroidApi": 29,
+    "requires64Bit": true
    }
   },
   {
@@ -4231,6 +4261,13 @@
      }
     ],
     "source": "melonDS-android README.md: the Google Play and GitHub releases/latest badges"
+   },
+   "compatibility": {
+    "v": 1,
+    "scope": "platform",
+    "recommended": true,
+    "reason": "Dedicated Nintendo DS emulator; performance and firmware requirements vary by title.",
+    "source": "https://github.com/rafaelvcaetano/melonDS-android"
    }
   },
   {
@@ -6020,6 +6057,13 @@
      }
     ],
     "source": "melonDS-android README.md: the Google Play and GitHub releases/latest badges"
+   },
+   "compatibility": {
+    "v": 1,
+    "scope": "platform",
+    "recommended": true,
+    "reason": "Dedicated DSi emulator; DSi mode needs the appropriate system firmware.",
+    "source": "https://github.com/rafaelvcaetano/melonDS-android"
    }
   },
   {

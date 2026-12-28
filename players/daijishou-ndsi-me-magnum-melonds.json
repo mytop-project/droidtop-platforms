@@ -24,5 +24,12 @@
    }
   ],
   "source": "melonDS-android README.md: the Google Play and GitHub releases/latest badges"
+ },
+ "compatibility": {
+  "v": 1,
+  "scope": "platform",
+  "recommended": true,
+  "reason": "Dedicated DSi emulator; DSi mode needs the appropriate system firmware.",
+  "source": "https://github.com/rafaelvcaetano/melonDS-android"
  }
 }

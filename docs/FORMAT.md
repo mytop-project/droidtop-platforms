@@ -24,7 +24,7 @@ Optional `compatibility` records are editorial candidates for the exact player a
 ```json
 {"v": 1, "scope": "platform", "recommended": true, "reason": "Dedicated PSP emulator", "source": "https://www.ppsspp.org/docs/getting-started/introduction/"}
 ```
-They do not guarantee a particular title works, that the app is installed or supported by the device, or that an installation is permitted. A missing record is unreviewed, not incompatible. The frontend must check local installation and actual runner capabilities separately, and leave the user's existing default unchanged. Only cite the upstream project; no game or firmware download links.
+Optional `minAndroidApi` and `requires64Bit` describe documented requirements for the current Android release. Leave them out when unknown; package presence alone is not a hardware qualification. They do not guarantee a particular title works, that the app is installed or supported by the device, or that an installation is permitted. A missing record is unreviewed, not incompatible. The frontend must check local installation and actual runner capabilities separately, and leave the user's existing default unchanged. Only cite the upstream project; no game or firmware download links.
 
 
 `setup` is what droidtop's emulator setup helper reads for this emulator (droidtop

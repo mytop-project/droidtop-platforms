@@ -24,5 +24,12 @@
    }
   ],
   "source": "melonDS-android README.md: the Google Play and GitHub releases/latest badges"
+ },
+ "compatibility": {
+  "v": 1,
+  "scope": "platform",
+  "recommended": true,
+  "reason": "Dedicated Nintendo DS emulator; performance and firmware requirements vary by title.",
+  "source": "https://github.com/rafaelvcaetano/melonDS-android"
  }
 }

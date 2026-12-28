@@ -426,7 +426,11 @@ def compatibility_problems(value):
         problems.append("requires a reason")
     if not isinstance(value.get("source"), str) or not value["source"].startswith("https://"):
         problems.append("requires an HTTPS primary source")
-    problems.extend("unknown field " + k for k in value if k not in {"v", "scope", "recommended", "reason", "source"})
+    if "minAndroidApi" in value and (type(value["minAndroidApi"]) is not int or not 1 <= value["minAndroidApi"] <= 1000):
+        problems.append("minAndroidApi must be a positive Android API level")
+    if "requires64Bit" in value and value["requires64Bit"] is not True:
+        problems.append("requires64Bit must be true when present")
+    problems.extend("unknown field " + k for k in value if k not in {"v", "scope", "recommended", "reason", "source", "minAndroidApi", "requires64Bit"})
     return problems
 
 

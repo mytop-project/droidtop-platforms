@@ -33,5 +33,12 @@
    }
   ],
   "source": "flyinghead/flycast README.md, Downloads and Install > Android (Google Play link, GitHub Releases, builds page)"
+ },
+ "compatibility": {
+  "v": 1,
+  "scope": "platform",
+  "recommended": true,
+  "reason": "Dedicated Dreamcast emulator; results depend on the title and device.",
+  "source": "https://github.com/flyinghead/flycast"
  }
 }
