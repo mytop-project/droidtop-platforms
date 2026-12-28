@@ -16,5 +16,12 @@
    }
   ],
   "source": "stenzek/duckstation README.md, Android: 'Download from Google Play'"
+ },
+ "compatibility": {
+  "v": 1,
+  "scope": "platform",
+  "recommended": true,
+  "reason": "Dedicated PlayStation emulator; a user-supplied compatible BIOS is required.",
+  "source": "https://www.duckstation.org/install"
  }
 }

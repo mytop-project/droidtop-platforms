@@ -1436,13 +1436,38 @@
     "v": 1,
     "sources": [
      {
+      "kind": "play",
+      "id": "org.ppsspp.ppsspp",
+      "official": true,
+      "channel": "stable"
+     },
+     {
+      "kind": "page",
+      "url": "https://www.ppsspp.org/download/",
+      "official": true,
+      "channel": "stable"
+     },
+     {
+      "kind": "fdroid",
+      "id": "org.ppsspp.ppsspp",
+      "official": false,
+      "channel": "stable"
+     },
+     {
       "kind": "page",
       "url": "https://www.ppsspp.org/devbuilds",
       "official": true,
       "channel": "nightly"
      }
     ],
-    "source": "hrydgard/ppsspp README.md: 'To download fresh development builds for Android, Windows and Mac, go to the /devbuilds page'"
+    "source": "https://www.ppsspp.org/download/ links to the free Play, APK and F-Droid builds; F-Droid signs its own build."
+   },
+   "compatibility": {
+    "v": 1,
+    "scope": "platform",
+    "recommended": true,
+    "reason": "Official PSP emulator; the free and Gold builds have the same gameplay features.",
+    "source": "https://www.ppsspp.org/docs/getting-started/introduction/"
    }
   },
   {
@@ -8179,6 +8204,12 @@
     "v": 1,
     "sources": [
      {
+      "kind": "page",
+      "url": "https://dolphin-emu.org/download/",
+      "official": true,
+      "channel": "stable"
+     },
+     {
       "kind": "play",
       "id": "org.dolphinemu.dolphinemu"
      },
@@ -8187,7 +8218,14 @@
       "id": "org.dolphinemu.dolphinemu"
      }
     ],
-    "source": "https://play.google.com/store/apps/details?id=org.dolphinemu.dolphinemu; https://f-droid.org/en/packages/org.dolphinemu.dolphinemu/; https://github.com/dolphin-emu/dolphin. The Play listing links dolphin-emu.org; the F-Droid listing's source is github.com/dolphin-emu/dolphin (versionName 2603a). dolphin-emu.org/download is behind a browser check, so which source the project calls official is NOT confirmed; `official` is not set. No GitHub releases."
+    "source": "https://play.google.com/store/apps/details?id=org.dolphinemu.dolphinemu; https://f-droid.org/en/packages/org.dolphinemu.dolphinemu/; https://github.com/dolphin-emu/dolphin. The Play listing links dolphin-emu.org; the F-Droid listing's source is github.com/dolphin-emu/dolphin (versionName 2603a). dolphin-emu.org/download is behind a browser check, so which source the project calls official is NOT confirmed; `official` is not set. No GitHub releases.; https://dolphin-emu.org/download/ publishes Android stable releases."
+   },
+   "compatibility": {
+    "v": 1,
+    "scope": "platform",
+    "recommended": true,
+    "reason": "Dedicated GameCube emulator; performance depends on the title and device.",
+    "source": "https://dolphin-emu.org/docs/faq/"
    }
   },
   {
@@ -8694,6 +8732,13 @@
      }
     ],
     "source": "stenzek/duckstation README.md, Android: 'Download from Google Play'"
+   },
+   "compatibility": {
+    "v": 1,
+    "scope": "platform",
+    "recommended": true,
+    "reason": "Dedicated PlayStation emulator; a user-supplied compatible BIOS is required.",
+    "source": "https://www.duckstation.org/install"
    }
   },
   {
@@ -9136,6 +9181,12 @@
     "v": 1,
     "sources": [
      {
+      "kind": "page",
+      "url": "https://dolphin-emu.org/download/",
+      "official": true,
+      "channel": "stable"
+     },
+     {
       "kind": "play",
       "id": "org.dolphinemu.dolphinemu"
      },
@@ -9144,7 +9195,14 @@
       "id": "org.dolphinemu.dolphinemu"
      }
     ],
-    "source": "https://play.google.com/store/apps/details?id=org.dolphinemu.dolphinemu; https://f-droid.org/en/packages/org.dolphinemu.dolphinemu/; https://github.com/dolphin-emu/dolphin. The Play listing links dolphin-emu.org; the F-Droid listing's source is github.com/dolphin-emu/dolphin (versionName 2603a). dolphin-emu.org/download is behind a browser check, so which source the project calls official is NOT confirmed; `official` is not set. No GitHub releases."
+    "source": "https://play.google.com/store/apps/details?id=org.dolphinemu.dolphinemu; https://f-droid.org/en/packages/org.dolphinemu.dolphinemu/; https://github.com/dolphin-emu/dolphin. The Play listing links dolphin-emu.org; the F-Droid listing's source is github.com/dolphin-emu/dolphin (versionName 2603a). dolphin-emu.org/download is behind a browser check, so which source the project calls official is NOT confirmed; `official` is not set. No GitHub releases.; https://dolphin-emu.org/download/ publishes Android stable releases."
+   },
+   "compatibility": {
+    "v": 1,
+    "scope": "platform",
+    "recommended": true,
+    "reason": "Dedicated Wii emulator; performance and controller requirements vary by title.",
+    "source": "https://dolphin-emu.org/docs/faq/"
    }
   },
   {

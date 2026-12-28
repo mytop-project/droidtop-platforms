@@ -20,6 +20,13 @@ The shape of the composed documents the apps parse. For what this repository is,
 }
 ```
 
+Optional `compatibility` records are editorial candidates for the exact player and system row:
+```json
+{"v": 1, "scope": "platform", "recommended": true, "reason": "Dedicated PSP emulator", "source": "https://www.ppsspp.org/docs/getting-started/introduction/"}
+```
+They do not guarantee a particular title works, that the app is installed or supported by the device, or that an installation is permitted. A missing record is unreviewed, not incompatible. The frontend must check local installation and actual runner capabilities separately, and leave the user's existing default unchanged. Only cite the upstream project; no game or firmware download links.
+
+
 `setup` is what droidtop's emulator setup helper reads for this emulator (droidtop
 docs/SPEC.md "Emulator setup helper"). droidtop takes the first row of a package
 that carries one, so put the same object on every row of that package. `{pkg}` in

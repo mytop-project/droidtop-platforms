@@ -411,6 +411,25 @@ def alias_problems(platforms):
     return problems
 
 
+def compatibility_problems(value):
+    """Editorial recommendation requires primary platform-scope evidence, never a game guarantee."""
+    if not isinstance(value, dict):
+        return ["must be an object"]
+    problems = []
+    if type(value.get("v")) is not int or value["v"] != 1:
+        problems.append("v must be 1")
+    if value.get("scope") != "platform":
+        problems.append("scope must be platform")
+    if value.get("recommended") is not True:
+        problems.append("recommended must be true")
+    if not isinstance(value.get("reason"), str) or not value["reason"].strip():
+        problems.append("requires a reason")
+    if not isinstance(value.get("source"), str) or not value["source"].startswith("https://"):
+        problems.append("requires an HTTPS primary source")
+    problems.extend("unknown field " + k for k in value if k not in {"v", "scope", "recommended", "reason", "source"})
+    return problems
+
+
 def validate(collections):
     """The rules a single file cannot check for itself.
 
@@ -441,6 +460,8 @@ def validate(collections):
         problems.extend(path + ": setup " + p for p in setup_problems(player.get("setup")))
         if "saves" in player:
             problems.extend(path + ": " + p for p in saves_problems("player", player["saves"]))
+        if "compatibility" in player:
+            problems.extend(path + ": compatibility " + p for p in compatibility_problems(player["compatibility"]))
         if "install" in player:
             problems.extend(path + ": " + p for p in install_problems(player["install"], player.get("pkg")))
     for _, path, _, platform in collections["platforms"][1]:
