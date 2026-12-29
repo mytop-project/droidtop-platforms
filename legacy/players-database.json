@@ -4274,7 +4274,8 @@
     "scope": "platform",
     "recommended": true,
     "reason": "Dedicated Nintendo DS emulator; performance and firmware requirements vary by title.",
-    "source": "https://github.com/rafaelvcaetano/melonDS-android"
+    "minAndroidApi": 24,
+    "source": "https://github.com/rafaelvcaetano/melonDS-android/blob/5ec3648d68382dea9c17d6fbf02544e5c2c0afed/buildSrc/src/main/kotlin/AppConfig.kt#L4"
    }
   },
   {
@@ -6070,7 +6071,8 @@
     "scope": "platform",
     "recommended": true,
     "reason": "Dedicated DSi emulator; DSi mode needs the appropriate system firmware.",
-    "source": "https://github.com/rafaelvcaetano/melonDS-android"
+    "minAndroidApi": 24,
+    "source": "https://github.com/rafaelvcaetano/melonDS-android/blob/5ec3648d68382dea9c17d6fbf02544e5c2c0afed/buildSrc/src/main/kotlin/AppConfig.kt#L4"
    }
   },
   {

@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-28T17:05:45Z",
+ "generatedAt": "2026-12-29T18:48:14Z",
  "collections": {
   "engines": {
    "key": "engines",
@@ -2431,7 +2431,7 @@
   {
    "path": "players/esde-nds-melonds.json",
    "collection": "players",
-   "sha256": "dfe2004d16dfad665bd25771bf6643fb586f95f1db3096ad98f6149eb5664e61"
+   "sha256": "8ff3f9c3920a52e3e363d81041ed073740db17f17538ede9f7dddc7ceaf0117a"
   },
   {
    "path": "players/esde-nds-melonds-nightly.json",
@@ -2941,7 +2941,7 @@
   {
    "path": "players/daijishou-ndsi-me-magnum-melonds.json",
    "collection": "players",
-   "sha256": "c0d0b8e053cd2b961cd73ab4b52128d7fd89b0c4b57dc068c6b6851079d24dc7"
+   "sha256": "4513cf92e3d8062562fcef6d5a6159f2bfd7badca5e0eec9dcb85120bf0b51b5"
   },
   {
    "path": "players/daijishou-ndsi-com-dsemu-drastic.json",

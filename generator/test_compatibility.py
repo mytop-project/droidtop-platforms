@@ -3,6 +3,16 @@ from pathlib import Path
 import unittest
 from build import compatibility_problems
 
+PLAYERS = Path(__file__).resolve().parent.parent / "players"
+MELONDS_SOURCE = (
+    "https://github.com/rafaelvcaetano/melonDS-android/blob/"
+    "5ec3648d68382dea9c17d6fbf02544e5c2c0afed/buildSrc/src/main/kotlin/AppConfig.kt#L4"
+)
+MELONDS_ROWS = {
+    "esde-nds-melonds": "nds",
+    "daijishou-ndsi-me-magnum-melonds": "ndsi",
+}
+
 
 class CompatibilityTest(unittest.TestCase):
     def test_platform_recommendation_only(self):
@@ -45,3 +55,23 @@ class CompatibilityTest(unittest.TestCase):
                 self.assertEqual(24, evidence["minAndroidApi"])
                 self.assertIs(True, evidence["requires64Bit"])
                 self.assertEqual("https://dolphin-emu.org/docs/faq/", evidence["source"])
+
+    def test_melonds_stable_minimum_android(self):
+        for row_id, system_id in MELONDS_ROWS.items():
+            with self.subTest(row=row_id):
+                row = json.loads((PLAYERS / (row_id + ".json")).read_text(encoding="utf-8"))
+                self.assertEqual(row["id"], row_id)
+                self.assertEqual(row["systemId"], system_id)
+                self.assertEqual(row["pkg"], "me.magnum.melonds")
+                compat = row["compatibility"]
+                self.assertEqual(compatibility_problems(compat), [])
+                self.assertEqual(compat["v"], 1)
+                self.assertEqual(compat["scope"], "platform")
+                self.assertIs(compat["recommended"], True)
+                self.assertEqual(compat["minAndroidApi"], 24)
+                self.assertNotIn("requires64Bit", compat)
+                self.assertEqual(compat["source"], MELONDS_SOURCE)
+                self.assertEqual(
+                    set(compat),
+                    {"v", "scope", "recommended", "reason", "minAndroidApi", "source"},
+                )
