@@ -8,6 +8,7 @@ under Unreleased.
 ## [Unreleased]
 
 ### Fixed
+- The stable Flycast rows (Dreamcast, NAOMI, NAOMI 2, Atomiswave) are labelled "Flycast (Standalone)" and carry the documented minimum Android API 21 (Android 5.0+) from the pinned v2.7 source (`build.gradle.kts` lines 21-22); the pinned README lists Dreamcast, Naomi, Naomi 2 and Atomiswave as supported. NAOMI 2 gains a recommendation. This is a minimum for the release, not a title or device guarantee.
 - The droidtop plugin index lists every release with its manifest's `contractVersion` (1 when it declares none), an
   old one included: droidtop says on the row when it cannot run it (Droidtop/tracker#932, owner 2026-11-12).
 

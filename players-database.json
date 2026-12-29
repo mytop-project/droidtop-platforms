@@ -69,7 +69,7 @@
   {
    "id": "atomiswave-com-flycast-emulator-com-flycast-emulator",
    "systemId": "atomiswave",
-   "label": "com.flycast.emulator",
+   "label": "Flycast (Standalone)",
    "pkg": "com.flycast.emulator",
    "argumentsTemplate": "-n com.flycast.emulator/com.flycast.emulator.MainActivity -a android.intent.action.VIEW -d {file.uri}",
    "storagePathTemplate": "-n com.flycast.emulator/com.flycast.emulator.MainActivity -a android.intent.action.VIEW -d {file.path}",
@@ -106,8 +106,9 @@
     "v": 1,
     "scope": "platform",
     "recommended": true,
-    "reason": "Atomiswave emulator; the correct game set and firmware are required.",
-    "source": "https://github.com/flyinghead/flycast"
+    "reason": "Atomiswave emulator; the correct game set and firmware are required. Android 5.0+ is the minimum for the current stable release, not a guarantee for any title or device.",
+    "minAndroidApi": 21,
+    "source": "https://github.com/flyinghead/flycast/blob/5aa091fde632fb332c8d8c34e280d62dc951954c/shell/android-studio/flycast/build.gradle.kts#L20-L22"
    }
   },
   {
@@ -232,7 +233,7 @@
   {
    "id": "dreamcast-com-flycast-emulator-com-flycast-emulator",
    "systemId": "dreamcast",
-   "label": "com.flycast.emulator",
+   "label": "Flycast (Standalone)",
    "pkg": "com.flycast.emulator",
    "argumentsTemplate": "-n com.flycast.emulator/com.flycast.emulator.MainActivity -a android.intent.action.VIEW -d {file.uri}",
    "storagePathTemplate": "-n com.flycast.emulator/com.flycast.emulator.MainActivity -a android.intent.action.VIEW -d {file.path}",
@@ -269,8 +270,9 @@
     "v": 1,
     "scope": "platform",
     "recommended": true,
-    "reason": "Dedicated Dreamcast emulator; results depend on the title and device.",
-    "source": "https://github.com/flyinghead/flycast"
+    "reason": "Dedicated Dreamcast emulator; Android 5.0+ is the minimum for the current stable release, not a guarantee for any title or device.",
+    "minAndroidApi": 21,
+    "source": "https://github.com/flyinghead/flycast/blob/5aa091fde632fb332c8d8c34e280d62dc951954c/shell/android-studio/flycast/build.gradle.kts#L20-L22"
    }
   },
   {
@@ -1010,7 +1012,7 @@
   {
    "id": "naomi-com-flycast-emulator-com-flycast-emulator",
    "systemId": "naomi",
-   "label": "com.flycast.emulator",
+   "label": "Flycast (Standalone)",
    "pkg": "com.flycast.emulator",
    "argumentsTemplate": "-n com.flycast.emulator/com.flycast.emulator.MainActivity -a android.intent.action.VIEW -d {file.uri}",
    "storagePathTemplate": "-n com.flycast.emulator/com.flycast.emulator.MainActivity -a android.intent.action.VIEW -d {file.path}",
@@ -1047,8 +1049,9 @@
     "v": 1,
     "scope": "platform",
     "recommended": true,
-    "reason": "NAOMI emulator; the correct game set and firmware are required.",
-    "source": "https://github.com/flyinghead/flycast"
+    "reason": "NAOMI emulator; the correct game set and firmware are required. Android 5.0+ is the minimum for the current stable release, not a guarantee for any title or device.",
+    "minAndroidApi": 21,
+    "source": "https://github.com/flyinghead/flycast/blob/5aa091fde632fb332c8d8c34e280d62dc951954c/shell/android-studio/flycast/build.gradle.kts#L20-L22"
    }
   },
   {
@@ -4203,6 +4206,14 @@
      }
     ],
     "source": "flyinghead/flycast README.md, Downloads and Install > Android (Google Play link, GitHub Releases, builds page)"
+   },
+   "compatibility": {
+    "v": 1,
+    "scope": "platform",
+    "recommended": true,
+    "reason": "NAOMI 2 emulator; the correct game set and NAOMI 2 firmware are required. Android 5.0+ is the minimum for the current stable release, not a guarantee for any title or device.",
+    "minAndroidApi": 21,
+    "source": "https://github.com/flyinghead/flycast/blob/5aa091fde632fb332c8d8c34e280d62dc951954c/shell/android-studio/flycast/build.gradle.kts#L20-L22"
    }
   },
   {
