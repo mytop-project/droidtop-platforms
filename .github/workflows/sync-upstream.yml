@@ -15,7 +15,7 @@ name: Sync upstream
 #     issues: write
 #   jobs:
 #     sync:
-#       uses: mytop-project/droidtop-platforms/.github/workflows/sync-upstream.yml@<sha>
+#       uses: mytop-project/oniidroid-platforms/.github/workflows/sync-upstream.yml@<sha>
 #       with:
 #         upstream-url: https://github.com/<owner>/<project>.git
 #         upstream-branch: main

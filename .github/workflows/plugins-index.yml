@@ -97,8 +97,8 @@ jobs:
           python3 -m unittest discover -s generator -p 'test_*.py' -v
 
       # Rebuild both indexes and push them. The rebuild reads the committed
-      # index, origins and key history, so when main moved during the run the
-      # push is refused and the rebuild runs again on the new main instead of
+      # index, origins and key history, so when stable moved during the run the
+      # push is refused and the rebuild runs again on the new stable instead of
       # rebasing a commit made from stale files. A refused push once lost a
       # reindex until the next scheduled run (Droidtop/tracker#550).
       - name: Rebuild the indexes and push them
@@ -112,7 +112,7 @@ jobs:
         # nothing a sender wrote is interpolated into this script.
         run: |
           set -euo pipefail
-          git config user.name "droidtop-platforms"
+          git config user.name "oniidroid-platforms"
           git config user.email "platforms@droidtop.invalid"
           for attempt in 1 2 3 4 5; do
             python3 generator/plugins_index.py --event --report "$RUNNER_TEMP/registration.md"
@@ -127,14 +127,14 @@ jobs:
             fi
             git add plugins/index.json plugins/origins.json plugins/key-history.json plugins/envelopes droidtop-plugins/index.json
             git commit -q -m "Plugins index: $(date -u +%Y-%m-%dT%H:%MZ)"
-            if git push origin HEAD:main; then
+            if git push origin HEAD:stable; then
               exit 0
             fi
-            echo "main moved during the run (attempt $attempt); rebuilding on the new main."
-            git fetch origin main
-            git reset -q --hard origin/main
+            echo "stable moved during the run (attempt $attempt); rebuilding on the new stable."
+            git fetch origin stable
+            git reset -q --hard origin/stable
           done
-          echo "::error::main kept moving; the index was not pushed" >&2
+          echo "::error::stable kept moving; the index was not pushed" >&2
           exit 1
 
       - name: Answer the registration issue

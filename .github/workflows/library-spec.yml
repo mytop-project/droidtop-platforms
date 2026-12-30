@@ -15,7 +15,7 @@ name: Library spec
 # build. A library's CI calls this file as a job, pinned by commit, with the same commit as platforms-ref:
 #
 #   spec:
-#     uses: mytop-project/droidtop-platforms/.github/workflows/library-spec.yml@<sha>
+#     uses: mytop-project/oniidroid-platforms/.github/workflows/library-spec.yml@<sha>
 #     with:
 #       platforms-ref: <sha>
 #       rust: true            # the workspace has library crates
@@ -27,7 +27,7 @@ on:
       platforms-ref:
         description: The droidtop-platforms commit to take the tools from; pass the one this file is pinned at.
         type: string
-        default: main
+        default: stable
       rust:
         description: Check the Rust crates' public API listings.
         type: boolean
@@ -64,7 +64,7 @@ jobs:
       - name: The spec tools
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
-          repository: mytop-project/droidtop-platforms
+          repository: mytop-project/oniidroid-platforms
           ref: ${{ inputs.platforms-ref }}
           path: .platforms
           sparse-checkout: tools

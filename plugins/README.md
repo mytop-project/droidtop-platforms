@@ -153,13 +153,13 @@ from):
             echo "No PLATFORMS_DISPATCH_TOKEN; the plugins index picks this release up on its schedule."
             exit 0
           fi
-          gh api repos/mytop-project/droidtop-platforms/dispatches \
+          gh api repos/mytop-project/oniidroid-platforms/dispatches \
             -f event_type=plugin-published \
             -f "client_payload[repo]=$GH_REPO"
 ```
 
 `PLATFORMS_DISPATCH_TOKEN` is one organisation secret — a fine-grained token
-with `contents: write` on `mytop-project/droidtop-platforms` and nothing else (a
+with `contents: write` on `mytop-project/oniidroid-platforms` and nothing else (a
 repository dispatch needs write on its target) — made available to the
 plugin repositories. Until it exists every repository falls through to the
 scheduled run, which is why the step is written to succeed without it. What

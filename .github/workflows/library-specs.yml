@@ -17,7 +17,7 @@ name: Library specs
 #     contents: read
 #   jobs:
 #     libraries:
-#       uses: mytop-project/droidtop-platforms/.github/workflows/library-specs.yml@<sha>
+#       uses: mytop-project/oniidroid-platforms/.github/workflows/library-specs.yml@<sha>
 #       with:
 #         platforms-ref: <sha>
 #
@@ -72,7 +72,7 @@ jobs:
       - name: The comparison tool
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
-          repository: mytop-project/droidtop-platforms
+          repository: mytop-project/oniidroid-platforms
           ref: ${{ inputs.platforms-ref }}
           path: platforms
           sparse-checkout: tools
