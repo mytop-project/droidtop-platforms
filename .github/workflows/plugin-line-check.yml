@@ -37,7 +37,7 @@ jobs:
         run: |
           set -euo pipefail
           git init -q tool
-          git -C tool fetch -q --depth=1 https://github.com/mytop-project/droidtop-platforms "$TOOL_REF"
+          git -C tool fetch -q --depth=1 https://github.com/mytop-project/oniidroid-platforms "$TOOL_REF"
           git -C tool show FETCH_HEAD:tools/plugin_line.py > plugin_line.py
       - name: Fetch only the commits the composition needs
         # Blob-less and shallow: Godot's and Ren'Py's full histories are not

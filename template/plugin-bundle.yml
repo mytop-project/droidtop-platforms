@@ -1,6 +1,6 @@
 name: Plugin bundle
 
-# Build, signing and the releases live once, in mytop-project/droidtop-platforms,
+# Build, signing and the releases live once, in mytop-project/oniidroid-platforms,
 # pinned by commit. The build job never holds the signing key; the sign job runs
 # droidtop-plugin/sign.sh with PLUGIN_SIGNING_KEY and, when present,
 # PLUGIN_SIGNING_CERT. A push publishes a pre-release; a tag named plugin-v*
@@ -19,7 +19,7 @@ jobs:
   bundle:
     permissions:
       contents: write
-    uses: mytop-project/droidtop-platforms/.github/workflows/droidtop-plugin-bundle.yml@62433ef03368c7a8670b865fcfe125dc1a92443d
+    uses: mytop-project/oniidroid-platforms/.github/workflows/droidtop-plugin-bundle.yml@62433ef03368c7a8670b865fcfe125dc1a92443d
     with:
       plugin-dir: droidtop-plugin
       artifact-name: __ARTIFACT__

@@ -15,7 +15,7 @@ name: Droidtop plugin bundle
 #     bundle:
 #       permissions:
 #         contents: write      # the release job attaches the bundle to a plugin-v* tag
-#       uses: mytop-project/droidtop-platforms/.github/workflows/droidtop-plugin-bundle.yml@<sha>
+#       uses: mytop-project/oniidroid-platforms/.github/workflows/droidtop-plugin-bundle.yml@<sha>
 #       with:
 #         plugin-dir: droidtop-plugin    # where build.sh, sign.sh and the sources are ("." by default)
 #         artifact-name: droidtop-plugin-example
@@ -382,7 +382,7 @@ jobs:
             echo "No PLATFORMS_DISPATCH_TOKEN; the plugins index picks this release up on its schedule."
             exit 0
           fi
-          gh api repos/mytop-project/droidtop-platforms/dispatches \
+          gh api repos/mytop-project/oniidroid-platforms/dispatches \
             -f event_type=plugin-published \
             -f "client_payload[repo]=$GH_REPO"
 
@@ -448,6 +448,6 @@ jobs:
             echo "No PLATFORMS_DISPATCH_TOKEN; the plugins index picks this release up on its schedule."
             exit 0
           fi
-          gh api repos/mytop-project/droidtop-platforms/dispatches \
+          gh api repos/mytop-project/oniidroid-platforms/dispatches \
             -f event_type=plugin-published \
             -f "client_payload[repo]=$GH_REPO"
