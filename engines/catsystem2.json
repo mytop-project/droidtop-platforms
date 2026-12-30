@@ -45,12 +45,16 @@
     "sources": [
      {
       "kind": "github",
-      "repo": "Droidtop/enginehost",
+      "repo": "Enginehost-project/enginehost",
       "asset": "^enginehost-latest\\.apk$",
-      "official": true
+      "official": true,
+      "abis": [
+       "arm64-v8a",
+       "x86_64"
+      ]
      }
     ],
-    "source": "Droidtop/enginehost README.md, Install: download enginehost-latest.apk from the latest build release at github.com/Droidtop/enginehost/releases"
+    "source": "https://github.com/Enginehost-project/enginehost/blob/6ccc53712928230868f33d5a6f4fee1825a570b9/README.md#install documents Android 8.0+ and 64-bit arm64-v8a/x86_64; the official latest release has enginehost-latest.apk. Build ABI filters and minSdk are at app/build.gradle.kts lines 21-28 of that commit."
    }
   },
   "source": "Droidtop/enginehost docs/contract.md 'Current core repositories' and README.md Install; the core is registered in plugins/origins.json"

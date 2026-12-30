@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-29T22:27:03Z",
+ "generatedAt": "2026-12-30T06:30:37Z",
  "collections": {
   "engines": {
    "key": "engines",
@@ -61,102 +61,102 @@
   {
    "path": "engines/renpy.json",
    "collection": "engines",
-   "sha256": "08f2ab2ed6ee0d6cabb6dc9b05b7e5339e9052dea7bdceafd137705c6746dd13"
+   "sha256": "34db6b5a85548bd1820fac625f263fee2028f0f05f82229cd686d9f12242bc5d"
   },
   {
    "path": "engines/rpgmaker-mv.json",
    "collection": "engines",
-   "sha256": "d260f31e7cc30e03a5f395b52cff74a3d21f77024f08f448c2418b6414980b4b"
+   "sha256": "9a9e7e0e5261d16de42af5d46febd5b41df92536652c73275ea2f8eb9a95e16a"
   },
   {
    "path": "engines/rpgmaker-mz.json",
    "collection": "engines",
-   "sha256": "c202c7491a2b9f9eeb4fec65f579055dba1a8564083720e20d4b324f28de5423"
+   "sha256": "e952c5f68866f96783ee864500a2144cf5242e637f07abc75c9f44da10de1f1a"
   },
   {
    "path": "engines/rpgmaker-mvmz.json",
    "collection": "engines",
-   "sha256": "59f01ad6116e40932321c196eae52c6a6697bd73a1ebb2842fbb5760ebf60db7"
+   "sha256": "8249ab20a0692ae42394ade04089c44bb3181d09fd4669cd5aa8fdce2bc24c77"
   },
   {
    "path": "engines/rpgmaker-vxace.json",
    "collection": "engines",
-   "sha256": "0d6fbeb8b39e071687d3f29090978cf4ed2b138b6f268f7921f05947f892f2e1"
+   "sha256": "1c4dfac7bc37cda31d0700fef87e126564c61be769510189bc76d2282f0a7a77"
   },
   {
    "path": "engines/rpgmaker-vx.json",
    "collection": "engines",
-   "sha256": "8c0a506fddb8e01180166c143bd5a270967b319c2adb5bed171695cb563c275c"
+   "sha256": "0e81ced75f4619cff8c76b890f857538603208033a0ff9940dd5032e05963eff"
   },
   {
    "path": "engines/rpgmaker-xp.json",
    "collection": "engines",
-   "sha256": "2daa878cf29a9647196a92392e061f47b07863fd61a2b50a5d43dabde53c5533"
+   "sha256": "5a44852178e78a1c236bf7486696aa89029a351165e1a710213fe7027e179149"
   },
   {
    "path": "engines/rpgmaker-2000-2003.json",
    "collection": "engines",
-   "sha256": "8179b515716b6013e824bd7b941849ee3bd106e1ecc2ccbbc239e0a265da63ff"
+   "sha256": "bc91a872d62f39900f5dd02309dd6549693949a1404860cb24a68cab4e001ffc"
   },
   {
    "path": "engines/kirikiri.json",
    "collection": "engines",
-   "sha256": "c9b6e32f5d1b2f5b7123af14f7fe08d06040dca1471690385d2077f43ea10d99"
+   "sha256": "5c93f8834040156d34cfb2f68064a7b42a7fc3f32758e76d7abb1034d3c032ac"
   },
   {
    "path": "engines/august.json",
    "collection": "engines",
-   "sha256": "9ed113d3b929f735e2d98ba6def16ab278bca8936f14e6fa6854f5e7559b26de"
+   "sha256": "edb806ab7362bac9042cc6e7935011889d14329f842018f4272ece560647f126"
   },
   {
    "path": "engines/buriko.json",
    "collection": "engines",
-   "sha256": "901b9b0a9f40b4b2dd68fd3b60de034762bd8e5ccebff512c12e05731b46454a"
+   "sha256": "4e5a90c06ea6b0fcad6ec125b49317e40855752a083d9350c633380d286947b4"
   },
   {
    "path": "engines/catsystem2.json",
    "collection": "engines",
-   "sha256": "6ce53f7c6433d0e749a57fbf9121c2b88727bfe6c3c1fb09c37181e13bfc5a7b"
+   "sha256": "a5361ca1b7cd7b5d47f68623748fa5865c9cc2746f86dcd463c90bb1868f5e57"
   },
   {
    "path": "engines/cmvs.json",
    "collection": "engines",
-   "sha256": "3bdb1bdd710ca33e3d45889b1535e09973c98aa7babd897d65b766142866a484"
+   "sha256": "fa4f78ad96ede66cbcd24d939839a6b58ecdd63cf3e77222b4c478e82059df60"
   },
   {
    "path": "engines/cmvs-ps3.json",
    "collection": "engines",
-   "sha256": "bf1577574f40e46ffce7784b98991d88208a7f63bc6e01c9836cfba02061eb55"
+   "sha256": "f0fe2e85dcb57f23b01078e7a185cd6addf59df567b069639ffa010ef1d0e49a"
   },
   {
    "path": "engines/cmvs-ps2.json",
    "collection": "engines",
-   "sha256": "8f2e7cf193df84d519770461d07d2111092be04045f0897c4e8520a2136744d4"
+   "sha256": "b1e434d5111510f0e4b7ae2cfa140d4d15d91060e3c87e4c9b0b3686b51b570a"
   },
   {
    "path": "engines/flash-air.json",
    "collection": "engines",
-   "sha256": "28b569907b82c2f1d700572ca40cec31d4111f86b7541f95ebaa6fb9bf6a478f"
+   "sha256": "1a158c5ec396cadc9afe2b84b4c6596145bb1fde139676e0d0c0030da35a5ae0"
   },
   {
    "path": "engines/godot.json",
    "collection": "engines",
-   "sha256": "a25792cbc254df7ac0de0ead3cd97b4067e7d6d9cf231cf060e4e6debff0e34e"
+   "sha256": "91df11d940ab6381d093a8668856a55c0d7db89d0328a801b8d8467adb5623d3"
   },
   {
    "path": "engines/nscripter.json",
    "collection": "engines",
-   "sha256": "d2afad1115c30b52a7e848758e604d58976f4a10bbe4637c3ae59630fac7569e"
+   "sha256": "6ba0ea75759f85164e47076562ee28c5195ccfb4a52fa0a0745c5fbf877c932c"
   },
   {
    "path": "engines/ags.json",
    "collection": "engines",
-   "sha256": "4b0c8f12951f7fdd0c204d843fa2a2fdcc75a70418f3563e7247bc17d4e56a04"
+   "sha256": "d641a122a5b1501dae97cae4b236f17d4d2e57dc286d68a364051652e368353e"
   },
   {
    "path": "engines/love2d.json",
    "collection": "engines",
-   "sha256": "65b25586b58c1b54a0d8b45f5ba6db7632904981670f38736c710e8b3b1a94fd"
+   "sha256": "81c088517120ae40eb0039a2bf8cdf4b91c77b948fed41f90f23c0202e3fff10"
   },
   {
    "path": "engines/alicesoft-system4.json",
@@ -386,7 +386,7 @@
   {
    "path": "engines/renpy-fallback.json",
    "collection": "engines",
-   "sha256": "12094a99df26e5dcb48761fa7030f733b40518031de79c1b828ddea867fc2312"
+   "sha256": "12cc681ca793930aca2de440bf197b460a0e798e2574685c6b92195a2f06824f"
   },
   {
    "path": "engines/unreal.json",
@@ -406,12 +406,12 @@
   {
    "path": "engines/flash-swf.json",
    "collection": "engines",
-   "sha256": "61447d1af03b586b9b77438954a60fa286b02ffd3f6dc35b92e36bd9813cba7a"
+   "sha256": "9308b4f26f396268c86169357878179ab8f4a2b9c0844da9dfd0513f3daed49a"
   },
   {
    "path": "engines/html.json",
    "collection": "engines",
-   "sha256": "526667e19cb27911bfd6d66cc50e9f2fdf239b48efb475421f392c1fadf782a2"
+   "sha256": "fbbc2103df084b34c9a0c04955517fda8518c32bc56635b16114b44c01bd9ab7"
   },
   {
    "path": "platforms/3do.json",
@@ -1446,7 +1446,7 @@
   {
    "path": "players/dreamcast-io-recompiled-redream-io-recompiled-redream.json",
    "collection": "players",
-   "sha256": "3ccbec0bb2acdad2b4800df8bb58d631347d054a412d843ce2b4474e541f892e"
+   "sha256": "4a8af3c3ff0ba90d3b3fc544b519da50015da2fe650d81efb26769b83d096b28"
   },
   {
    "path": "players/dreamcast-com-reicast-emulator-com-reicast-emulator.json",
@@ -2066,7 +2066,7 @@
   {
    "path": "players/esde-dreamcast-redream.json",
    "collection": "players",
-   "sha256": "7a385ef34f75eedcaaab2821d814e57ef6790e5f735df8fbcf228e1d5fc107af"
+   "sha256": "6d59648db13c76075017d670458a90bc0500701d6efc56b00b4d94ec4dc5a87b"
   },
   {
    "path": "players/esde-famicom-nes-emu.json",

@@ -26,6 +26,26 @@ class CompatibilityTest(unittest.TestCase):
         for change in (dict(scope="game"), dict(source="http://example.org"), dict(recommended=False), dict(v=True), dict(gameGuaranteed=True), dict(reason=""), dict(minAndroidApi=True), dict(minAndroidApi=0), dict(requires64Bit=False)):
             self.assertTrue(compatibility_problems(dict(valid, **change)))
 
+    def test_redream_dreamcast_only_official_recommendation(self):
+        primary = json.loads((PLAYERS / "esde-dreamcast-redream.json").read_text())
+        alternate = json.loads((PLAYERS / "dreamcast-io-recompiled-redream-io-recompiled-redream.json").read_text())
+        unrelated = json.loads((PLAYERS / "atomiswave-io-recompiled-redream-io-recompiled-redream.json").read_text())
+        self.assertEqual(primary["systemId"], "dreamcast")
+        self.assertEqual(primary["pkg"], "io.recompiled.redream")
+        self.assertEqual(alternate["pkg"], primary["pkg"])
+        for row in (primary, alternate):
+            self.assertEqual(row["install"]["sources"], [
+                {"kind": "play", "id": "io.recompiled.redream", "official": True}])
+            self.assertIn("https://redream.io/", row["install"]["source"])
+        self.assertNotIn("compatibility", alternate)
+        self.assertNotIn("compatibility", unrelated)
+        evidence = primary["compatibility"]
+        self.assertEqual(compatibility_problems(evidence), [])
+        self.assertEqual(evidence["minAndroidApi"], 21)
+        self.assertNotIn("requires64Bit", evidence)
+        self.assertEqual(evidence["source"], "https://redream.io/help")
+        self.assertIn("OpenGL ES 3.1", evidence["reason"])
+
     def test_ppsspp_free_and_gold_platform_evidence_is_consistent(self):
         root = Path(__file__).resolve().parent.parent
         free = json.loads((root / "players/psp-org-ppsspp-ppsspp-ppsspp.json").read_text())

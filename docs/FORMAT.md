@@ -184,15 +184,17 @@ An engine row's `runners` says which apps run its games and what they need:
 "runners": {
   "v": 1,
   "enginehost": {
-    "core": {"repo": "mytop-project/enginehost-renpy-plugin"},
+    "core": {"repo": "Droidtop/enginehost-renpy-plugin"},
     "install": { "...": "Enginehost's own install object, as above" }
   },
-  "source": "mytop-project/enginehost docs/contract.md 'Current core repositories'"
+  "source": "Enginehost-project/enginehost docs/contract.md 'Current core repositories'"
 }
 ```
 
 `core.repo` must be a repository `plugins/origins.json` registers, so a core that does not exist cannot be named. The
-row says which core Enginehost needs for the engine; Enginehost itself decides the version and installs it. Other apps
+row says which core Enginehost needs for the engine; Enginehost itself decides the version and installs it. A signed
+core origin name is not the application download locator: preserve the signed registered origin when the
+repository redirects, while Enginehost's own APK install source names the current canonical Enginehost-project/enginehost. Other apps
 that run an engine's games (EasyRPG Player, Ruffle, J2ME-Loader, Winlator, ...) stay player rows whose `systemId` is the
 engine, with their own `install`. JoiPlay is deliberately absent: it offers no launch surface droidtop can drive.
 

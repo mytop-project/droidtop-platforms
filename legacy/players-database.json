@@ -192,7 +192,7 @@
   {
    "id": "dreamcast-io-recompiled-redream-io-recompiled-redream",
    "systemId": "dreamcast",
-   "label": "io.recompiled.redream",
+   "label": "Redream (Standalone)",
    "pkg": "io.recompiled.redream",
    "argumentsTemplate": "-n io.recompiled.redream/.MainActivity -a android.intent.action.VIEW -d {file.uri}",
    "killPackageProcesses": false,
@@ -201,10 +201,11 @@
     "sources": [
      {
       "kind": "play",
-      "id": "io.recompiled.redream"
+      "id": "io.recompiled.redream",
+      "official": true
      }
     ],
-    "source": "https://play.google.com/store/apps/details?id=io.recompiled.redream. The listing loads for this exact package id (developer: Recompiled LLC); the project's own statement of where it is distributed was not read, so `official` is not set."
+    "source": "https://redream.io/ Get for Android links the developer's exact Google Play package io.recompiled.redream (Recompiled LLC)."
    }
   },
   {
@@ -2807,10 +2808,19 @@
     "sources": [
      {
       "kind": "play",
-      "id": "io.recompiled.redream"
+      "id": "io.recompiled.redream",
+      "official": true
      }
     ],
-    "source": "https://play.google.com/store/apps/details?id=io.recompiled.redream. The listing loads for this exact package id (developer: Recompiled LLC); the project's own statement of where it is distributed was not read, so `official` is not set."
+    "source": "https://redream.io/ Get for Android links the developer's exact Google Play package io.recompiled.redream (Recompiled LLC)."
+   },
+   "compatibility": {
+    "v": 1,
+    "scope": "platform",
+    "recommended": true,
+    "reason": "Dedicated Dreamcast emulator. Android 5.0+ on 32-bit or 64-bit ARM requires OpenGL ES 3.1 and 512 MB RAM; the built-in replacement BIOS can be used.",
+    "minAndroidApi": 21,
+    "source": "https://redream.io/help"
    }
   },
   {
