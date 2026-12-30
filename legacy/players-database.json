@@ -101,6 +101,13 @@
      }
     ],
     "source": "flyinghead/flycast README.md, Downloads and Install > Android (Google Play link, GitHub Releases, builds page)"
+   },
+   "compatibility": {
+    "v": 1,
+    "scope": "platform",
+    "recommended": true,
+    "reason": "Atomiswave emulator; the correct game set and firmware are required.",
+    "source": "https://github.com/flyinghead/flycast"
    }
   },
   {
@@ -257,6 +264,13 @@
      }
     ],
     "source": "flyinghead/flycast README.md, Downloads and Install > Android (Google Play link, GitHub Releases, builds page)"
+   },
+   "compatibility": {
+    "v": 1,
+    "scope": "platform",
+    "recommended": true,
+    "reason": "Dedicated Dreamcast emulator; results depend on the title and device.",
+    "source": "https://github.com/flyinghead/flycast"
    }
   },
   {
@@ -1028,6 +1042,13 @@
      }
     ],
     "source": "flyinghead/flycast README.md, Downloads and Install > Android (Google Play link, GitHub Releases, builds page)"
+   },
+   "compatibility": {
+    "v": 1,
+    "scope": "platform",
+    "recommended": true,
+    "reason": "NAOMI emulator; the correct game set and firmware are required.",
+    "source": "https://github.com/flyinghead/flycast"
    }
   },
   {
@@ -1436,13 +1457,38 @@
     "v": 1,
     "sources": [
      {
+      "kind": "play",
+      "id": "org.ppsspp.ppsspp",
+      "official": true,
+      "channel": "stable"
+     },
+     {
+      "kind": "page",
+      "url": "https://www.ppsspp.org/download/",
+      "official": true,
+      "channel": "stable"
+     },
+     {
+      "kind": "fdroid",
+      "id": "org.ppsspp.ppsspp",
+      "official": false,
+      "channel": "stable"
+     },
+     {
       "kind": "page",
       "url": "https://www.ppsspp.org/devbuilds",
       "official": true,
       "channel": "nightly"
      }
     ],
-    "source": "hrydgard/ppsspp README.md: 'To download fresh development builds for Android, Windows and Mac, go to the /devbuilds page'"
+    "source": "https://www.ppsspp.org/download/ links to the free Play, APK and F-Droid builds; F-Droid signs its own build."
+   },
+   "compatibility": {
+    "v": 1,
+    "scope": "platform",
+    "recommended": true,
+    "reason": "Official PSP emulator; the free and Gold builds have the same gameplay features.",
+    "source": "https://www.ppsspp.org/docs/getting-started/introduction/"
    }
   },
   {
@@ -3976,6 +4022,15 @@
      }
     ],
     "source": "azahar-emu/azahar README.md, Installation > Android: the Vanilla variant from the Releases page, or Obtainium on https://github.com/azahar-emu/azahar"
+   },
+   "compatibility": {
+    "v": 1,
+    "scope": "platform",
+    "recommended": true,
+    "reason": "Nintendo 3DS emulator. Current Android builds require a 64-bit Android 10+ system; graphics and title performance vary.",
+    "source": "https://github.com/azahar-emu/azahar#minimum-requirements",
+    "minAndroidApi": 29,
+    "requires64Bit": true
    }
   },
   {
@@ -4206,6 +4261,13 @@
      }
     ],
     "source": "melonDS-android README.md: the Google Play and GitHub releases/latest badges"
+   },
+   "compatibility": {
+    "v": 1,
+    "scope": "platform",
+    "recommended": true,
+    "reason": "Dedicated Nintendo DS emulator; performance and firmware requirements vary by title.",
+    "source": "https://github.com/rafaelvcaetano/melonDS-android"
    }
   },
   {
@@ -5995,6 +6057,13 @@
      }
     ],
     "source": "melonDS-android README.md: the Google Play and GitHub releases/latest badges"
+   },
+   "compatibility": {
+    "v": 1,
+    "scope": "platform",
+    "recommended": true,
+    "reason": "Dedicated DSi emulator; DSi mode needs the appropriate system firmware.",
+    "source": "https://github.com/rafaelvcaetano/melonDS-android"
    }
   },
   {
@@ -8179,6 +8248,12 @@
     "v": 1,
     "sources": [
      {
+      "kind": "page",
+      "url": "https://dolphin-emu.org/download/",
+      "official": true,
+      "channel": "stable"
+     },
+     {
       "kind": "play",
       "id": "org.dolphinemu.dolphinemu"
      },
@@ -8187,7 +8262,14 @@
       "id": "org.dolphinemu.dolphinemu"
      }
     ],
-    "source": "https://play.google.com/store/apps/details?id=org.dolphinemu.dolphinemu; https://f-droid.org/en/packages/org.dolphinemu.dolphinemu/; https://github.com/dolphin-emu/dolphin. The Play listing links dolphin-emu.org; the F-Droid listing's source is github.com/dolphin-emu/dolphin (versionName 2603a). dolphin-emu.org/download is behind a browser check, so which source the project calls official is NOT confirmed; `official` is not set. No GitHub releases."
+    "source": "https://play.google.com/store/apps/details?id=org.dolphinemu.dolphinemu; https://f-droid.org/en/packages/org.dolphinemu.dolphinemu/; https://github.com/dolphin-emu/dolphin. The Play listing links dolphin-emu.org; the F-Droid listing's source is github.com/dolphin-emu/dolphin (versionName 2603a). dolphin-emu.org/download is behind a browser check, so which source the project calls official is NOT confirmed; `official` is not set. No GitHub releases.; https://dolphin-emu.org/download/ publishes Android stable releases."
+   },
+   "compatibility": {
+    "v": 1,
+    "scope": "platform",
+    "recommended": true,
+    "reason": "Dedicated GameCube emulator; performance depends on the title and device.",
+    "source": "https://dolphin-emu.org/docs/faq/"
    }
   },
   {
@@ -8694,6 +8776,13 @@
      }
     ],
     "source": "stenzek/duckstation README.md, Android: 'Download from Google Play'"
+   },
+   "compatibility": {
+    "v": 1,
+    "scope": "platform",
+    "recommended": true,
+    "reason": "Dedicated PlayStation emulator; a user-supplied compatible BIOS is required.",
+    "source": "https://www.duckstation.org/install"
    }
   },
   {
@@ -9136,6 +9225,12 @@
     "v": 1,
     "sources": [
      {
+      "kind": "page",
+      "url": "https://dolphin-emu.org/download/",
+      "official": true,
+      "channel": "stable"
+     },
+     {
       "kind": "play",
       "id": "org.dolphinemu.dolphinemu"
      },
@@ -9144,7 +9239,14 @@
       "id": "org.dolphinemu.dolphinemu"
      }
     ],
-    "source": "https://play.google.com/store/apps/details?id=org.dolphinemu.dolphinemu; https://f-droid.org/en/packages/org.dolphinemu.dolphinemu/; https://github.com/dolphin-emu/dolphin. The Play listing links dolphin-emu.org; the F-Droid listing's source is github.com/dolphin-emu/dolphin (versionName 2603a). dolphin-emu.org/download is behind a browser check, so which source the project calls official is NOT confirmed; `official` is not set. No GitHub releases."
+    "source": "https://play.google.com/store/apps/details?id=org.dolphinemu.dolphinemu; https://f-droid.org/en/packages/org.dolphinemu.dolphinemu/; https://github.com/dolphin-emu/dolphin. The Play listing links dolphin-emu.org; the F-Droid listing's source is github.com/dolphin-emu/dolphin (versionName 2603a). dolphin-emu.org/download is behind a browser check, so which source the project calls official is NOT confirmed; `official` is not set. No GitHub releases.; https://dolphin-emu.org/download/ publishes Android stable releases."
+   },
+   "compatibility": {
+    "v": 1,
+    "scope": "platform",
+    "recommended": true,
+    "reason": "Dedicated Wii emulator; performance and controller requirements vary by title.",
+    "source": "https://dolphin-emu.org/docs/faq/"
    }
   },
   {

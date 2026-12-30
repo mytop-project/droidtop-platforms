@@ -633,6 +633,21 @@ def emit(text):
             f.write(text)
 
 
+def release_is_ancestor(comparison, pinned, release):
+    """Accept only proof that the automatically selected release predates the exact pin."""
+    if not isinstance(comparison, dict) or pinned == release:
+        return False
+    base = comparison.get("base_commit")
+    merge_base = comparison.get("merge_base_commit")
+    ahead = comparison.get("ahead_by")
+    behind = comparison.get("behind_by")
+    return (comparison.get("status") == "behind"
+            and isinstance(base, dict) and base.get("sha") == pinned
+            and isinstance(merge_base, dict) and merge_base.get("sha") == release
+            and type(ahead) is int and ahead == 0
+            and type(behind) is int and behind > 0)
+
+
 def main(argv=None):
     p = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     sub = p.add_subparsers(dest="cmd", required=True)
@@ -642,6 +657,9 @@ def main(argv=None):
     r.add_argument("--version", default="", help="default: read from Cargo.toml or gradle.properties")
     d = sub.add_parser("deps", help="list the mytop-project libraries a program uses, as JSON")
     d.add_argument("--program", default=".")
+    a = sub.add_parser("release-ancestor", help="prove a selected release tag is older than the pin from a compare response")
+    a.add_argument("--from", dest="from_rev", required=True)
+    a.add_argument("--to", dest="to_rev", required=True)
     for name in ("diff", "consumer"):
         s = sub.add_parser(name)
         s.add_argument("--library", required=True, help="a clone of the library with both revisions in it")
@@ -662,6 +680,12 @@ def main(argv=None):
     if a.cmd == "deps":
         print(json.dumps(deps(a.program), indent=1))
         return 0
+    if a.cmd == "release-ancestor":
+        try:
+            comparison = json.load(sys.stdin)
+        except (ValueError, OSError):
+            return 1
+        return 0 if release_is_ancestor(comparison, a.from_rev, a.to_rev) else 1
     changes, missing = known_changes(a.library, a.from_rev, a.to_rev)
     if a.cmd == "diff":
         breaking = [c for c in changes if c.breaking]

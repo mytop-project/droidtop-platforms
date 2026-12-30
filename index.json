@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-11-24T09:36:47Z",
+ "generatedAt": "2026-12-28T05:30:27Z",
  "collections": {
   "engines": {
    "key": "engines",
@@ -1416,7 +1416,7 @@
   {
    "path": "players/atomiswave-com-flycast-emulator-com-flycast-emulator.json",
    "collection": "players",
-   "sha256": "d5d5cb2887cac345816f3ecc442924b53d323eb1662277a43b768d5ba506681b"
+   "sha256": "291cb72d08538eef89f48e4372fea2efdb1bf08d78616f96637e529d6e51f746"
   },
   {
    "path": "players/atomiswave-com-flycast-emulator-com-flycast-emulator-dev-build.json",
@@ -1456,7 +1456,7 @@
   {
    "path": "players/dreamcast-com-flycast-emulator-com-flycast-emulator.json",
    "collection": "players",
-   "sha256": "a60b2e246bf4a09155f5da4c911afcf206f401cb5452ca6c07fc5fd6e0353ccd"
+   "sha256": "efa3c7c43b471994e098cfd71a88da40504dbc5711168bf4015c1ba95057eced"
   },
   {
    "path": "players/dreamcast-com-flycast-emulator-com-flycast-emulator-dev-build.json",
@@ -1656,7 +1656,7 @@
   {
    "path": "players/naomi-com-flycast-emulator-com-flycast-emulator.json",
    "collection": "players",
-   "sha256": "b9ed8ed8f335db92ea587c3231b6f43aebeee049ae112ee48d9b44111712b236"
+   "sha256": "0a12e7000639850c2500bae77da895eb5c891e6cba967070fbbc44932fa46732"
   },
   {
    "path": "players/naomi-com-flycast-emulator-com-flycast-emulator-dev-build.json",
@@ -1761,7 +1761,7 @@
   {
    "path": "players/psp-org-ppsspp-ppsspp-ppsspp.json",
    "collection": "players",
-   "sha256": "aa58d15b7fef44d9e99094cd67faebbc9a61a9b3c9a2d32cb06697f0d8a45bf5"
+   "sha256": "5abb9b61371549ad19abce519fea6a4d930ff116494e90a917b359ec1753322f"
   },
   {
    "path": "players/psp-org-ppsspp-ppssppgold-ppsspp-gold.json",
@@ -2366,7 +2366,7 @@
   {
    "path": "players/esde-n3ds-azahar.json",
    "collection": "players",
-   "sha256": "384412f43268513616c545d5e868f8f65d93ff172b267029149f04425f0ad931"
+   "sha256": "1937f04ec6e7466b1f6791f0a5d81f675f158e389676ab84d1d48b41e4b62589"
   },
   {
    "path": "players/esde-n3ds-azaharplus.json",
@@ -2431,7 +2431,7 @@
   {
    "path": "players/esde-nds-melonds.json",
    "collection": "players",
-   "sha256": "797c4e19909c9c9f702564792078e91648a560015ae41b89cfec8a45ce816aeb"
+   "sha256": "dfe2004d16dfad665bd25771bf6643fb586f95f1db3096ad98f6149eb5664e61"
   },
   {
    "path": "players/esde-nds-melonds-nightly.json",
@@ -2941,7 +2941,7 @@
   {
    "path": "players/daijishou-ndsi-me-magnum-melonds.json",
    "collection": "players",
-   "sha256": "64e3877c7b4ddff56b81df0ff53fed80441f358517a65fb36c491795bbe98b86"
+   "sha256": "c0d0b8e053cd2b961cd73ab4b52128d7fd89b0c4b57dc068c6b6851079d24dc7"
   },
   {
    "path": "players/daijishou-ndsi-com-dsemu-drastic.json",
@@ -3426,7 +3426,7 @@
   {
    "path": "players/esde-gc-dolphin.json",
    "collection": "players",
-   "sha256": "71d8297075e2bac5a4edbf88a5bf06cac3792b6e112d04c77915ec2ea4d06cb5"
+   "sha256": "a21531e6031d5b100bd3e9899edc7fcdae311e8b6fae2a96488add367b5d5ca8"
   },
   {
    "path": "players/esde-gmaster-mame4droid-current.json",
@@ -3526,7 +3526,7 @@
   {
    "path": "players/esde-psx-duckstation.json",
    "collection": "players",
-   "sha256": "47a3cfeeef6737bb3a5070b18d2094d6d2581550b662d4cfba8166a39c2a7c08"
+   "sha256": "762659c6edfc6b9589bc7401412dc0622c8930b0ba20df6b0c930a3fe9612652"
   },
   {
    "path": "players/esde-pv1000-mame4droid-current.json",
@@ -3601,7 +3601,7 @@
   {
    "path": "players/esde-wii-dolphin.json",
    "collection": "players",
-   "sha256": "878f7d2776e4f59146e3e7f63d311b4e772511c31ba0e966688e7d9941fb428d"
+   "sha256": "cec574691cf2b362cb5f8b7d602718ee99e87acc68b7c07b19193a1a85aafc9d"
   },
   {
    "path": "players/esde-windows-winnative.json",

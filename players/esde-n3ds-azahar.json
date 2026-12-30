@@ -15,5 +15,14 @@
    }
   ],
   "source": "azahar-emu/azahar README.md, Installation > Android: the Vanilla variant from the Releases page, or Obtainium on https://github.com/azahar-emu/azahar"
+ },
+ "compatibility": {
+  "v": 1,
+  "scope": "platform",
+  "recommended": true,
+  "reason": "Nintendo 3DS emulator. Current Android builds require a 64-bit Android 10+ system; graphics and title performance vary.",
+  "source": "https://github.com/azahar-emu/azahar#minimum-requirements",
+  "minAndroidApi": 29,
+  "requires64Bit": true
  }
 }

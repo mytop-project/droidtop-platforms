@@ -55,7 +55,7 @@ on:
       platforms-ref:
         description: The droidtop-platforms commit to take tools/library_specs.py from; pass the one this file is pinned at.
         type: string
-        default: main
+        default: develop
 
 permissions:
   contents: read
@@ -84,6 +84,7 @@ jobs:
           FROM: ${{ inputs.from }}
           SOURCES: ${{ inputs.sources }}
           TO: ${{ inputs.to }}
+          GH_TOKEN: ${{ github.token }}
         run: |
           set -uo pipefail
           tool=$PWD/platforms/tools/library_specs.py
@@ -102,7 +103,7 @@ jobs:
           [ -d vendor ] && excludes="$excludes vendor"
           read -r -a dirs <<< "$SOURCES"
           [ "$(jq length "$RUNNER_TEMP/deps.json")" -gt 0 ] || { echo "No mytop-project library found." >> "$GITHUB_STEP_SUMMARY"; exit 0; }
-          failed=""; current=""; unreleased=""
+          failed=""; current=""; unreleased=""; ahead=""
           # Each library's tags come from ls-remote; only the two commits compared are fetched, without file contents
           # (git fetches the spec files it reads on demand), so a large fork among the pins costs one listing.
           tag_sha() { awk -v t="refs/tags/$1" '$2 == t "^{}" {p=$1} $2 == t {d=$1} END {print (p != "" ? p : d)}'; }
@@ -123,6 +124,15 @@ jobs:
               echo "::warning::$repo: no commit for $from or $to"; echo "### $repo: no commit for $from or $to" >> "$GITHUB_STEP_SUMMARY"; continue
             fi
             if [ "$from_sha" = "$to_sha" ]; then current="$current ${repo#*/}"; continue; fi
+            # An automatic latest-release lookup is not a request to downgrade.
+            # Only skip when the comparison API proves the exact tag is an
+            # ancestor of the pin; an explicit TO or uncertain/divergent
+            # relation still runs the full spec comparison below.
+            if [ -z "$TO" ] && gh api "repos/$repo/compare/$from_sha...$to_sha" \
+                | python3 "$tool" release-ancestor --from "$from_sha" --to "$to_sha"; then
+              ahead="$ahead ${repo#*/} ($from_sha ahead of $to)"
+              continue
+            fi
             name=$(printf '%s\n' "$refs" | awk -v s="$from_sha" '$1 == s {sub("refs/tags/", "", $2); sub("\\^\\{\\}", "", $2); print $2; exit}')
             [ -n "$name" ] || name=${from_sha:0:12}
             lib=$RUNNER_TEMP/libs/${repo#*/}
@@ -136,6 +146,7 @@ jobs:
           done < <(jq -r '.[] | "\(.repo) \(.from)"' "$RUNNER_TEMP/deps.json")
           {
             [ -z "$current" ] || echo "Already on the newest release:$current"
+            [ -z "$ahead" ] || echo "Pinned ahead of the newest release (proved ancestor, no downgrade):$ahead"
             [ -z "$unreleased" ] || echo "No vX.Y.Z release to compare with:$unreleased"
           } | tee -a "$GITHUB_STEP_SUMMARY"
           if [ -n "$failed" ]; then echo "::error::moving to the newest release breaks this program for:$failed"; exit 1; fi

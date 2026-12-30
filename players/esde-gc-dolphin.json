@@ -56,6 +56,12 @@
   "v": 1,
   "sources": [
    {
+    "kind": "page",
+    "url": "https://dolphin-emu.org/download/",
+    "official": true,
+    "channel": "stable"
+   },
+   {
     "kind": "play",
     "id": "org.dolphinemu.dolphinemu"
    },
@@ -64,6 +70,13 @@
     "id": "org.dolphinemu.dolphinemu"
    }
   ],
-  "source": "https://play.google.com/store/apps/details?id=org.dolphinemu.dolphinemu; https://f-droid.org/en/packages/org.dolphinemu.dolphinemu/; https://github.com/dolphin-emu/dolphin. The Play listing links dolphin-emu.org; the F-Droid listing's source is github.com/dolphin-emu/dolphin (versionName 2603a). dolphin-emu.org/download is behind a browser check, so which source the project calls official is NOT confirmed; `official` is not set. No GitHub releases."
+  "source": "https://play.google.com/store/apps/details?id=org.dolphinemu.dolphinemu; https://f-droid.org/en/packages/org.dolphinemu.dolphinemu/; https://github.com/dolphin-emu/dolphin. The Play listing links dolphin-emu.org; the F-Droid listing's source is github.com/dolphin-emu/dolphin (versionName 2603a). dolphin-emu.org/download is behind a browser check, so which source the project calls official is NOT confirmed; `official` is not set. No GitHub releases.; https://dolphin-emu.org/download/ publishes Android stable releases."
+ },
+ "compatibility": {
+  "v": 1,
+  "scope": "platform",
+  "recommended": true,
+  "reason": "Dedicated GameCube emulator; performance depends on the title and device.",
+  "source": "https://dolphin-emu.org/docs/faq/"
  }
 }

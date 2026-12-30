@@ -33,5 +33,12 @@
    }
   ],
   "source": "flyinghead/flycast README.md, Downloads and Install > Android (Google Play link, GitHub Releases, builds page)"
+ },
+ "compatibility": {
+  "v": 1,
+  "scope": "platform",
+  "recommended": true,
+  "reason": "Atomiswave emulator; the correct game set and firmware are required.",
+  "source": "https://github.com/flyinghead/flycast"
  }
 }
