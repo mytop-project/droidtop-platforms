@@ -5,6 +5,8 @@ name: Commit hygiene
 on:
   push:
   pull_request:
+  # Run by hand from a branch: checks that branch's newest commit.
+  workflow_dispatch:
 
 permissions:
   contents: read
