@@ -41,6 +41,8 @@ Hardware entries record what was read off the device itself, never a spec sheet.
 
 Both apps take a bundled copy from a pinned checkout of this repository at build time, with the commit recorded in the app. At runtime they refresh from `index.json`, which lists every file with its SHA-256, so between builds an app downloads only the files that changed.
 
+The current index is `index/v2.json` ([docs/FORMAT.md](docs/FORMAT.md#the-index)): a few KB naming each collection with a digest, a manifest and a one-file bundle, so an app fetches only the collections it reads and, within one, only the files that changed. `tools/platform_index.py` is a tested reference client. `index.json` (schema 1) stays for app builds that already read it, frozen to the six collections those builds know.
+
 ## Where the data comes from
 
 Console data is generated from other frontends' own maintained databases:

@@ -48,17 +48,20 @@ jobs:
         run: python3 -m unittest discover -s generator -p 'test_batocera_systems.py' -v
       - name: cross-platform emulator map
         run: python3 -m unittest discover -s generator -p 'test_runners.py' -v
+      - name: schema 2 index and its reference client
+        run: python3 -m unittest discover -s tools -p 'test_platform_index.py' -v
       # build.py --check above compares against what is committed; building twice from a clean checkout must also
       # give the same files (index.json's generatedAt aside), or a consumer pinning a commit could not reproduce it.
       - name: generated files are reproducible
         run: |
           python3 generator/build.py
-          git diff --exit-code -- . ':(exclude)index.json'
+          git diff --exit-code -- . ':(exclude)index.json' ':(exclude)index/v2.json'
           python3 - <<'PY'
           import json, subprocess
-          committed = json.loads(subprocess.check_output(["git", "show", "HEAD:index.json"]))
-          built = json.load(open("index.json"))
-          for doc in (committed, built):
-              doc.pop("generatedAt", None)
-          assert committed == built, "index.json differs from the committed one beyond generatedAt"
+          for path in ("index.json", "index/v2.json"):
+              committed = json.loads(subprocess.check_output(["git", "show", "HEAD:" + path]))
+              built = json.load(open(path))
+              for doc in (committed, built):
+                  doc.pop("generatedAt", None)
+              assert committed == built, path + " differs from the committed one beyond generatedAt"
           PY
