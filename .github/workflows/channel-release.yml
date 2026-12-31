@@ -1,0 +1,67 @@
+name: Channel archive release
+on:
+  push:
+    branches: [unstable, testing, stable]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: channel-release-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  archive:
+    if: contains(fromJSON('["unstable","testing","stable"]'), github.ref_name) && github.ref_type == 'branch'
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - name: Build reproducible channel archive
+        run: bash .github/scripts/build-channel-archive.sh "$GITHUB_REF_NAME" "$GITHUB_SHA" out
+      - uses: actions/upload-artifact@v4
+        with:
+          name: channel-archive
+          path: out/
+          if-no-files-found: error
+  publish:
+    needs: archive
+    if: contains(fromJSON('["unstable","testing","stable"]'), github.ref_name) && github.ref_type == 'branch'
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: channel-archive
+          path: out
+      - name: Publish immutable release for the exact channel head
+        shell: bash
+        run: |
+          set -euo pipefail
+          case "$GITHUB_REF_NAME" in unstable|testing|stable) ;; *) exit 1;; esac
+          test "$GITHUB_REF" = "refs/heads/$GITHUB_REF_NAME"
+          test "$(gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/$GITHUB_REF_NAME" --jq .object.sha)" = "$GITHUB_SHA"
+          (cd out && sha256sum --check SHA256SUMS)
+          python3 - <<'PY'
+          import json, os
+          data = json.load(open("out/release-info.json"))
+          assert data["channel"] == os.environ["GITHUB_REF_NAME"]
+          assert data["commit"] == os.environ["GITHUB_SHA"]
+          assert data["asset"] == f'{data["channel"]}-{data["commit"]}.tar.gz'
+          PY
+          tag="source-$GITHUB_REF_NAME-$GITHUB_SHA"
+          # An existing tag/release is never moved or overwritten.
+          if gh api "repos/$GITHUB_REPOSITORY/git/ref/tags/$tag" >/dev/null 2>&1; then
+            echo "Refusing to overwrite existing tag: $tag" >&2
+            exit 1
+          fi
+          args=(--repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "$GITHUB_REF_NAME source $GITHUB_SHA" --notes "Archive of the exact $GITHUB_REF_NAME branch commit $GITHUB_SHA.")
+          if test "$GITHUB_REF_NAME" != stable; then
+            args+=(--prerelease --latest=false)
+          else
+            args+=(--latest)
+          fi
+          gh release create "$tag" out/*.tar.gz out/SHA256SUMS out/release-info.json "${args[@]}"
