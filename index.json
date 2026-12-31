@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-31T15:02:06Z",
+ "generatedAt": "2026-12-31T15:26:34Z",
  "collections": {
   "engines": {
    "key": "engines",
@@ -3719,24 +3719,19 @@
    "sha256": "5ca333e90ff06f360ed5557d78715b22c0b7a97f7afde81c3d46dcf1f28a4751"
   },
   {
+   "path": "bios/amiga.json",
+   "collection": "bios",
+   "sha256": "b77ddd4289e344e1e870fadea418b32504bd59aabf2172faa2c1ca8f85628b88"
+  },
+  {
    "path": "bios/amiga1200.json",
    "collection": "bios",
    "sha256": "cf2c955c2de54318d637cee6e711fcd408f7c72148baf18cff1468a842694339"
   },
   {
-   "path": "bios/amiga500.json",
-   "collection": "bios",
-   "sha256": "56b914d809d466a837bc3eea2e0e25cf5f3895a21baf3f5402cea219a177e487"
-  },
-  {
    "path": "bios/amigacd32.json",
    "collection": "bios",
    "sha256": "1b7117314c8061ed92b5c543c9e5b0fb7e6d86f020f0acb552ca968ac19214b4"
-  },
-  {
-   "path": "bios/amigacdtv.json",
-   "collection": "bios",
-   "sha256": "a38977e57ee1b16a35a8597a6e7813948efc2b8c9e85b35523d611ed2a4723d5"
   },
   {
    "path": "bios/apfm1000.json",
@@ -3759,9 +3754,9 @@
    "sha256": "65b9de27d871f620e5b2ee506b81cede31b58251efb8af78f37c3fe9b678b3d4"
   },
   {
-   "path": "bios/astrocade.json",
+   "path": "bios/astrocde.json",
    "collection": "bios",
-   "sha256": "506abaa47ed74110782e1bf79545beb8d721f26d5386fa4818a11173aedbb0a2"
+   "sha256": "1ca40cfb088833a4a30d8a8dfb45d46d8271111cdf78c2e9e7dca75a1608b0fa"
   },
   {
    "path": "bios/atari5200.json",
@@ -3772,6 +3767,11 @@
    "path": "bios/atari800.json",
    "collection": "bios",
    "sha256": "1ef92b0a15c321bf66bbca45417e0c82a790a3bcc4e512c86a2a8a3ea7b8ec02"
+  },
+  {
+   "path": "bios/atarilynx.json",
+   "collection": "bios",
+   "sha256": "9787911d9e87d6c3a89c63fd2a83afc8286679cc1c7ccc1eb7e1649eddd63af1"
   },
   {
    "path": "bios/atarist.json",
@@ -3789,9 +3789,9 @@
    "sha256": "053cf91cddd5f40f481cf9ed5e284e543dd5aa346ad72b7486e59b4e6f175d8e"
   },
   {
-   "path": "bios/bbc.json",
+   "path": "bios/bbcmicro.json",
    "collection": "bios",
-   "sha256": "8dd69d721d75cf3b7085376b2114097825f2102c60ffe3f4ea84aadb2eecf247"
+   "sha256": "ad878d0074aa24a97cf585cbfc84fc1bff0172b4dd110564d50bade0c986b01c"
   },
   {
    "path": "bios/beena.json",
@@ -3809,9 +3809,14 @@
    "sha256": "badec7dd7ec3c9ec0a2f346cf1860f3e0be5ce4c8f54a8c585b281f65e01d048"
   },
   {
-   "path": "bios/cdi.json",
+   "path": "bios/cdimono1.json",
    "collection": "bios",
-   "sha256": "4809d3b4d2d1e8242a781d4f4e7870d73bbdc4f2557f5f8eb75e08d28807c586"
+   "sha256": "29f5407bc40e1a720b9dac4b51f9194d8d80c9695663637d866584ae5999ad12"
+  },
+  {
+   "path": "bios/cdtv.json",
+   "collection": "bios",
+   "sha256": "dece7dfa63f6afba21866016ad555c7541df2b46855336c2ea73111058ca5afc"
   },
   {
    "path": "bios/cgenie.json",
@@ -3844,9 +3849,9 @@
    "sha256": "86e420f265c5278aaf8decea629b2064c4cf6d436501cf4a820081ef675201c0"
   },
   {
-   "path": "bios/dragon64.json",
+   "path": "bios/dragon32.json",
    "collection": "bios",
-   "sha256": "25d7240cc8f8a9cee9c0a572012619c83f62630f3215d38abacdb53ac0fba8f1"
+   "sha256": "96a945b6acc5be2c2a9a540d6214c610e215150fca9f33a9c306dfd139198fa0"
   },
   {
    "path": "bios/dreamcast.json",
@@ -3889,11 +3894,6 @@
    "sha256": "84373a6de82c090f914ca221b54d4f407b7d1c6fe9f95ac5141cf078620f9551"
   },
   {
-   "path": "bios/gamecube.json",
-   "collection": "bios",
-   "sha256": "f16a17051cd962c5524980f75c46904e6ac0823bb7095cd5fef489a65d751cc3"
-  },
-  {
    "path": "bios/gamepock.json",
    "collection": "bios",
    "sha256": "d89f4f82635eb64e5d79ba913f61fa80afb8646108afcef66bcec7aa2acce70a"
@@ -3902,6 +3902,11 @@
    "path": "bios/gba.json",
    "collection": "bios",
    "sha256": "c52dc5e9a7860012346ef60916e0a0f135a5a8e32e24d3f2be5fd91096f49fc7"
+  },
+  {
+   "path": "bios/gc.json",
+   "collection": "bios",
+   "sha256": "7a79bb7eab885d7d837146a5c4b8fce429ae1b166d91a93408d114210b97c6ad"
   },
   {
    "path": "bios/gmaster.json",
@@ -3937,11 +3942,6 @@
    "path": "bios/loopy.json",
    "collection": "bios",
    "sha256": "07f8772051857e294822e17bffe39507db12800486ff3a63356ba7d94870e115"
-  },
-  {
-   "path": "bios/lynx.json",
-   "collection": "bios",
-   "sha256": "74a52c6c8ca2e48298b70c5fb03236b1ba49b679bf091bc70edfea7ce3f77d75"
   },
   {
    "path": "bios/macintosh.json",
@@ -4044,9 +4044,9 @@
    "sha256": "0dfa108857c8acf54c34cb1d1d805c9ac981cef148283806850d47a658ecca0a"
   },
   {
-   "path": "bios/oricatmos.json",
+   "path": "bios/oric.json",
    "collection": "bios",
-   "sha256": "8fa80ad4e78fa2c2cac3ba38c54ff0ac569ac2c0c03dfedf943f8cd8b8f63977"
+   "sha256": "894ec494b46660547cbe60ed5e71d802a724cae779b46b4b82c7441726b8cb8f"
   },
   {
    "path": "bios/pc60.json",
@@ -4179,9 +4179,9 @@
    "sha256": "03652693d49fb8cdfd2e8d02bf9f0bdb02e2511726abfe2a1565c94e47670db1"
   },
   {
-   "path": "bios/trs80.json",
+   "path": "bios/trs-80.json",
    "collection": "bios",
-   "sha256": "1e13b0c387f579932521499b267832ac210f5b263b98cd1553359bf36272f035"
+   "sha256": "ae404b9a6b2759dfc6144a8797c8ed79bebe9a9773aa97fa1a90558ea841d336"
   },
   {
    "path": "bios/tutor.json",
