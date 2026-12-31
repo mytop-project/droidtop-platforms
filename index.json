@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-31T15:27:39Z",
+ "generatedAt": "2026-12-31T15:28:46Z",
  "collections": {
   "engines": {
    "key": "engines",
@@ -1361,7 +1361,7 @@
   {
    "path": "platforms/xbox360.json",
    "collection": "platforms",
-   "sha256": "e4bf13be85bf90729f9330f072bd63e5685b3992dec2e33836880c6a020336eb"
+   "sha256": "a9ee3791a09a10b79eb3b8e1b61aa684d239274f98b60c56b16540a7da2ebd70"
   },
   {
    "path": "platforms/xboxone.json",

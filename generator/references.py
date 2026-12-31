@@ -152,6 +152,9 @@ def platform_problems(platform):
         return ["extensions must be a list of text"]
     problems = []
     for extension in extensions:
+        if not extension.strip():
+            problems.append("an empty extension matches every file that has none, so it is never a file type")
+            continue
         if extension != extension.lower() or extension.startswith("."):
             problems.append("extension " + repr(extension) + " must be lower case with no leading dot (apps lower-case the file's)")
     if len(set(extensions)) != len(extensions):

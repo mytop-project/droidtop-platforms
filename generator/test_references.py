@@ -226,6 +226,10 @@ class References(unittest.TestCase):
         problems = self.assertRefused("extension '.gb' must be lower case", "extension 'GBC' must be lower case")
         self.assertEqual(2, len([p for p in problems if "platforms/gb.json" in p]))
 
+    def test_an_empty_extension_is_refused(self):
+        self.edit("platforms", "gb", lambda r: r.update(extensions=["gb", ""]))
+        self.assertRefused("an empty extension matches every file that has none")
+
     def test_an_extension_listed_twice_is_refused(self):
         self.edit("platforms", "gb", lambda r: r.update(extensions=["gb", "gb"]))
         self.assertRefused("extensions lists one twice")

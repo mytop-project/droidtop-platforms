@@ -2,7 +2,6 @@
  "id": "xbox360",
  "name": "Microsoft Xbox 360",
  "extensions": [
-  "",
   "desktop",
   "iso",
   "sh",
