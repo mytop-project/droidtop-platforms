@@ -1,0 +1,11 @@
+{
+ "id": "idtech4a",
+ "name": "idTech4A++",
+ "find": {
+  "android": {
+   "androidpackage": [
+    "com.karin.idTech4Amm/com.n0n3m4.q3e.Q3EMain"
+   ]
+  }
+ }
+}

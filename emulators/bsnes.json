@@ -1,0 +1,25 @@
+{
+ "id": "bsnes",
+ "name": "bsnes",
+ "find": {
+  "linux": {
+   "systempath": [
+    "bsnes",
+    "dev.bsnes.bsnes"
+   ],
+   "staticpath": [
+    "/var/lib/flatpak/exports/bin/dev.bsnes.bsnes",
+    "~/.local/share/flatpak/exports/bin/dev.bsnes.bsnes"
+   ]
+  },
+  "windows": {
+   "systempath": [
+    "bsnes.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\bsnes\\bsnes.exe",
+    "%ESPATH%\\..\\Emulators\\bsnes\\bsnes.exe"
+   ]
+  }
+ }
+}

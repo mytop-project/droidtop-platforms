@@ -1,0 +1,23 @@
+{
+ "id": "tsugaru",
+ "name": "Tsugaru",
+ "find": {
+  "linux": {
+   "staticpath": [
+    "~/Applications/tsugaru/Tsugaru_CUI",
+    "~/.local/share/applications/tsugaru/Tsugaru_CUI",
+    "~/.local/bin/tsugaru/Tsugaru_CUI",
+    "~/bin/tsugaru/Tsugaru_CUI"
+   ]
+  },
+  "windows": {
+   "systempath": [
+    "Tsugaru_CUI.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\tsugaru\\Tsugaru_CUI.exe",
+    "%ESPATH%\\..\\Emulators\\tsugaru\\Tsugaru_CUI.exe"
+   ]
+  }
+ }
+}

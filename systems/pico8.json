@@ -1,0 +1,123 @@
+{
+ "systemId": "pico8",
+ "runners": [
+  {
+   "emulator": "pico-8",
+   "label": "PICO-8 (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_PICO-8% -root_path %GAMEDIR% -run %ROM%",
+     "default": true
+    },
+    "windows": {
+     "command": "%EMULATOR_PICO-8% -root_path %GAMEDIR% -run %ROM%",
+     "default": true
+    },
+    "macos": {
+     "command": "%EMULATOR_PICO-8% -root_path %GAMEDIR% -run %ROM%",
+     "default": true
+    },
+    "android": {
+     "command": "%EMULATOR_PICO-8% %DATA%=%ROMSAF%",
+     "default": true
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "pico-8",
+   "label": "PICO-8 Splore (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_PICO-8% -root_path %GAMEDIR% -splore"
+    },
+    "windows": {
+     "command": "%EMULATOR_PICO-8% -root_path %GAMEDIR% -splore"
+    },
+    "macos": {
+     "command": "%EMULATOR_PICO-8% -root_path %GAMEDIR% -splore"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "retroarch",
+   "label": "Retro8",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/retro8_libretro.so %ROM%",
+     "core": "retro8"
+    },
+    "windows": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%\\retro8_libretro.dll %ROM%",
+     "core": "retro8"
+    },
+    "macos": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/retro8_libretro.dylib %ROM%",
+     "core": "retro8"
+    },
+    "android": {
+     "command": "%EMULATOR_RETROARCH% %EXTRA_CONFIGFILE%=%EXTERNALDATA%/Android/data/%ANDROIDPACKAGE%/files/retroarch.cfg %EXTRA_LIBRETRO%=%INTERNALDATA%/%ANDROIDPACKAGE%/cores/retro8_libretro_android.so %EXTRA_ROM%=%ROM%",
+     "core": "retro8"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "retroarch",
+   "label": "Fake-08",
+   "os": {
+    "android": {
+     "command": "%EMULATOR_RETROARCH% %EXTRA_CONFIGFILE%=%EXTERNALDATA%/Android/data/%ANDROIDPACKAGE%/files/retroarch.cfg %EXTRA_LIBRETRO%=%INTERNALDATA%/%ANDROIDPACKAGE%/cores/fake08_libretro_android.so %EXTRA_ROM%=%ROM%",
+     "core": "fake08"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "pixl8",
+   "label": "Pixl8 (Standalone)",
+   "os": {
+    "android": {
+     "command": "%EMULATOR_PIXL8% %ACTION%=android.intent.action.VIEW %DATA%=%ROMSAF%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "infinity",
+   "label": "Infinity (Standalone)",
+   "os": {
+    "android": {
+     "command": "%EMULATOR_INFINITY% %ACTION%=android.intent.action.VIEW %DATA%=%ROMPROVIDER%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "retroarch",
+   "label": "fake08",
+   "os": {
+    "linux": {
+     "core": "fake08",
+     "batocera": "libretro/fake08"
+    }
+   },
+   "sources": [
+    "batocera"
+   ]
+  }
+ ]
+}

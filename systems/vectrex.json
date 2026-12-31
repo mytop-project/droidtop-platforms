@@ -1,0 +1,89 @@
+{
+ "systemId": "vectrex",
+ "runners": [
+  {
+   "emulator": "retroarch",
+   "label": "vecx",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/vecx_libretro.so %ROM%",
+     "core": "vecx",
+     "default": true,
+     "batocera": "libretro/vecx"
+    },
+    "windows": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%\\vecx_libretro.dll %ROM%",
+     "core": "vecx",
+     "default": true
+    },
+    "macos": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/vecx_libretro.dylib %ROM%",
+     "core": "vecx",
+     "default": true
+    },
+    "android": {
+     "command": "%EMULATOR_RETROARCH% %EXTRA_CONFIGFILE%=%EXTERNALDATA%/Android/data/%ANDROIDPACKAGE%/files/retroarch.cfg %EXTRA_LIBRETRO%=%INTERNALDATA%/%ANDROIDPACKAGE%/cores/vecx_libretro_android.so %EXTRA_ROM%=%ROM%",
+     "core": "vecx",
+     "default": true
+    }
+   },
+   "sources": [
+    "es-de",
+    "batocera"
+   ]
+  },
+  {
+   "emulator": "retroarch",
+   "label": "MAME - Current",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/mame_libretro.so \"vectrex -rompath \\\"%GAMEDIRRAW%;%ROMPATH%/vectrex\\\" -cart \\\"%ROMRAW%\\\"\"",
+     "core": "mame"
+    },
+    "windows": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%\\mame_libretro.dll \"vectrex -rompath \\\"%GAMEDIRRAW%;%ROMPATH%\\vectrex\\\" -cart \\\"%ROMRAW%\\\"\"",
+     "core": "mame"
+    },
+    "macos": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/mame_libretro.dylib \"vectrex -rompath \\\"%GAMEDIRRAW%;%ROMPATH%/vectrex\\\" -cart \\\"%ROMRAW%\\\"\"",
+     "core": "mame"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "mame",
+   "label": "MAME (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%STARTDIR%=~/.mame %EMULATOR_MAME% -rompath %GAMEDIR%\\;%ROMPATH%/vectrex vectrex -cart %ROM%",
+     "batocera": "mame"
+    },
+    "windows": {
+     "command": "%HIDEWINDOW% %STARTDIR%=%EMUDIR% %EMULATOR_MAME% -rompath %GAMEDIR%\\;%ROMPATH%\\vectrex vectrex -cart %ROM%"
+    },
+    "macos": {
+     "command": "%STARTDIR%=~/.mame %EMULATOR_MAME% -rompath %GAMEDIR%\\;%ROMPATH%/vectrex vectrex -cart %ROM%"
+    }
+   },
+   "sources": [
+    "es-de",
+    "batocera"
+   ]
+  },
+  {
+   "emulator": "mame4droid-current",
+   "label": "MAME4droid Current (Standalone)",
+   "os": {
+    "android": {
+     "command": "%EMULATOR_MAME4DROID-CURRENT% %ACTION%=android.intent.action.VIEW %EXTRA_cli_params%=\"-rompath '%GAMEDIRRAW%;%ROMPATHRAW%/vectrex' -cart '%ROMRAW%'\" %DATA%=vectrex"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  }
+ ]
+}

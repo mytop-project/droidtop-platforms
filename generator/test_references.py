@@ -61,6 +61,8 @@ FIXTURE = {
         },
     ],
     "controllers": [{"id": "2022-3001"}],
+    "emulators": [{"id": "snes9x", "name": "Snes9x", "find": {"linux": {"systempath": ["snes9x-gtk"]}}}],
+    "systems": [{"systemId": "snes", "runners": [{"emulator": "snes9x", "label": "Snes9x (Standalone)", "os": {"linux": {"command": "%EMULATOR_SNES9X% %ROM%", "default": True}}, "sources": ["es-de"]}]}],
 }
 UNRESOLVED = {"players.systemId": ["sfc"], "players.compatibility": [], "bios.systemId": ["sufami"]}
 
@@ -229,6 +231,13 @@ class References(unittest.TestCase):
     def test_an_empty_extension_is_refused(self):
         self.edit("platforms", "gb", lambda r: r.update(extensions=["gb", ""]))
         self.assertRefused("an empty extension matches every file that has none")
+
+    def test_a_system_map_for_no_platform_or_naming_no_emulator_is_refused(self):
+        self.edit("systems", "snes", lambda r: r["runners"][0].update(emulator="bsnes"))
+        self.assertRefused("names the emulator 'bsnes', which emulators/ lacks")
+
+    def test_the_fixture_system_map_passes(self):
+        self.assertEqual([], [p for p in self.problems() if p.startswith(("systems/", "emulators/"))])
 
     def test_an_extension_listed_twice_is_refused(self):
         self.edit("platforms", "gb", lambda r: r.update(extensions=["gb", "gb"]))

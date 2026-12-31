@@ -1,0 +1,46 @@
+{
+ "id": "cemu",
+ "name": "Cemu",
+ "find": {
+  "linux": {
+   "systempath": [
+    "cemu",
+    "Cemu",
+    "info.cemu.Cemu"
+   ],
+   "staticpath": [
+    "~/Applications/Cemu*.AppImage",
+    "~/AppImages/Cemu*.AppImage",
+    "~/.local/share/applications/Cemu*.AppImage",
+    "~/.local/bin/Cemu*.AppImage",
+    "~/bin/Cemu*.AppImage",
+    "~/Applications/Cemu/Cemu",
+    "~/.local/share/applications/Cemu/Cemu",
+    "~/.local/bin/Cemu/Cemu",
+    "~/bin/Cemu/Cemu",
+    "/var/lib/flatpak/exports/bin/info.cemu.Cemu",
+    "~/.local/share/flatpak/exports/bin/info.cemu.Cemu"
+   ]
+  },
+  "windows": {
+   "systempath": [
+    "Cemu.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\cemu\\Cemu.exe",
+    "%ESPATH%\\..\\Emulators\\cemu\\Cemu.exe"
+   ]
+  },
+  "macos": {
+   "staticpath": [
+    "/Applications/Cemu.app/Contents/MacOS/Cemu"
+   ]
+  },
+  "android": {
+   "androidpackage": [
+    "info.cemu.cemu/info.cemu.cemu.emulation.EmulationActivity",
+    "info.cemu.Cemu/info.cemu.Cemu.emulation.EmulationActivity"
+   ]
+  }
+ }
+}

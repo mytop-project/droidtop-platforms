@@ -1,0 +1,15 @@
+{
+ "id": "arcadeflashweb",
+ "name": "ArcadeFlashWeb",
+ "find": {
+  "windows": {
+   "systempath": [
+    "ArcadeFlashWeb.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\ArcadeFlashWeb\\ArcadeFlashWeb.exe",
+    "%ESPATH%\\..\\Emulators\\ArcadeFlashWeb\\ArcadeFlashWeb.exe"
+   ]
+  }
+ }
+}

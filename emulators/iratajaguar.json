@@ -1,0 +1,11 @@
+{
+ "id": "iratajaguar",
+ "name": "IrataJaguar",
+ "find": {
+  "android": {
+   "androidpackage": [
+    "ru.vastness.altmer.iratajaguar/.EmulatorActivity"
+   ]
+  }
+ }
+}

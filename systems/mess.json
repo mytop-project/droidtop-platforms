@@ -1,0 +1,43 @@
+{
+ "systemId": "mess",
+ "runners": [
+  {
+   "emulator": "retroarch",
+   "label": "MESS 2015",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/mess2015_libretro.so %ROM%",
+     "core": "mess2015",
+     "default": true
+    },
+    "windows": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%\\mess2015_libretro.dll %ROM%",
+     "core": "mess2015",
+     "default": true
+    },
+    "macos": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/mess2015_libretro.dylib %ROM%",
+     "core": "mess2015",
+     "default": true
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "retroarch",
+   "label": "Multi (MESS)",
+   "os": {
+    "android": {
+     "command": "%EMULATOR_RETROARCH% %EXTRA_CONFIGFILE%=%EXTERNALDATA%/Android/data/%ANDROIDPACKAGE%/files/retroarch.cfg %EXTRA_LIBRETRO%=%INTERNALDATA%/%ANDROIDPACKAGE%/cores/mamemess_libretro_android.so %EXTRA_ROM%=%ROM%",
+     "core": "mamemess",
+     "default": true
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  }
+ ]
+}

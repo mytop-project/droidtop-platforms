@@ -1,0 +1,30 @@
+{
+ "systemId": "pet",
+ "runners": [
+  {
+   "emulator": "vice",
+   "label": "vice",
+   "os": {
+    "linux": {
+     "batocera": "vice"
+    }
+   },
+   "sources": [
+    "batocera"
+   ]
+  },
+  {
+   "emulator": "retroarch",
+   "label": "vice_xpet",
+   "os": {
+    "linux": {
+     "core": "vice_xpet",
+     "batocera": "libretro/vice_xpet"
+    }
+   },
+   "sources": [
+    "batocera"
+   ]
+  }
+ ]
+}

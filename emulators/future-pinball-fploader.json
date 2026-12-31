@@ -1,0 +1,19 @@
+{
+ "id": "future-pinball-fploader",
+ "name": "Future Pinball FPLoader",
+ "find": {
+  "windows": {
+   "systempath": [
+    "FPLoader.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\Future Pinball\\BAM\\FPLoader.exe",
+    "%ESPATH%\\..\\Emulators\\Future Pinball\\BAM\\FPLoader.exe",
+    "%ESPATH%\\Emulators\\Future Pinball\\BAM-OpenVR\\FPLoader.exe",
+    "%ESPATH%\\..\\Emulators\\Future Pinball\\BAM-OpenVR\\FPLoader.exe",
+    "%ESPATH%\\Emulators\\Future Pinball\\BAM-OpenVR-OC\\FPLoader.exe",
+    "%ESPATH%\\..\\Emulators\\Future Pinball\\BAM-OpenVR-OC\\FPLoader.exe"
+   ]
+  }
+ }
+}

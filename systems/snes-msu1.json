@@ -1,0 +1,57 @@
+{
+ "systemId": "snes-msu1",
+ "runners": [
+  {
+   "emulator": "retroarch",
+   "label": "bsnes",
+   "os": {
+    "linux": {
+     "core": "bsnes",
+     "batocera": "libretro/bsnes"
+    }
+   },
+   "sources": [
+    "batocera"
+   ]
+  },
+  {
+   "emulator": "retroarch",
+   "label": "bsnes_hd_beta",
+   "os": {
+    "linux": {
+     "core": "bsnes_hd_beta",
+     "batocera": "libretro/bsnes_hd"
+    }
+   },
+   "sources": [
+    "batocera"
+   ]
+  },
+  {
+   "emulator": "retroarch",
+   "label": "snes9x2002",
+   "os": {
+    "linux": {
+     "core": "snes9x2002",
+     "batocera": "libretro/pocketsnes"
+    }
+   },
+   "sources": [
+    "batocera"
+   ]
+  },
+  {
+   "emulator": "retroarch",
+   "label": "snes9x",
+   "os": {
+    "linux": {
+     "core": "snes9x",
+     "batocera": "libretro/snes9x"
+    }
+   },
+   "sources": [
+    "batocera"
+   ]
+  }
+ ]
+}

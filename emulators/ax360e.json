@@ -1,0 +1,12 @@
+{
+ "id": "ax360e",
+ "name": "aX360e",
+ "find": {
+  "android": {
+   "androidpackage": [
+    "aenu.ax360e/aenu.ax360e.EmulatorActivity",
+    "aenu.ax360e.free/aenu.ax360e.EmulatorActivity"
+   ]
+  }
+ }
+}

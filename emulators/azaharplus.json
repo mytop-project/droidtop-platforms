@@ -1,0 +1,29 @@
+{
+ "id": "azaharplus",
+ "name": "AzaharPlus",
+ "find": {
+  "linux": {
+   "staticpath": [
+    "~/Applications/azaharplus*.AppImage",
+    "~/AppImages/azaharplus*.AppImage",
+    "~/.local/share/applications/azaharplus*.AppImage",
+    "~/.local/bin/azaharplus*.AppImage",
+    "~/bin/azaharplus*.AppImage"
+   ]
+  },
+  "windows": {
+   "systempath": [
+    "azaharplus.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\azaharplus\\azaharplus.exe",
+    "%ESPATH%\\..\\Emulators\\azaharplus\\azaharplus.exe"
+   ]
+  },
+  "android": {
+   "androidpackage": [
+    "io.github.azaharplus.android/org.citra.citra_emu.activities.EmulationActivity"
+   ]
+  }
+ }
+}

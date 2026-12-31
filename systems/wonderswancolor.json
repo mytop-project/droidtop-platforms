@@ -1,0 +1,124 @@
+{
+ "systemId": "wonderswancolor",
+ "runners": [
+  {
+   "emulator": "retroarch",
+   "label": "Beetle Cygne",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/mednafen_wswan_libretro.so %ROM%",
+     "core": "mednafen_wswan",
+     "default": true,
+     "batocera": "libretro/mednafen_wswan"
+    },
+    "windows": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%\\mednafen_wswan_libretro.dll %ROM%",
+     "core": "mednafen_wswan",
+     "default": true
+    },
+    "macos": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/mednafen_wswan_libretro.dylib %ROM%",
+     "core": "mednafen_wswan",
+     "default": true
+    },
+    "android": {
+     "command": "%EMULATOR_RETROARCH% %EXTRA_CONFIGFILE%=%EXTERNALDATA%/Android/data/%ANDROIDPACKAGE%/files/retroarch.cfg %EXTRA_LIBRETRO%=%INTERNALDATA%/%ANDROIDPACKAGE%/cores/mednafen_wswan_libretro_android.so %EXTRA_ROM%=%ROM%",
+     "core": "mednafen_wswan",
+     "default": true
+    }
+   },
+   "sources": [
+    "es-de",
+    "batocera"
+   ]
+  },
+  {
+   "emulator": "mednafen",
+   "label": "Mednafen (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_MEDNAFEN% -force_module wswan %ROM%"
+    },
+    "windows": {
+     "command": "%EMULATOR_MEDNAFEN% -force_module wswan %ROM%"
+    },
+    "macos": {
+     "command": "%EMULATOR_MEDNAFEN% -force_module wswan %ROM%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "ares",
+   "label": "ares (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_ARES% --fullscreen --system \"WonderSwan Color\" %ROM%"
+    },
+    "windows": {
+     "command": "%EMULATOR_ARES% --fullscreen --system \"WonderSwan Color\" %ROM%"
+    },
+    "macos": {
+     "command": "%EMULATOR_ARES% --fullscreen --system \"WonderSwan Color\" %ROM%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "mesen",
+   "label": "Mesen (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_MESEN% --fullscreen %ROM%"
+    },
+    "windows": {
+     "command": "%EMULATOR_MESEN% --fullscreen %ROM%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "retroarch",
+   "label": "MesenCE",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/mesen2_libretro.so %ROM%",
+     "core": "mesen2"
+    },
+    "windows": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%\\mesen2_libretro.dll %ROM%",
+     "core": "mesen2"
+    },
+    "macos": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/mesen2_libretro.dylib %ROM%",
+     "core": "mesen2"
+    },
+    "android": {
+     "command": "%EMULATOR_RETROARCH% %EXTRA_CONFIGFILE%=%EXTERNALDATA%/Android/data/%ANDROIDPACKAGE%/files/retroarch.cfg %EXTRA_LIBRETRO%=%INTERNALDATA%/%ANDROIDPACKAGE%/cores/mesen2_libretro_android.so %EXTRA_ROM%=%ROM%",
+     "core": "mesen2"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "swan-emu",
+   "label": "Swan.emu (Standalone)",
+   "os": {
+    "android": {
+     "command": "%EMULATOR_SWAN-EMU% %DATA%=%ROMPROVIDER%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  }
+ ]
+}

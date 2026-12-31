@@ -1,0 +1,15 @@
+{
+ "id": "kemulator",
+ "name": "KEmulator",
+ "find": {
+  "windows": {
+   "systempath": [
+    "KEmulator.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\KEmulator\\KEmulator.exe",
+    "%ESPATH%\\..\\Emulators\\KEmulator\\KEmulator.exe"
+   ]
+  }
+ }
+}

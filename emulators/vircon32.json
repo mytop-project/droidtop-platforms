@@ -1,0 +1,20 @@
+{
+ "id": "vircon32",
+ "name": "Vircon32",
+ "find": {
+  "linux": {
+   "systempath": [
+    "Vircon32"
+   ]
+  },
+  "windows": {
+   "systempath": [
+    "Vircon32.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\Vircon32\\Emulator\\Vircon32.exe",
+    "%ESPATH%\\..\\Emulators\\Vircon32\\Emulator\\Vircon32.exe"
+   ]
+  }
+ }
+}

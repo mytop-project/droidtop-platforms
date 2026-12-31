@@ -1,0 +1,17 @@
+{
+ "id": "linapple",
+ "name": "LinApple",
+ "find": {
+  "linux": {
+   "systempath": [
+    "linapple"
+   ],
+   "staticpath": [
+    "~/Applications/linapple/linapple",
+    "~/.local/share/applications/linapple/linapple",
+    "~/.local/bin/linapple/linapple",
+    "~/bin/linapple/linapple"
+   ]
+  }
+ }
+}

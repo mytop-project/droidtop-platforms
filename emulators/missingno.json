@@ -1,0 +1,15 @@
+{
+ "id": "missingno",
+ "name": "Missingno",
+ "find": {
+  "linux": {
+   "systempath": [
+    "net.andyofniall.missingno"
+   ],
+   "staticpath": [
+    "/var/lib/flatpak/exports/bin/net.andyofniall.missingno",
+    "~/.local/share/flatpak/exports/bin/net.andyofniall.missingno"
+   ]
+  }
+ }
+}

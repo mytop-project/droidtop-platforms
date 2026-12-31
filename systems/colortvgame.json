@@ -1,0 +1,18 @@
+{
+ "systemId": "colortvgame",
+ "runners": [
+  {
+   "emulator": "retroarch",
+   "label": "colortvgame",
+   "os": {
+    "linux": {
+     "core": "colortvgame",
+     "batocera": "libretro/colortvgame"
+    }
+   },
+   "sources": [
+    "batocera"
+   ]
+  }
+ ]
+}

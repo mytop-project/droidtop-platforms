@@ -1,0 +1,103 @@
+{
+ "systemId": "bbcmicro",
+ "runners": [
+  {
+   "emulator": "mame",
+   "label": "MAME (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%STARTDIR%=~/.mame %EMULATOR_MAME% -rompath %GAMEDIR%\\;%ROMPATH%/bbcmicro bbcb -autoboot_delay \"2\" -autoboot_command \"*cat\\n\\n*exec !boot\\n\" -analogue acornjoy -flop1 %ROM%",
+     "default": true,
+     "batocera": "mame"
+    },
+    "windows": {
+     "command": "%HIDEWINDOW% %STARTDIR%=%EMUDIR% %EMULATOR_MAME% -rompath %GAMEDIR%\\;%ROMPATH%\\bbcmicro bbcb -autoboot_delay \"2\" -autoboot_command \"*cat\\n\\n*exec !boot\\n\" -analogue acornjoy -flop1 %ROM%",
+     "default": true
+    },
+    "macos": {
+     "command": "%STARTDIR%=~/.mame %EMULATOR_MAME% -rompath %GAMEDIR%\\;%ROMPATH%/bbcmicro bbcb -autoboot_delay \"2\" -autoboot_command \"*cat\\n\\n*exec !boot\\n\" -analogue acornjoy -flop1 %ROM%",
+     "default": true
+    }
+   },
+   "sources": [
+    "es-de",
+    "batocera"
+   ]
+  },
+  {
+   "emulator": "retroarch",
+   "label": "b2",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/b2_libretro.so %ROM%",
+     "core": "b2"
+    },
+    "windows": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%\\b2_libretro.dll %ROM%",
+     "core": "b2"
+    },
+    "macos": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/b2_libretro.dylib %ROM%",
+     "core": "b2"
+    },
+    "android": {
+     "command": "%EMULATOR_RETROARCH% %EXTRA_CONFIGFILE%=%EXTERNALDATA%/Android/data/%ANDROIDPACKAGE%/files/retroarch.cfg %EXTRA_LIBRETRO%=%INTERNALDATA%/%ANDROIDPACKAGE%/cores/b2_libretro_android.so %EXTRA_ROM%=%ROM%",
+     "core": "b2"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "beebem",
+   "label": "BeebEm (Standalone)",
+   "os": {
+    "windows": {
+     "command": "%EMULATOR_BEEBEM% %INJECT%=%BASENAME%.commands -FullScreen %ROM%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "mame4droid-current",
+   "label": "MAME4droid Current (Standalone)",
+   "os": {
+    "android": {
+     "command": "%EMULATOR_MAME4DROID-CURRENT% %ACTION%=android.intent.action.VIEW %EXTRA_cli_params%=\"-rompath '%GAMEDIRRAW%;%ROMPATHRAW%/bbcmicro' -autoboot_delay '2' -autoboot_command '*cat\\n\\n*exec !boot\\n' -analogue acornjoy -flop1 '%ROMRAW%'\" %DATA%=bbcb",
+     "default": true
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "clk",
+   "label": "clk",
+   "os": {
+    "linux": {
+     "batocera": "clk"
+    }
+   },
+   "sources": [
+    "batocera"
+   ]
+  },
+  {
+   "emulator": "retroarch",
+   "label": "mame",
+   "os": {
+    "linux": {
+     "core": "mame",
+     "batocera": "libretro/mame"
+    }
+   },
+   "sources": [
+    "batocera"
+   ]
+  }
+ ]
+}

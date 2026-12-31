@@ -1,0 +1,70 @@
+{
+ "systemId": "j2me",
+ "runners": [
+  {
+   "emulator": "retroarch",
+   "label": "SquirrelJME",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/squirreljme_libretro.so %ROM%",
+     "core": "squirreljme",
+     "default": true
+    },
+    "windows": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%\\squirreljme_libretro.dll %ROM%",
+     "core": "squirreljme",
+     "default": true
+    },
+    "macos": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/squirreljme_libretro.dylib %ROM%",
+     "core": "squirreljme",
+     "default": true
+    },
+    "android": {
+     "command": "%EMULATOR_RETROARCH% %EXTRA_CONFIGFILE%=%EXTERNALDATA%/Android/data/%ANDROIDPACKAGE%/files/retroarch.cfg %EXTRA_LIBRETRO%=%INTERNALDATA%/%ANDROIDPACKAGE%/cores/squirreljme_libretro_android.so %EXTRA_ROM%=%ROM%",
+     "core": "squirreljme"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "kemulator",
+   "label": "KEmulator (Standalone)",
+   "os": {
+    "windows": {
+     "command": "%STARTDIR%=%EMUDIR% %RUNINBACKGROUND% %EMULATOR_KEMULATOR% %ROM%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "j2me-loader",
+   "label": "J2ME Loader (Standalone)",
+   "os": {
+    "android": {
+     "command": "%EMULATOR_J2ME-LOADER% %ACTIVITY_CLEAR_TASK% %ACTIVITY_CLEAR_TOP% %DATA%=%ROMPROVIDER%",
+     "default": true
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "jl-mod",
+   "label": "JL-Mod (Standalone)",
+   "os": {
+    "android": {
+     "command": "%EMULATOR_JL-MOD% %ACTIVITY_CLEAR_TASK% %ACTIVITY_CLEAR_TOP% %DATA%=%ROMPROVIDER%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,191 @@
+{
+ "systemId": "saturnjp",
+ "runners": [
+  {
+   "emulator": "retroarch",
+   "label": "Beetle Saturn",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/mednafen_saturn_libretro.so %ROM%",
+     "core": "mednafen_saturn",
+     "default": true
+    },
+    "windows": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%\\mednafen_saturn_libretro.dll %ROM%",
+     "core": "mednafen_saturn",
+     "default": true
+    },
+    "macos": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/mednafen_saturn_libretro.dylib %ROM%",
+     "core": "mednafen_saturn",
+     "default": true
+    },
+    "android": {
+     "command": "%EMULATOR_RETROARCH% %EXTRA_CONFIGFILE%=%EXTERNALDATA%/Android/data/%ANDROIDPACKAGE%/files/retroarch.cfg %EXTRA_LIBRETRO%=%INTERNALDATA%/%ANDROIDPACKAGE%/cores/mednafen_saturn_libretro_android.so %EXTRA_ROM%=%ROM%",
+     "core": "mednafen_saturn",
+     "default": true
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "retroarch",
+   "label": "Kronos",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/kronos_libretro.so %ROM%",
+     "core": "kronos"
+    },
+    "windows": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%\\kronos_libretro.dll %ROM%",
+     "core": "kronos"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "kronos",
+   "label": "Kronos (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_KRONOS% %ROM%"
+    },
+    "windows": {
+     "command": "%EMULATOR_KRONOS% %ROM%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "retroarch",
+   "label": "YabaSanshiro",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/yabasanshiro_libretro.so %ROM%",
+     "core": "yabasanshiro"
+    },
+    "windows": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%\\yabasanshiro_libretro.dll %ROM%",
+     "core": "yabasanshiro"
+    },
+    "macos": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/yabasanshiro_libretro.dylib %ROM%",
+     "core": "yabasanshiro"
+    },
+    "android": {
+     "command": "%EMULATOR_RETROARCH% %EXTRA_CONFIGFILE%=%EXTERNALDATA%/Android/data/%ANDROIDPACKAGE%/files/retroarch.cfg %EXTRA_LIBRETRO%=%INTERNALDATA%/%ANDROIDPACKAGE%/cores/yabasanshiro_libretro_android.so %EXTRA_ROM%=%ROM%",
+     "core": "yabasanshiro"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "retroarch",
+   "label": "Yabause",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/yabause_libretro.so %ROM%",
+     "core": "yabause"
+    },
+    "windows": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%\\yabause_libretro.dll %ROM%",
+     "core": "yabause"
+    },
+    "macos": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/yabause_libretro.dylib %ROM%",
+     "core": "yabause"
+    },
+    "android": {
+     "command": "%EMULATOR_RETROARCH% %EXTRA_CONFIGFILE%=%EXTERNALDATA%/Android/data/%ANDROIDPACKAGE%/files/retroarch.cfg %EXTRA_LIBRETRO%=%INTERNALDATA%/%ANDROIDPACKAGE%/cores/yabause_libretro_android.so %EXTRA_ROM%=%ROM%",
+     "core": "yabause"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "ymir",
+   "label": "Ymir (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%STARTDIR%=~/.ymir %EMULATOR_YMIR% %ROM%"
+    },
+    "windows": {
+     "command": "%STARTDIR%=%EMUDIR% %EMULATOR_YMIR% %ROM%"
+    },
+    "macos": {
+     "command": "%EMULATOR_YMIR% %ROM%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "mednafen",
+   "label": "Mednafen (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_MEDNAFEN% -force_module ss %ROM%"
+    },
+    "windows": {
+     "command": "%EMULATOR_MEDNAFEN% -force_module ss %ROM%"
+    },
+    "macos": {
+     "command": "%EMULATOR_MEDNAFEN% -force_module ss %ROM%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "yabasanshiro-2",
+   "label": "Yaba Sanshiro 2 (Standalone)",
+   "os": {
+    "windows": {
+     "command": "%EMULATOR_YABASANSHIRO-2% -a -i %ROM%"
+    },
+    "android": {
+     "command": "%EMULATOR_YABASANSHIRO-2% %ACTIVITY_CLEAR_TASK% %ACTIVITY_CLEAR_TOP% %ACTION%=android.intent.action.VIEW %EXTRA_org.uoyabause.android.FileNameUri%=%ROMSAF%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "ssf",
+   "label": "SSF (Standalone)",
+   "os": {
+    "windows": {
+     "command": "%EMULATOR_SSF% %ROM%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "saturn-emu",
+   "label": "Saturn.emu (Standalone)",
+   "os": {
+    "android": {
+     "command": "%EMULATOR_SATURN-EMU% %DATA%=%ROMSAF%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "id": "visual-pinball",
+ "name": "Visual Pinball",
+ "find": {
+  "linux": {
+   "systempath": [
+    "VPinballX_BGFX",
+    "VPinballX_GL"
+   ],
+   "staticpath": [
+    "~/Applications/VPinballX/VPinballX_BGFX",
+    "~/.local/share/applications/VPinballX/VPinballX_BGFX",
+    "~/.local/bin/VPinballX/VPinballX_BGFX",
+    "~/bin/VPinballX/VPinballX_BGFX",
+    "~/Applications/VPinballX/VPinballX_GL",
+    "~/.local/share/applications/VPinballX/VPinballX_GL",
+    "~/.local/bin/VPinballX/VPinballX_GL",
+    "~/bin/VPinballX/VPinballX_GL"
+   ]
+  },
+  "windows": {
+   "systempath": [
+    "VPinballX_BGFX64.exe",
+    "VPinballX_GL64.exe",
+    "VPinballX64.exe",
+    "VPinballX.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\VPinballX\\VPinballX_BGFX64.exe",
+    "%ESPATH%\\..\\Emulators\\VPinballX\\VPinballX_BGFX64.exe",
+    "%ESPATH%\\Emulators\\VPinballX\\VPinballX_GL64.exe",
+    "%ESPATH%\\..\\Emulators\\VPinballX\\VPinballX_GL64.exe",
+    "%ESPATH%\\Emulators\\VPinballX\\VPinballX64.exe",
+    "%ESPATH%\\..\\Emulators\\VPinballX\\VPinballX64.exe",
+    "%ESPATH%\\Emulators\\Visual Pinball\\VPinballX.exe",
+    "%ESPATH%\\..\\Emulators\\Visual Pinball\\VPinballX.exe"
+   ]
+  },
+  "macos": {
+   "staticpath": [
+    "/Applications/VPinballX_BGFX.app/Contents/MacOS/VPinballX_BGFX",
+    "/Applications/VPinballX_GL.app/Contents/MacOS/VPinballX_GL"
+   ]
+  },
+  "android": {
+   "androidpackage": [
+    "org.vpinball.vpinball_bgfx/org.vpinball.app.VPinballActivity",
+    "org.vpinball.app/.VpxLauncherActivity",
+    "org.vpinball.app.gl/org.vpinball.app.VPinballActivity"
+   ]
+  }
+ }
+}

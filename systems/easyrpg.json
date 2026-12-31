@@ -1,0 +1,56 @@
+{
+ "systemId": "easyrpg",
+ "runners": [
+  {
+   "emulator": "retroarch",
+   "label": "EasyRPG",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/easyrpg_libretro.so %ROM%",
+     "core": "easyrpg",
+     "default": true,
+     "batocera": "libretro/easyrpg"
+    },
+    "windows": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%\\easyrpg_libretro.dll %ROM%",
+     "core": "easyrpg",
+     "default": true
+    },
+    "macos": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/easyrpg_libretro.dylib %ROM%",
+     "core": "easyrpg",
+     "default": true
+    },
+    "android": {
+     "command": "%EMULATOR_RETROARCH% %EXTRA_CONFIGFILE%=%EXTERNALDATA%/Android/data/%ANDROIDPACKAGE%/files/retroarch.cfg %EXTRA_LIBRETRO%=%INTERNALDATA%/%ANDROIDPACKAGE%/cores/easyrpg_libretro_android.so %EXTRA_ROM%=%ROM%",
+     "core": "easyrpg",
+     "default": true
+    }
+   },
+   "sources": [
+    "es-de",
+    "batocera"
+   ]
+  },
+  {
+   "emulator": "easyrpg",
+   "label": "EasyRPG Player (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_EASYRPG% --project-path %ROM%",
+     "batocera": "easyrpg"
+    },
+    "windows": {
+     "command": "%EMULATOR_EASYRPG% --project-path %ROM%"
+    },
+    "macos": {
+     "command": "%EMULATOR_EASYRPG% --project-path %ROM%"
+    }
+   },
+   "sources": [
+    "es-de",
+    "batocera"
+   ]
+  }
+ ]
+}

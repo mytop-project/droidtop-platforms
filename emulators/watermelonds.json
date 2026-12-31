@@ -1,0 +1,11 @@
+{
+ "id": "watermelonds",
+ "name": "WatermelonDS",
+ "find": {
+  "android": {
+   "androidpackage": [
+    "me.magnum.melondualds/me.magnum.melonds.ui.emulator.EmulatorActivity"
+   ]
+  }
+ }
+}

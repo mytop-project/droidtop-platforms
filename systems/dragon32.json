@@ -1,0 +1,182 @@
+{
+ "systemId": "dragon32",
+ "runners": [
+  {
+   "emulator": "mame",
+   "label": "MAME Dragon 32 [Tape] (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%STARTDIR%=~/.mame %EMULATOR_MAME% -rompath %GAMEDIR%\\;%ROMPATH%/dragon32 dragon32 -autoboot_delay \"4\" -autoboot_command \"cloadm\\\"\\\"\\n\" -cass %ROM%",
+     "default": true,
+     "batocera": "mame"
+    },
+    "windows": {
+     "command": "%HIDEWINDOW% %STARTDIR%=%EMUDIR% %EMULATOR_MAME% -rompath %GAMEDIR%\\;%ROMPATH%\\dragon32 dragon32 -autoboot_delay \"4\" -autoboot_command \"cloadm\\\"\\\"\\n\" -cass %ROM%",
+     "default": true
+    },
+    "macos": {
+     "command": "%STARTDIR%=~/.mame %EMULATOR_MAME% -rompath %GAMEDIR%\\;%ROMPATH%/dragon32 dragon32 -autoboot_delay \"4\" -autoboot_command \"cloadm\\\"\\\"\\n\" -cass %ROM%",
+     "default": true
+    }
+   },
+   "sources": [
+    "es-de",
+    "batocera"
+   ]
+  },
+  {
+   "emulator": "mame",
+   "label": "MAME Dragon 32 [Cartridge] (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%STARTDIR%=~/.mame %EMULATOR_MAME% -rompath %GAMEDIR%\\;%ROMPATH%/dragon32 dragon32 -cart %ROM%"
+    },
+    "windows": {
+     "command": "%HIDEWINDOW% %STARTDIR%=%EMUDIR% %EMULATOR_MAME% -rompath %GAMEDIR%\\;%ROMPATH%\\dragon32 dragon32 -cart %ROM%"
+    },
+    "macos": {
+     "command": "%STARTDIR%=~/.mame %EMULATOR_MAME% -rompath %GAMEDIR%\\;%ROMPATH%/dragon32 dragon32 -cart %ROM%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "mame",
+   "label": "MAME Dragon 64 [Tape] (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%STARTDIR%=~/.mame %EMULATOR_MAME% -rompath %GAMEDIR%\\;%ROMPATH%/dragon32 dragon64 -autoboot_delay \"4\" -autoboot_command \"cloadm\\\"\\\"\\n\" -cass %ROM%"
+    },
+    "windows": {
+     "command": "%HIDEWINDOW% %STARTDIR%=%EMUDIR% %EMULATOR_MAME% -rompath %GAMEDIR%\\;%ROMPATH%\\dragon32 dragon64 -autoboot_delay \"4\" -autoboot_command \"cloadm\\\"\\\"\\n\" -cass %ROM%"
+    },
+    "macos": {
+     "command": "%STARTDIR%=~/.mame %EMULATOR_MAME% -rompath %GAMEDIR%\\;%ROMPATH%/dragon32 dragon64 -autoboot_delay \"4\" -autoboot_command \"cloadm\\\"\\\"\\n\" -cass %ROM%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "mame",
+   "label": "MAME Dragon 64 [Cartridge] (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%STARTDIR%=~/.mame %EMULATOR_MAME% -rompath %GAMEDIR%\\;%ROMPATH%/dragon32 dragon64 -cart %ROM%"
+    },
+    "windows": {
+     "command": "%HIDEWINDOW% %STARTDIR%=%EMUDIR% %EMULATOR_MAME% -rompath %GAMEDIR%\\;%ROMPATH%\\dragon32 dragon64 -cart %ROM%"
+    },
+    "macos": {
+     "command": "%STARTDIR%=~/.mame %EMULATOR_MAME% -rompath %GAMEDIR%\\;%ROMPATH%/dragon32 dragon64 -cart %ROM%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "xroar",
+   "label": "XRoar Dragon 32 (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_XROAR% -fs -default-machine dragon32 %ROM%",
+     "batocera": "xroar"
+    },
+    "windows": {
+     "command": "%STARTDIR%=%EMUDIR% %EMULATOR_XROAR% -fs -default-machine dragon32 %ROM%"
+    },
+    "macos": {
+     "command": "%EMULATOR_XROAR% -fs -default-machine dragon32 %ROM%"
+    }
+   },
+   "sources": [
+    "es-de",
+    "batocera"
+   ]
+  },
+  {
+   "emulator": "xroar",
+   "label": "XRoar Dragon 64 (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_XROAR% -fs -default-machine dragon64 %ROM%"
+    },
+    "windows": {
+     "command": "%STARTDIR%=%EMUDIR% %EMULATOR_XROAR% -fs -default-machine dragon64 %ROM%"
+    },
+    "macos": {
+     "command": "%EMULATOR_XROAR% -fs -default-machine dragon64 %ROM%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "mame4droid-current",
+   "label": "MAME4droid Current Dragon 32 [Tape] (Standalone)",
+   "os": {
+    "android": {
+     "command": "%EMULATOR_MAME4DROID-CURRENT% %ACTION%=android.intent.action.VIEW %EXTRA_cli_params%=\"-rompath '%GAMEDIRRAW%;%ROMPATHRAW%/dragon32' -autoboot_delay '4' -autoboot_command 'cloadm\\\"\\\"\\n' -cass '%ROMRAW%'\" %DATA%=dragon32",
+     "default": true
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "mame4droid-current",
+   "label": "MAME4droid Current Dragon 32 [Cartridge] (Standalone)",
+   "os": {
+    "android": {
+     "command": "%EMULATOR_MAME4DROID-CURRENT% %ACTION%=android.intent.action.VIEW %EXTRA_cli_params%=\"-rompath '%GAMEDIRRAW%;%ROMPATHRAW%/dragon32' -cart '%ROMRAW%'\" %DATA%=dragon32"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "mame4droid-current",
+   "label": "MAME4droid Current Dragon 64 [Tape] (Standalone)",
+   "os": {
+    "android": {
+     "command": "%EMULATOR_MAME4DROID-CURRENT% %ACTION%=android.intent.action.VIEW %EXTRA_cli_params%=\"-rompath '%GAMEDIRRAW%;%ROMPATHRAW%/dragon32' -autoboot_delay '4' -autoboot_command 'cloadm\\\"\\\"\\n' -cass '%ROMRAW%'\" %DATA%=dragon64"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "mame4droid-current",
+   "label": "MAME4droid Current Dragon 64 [Cartridge] (Standalone)",
+   "os": {
+    "android": {
+     "command": "%EMULATOR_MAME4DROID-CURRENT% %ACTION%=android.intent.action.VIEW %EXTRA_cli_params%=\"-rompath '%GAMEDIRRAW%;%ROMPATHRAW%/dragon32' -cart '%ROMRAW%'\" %DATA%=dragon64"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "retroarch",
+   "label": "mame",
+   "os": {
+    "linux": {
+     "core": "mame",
+     "batocera": "libretro/mame"
+    }
+   },
+   "sources": [
+    "batocera"
+   ]
+  }
+ ]
+}

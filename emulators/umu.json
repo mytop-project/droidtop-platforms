@@ -1,0 +1,18 @@
+{
+ "id": "umu",
+ "name": "UMU",
+ "find": {
+  "linux": {
+   "systempath": [
+    "umu-run"
+   ],
+   "staticpath": [
+    "~/Applications/umu/umu-run",
+    "~/.local/share/applications/umu/umu-run",
+    "~/.local/bin/umu/umu-run",
+    "~/bin/umu/umu-run",
+    "~/.var/app/io.github.Faugus.faugus-launcher/data/faugus-launcher/umu-run"
+   ]
+  }
+ }
+}

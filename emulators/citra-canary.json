@@ -1,0 +1,11 @@
+{
+ "id": "citra-canary",
+ "name": "Citra Canary",
+ "find": {
+  "android": {
+   "androidpackage": [
+    "org.citra.citra_emu.canary/org.citra.citra_emu.activities.EmulationActivity"
+   ]
+  }
+ }
+}

@@ -1,0 +1,11 @@
+{
+ "id": "neo-emu",
+ "name": "NEO.emu",
+ "find": {
+  "android": {
+   "androidpackage": [
+    "com.explusalpha.NeoEmu/com.imagine.BaseActivity"
+   ]
+  }
+ }
+}

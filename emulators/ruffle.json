@@ -1,0 +1,39 @@
+{
+ "id": "ruffle",
+ "name": "Ruffle",
+ "find": {
+  "linux": {
+   "systempath": [
+    "ruffle",
+    "rs.ruffle.Ruffle"
+   ],
+   "staticpath": [
+    "~/Applications/ruffle/ruffle",
+    "~/.local/share/applications/ruffle/ruffle",
+    "~/.local/bin/ruffle/ruffle",
+    "~/bin/ruffle/ruffle",
+    "/var/lib/flatpak/exports/bin/rs.ruffle.Ruffle",
+    "~/.local/share/flatpak/exports/bin/rs.ruffle.Ruffle"
+   ]
+  },
+  "windows": {
+   "systempath": [
+    "ruffle.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\ruffle\\ruffle.exe",
+    "%ESPATH%\\..\\Emulators\\ruffle\\ruffle.exe"
+   ]
+  },
+  "macos": {
+   "staticpath": [
+    "/Applications/Ruffle.app/Contents/MacOS/ruffle"
+   ]
+  },
+  "android": {
+   "androidpackage": [
+    "rs.ruffle/.PlayerActivity"
+   ]
+  }
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "id": "bigpemu",
+ "name": "BigPEmu",
+ "find": {
+  "linux": {
+   "systempath": [
+    "bigpemu",
+    "com.richwhitehouse.BigPEmu"
+   ],
+   "staticpath": [
+    "~/Applications/bigpemu/bigpemu",
+    "~/.local/share/applications/bigpemu/bigpemu",
+    "~/.local/bin/bigpemu/bigpemu",
+    "~/bin/bigpemu/bigpemu",
+    "/var/lib/flatpak/exports/bin/com.richwhitehouse.BigPEmu",
+    "~/.local/share/flatpak/exports/bin/com.richwhitehouse.BigPEmu"
+   ]
+  },
+  "windows": {
+   "systempath": [
+    "BigPEmu.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\BigPEmu\\BigPEmu.exe",
+    "%ESPATH%\\..\\Emulators\\BigPEmu\\BigPEmu.exe"
+   ]
+  }
+ }
+}

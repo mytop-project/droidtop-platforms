@@ -1,0 +1,57 @@
+{
+ "systemId": "wiiu",
+ "runners": [
+  {
+   "emulator": "cemu",
+   "label": "Cemu (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_CEMU% -g %ROM%",
+     "default": true,
+     "batocera": "cemu"
+    },
+    "windows": {
+     "command": "%EMULATOR_CEMU% -f -g %ROM%",
+     "default": true
+    },
+    "macos": {
+     "command": "%EMULATOR_CEMU% -g %ROM%",
+     "default": true
+    },
+    "android": {
+     "command": "%EMULATOR_CEMU% %DATA%=%ROMSAF%",
+     "default": true
+    }
+   },
+   "sources": [
+    "es-de",
+    "batocera"
+   ]
+  },
+  {
+   "emulator": "retroarch",
+   "label": "Cemu",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/cemu_libretro.so %ROM%",
+     "core": "cemu"
+    },
+    "windows": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%\\cemu_libretro.dll %ROM%",
+     "core": "cemu"
+    },
+    "macos": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/cemu_libretro.dylib %ROM%",
+     "core": "cemu"
+    },
+    "android": {
+     "command": "%EMULATOR_RETROARCH% %EXTRA_CONFIGFILE%=%EXTERNALDATA%/Android/data/%ANDROIDPACKAGE%/files/retroarch.cfg %EXTRA_LIBRETRO%=%INTERNALDATA%/%ANDROIDPACKAGE%/cores/cemu_libretro_android.so %EXTRA_ROM%=%ROM%",
+     "core": "cemu"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  }
+ ]
+}

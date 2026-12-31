@@ -1,0 +1,35 @@
+{
+ "id": "blastem",
+ "name": "BlastEm",
+ "find": {
+  "linux": {
+   "systempath": [
+    "blastem",
+    "com.retrodev.blastem"
+   ],
+   "staticpath": [
+    "~/Applications/blastem/blastem",
+    "~/.local/share/applications/blastem/blastem",
+    "~/.local/bin/blastem/blastem",
+    "~/bin/blastem/blastem",
+    "/var/lib/flatpak/exports/bin/com.retrodev.blastem",
+    "~/.local/share/flatpak/exports/bin/com.retrodev.blastem"
+   ]
+  },
+  "windows": {
+   "systempath": [
+    "blastem.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\blastem\\blastem.exe",
+    "%ESPATH%\\..\\Emulators\\blastem\\blastem.exe"
+   ]
+  },
+  "macos": {
+   "staticpath": [
+    "/opt/homebrew/bin/blastem",
+    "/usr/local/bin/blastem"
+   ]
+  }
+ }
+}

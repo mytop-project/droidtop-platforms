@@ -1,0 +1,32 @@
+{
+ "id": "openmsx",
+ "name": "openMSX",
+ "find": {
+  "linux": {
+   "systempath": [
+    "openmsx",
+    "org.openmsx.openMSX"
+   ],
+   "staticpath": [
+    "/var/lib/flatpak/exports/bin/org.openmsx.openMSX",
+    "~/.local/share/flatpak/exports/bin/org.openmsx.openMSX"
+   ]
+  },
+  "windows": {
+   "systempath": [
+    "openmsx.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\openMSX\\openmsx.exe",
+    "%ESPATH%\\..\\Emulators\\openMSX\\openmsx.exe"
+   ]
+  },
+  "macos": {
+   "staticpath": [
+    "/Applications/openMSX.app/Contents/MacOS/openmsx",
+    "/opt/homebrew/bin/openmsx",
+    "/usr/local/bin/openmsx"
+   ]
+  }
+ }
+}

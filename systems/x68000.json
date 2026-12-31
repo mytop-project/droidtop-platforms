@@ -1,0 +1,138 @@
+{
+ "systemId": "x68000",
+ "runners": [
+  {
+   "emulator": "retroarch",
+   "label": "PX68k",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/px68k_libretro.so %ROM%",
+     "core": "px68k",
+     "default": true,
+     "batocera": "libretro/px68k"
+    },
+    "windows": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%\\px68k_libretro.dll %ROM%",
+     "core": "px68k",
+     "default": true
+    },
+    "macos": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/px68k_libretro.dylib %ROM%",
+     "core": "px68k",
+     "default": true
+    },
+    "android": {
+     "command": "%EMULATOR_RETROARCH% %EXTRA_CONFIGFILE%=%EXTERNALDATA%/Android/data/%ANDROIDPACKAGE%/files/retroarch.cfg %EXTRA_LIBRETRO%=%INTERNALDATA%/%ANDROIDPACKAGE%/cores/px68k_libretro_android.so %EXTRA_ROM%=%ROM%",
+     "core": "px68k",
+     "default": true
+    }
+   },
+   "sources": [
+    "es-de",
+    "batocera"
+   ]
+  },
+  {
+   "emulator": "mame",
+   "label": "MAME (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%STARTDIR%=~/.mame %EMULATOR_MAME% -rompath %GAMEDIR%\\;%ROMPATH%/x68000 x68000 -flop1 %ROM%"
+    },
+    "windows": {
+     "command": "%HIDEWINDOW% %STARTDIR%=%EMUDIR% %EMULATOR_MAME% -rompath %GAMEDIR%\\;%ROMPATH%\\x68000 x68000 -flop1 %ROM%"
+    },
+    "macos": {
+     "command": "%STARTDIR%=~/.mame %EMULATOR_MAME% -rompath %GAMEDIR%\\;%ROMPATH%/x68000 x68000 -flop1 %ROM%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "xm6pro68k-windows",
+   "label": "XM6 Pro-68k (Wine)",
+   "os": {
+    "linux": {
+     "command": "%STARTDIR%=%GAMEDIR% %PRECOMMAND_WINE% %EMULATOR_XM6PRO68K-WINDOWS% \"%FILENAME%\""
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "xm6pro68k-windows",
+   "label": "XM6 Pro-68k (Proton)",
+   "os": {
+    "linux": {
+     "command": "%STARTDIR%=%GAMEDIR% %PRECOMMAND_PROTON% %EMULATOR_XM6PRO68K-WINDOWS% \"%FILENAME%\""
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "xm6typeg-windows",
+   "label": "XM6 TypeG (Wine)",
+   "os": {
+    "linux": {
+     "command": "%STARTDIR%=%GAMEDIR% %PRECOMMAND_WINE% %EMULATOR_XM6TYPEG-WINDOWS% \"%FILENAME%\""
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "xm6typeg-windows",
+   "label": "XM6 TypeG (Proton)",
+   "os": {
+    "linux": {
+     "command": "%STARTDIR%=%GAMEDIR% %PRECOMMAND_PROTON% %EMULATOR_XM6TYPEG-WINDOWS% \"%FILENAME%\""
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "xm6pro68k",
+   "label": "XM6 Pro-68k (Standalone)",
+   "os": {
+    "windows": {
+     "command": "%STARTDIR%=%EMUDIR% %EMULATOR_XM6PRO68K% %ROM%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "xm6typeg",
+   "label": "XM6 TypeG (Standalone)",
+   "os": {
+    "windows": {
+     "command": "%STARTDIR%=%EMUDIR% %EMULATOR_XM6TYPEG% %ROM%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "mame4droid-current",
+   "label": "MAME4droid Current (Standalone)",
+   "os": {
+    "android": {
+     "command": "%EMULATOR_MAME4DROID-CURRENT% %ACTION%=android.intent.action.VIEW %EXTRA_cli_params%=\"-rompath '%GAMEDIRRAW%;%ROMPATHRAW%/x68000' -flop1 '%ROMRAW%'\" %DATA%=x68000"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  }
+ ]
+}

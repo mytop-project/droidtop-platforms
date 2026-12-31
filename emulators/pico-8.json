@@ -1,0 +1,38 @@
+{
+ "id": "pico-8",
+ "name": "PICO-8",
+ "find": {
+  "linux": {
+   "systempath": [
+    "pico8"
+   ],
+   "staticpath": [
+    "~/Applications/pico-8/pico8",
+    "~/.local/share/applications/pico-8/pico8",
+    "~/.local/bin/pico-8/pico8",
+    "~/bin/pico-8/pico8"
+   ]
+  },
+  "windows": {
+   "systempath": [
+    "pico8.exe"
+   ],
+   "staticpath": [
+    "C:\\Program Files (x86)\\PICO-8\\pico8.exe",
+    "D:\\Program Files (x86)\\PICO-8\\pico8.exe",
+    "%ESPATH%\\Emulators\\PICO-8\\pico8.exe",
+    "%ESPATH%\\..\\Emulators\\PICO-8\\pico8.exe"
+   ]
+  },
+  "macos": {
+   "staticpath": [
+    "/Applications/PICO-8.app/Contents/MacOS/pico8"
+   ]
+  },
+  "android": {
+   "androidpackage": [
+    "io.wip.pico8/com.godot.game.GodotAppLauncher"
+   ]
+  }
+ }
+}

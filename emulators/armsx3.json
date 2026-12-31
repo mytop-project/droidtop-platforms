@@ -1,0 +1,11 @@
+{
+ "id": "armsx3",
+ "name": "ARMSX3 Game Serial",
+ "find": {
+  "android": {
+   "androidpackage": [
+    "com.armsx3/com.armsx2.Main"
+   ]
+  }
+ }
+}

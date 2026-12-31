@@ -1,0 +1,11 @@
+{
+ "id": "gbc-emu",
+ "name": "GBC.emu",
+ "find": {
+  "android": {
+   "androidpackage": [
+    "com.explusalpha.GbcEmu/com.imagine.BaseActivity"
+   ]
+  }
+ }
+}

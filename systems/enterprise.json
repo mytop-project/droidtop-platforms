@@ -1,0 +1,55 @@
+{
+ "systemId": "enterprise",
+ "runners": [
+  {
+   "emulator": "clk",
+   "label": "clk",
+   "os": {
+    "linux": {
+     "batocera": "clk"
+    }
+   },
+   "sources": [
+    "batocera"
+   ]
+  },
+  {
+   "emulator": "mame",
+   "label": "MAME",
+   "os": {
+    "linux": {
+     "batocera": "mame"
+    }
+   },
+   "sources": [
+    "batocera"
+   ]
+  },
+  {
+   "emulator": "retroarch",
+   "label": "ep128emu_core",
+   "os": {
+    "linux": {
+     "core": "ep128emu_core",
+     "batocera": "libretro/ep128emu-core"
+    }
+   },
+   "sources": [
+    "batocera"
+   ]
+  },
+  {
+   "emulator": "retroarch",
+   "label": "mame",
+   "os": {
+    "linux": {
+     "core": "mame",
+     "batocera": "libretro/mame"
+    }
+   },
+   "sources": [
+    "batocera"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "id": "sixtyforce",
+ "name": "sixtyforce",
+ "find": {
+  "macos": {
+   "staticpath": [
+    "/Applications/sixtyforce.app/Contents/MacOS/sixtyforce"
+   ]
+  }
+ }
+}

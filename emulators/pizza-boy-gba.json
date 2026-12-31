@@ -1,0 +1,12 @@
+{
+ "id": "pizza-boy-gba",
+ "name": "Pizza Boy GBA",
+ "find": {
+  "android": {
+   "androidpackage": [
+    "it.dbtecno.pizzaboygbapro/it.dbtecno.pizzaboygbapro.MainActivity",
+    "it.dbtecno.pizzaboygba/it.dbtecno.pizzaboygba.MainActivity"
+   ]
+  }
+ }
+}

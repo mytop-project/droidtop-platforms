@@ -1,0 +1,11 @@
+{
+ "id": "dsmile",
+ "name": "D.Smile",
+ "find": {
+  "android": {
+   "androidpackage": [
+    "com.dsmile.emulator/.ui.EmuActivity"
+   ]
+  }
+ }
+}

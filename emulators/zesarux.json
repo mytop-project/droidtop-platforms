@@ -1,0 +1,31 @@
+{
+ "id": "zesarux",
+ "name": "ZEsarUX",
+ "find": {
+  "linux": {
+   "systempath": [
+    "zesarux"
+   ],
+   "staticpath": [
+    "~/Applications/ZEsarUX/zesarux",
+    "~/.local/share/applications/ZEsarUX/zesarux",
+    "~/.local/bin/ZEsarUX/zesarux",
+    "~/bin/ZEsarUX/zesarux"
+   ]
+  },
+  "windows": {
+   "systempath": [
+    "zesarux.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\ZEsarUX\\zesarux.exe",
+    "%ESPATH%\\..\\Emulators\\ZEsarUX\\zesarux.exe"
+   ]
+  },
+  "macos": {
+   "staticpath": [
+    "/Applications/ZEsarUX.app/Contents/MacOS/zesarux"
+   ]
+  }
+ }
+}

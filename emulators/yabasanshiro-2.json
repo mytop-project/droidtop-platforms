@@ -1,0 +1,21 @@
+{
+ "id": "yabasanshiro-2",
+ "name": "Yaba Sanshiro 2",
+ "find": {
+  "windows": {
+   "systempath": [
+    "yabasanshiro.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\yabasanshiro\\yabasanshiro.exe",
+    "%ESPATH%\\..\\Emulators\\yabasanshiro\\yabasanshiro.exe"
+   ]
+  },
+  "android": {
+   "androidpackage": [
+    "org.devmiyax.yabasanshioro2.pro/org.uoyabause.android.Yabause",
+    "org.devmiyax.yabasanshioro2/org.uoyabause.android.Yabause"
+   ]
+  }
+ }
+}

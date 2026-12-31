@@ -1,0 +1,18 @@
+{
+ "systemId": "vemulator",
+ "runners": [
+  {
+   "emulator": "retroarch",
+   "label": "vemulator",
+   "os": {
+    "linux": {
+     "core": "vemulator",
+     "batocera": "libretro/vemulator"
+    }
+   },
+   "sources": [
+    "batocera"
+   ]
+  }
+ ]
+}

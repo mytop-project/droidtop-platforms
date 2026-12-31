@@ -1,0 +1,31 @@
+{
+ "id": "mupen64plus",
+ "name": "Mupen64Plus",
+ "find": {
+  "linux": {
+   "systempath": [
+    "m64p",
+    "io.github.m64p.m64p"
+   ],
+   "staticpath": [
+    "/var/lib/flatpak/exports/bin/io.github.m64p.m64p",
+    "~/.local/share/flatpak/exports/bin/io.github.m64p.m64p"
+   ]
+  },
+  "windows": {
+   "systempath": [
+    "mupen64plus-ui-console.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\mupen64plus\\mupen64plus-ui-console.exe",
+    "%ESPATH%\\..\\Emulators\\mupen64plus\\mupen64plus-ui-console.exe"
+   ]
+  },
+  "macos": {
+   "staticpath": [
+    "/Applications/mupen64plus.app/Contents/MacOS/mupen64plus",
+    "/usr/local/bin/mupen64plus"
+   ]
+  }
+ }
+}

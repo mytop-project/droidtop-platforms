@@ -1,0 +1,35 @@
+{
+ "id": "basiliskii",
+ "name": "Basilisk II",
+ "find": {
+  "linux": {
+   "systempath": [
+    "BasiliskII",
+    "net.cebix.basilisk"
+   ],
+   "staticpath": [
+    "~/Applications/BasiliskII*.AppImage",
+    "~/AppImages/BasiliskII*.AppImage",
+    "~/.local/share/applications/BasiliskII*.AppImage",
+    "~/.local/bin/BasiliskII*.AppImage",
+    "~/bin/BasiliskII*.AppImage",
+    "/var/lib/flatpak/exports/bin/net.cebix.basilisk",
+    "~/.local/share/flatpak/exports/bin/net.cebix.basilisk"
+   ]
+  },
+  "windows": {
+   "systempath": [
+    "BasiliskII.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\BasiliskII\\BasiliskII.exe",
+    "%ESPATH%\\..\\Emulators\\BasiliskII\\BasiliskII.exe"
+   ]
+  },
+  "macos": {
+   "staticpath": [
+    "/Applications/BasiliskII.app/Contents/MacOS/BasiliskII"
+   ]
+  }
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "id": "noods",
+ "name": "NooDS",
+ "find": {
+  "linux": {
+   "systempath": [
+    "noods"
+   ]
+  },
+  "windows": {
+   "systempath": [
+    "noods.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\noods\\noods.exe",
+    "%ESPATH%\\..\\Emulators\\noods\\noods.exe"
+   ]
+  },
+  "android": {
+   "androidpackage": [
+    "com.hydra.noods/.FileBrowser"
+   ]
+  }
+ }
+}

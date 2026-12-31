@@ -1,0 +1,124 @@
+{
+ "systemId": "n64dd",
+ "runners": [
+  {
+   "emulator": "retroarch",
+   "label": "ParaLLEl N64",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/parallel_n64_libretro.so %ROM%",
+     "core": "parallel_n64",
+     "default": true,
+     "batocera": "libretro/parallel_n64"
+    },
+    "windows": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%\\parallel_n64_libretro.dll %ROM%",
+     "core": "parallel_n64",
+     "default": true
+    },
+    "macos": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/parallel_n64_libretro.dylib %ROM%",
+     "core": "parallel_n64"
+    },
+    "android": {
+     "command": "%EMULATOR_RETROARCH% %EXTRA_CONFIGFILE%=%EXTERNALDATA%/Android/data/%ANDROIDPACKAGE%/files/retroarch.cfg %EXTRA_LIBRETRO%=%INTERNALDATA%/%ANDROIDPACKAGE%/cores/parallel_n64_libretro_android.so %EXTRA_ROM%=%ROM%",
+     "core": "parallel_n64"
+    }
+   },
+   "sources": [
+    "es-de",
+    "batocera"
+   ]
+  },
+  {
+   "emulator": "retroarch",
+   "label": "Mupen64Plus-Next",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/mupen64plus_next_libretro.so %ROM%",
+     "core": "mupen64plus_next",
+     "batocera": "libretro/mupen64plus-next"
+    },
+    "windows": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%\\mupen64plus_next_libretro.dll %ROM%",
+     "core": "mupen64plus_next"
+    },
+    "macos": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/mupen64plus_next_libretro.dylib %ROM%",
+     "core": "mupen64plus_next",
+     "default": true
+    },
+    "android": {
+     "command": "%EMULATOR_RETROARCH% %EXTRA_CONFIGFILE%=%EXTERNALDATA%/Android/data/%ANDROIDPACKAGE%/files/retroarch.cfg %EXTRA_LIBRETRO%=%INTERNALDATA%/%ANDROIDPACKAGE%/cores/mupen64plus_next_gles3_libretro_android.so %EXTRA_ROM%=%ROM%",
+     "core": "mupen64plus_next_gles3",
+     "default": true
+    }
+   },
+   "sources": [
+    "es-de",
+    "batocera"
+   ]
+  },
+  {
+   "emulator": "rosalies-mupen-gui",
+   "label": "Rosalie's Mupen GUI (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_ROSALIES-MUPEN-GUI% --nogui -q %ROM%"
+    },
+    "windows": {
+     "command": "%EMULATOR_ROSALIES-MUPEN-GUI% --nogui -q %ROM%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "ares",
+   "label": "ares (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_ARES% --fullscreen --system \"Nintendo 64DD\" %ROM%"
+    },
+    "windows": {
+     "command": "%EMULATOR_ARES% --fullscreen --system \"Nintendo 64DD\" %ROM%"
+    },
+    "macos": {
+     "command": "%EMULATOR_ARES% --fullscreen --system \"Nintendo 64DD\" %ROM%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "m64plus-fz",
+   "label": "M64Plus FZ (Standalone)",
+   "os": {
+    "android": {
+     "command": "%EMULATOR_M64PLUS-FZ% %ACTION%=android.intent.action.VIEW %DATA%=%ROMSAF%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "mupen64plus-ae",
+   "label": "Mupen64Plus AE (Standalone)",
+   "os": {
+    "android": {
+     "command": "%EMULATOR_MUPEN64PLUS-AE% %ACTION%=android.intent.action.VIEW %DATA%=%ROMSAF%"
+    },
+    "linux": {
+     "batocera": "mupen64plus"
+    }
+   },
+   "sources": [
+    "es-de",
+    "batocera"
+   ]
+  }
+ ]
+}

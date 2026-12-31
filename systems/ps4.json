@@ -1,0 +1,110 @@
+{
+ "systemId": "ps4",
+ "runners": [
+  {
+   "emulator": "os-shell",
+   "label": "shadPS4 Shortcut (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%ENABLESHORTCUTS% %EMULATOR_OS-SHELL% %ROM%",
+     "default": true
+    },
+    "windows": {
+     "command": "%HIDEWINDOW% %ESCAPESPECIALS% %EMULATOR_OS-SHELL% /C %ROM%",
+     "default": true
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "shadps4",
+   "label": "shadPS4 Game Serial (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_SHADPS4% -g %INJECT%=%BASENAME%.ps4",
+     "batocera": "shadps4"
+    },
+    "windows": {
+     "command": "%STARTDIR%=%EMUDIR% %EMULATOR_SHADPS4% -g %INJECT%=%BASENAME%.ps4"
+    },
+    "macos": {
+     "command": "%EMULATOR_SHADPS4% -g %INJECT%=%BASENAME%.ps4",
+     "default": true
+    }
+   },
+   "sources": [
+    "es-de",
+    "batocera"
+   ]
+  },
+  {
+   "emulator": "shadps4",
+   "label": "shadPS4 eboot.bin (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_SHADPS4% %ROM%"
+    },
+    "windows": {
+     "command": "%STARTDIR%=%EMUDIR% %EMULATOR_SHADPS4% %ROM%"
+    },
+    "macos": {
+     "command": "%EMULATOR_SHADPS4% %ROM%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "shadps4-gui",
+   "label": "shadPS4 [GUI] Game Serial (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_SHADPS4-GUI% -d -g %INJECT%=%BASENAME%.ps4"
+    },
+    "windows": {
+     "command": "%STARTDIR%=%EMUDIR% %EMULATOR_SHADPS4-GUI% -d -g %INJECT%=%BASENAME%.ps4"
+    },
+    "macos": {
+     "command": "%EMULATOR_SHADPS4-GUI% -d -g %INJECT%=%BASENAME%.ps4"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "shadps4-gui",
+   "label": "shadPS4 [GUI] eboot.bin (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_SHADPS4-GUI% -d -g %ROM%"
+    },
+    "windows": {
+     "command": "%STARTDIR%=%EMUDIR% %EMULATOR_SHADPS4-GUI% -d -g %ROM%"
+    },
+    "macos": {
+     "command": "%EMULATOR_SHADPS4-GUI% -d -g %ROM%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "bachatas4",
+   "label": "BachataS4 (Standalone)",
+   "os": {
+    "android": {
+     "command": "%EMULATOR_BACHATAS4% %EXTRA_game_id%=%INJECT%=%BASENAME%.ps4",
+     "default": true
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  }
+ ]
+}

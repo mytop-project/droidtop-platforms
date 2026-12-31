@@ -1,0 +1,11 @@
+{
+ "id": "emucorev",
+ "name": "EmuCoreV",
+ "find": {
+  "android": {
+   "androidpackage": [
+    "com.sbro.emucorev/.core.vita.Emulator"
+   ]
+  }
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "id": "nestopia-ue",
+ "name": "Nestopia UE",
+ "find": {
+  "linux": {
+   "systempath": [
+    "nestopia",
+    "ca._0ldsk00l.Nestopia"
+   ],
+   "staticpath": [
+    "/var/lib/flatpak/exports/bin/ca._0ldsk00l.Nestopia",
+    "~/.local/share/flatpak/exports/bin/ca._0ldsk00l.Nestopia"
+   ]
+  }
+ }
+}

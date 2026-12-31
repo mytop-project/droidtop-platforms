@@ -1,0 +1,64 @@
+{
+ "systemId": "fbneo",
+ "runners": [
+  {
+   "emulator": "retroarch",
+   "label": "FinalBurn Neo",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/fbneo_libretro.so %ROM%",
+     "core": "fbneo",
+     "default": true,
+     "batocera": "libretro/fbneo"
+    },
+    "windows": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%\\fbneo_libretro.dll %ROM%",
+     "core": "fbneo",
+     "default": true
+    },
+    "macos": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/fbneo_libretro.dylib %ROM%",
+     "core": "fbneo",
+     "default": true
+    },
+    "android": {
+     "command": "%EMULATOR_RETROARCH% %EXTRA_CONFIGFILE%=%EXTERNALDATA%/Android/data/%ANDROIDPACKAGE%/files/retroarch.cfg %EXTRA_LIBRETRO%=%INTERNALDATA%/%ANDROIDPACKAGE%/cores/fbneo_libretro_android.so %EXTRA_ROM%=%ROM%",
+     "core": "fbneo",
+     "default": true
+    }
+   },
+   "sources": [
+    "es-de",
+    "batocera"
+   ]
+  },
+  {
+   "emulator": "finalburn-neo",
+   "label": "FinalBurn Neo (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_FINALBURN-NEO% -fullscreen %BASENAME%"
+    },
+    "windows": {
+     "command": "%STARTDIR%=%EMUDIR% %EMULATOR_FINALBURN-NEO% %BASENAME%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "retroarch",
+   "label": "fbalpha2012",
+   "os": {
+    "linux": {
+     "core": "fbalpha2012",
+     "batocera": "libretro/fbalpha"
+    }
+   },
+   "sources": [
+    "batocera"
+   ]
+  }
+ ]
+}

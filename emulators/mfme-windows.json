@@ -1,0 +1,14 @@
+{
+ "id": "mfme-windows",
+ "name": "MFME (Wine)",
+ "find": {
+  "linux": {
+   "staticpath": [
+    "~/Applications/MFME/MFME.exe",
+    "~/.local/share/applications/MFME/MFME.exe",
+    "~/.local/bin/MFME/MFME.exe",
+    "~/bin/MFME/MFME.exe"
+   ]
+  }
+ }
+}

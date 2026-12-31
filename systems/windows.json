@@ -1,0 +1,213 @@
+{
+ "systemId": "windows",
+ "runners": [
+  {
+   "emulator": "os-shell",
+   "label": "Suspend ES-DE",
+   "os": {
+    "linux": {
+     "command": "%ENABLESHORTCUTS% %EMULATOR_OS-SHELL% %ROM%",
+     "default": true
+    },
+    "windows": {
+     "command": "%HIDEWINDOW% %ESCAPESPECIALS% %EMULATOR_OS-SHELL% /C %ROM%",
+     "default": true
+    },
+    "macos": {
+     "command": "%ENABLESHORTCUTS% %EMULATOR_OS-SHELL% %ROM%",
+     "default": true
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "os-shell",
+   "label": "Keep ES-DE running",
+   "os": {
+    "linux": {
+     "command": "%RUNINBACKGROUND% %ENABLESHORTCUTS% %EMULATOR_OS-SHELL% %ROM%"
+    },
+    "windows": {
+     "command": "%HIDEWINDOW% %ESCAPESPECIALS% %RUNINBACKGROUND% %EMULATOR_OS-SHELL% /C %ROM%"
+    },
+    "macos": {
+     "command": "%RUNINBACKGROUND% %ENABLESHORTCUTS% %EMULATOR_OS-SHELL% %ROM%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "os-shell",
+   "label": "AppImage (Suspend ES-DE)",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_OS-SHELL% -c \"%ROM%\""
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "os-shell",
+   "label": "AppImage (Keep ES-DE running)",
+   "os": {
+    "linux": {
+     "command": "%RUNINBACKGROUND% %EMULATOR_OS-SHELL% -c \"%ROM%\""
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "winlator-cmod",
+   "label": "Winlator Cmod (Standalone)",
+   "os": {
+    "android": {
+     "command": "%EMULATOR_WINLATOR-CMOD% %ACTIVITY_CLEAR_TASK% %ACTIVITY_CLEAR_TOP% %EXTRA_shortcut_path%=%ROM%",
+     "default": true
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "winlator-glibc",
+   "label": "Winlator Cmod Glibc (Standalone)",
+   "os": {
+    "android": {
+     "command": "%EMULATOR_WINLATOR-GLIBC% %ACTIVITY_CLEAR_TASK% %ACTIVITY_CLEAR_TOP% %EXTRA_shortcut_path%=%ROM%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "winlator-proot",
+   "label": "Winlator Cmod PRoot (Standalone)",
+   "os": {
+    "android": {
+     "command": "%EMULATOR_WINLATOR-PROOT% %ACTIVITY_CLEAR_TASK% %ACTIVITY_CLEAR_TOP% %EXTRA_shortcut_path%=%ROM%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "gamenative",
+   "label": "GameNative Steam (Standalone)",
+   "os": {
+    "android": {
+     "command": "%EMULATOR_GAMENATIVE% %ACTION%=app.gamenative.LAUNCH_GAME %EXTRA_game_source%=STEAM %EXTRAINTEGER_app_id%=%INJECT%=%ROM%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "gamenative",
+   "label": "GameNative Epic (Standalone)",
+   "os": {
+    "android": {
+     "command": "%EMULATOR_GAMENATIVE% %ACTION%=app.gamenative.LAUNCH_GAME %EXTRA_game_source%=EPIC %EXTRAINTEGER_app_id%=%INJECT%=%ROM%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "gamenative",
+   "label": "GameNative GOG (Standalone)",
+   "os": {
+    "android": {
+     "command": "%EMULATOR_GAMENATIVE% %ACTION%=app.gamenative.LAUNCH_GAME %EXTRA_game_source%=GOG %EXTRAINTEGER_app_id%=%INJECT%=%ROM%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "gamenative",
+   "label": "GameNative Amazon (Standalone)",
+   "os": {
+    "android": {
+     "command": "%EMULATOR_GAMENATIVE% %ACTION%=app.gamenative.LAUNCH_GAME %EXTRA_game_source%=AMAZON %EXTRAINTEGER_app_id%=%INJECT%=%ROM%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "gamenative",
+   "label": "GameNative Custom Game (Standalone)",
+   "os": {
+    "android": {
+     "command": "%EMULATOR_GAMENATIVE% %ACTION%=app.gamenative.LAUNCH_GAME %EXTRA_game_source%=CUSTOM_GAME %EXTRAINTEGER_app_id%=%INJECT%=%ROM%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "gamehub-lite",
+   "label": "GameHub Lite (Standalone)",
+   "os": {
+    "android": {
+     "command": "%EMULATOR_GAMEHUB-LITE% %ACTION%=gamehub.lite.LAUNCH_GAME %EXTRABOOL_autoStartGame%=true %EXTRA_steamAppId%=%INJECT%=%ROM%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "gamehub-lite",
+   "label": "GameHub Lite Local (Standalone)",
+   "os": {
+    "android": {
+     "command": "%EMULATOR_GAMEHUB-LITE% %ACTION%=gamehub.lite.LAUNCH_GAME %EXTRABOOL_autoStartGame%=true %EXTRA_localGameId%=%INJECT%=%ROM%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "winnative",
+   "label": "WinNative (Standalone)",
+   "os": {
+    "android": {
+     "command": "%EMULATOR_WINNATIVE% %ACTIVITY_CLEAR_TASK% %ACTIVITY_CLEAR_TOP% %EXTRA_shortcut_path%=%ROM%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "wine",
+   "label": "Wine",
+   "os": {
+    "linux": {
+     "batocera": "wine/wine-tkg"
+    }
+   },
+   "sources": [
+    "batocera"
+   ]
+  }
+ ]
+}

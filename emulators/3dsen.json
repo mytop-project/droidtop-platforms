@@ -1,0 +1,28 @@
+{
+ "id": "3dsen",
+ "name": "3dSen",
+ "find": {
+  "linux": {
+   "staticpath": [
+    "~/Applications/3dSen/3dSen.exe",
+    "~/.local/share/applications/3dSen/3dSen.exe",
+    "~/.local/bin/3dSen/3dSen.exe",
+    "~/bin/3dSen/3dSen.exe"
+   ]
+  },
+  "windows": {
+   "systempath": [
+    "3dSen.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\3dSen\\3dSen.exe",
+    "%ESPATH%\\..\\Emulators\\3dSen\\3dSen.exe"
+   ]
+  },
+  "macos": {
+   "staticpath": [
+    "/Applications/3dSen.app/Contents/MacOS/3dSen"
+   ]
+  }
+ }
+}

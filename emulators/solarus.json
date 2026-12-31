@@ -1,0 +1,31 @@
+{
+ "id": "solarus",
+ "name": "Solarus",
+ "find": {
+  "linux": {
+   "systempath": [
+    "solarus-run",
+    "solarus.run"
+   ],
+   "staticpath": [
+    "/var/lib/flatpak/exports/bin/org.solarus_games.solarus.Launcher|flatpak run --command=solarus-run org.solarus_games.solarus.Launcher",
+    "~/.local/share/flatpak/exports/bin/org.solarus_games.solarus.Launcher|flatpak run --command=solarus-run org.solarus_games.solarus.Launcher"
+   ]
+  },
+  "windows": {
+   "systempath": [
+    "solarus-run.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\solarus\\solarus-run.exe",
+    "%ESPATH%\\..\\Emulators\\solarus\\solarus-run.exe"
+   ]
+  },
+  "macos": {
+   "staticpath": [
+    "/opt/homebrew/bin/solarus-run",
+    "/usr/local/bin/solarus-run"
+   ]
+  }
+ }
+}

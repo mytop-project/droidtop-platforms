@@ -1,0 +1,31 @@
+{
+ "id": "ace-dl",
+ "name": "ACE-DL",
+ "find": {
+  "linux": {
+   "systempath": [
+    "AceDL"
+   ],
+   "staticpath": [
+    "~/Applications/AceDL/AceDL",
+    "~/.local/share/applications/AceDL/AceDL",
+    "~/.local/bin/AceDL/AceDL",
+    "~/bin/AceDL/AceDL"
+   ]
+  },
+  "windows": {
+   "systempath": [
+    "AceDL.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\AceDL\\AceDL.exe",
+    "%ESPATH%\\..\\Emulators\\AceDL\\AceDL.exe"
+   ]
+  },
+  "macos": {
+   "staticpath": [
+    "/Applications/AceDL.app/Contents/MacOS/AceDL"
+   ]
+  }
+ }
+}

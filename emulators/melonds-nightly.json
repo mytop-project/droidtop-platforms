@@ -1,0 +1,11 @@
+{
+ "id": "melonds-nightly",
+ "name": "melonDS Nightly",
+ "find": {
+  "android": {
+   "androidpackage": [
+    "me.magnum.melonds.nightly/me.magnum.melonds.ui.emulator.EmulatorActivity"
+   ]
+  }
+ }
+}

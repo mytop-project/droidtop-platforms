@@ -1,0 +1,168 @@
+{
+ "systemId": "c64",
+ "runners": [
+  {
+   "emulator": "retroarch",
+   "label": "VICE x64sc Accurate",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/vice_x64sc_libretro.so %ROM%",
+     "core": "vice_x64sc",
+     "default": true,
+     "batocera": "libretro/vice_x64sc"
+    },
+    "windows": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%\\vice_x64sc_libretro.dll %ROM%",
+     "core": "vice_x64sc",
+     "default": true
+    },
+    "macos": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/vice_x64sc_libretro.dylib %ROM%",
+     "core": "vice_x64sc",
+     "default": true
+    },
+    "android": {
+     "command": "%EMULATOR_RETROARCH% %EXTRA_CONFIGFILE%=%EXTERNALDATA%/Android/data/%ANDROIDPACKAGE%/files/retroarch.cfg %EXTRA_LIBRETRO%=%INTERNALDATA%/%ANDROIDPACKAGE%/cores/vice_x64sc_libretro_android.so %EXTRA_ROM%=%ROM%",
+     "core": "vice_x64sc",
+     "default": true
+    }
+   },
+   "sources": [
+    "es-de",
+    "batocera"
+   ]
+  },
+  {
+   "emulator": "vice-x64sc",
+   "label": "VICE x64sc Accurate (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_VICE-X64SC% %ROM%",
+     "batocera": "vice"
+    },
+    "windows": {
+     "command": "%EMULATOR_VICE-X64SC% %ROM%"
+    },
+    "macos": {
+     "command": "%EMULATOR_VICE-X64SC% %ROM%"
+    }
+   },
+   "sources": [
+    "es-de",
+    "batocera"
+   ]
+  },
+  {
+   "emulator": "retroarch",
+   "label": "VICE x64 Fast",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/vice_x64_libretro.so %ROM%",
+     "core": "vice_x64",
+     "batocera": "libretro/vice_x64"
+    },
+    "windows": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%\\vice_x64_libretro.dll %ROM%",
+     "core": "vice_x64"
+    },
+    "macos": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/vice_x64_libretro.dylib %ROM%",
+     "core": "vice_x64"
+    },
+    "android": {
+     "command": "%EMULATOR_RETROARCH% %EXTRA_CONFIGFILE%=%EXTERNALDATA%/Android/data/%ANDROIDPACKAGE%/files/retroarch.cfg %EXTRA_LIBRETRO%=%INTERNALDATA%/%ANDROIDPACKAGE%/cores/vice_x64_libretro_android.so %EXTRA_ROM%=%ROM%",
+     "core": "vice_x64"
+    }
+   },
+   "sources": [
+    "es-de",
+    "batocera"
+   ]
+  },
+  {
+   "emulator": "retroarch",
+   "label": "VICE x64 SuperCPU",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/vice_xscpu64_libretro.so %ROM%",
+     "core": "vice_xscpu64",
+     "batocera": "libretro/vice_xscpu64"
+    },
+    "windows": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%\\vice_xscpu64_libretro.dll %ROM%",
+     "core": "vice_xscpu64"
+    },
+    "macos": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/vice_xscpu64_libretro.dylib %ROM%",
+     "core": "vice_xscpu64"
+    },
+    "android": {
+     "command": "%EMULATOR_RETROARCH% %EXTRA_CONFIGFILE%=%EXTERNALDATA%/Android/data/%ANDROIDPACKAGE%/files/retroarch.cfg %EXTRA_LIBRETRO%=%INTERNALDATA%/%ANDROIDPACKAGE%/cores/vice_xscpu64_libretro_android.so %EXTRA_ROM%=%ROM%",
+     "core": "vice_xscpu64"
+    }
+   },
+   "sources": [
+    "es-de",
+    "batocera"
+   ]
+  },
+  {
+   "emulator": "retroarch",
+   "label": "VICE x128",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/vice_x128_libretro.so %ROM%",
+     "core": "vice_x128"
+    },
+    "windows": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%\\vice_x128_libretro.dll %ROM%",
+     "core": "vice_x128"
+    },
+    "macos": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/vice_x128_libretro.dylib %ROM%",
+     "core": "vice_x128"
+    },
+    "android": {
+     "command": "%EMULATOR_RETROARCH% %EXTRA_CONFIGFILE%=%EXTERNALDATA%/Android/data/%ANDROIDPACKAGE%/files/retroarch.cfg %EXTRA_LIBRETRO%=%INTERNALDATA%/%ANDROIDPACKAGE%/cores/vice_x128_libretro_android.so %EXTRA_ROM%=%ROM%",
+     "core": "vice_x128"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "retroarch",
+   "label": "Frodo",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/frodo_libretro.so %ROM%",
+     "core": "frodo"
+    },
+    "windows": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%\\frodo_libretro.dll %ROM%",
+     "core": "frodo"
+    },
+    "macos": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/frodo_libretro.dylib %ROM%",
+     "core": "frodo"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "c64-emu",
+   "label": "C64.emu (Standalone)",
+   "os": {
+    "android": {
+     "command": "%EMULATOR_C64-EMU% %DATA%=%ROMSAF%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  }
+ ]
+}

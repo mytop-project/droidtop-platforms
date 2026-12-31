@@ -162,6 +162,81 @@ def platform_problems(platform):
     return problems
 
 
+RUNNER_OSES = ("linux", "windows", "macos", "android")
+FIND_RULE_TYPES = {"systempath", "staticpath", "winregistrypath", "winregistryvalue", "androidpackage"}
+RUNNER_SOURCES = {"es-de", "batocera"}
+RUNNER_OS_FIELDS = {"command": str, "core": str, "default": bool, "batocera": str}
+
+
+def emulator_problems(emulator):
+    """An emulators/ row: a name and ES-DE's find rules per OS (generator/from_runners.py)."""
+    problems = []
+    if not isinstance(emulator.get("name"), str) or not emulator["name"].strip():
+        problems.append("name is required")
+    find = emulator.get("find")
+    if not isinstance(find, dict):
+        return problems + ["find must map an OS to its rules"]
+    for os_name, rules in find.items():
+        if os_name not in RUNNER_OSES:
+            problems.append("find names the unknown OS " + repr(os_name))
+            continue
+        if not isinstance(rules, dict) or not rules:
+            problems.append("find." + os_name + " must hold at least one rule")
+            continue
+        for kind, entries in rules.items():
+            if kind not in FIND_RULE_TYPES:
+                problems.append("find." + os_name + " has the unknown rule type " + repr(kind))
+            elif not isinstance(entries, list) or not entries or not all(isinstance(e, str) and e for e in entries):
+                problems.append("find." + os_name + "." + kind + " must be a non-empty list of entries")
+    return problems
+
+
+def system_runner_problems(system, emulator_ids):
+    """A systems/ row: every runner names a known emulator, OSes the map knows, and how it starts there."""
+    runners = system.get("runners")
+    if not isinstance(runners, list) or not runners:
+        return ["runners must be a non-empty list"]
+    problems = []
+    for number, runner in enumerate(runners, 1):
+        where = "runner " + str(number)
+        if not isinstance(runner, dict):
+            problems.append(where + " must be an object")
+            continue
+        unknown = set(runner) - {"emulator", "label", "os", "sources"}
+        problems.extend(where + " has the unknown field " + k for k in sorted(unknown))
+        if runner.get("emulator") not in emulator_ids:
+            problems.append(where + " names the emulator " + repr(runner.get("emulator")) + ", which emulators/ lacks")
+        if not isinstance(runner.get("label"), str) or not runner["label"].strip():
+            problems.append(where + " needs a label")
+        sources = runner.get("sources")
+        if not isinstance(sources, list) or not sources or not set(sources) <= RUNNER_SOURCES:
+            problems.append(where + " sources must name some of " + str(sorted(RUNNER_SOURCES)))
+        oses = runner.get("os")
+        if not isinstance(oses, dict) or not oses:
+            problems.append(where + " must run on at least one OS")
+            continue
+        for os_name, entry in oses.items():
+            if os_name not in RUNNER_OSES:
+                problems.append(where + " names the unknown OS " + repr(os_name))
+                continue
+            if not isinstance(entry, dict):
+                problems.append(where + " " + os_name + " must be an object")
+                continue
+            for key, value in entry.items():
+                expected = RUNNER_OS_FIELDS.get(key)
+                if expected is None:
+                    problems.append(where + " " + os_name + " has the unknown field " + key)
+                elif not isinstance(value, expected) or (expected is str and not value.strip()):
+                    problems.append(where + " " + os_name + " " + key + " must be " + expected.__name__)
+            if not ({"command", "core", "batocera"} & set(entry)):
+                problems.append(where + " " + os_name + " says neither a command, a core nor a Batocera provider")
+            if "batocera" in entry and "batocera" not in (sources or []):
+                problems.append(where + " " + os_name + " names a Batocera provider but sources lacks batocera")
+            if "command" in entry and "es-de" not in (sources or []):
+                problems.append(where + " " + os_name + " has a command but sources lacks es-de")
+    return problems
+
+
 def bios_problems(system):
     files = system.get("files")
     if not isinstance(files, list):

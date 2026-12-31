@@ -1,0 +1,37 @@
+{
+ "id": "mandarine",
+ "name": "Mandarine",
+ "find": {
+  "linux": {
+   "systempath": [
+    "mandarine-qt"
+   ],
+   "staticpath": [
+    "~/Applications/mandarine-qt*.AppImage",
+    "~/AppImages/mandarine-qt*.AppImage",
+    "~/.local/share/applications/mandarine-qt*.AppImage",
+    "~/.local/bin/mandarine-qt*.AppImage",
+    "~/bin/mandarine-qt*.AppImage"
+   ]
+  },
+  "windows": {
+   "systempath": [
+    "mandarine-qt.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\mandarine\\mandarine-qt.exe",
+    "%ESPATH%\\..\\Emulators\\mandarine\\mandarine-qt.exe"
+   ]
+  },
+  "macos": {
+   "staticpath": [
+    "/Applications/mandarine-qt.app/Contents/MacOS/mandarine-qt"
+   ]
+  },
+  "android": {
+   "androidpackage": [
+    "io.github.mandarine3ds.mandarine/.activities.EmulationActivity"
+   ]
+  }
+ }
+}

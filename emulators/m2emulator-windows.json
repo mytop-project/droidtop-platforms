@@ -1,0 +1,14 @@
+{
+ "id": "m2emulator-windows",
+ "name": "Model 2 Emulator (Wine)",
+ "find": {
+  "linux": {
+   "staticpath": [
+    "~/Applications/m2emulator/EMULATOR.EXE",
+    "~/.local/share/applications/m2emulator/EMULATOR.EXE",
+    "~/.local/bin/m2emulator/EMULATOR.EXE",
+    "~/bin/m2emulator/EMULATOR.EXE"
+   ]
+  }
+ }
+}

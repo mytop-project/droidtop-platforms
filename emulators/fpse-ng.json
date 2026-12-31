@@ -1,0 +1,11 @@
+{
+ "id": "fpse-ng",
+ "name": "FPseNG",
+ "find": {
+  "android": {
+   "androidpackage": [
+    "com.emulator.fpse64/.Main"
+   ]
+  }
+ }
+}

@@ -1,0 +1,11 @@
+{
+ "id": "x1-box",
+ "name": "X1 BOX",
+ "find": {
+  "android": {
+   "androidpackage": [
+    "com.izzy2lost.x1box/.LauncherActivity"
+   ]
+  }
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "id": "eka2l1",
+ "name": "EKA2L1 [Mounted]",
+ "find": {
+  "linux": {
+   "systempath": [
+    "eka2l1_qt"
+   ],
+   "staticpath": [
+    "~/Applications/EKA2L1*.AppImage",
+    "~/AppImages/EKA2L1*.AppImage",
+    "~/.local/share/applications/EKA2L1*.AppImage",
+    "~/.local/bin/EKA2L1*.AppImage",
+    "~/bin/EKA2L1*.AppImage"
+   ]
+  },
+  "windows": {
+   "systempath": [
+    "eka2l1_qt.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\EKA2L1\\eka2l1_qt.exe",
+    "%ESPATH%\\..\\Emulators\\EKA2L1\\eka2l1_qt.exe"
+   ]
+  },
+  "macos": {
+   "staticpath": [
+    "/Applications/EKA2L1.app/Contents/MacOS/EKA2L1"
+   ]
+  },
+  "android": {
+   "androidpackage": [
+    "com.github.eka2l1/.emu.EmulatorActivity"
+   ]
+  }
+ }
+}

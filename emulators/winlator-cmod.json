@@ -1,0 +1,14 @@
+{
+ "id": "winlator-cmod",
+ "name": "Winlator Cmod",
+ "find": {
+  "android": {
+   "androidpackage": [
+    "com.winlator.cmod/.XServerDisplayActivity",
+    "com.winlator.vanilla/com.winlator.cmod.XServerDisplayActivity",
+    "com.ludashi.benchmark/com.winlator.cmod.XServerDisplayActivity",
+    "com.tencent.ig/com.winlator.cmod.XServerDisplayActivity"
+   ]
+  }
+ }
+}

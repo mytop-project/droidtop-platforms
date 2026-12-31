@@ -1,0 +1,11 @@
+{
+ "id": "real3doplayer",
+ "name": "Real3DOPlayer",
+ "find": {
+  "android": {
+   "androidpackage": [
+    "ru.vastness.altmer.real3doplayer/.EmulatorActivity"
+   ]
+  }
+ }
+}

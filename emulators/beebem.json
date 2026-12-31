@@ -1,0 +1,15 @@
+{
+ "id": "beebem",
+ "name": "BeebEm",
+ "find": {
+  "windows": {
+   "systempath": [
+    "BeebEm.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\BeebEm\\BeebEm.exe",
+    "%ESPATH%\\..\\Emulators\\BeebEm\\BeebEm.exe"
+   ]
+  }
+ }
+}

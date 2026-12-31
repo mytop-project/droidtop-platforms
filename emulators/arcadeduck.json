@@ -1,0 +1,15 @@
+{
+ "id": "arcadeduck",
+ "name": "ArcadeDuck",
+ "find": {
+  "windows": {
+   "systempath": [
+    "ArcadeDuck.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\ArcadeDuck\\ArcadeDuck.exe",
+    "%ESPATH%\\..\\Emulators\\ArcadeDuck\\ArcadeDuck.exe"
+   ]
+  }
+ }
+}

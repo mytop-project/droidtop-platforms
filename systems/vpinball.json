@@ -1,0 +1,32 @@
+{
+ "systemId": "vpinball",
+ "runners": [
+  {
+   "emulator": "visual-pinball",
+   "label": "Visual Pinball (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_VISUAL-PINBALL% -play %ROM%",
+     "default": true,
+     "batocera": "vpinball"
+    },
+    "windows": {
+     "command": "%EMULATOR_VISUAL-PINBALL% -minimized -play %ROM%",
+     "default": true
+    },
+    "macos": {
+     "command": "%EMULATOR_VISUAL-PINBALL% -play %ROM%",
+     "default": true
+    },
+    "android": {
+     "command": "%EMULATOR_VISUAL-PINBALL% %ACTIVITY_CLEAR_TASK% %ACTIVITY_CLEAR_TOP% %DATA%=%ROMSAF%",
+     "default": true
+    }
+   },
+   "sources": [
+    "es-de",
+    "batocera"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "id": "emulicious",
+ "name": "Emulicious",
+ "find": {
+  "linux": {
+   "systempath": [
+    "net.emulicious.Emulicious"
+   ],
+   "staticpath": [
+    "/var/lib/flatpak/exports/bin/net.emulicious.Emulicious",
+    "~/.local/share/flatpak/exports/bin/net.emulicious.Emulicious"
+   ]
+  },
+  "windows": {
+   "systempath": [
+    "Emulicious.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\Emulicious\\Emulicious.exe",
+    "%ESPATH%\\..\\Emulators\\Emulicious\\Emulicious.exe"
+   ]
+  }
+ }
+}

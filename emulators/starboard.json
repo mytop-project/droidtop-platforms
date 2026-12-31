@@ -1,0 +1,11 @@
+{
+ "id": "starboard",
+ "name": "Starboard",
+ "find": {
+  "android": {
+   "androidpackage": [
+    "org.force9.starboard/.ui.game.GameActivity"
+   ]
+  }
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "id": "duckstation",
+ "name": "DuckStation",
+ "find": {
+  "linux": {
+   "systempath": [
+    "duckstation-nogui",
+    "duckstation-qt",
+    "duckstation",
+    "org.duckstation.DuckStation"
+   ],
+   "staticpath": [
+    "~/Applications/DuckStation*.AppImage",
+    "~/AppImages/DuckStation*.AppImage",
+    "~/.local/share/applications/DuckStation*.AppImage",
+    "~/.local/bin/DuckStation*.AppImage",
+    "~/bin/DuckStation*.AppImage",
+    "~/Applications/duckstation-nogui*.AppImage",
+    "~/AppImages/duckstation-nogui*.AppImage",
+    "~/.local/share/applications/duckstation-nogui*.AppImage",
+    "~/.local/bin/duckstation-nogui*.AppImage",
+    "~/bin/duckstation-nogui*.AppImage",
+    "~/Applications/duckstation-qt*.AppImage",
+    "~/AppImages/duckstation-qt*.AppImage",
+    "~/.local/share/applications/duckstation-qt*.AppImage",
+    "~/.local/bin/duckstation-qt*.AppImage",
+    "~/bin/duckstation-qt*.AppImage",
+    "/var/lib/flatpak/exports/bin/org.duckstation.DuckStation",
+    "~/.local/share/flatpak/exports/bin/org.duckstation.DuckStation"
+   ]
+  },
+  "windows": {
+   "systempath": [
+    "duckstation-qt-x64-ReleaseLTCG.exe",
+    "duckstation-qt-x64-ReleaseLTCG-SSE2.exe",
+    "duckstation-nogui-x64-ReleaseLTCG.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\duckstation\\duckstation-qt-x64-ReleaseLTCG.exe",
+    "%ESPATH%\\Emulators\\duckstation\\duckstation-qt-x64-ReleaseLTCG-SSE2.exe",
+    "%ESPATH%\\Emulators\\duckstation\\duckstation-nogui-x64-ReleaseLTCG.exe",
+    "%ESPATH%\\..\\Emulators\\duckstation\\duckstation-qt-x64-ReleaseLTCG.exe",
+    "%ESPATH%\\..\\Emulators\\duckstation\\duckstation-qt-x64-ReleaseLTCG-SSE2.exe",
+    "%ESPATH%\\..\\Emulators\\duckstation\\duckstation-nogui-x64-ReleaseLTCG.exe"
+   ]
+  },
+  "macos": {
+   "staticpath": [
+    "/Applications/DuckStation.app/Contents/MacOS/DuckStation"
+   ]
+  },
+  "android": {
+   "androidpackage": [
+    "com.github.stenzek.duckstation/.EmulationActivity"
+   ]
+  }
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "id": "xm6typeg-windows",
+ "name": "XM6 TypeG (Wine)",
+ "find": {
+  "linux": {
+   "staticpath": [
+    "~/Applications/xm6_typeg/xm6g.exe",
+    "~/.local/share/applications/xm6_typeg/xm6g.exe",
+    "~/.local/bin/xm6_typeg/xm6g.exe",
+    "~/bin/xm6_typeg/xm6g.exe"
+   ]
+  }
+ }
+}

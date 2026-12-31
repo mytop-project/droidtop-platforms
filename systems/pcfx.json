@@ -1,0 +1,54 @@
+{
+ "systemId": "pcfx",
+ "runners": [
+  {
+   "emulator": "retroarch",
+   "label": "Beetle PC-FX",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/mednafen_pcfx_libretro.so %ROM%",
+     "core": "mednafen_pcfx",
+     "default": true,
+     "batocera": "libretro/pcfx"
+    },
+    "windows": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%\\mednafen_pcfx_libretro.dll %ROM%",
+     "core": "mednafen_pcfx",
+     "default": true
+    },
+    "macos": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/mednafen_pcfx_libretro.dylib %ROM%",
+     "core": "mednafen_pcfx",
+     "default": true
+    },
+    "android": {
+     "command": "%EMULATOR_RETROARCH% %EXTRA_CONFIGFILE%=%EXTERNALDATA%/Android/data/%ANDROIDPACKAGE%/files/retroarch.cfg %EXTRA_LIBRETRO%=%INTERNALDATA%/%ANDROIDPACKAGE%/cores/mednafen_pcfx_libretro_android.so %EXTRA_ROM%=%ROM%",
+     "core": "mednafen_pcfx",
+     "default": true
+    }
+   },
+   "sources": [
+    "es-de",
+    "batocera"
+   ]
+  },
+  {
+   "emulator": "mednafen",
+   "label": "Mednafen (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_MEDNAFEN% -force_module pcfx %ROM%"
+    },
+    "windows": {
+     "command": "%EMULATOR_MEDNAFEN% -force_module pcfx %ROM%"
+    },
+    "macos": {
+     "command": "%EMULATOR_MEDNAFEN% -force_module pcfx %ROM%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "systemId": "lutro",
+ "runners": [
+  {
+   "emulator": "retroarch",
+   "label": "Lutro",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/lutro_libretro.so %ROM%",
+     "core": "lutro",
+     "default": true,
+     "batocera": "libretro/lutro"
+    },
+    "windows": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%\\lutro_libretro.dll %ROM%",
+     "core": "lutro",
+     "default": true
+    },
+    "macos": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/lutro_libretro.dylib %ROM%",
+     "core": "lutro",
+     "default": true
+    },
+    "android": {
+     "command": "%EMULATOR_RETROARCH% %EXTRA_CONFIGFILE%=%EXTERNALDATA%/Android/data/%ANDROIDPACKAGE%/files/retroarch.cfg %EXTRA_LIBRETRO%=%INTERNALDATA%/%ANDROIDPACKAGE%/cores/lutro_libretro_android.so %EXTRA_ROM%=%ROM%",
+     "core": "lutro",
+     "default": true
+    }
+   },
+   "sources": [
+    "es-de",
+    "batocera"
+   ]
+  }
+ ]
+}

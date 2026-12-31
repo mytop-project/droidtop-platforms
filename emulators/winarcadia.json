@@ -1,0 +1,15 @@
+{
+ "id": "winarcadia",
+ "name": "WinArcadia",
+ "find": {
+  "windows": {
+   "systempath": [
+    "WinArcadia.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\WinArcadia\\WinArcadia.exe",
+    "%ESPATH%\\..\\Emulators\\WinArcadia\\WinArcadia.exe"
+   ]
+  }
+ }
+}

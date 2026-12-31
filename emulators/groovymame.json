@@ -1,0 +1,27 @@
+{
+ "id": "groovymame",
+ "name": "GroovyMAME",
+ "find": {
+  "linux": {
+   "systempath": [
+    "groovymame"
+   ],
+   "staticpath": [
+    "~/Applications/groovymame/groovymame",
+    "~/.local/share/applications/groovymame/groovymame",
+    "~/.local/bin/groovymame/groovymame",
+    "~/bin/groovymame/groovymame"
+   ]
+  },
+  "windows": {
+   "systempath": [
+    "groovymame.exe",
+    "mame.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\groovymame\\mame.exe",
+    "%ESPATH%\\..\\Emulators\\groovymame\\mame.exe"
+   ]
+  }
+ }
+}

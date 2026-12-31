@@ -1,0 +1,78 @@
+{
+ "systemId": "zxspectrum",
+ "runners": [
+  {
+   "emulator": "retroarch",
+   "label": "Fuse",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/fuse_libretro.so %ROM%",
+     "core": "fuse",
+     "default": true,
+     "batocera": "libretro/fuse"
+    },
+    "windows": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%\\fuse_libretro.dll %ROM%",
+     "core": "fuse",
+     "default": true
+    },
+    "macos": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/fuse_libretro.dylib %ROM%",
+     "core": "fuse",
+     "default": true
+    },
+    "android": {
+     "command": "%EMULATOR_RETROARCH% %EXTRA_CONFIGFILE%=%EXTERNALDATA%/Android/data/%ANDROIDPACKAGE%/files/retroarch.cfg %EXTRA_LIBRETRO%=%INTERNALDATA%/%ANDROIDPACKAGE%/cores/fuse_libretro_android.so %EXTRA_ROM%=%ROM%",
+     "core": "fuse",
+     "default": true
+    }
+   },
+   "sources": [
+    "es-de",
+    "batocera"
+   ]
+  },
+  {
+   "emulator": "fuse",
+   "label": "Fuse (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_FUSE% %ROM%"
+    },
+    "windows": {
+     "command": "%EMULATOR_FUSE% %ROM%"
+    },
+    "macos": {
+     "command": "%EMULATOR_FUSE% %ROM%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "speccy",
+   "label": "Speccy (Standalone)",
+   "os": {
+    "android": {
+     "command": "%EMULATOR_SPECCY% %ACTIVITY_CLEAR_TASK% %ACTIVITY_CLEAR_TOP% %ACTION%=android.intent.action.VIEW %DATA%=%ROMSAF%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "clk",
+   "label": "clk",
+   "os": {
+    "linux": {
+     "batocera": "clk"
+    }
+   },
+   "sources": [
+    "batocera"
+   ]
+  }
+ ]
+}

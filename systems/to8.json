@@ -1,0 +1,34 @@
+{
+ "systemId": "to8",
+ "runners": [
+  {
+   "emulator": "retroarch",
+   "label": "Theodore",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/theodore_libretro.so %ROM%",
+     "core": "theodore",
+     "default": true
+    },
+    "windows": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%\\theodore_libretro.dll %ROM%",
+     "core": "theodore",
+     "default": true
+    },
+    "macos": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/theodore_libretro.dylib %ROM%",
+     "core": "theodore",
+     "default": true
+    },
+    "android": {
+     "command": "%EMULATOR_RETROARCH% %EXTRA_CONFIGFILE%=%EXTERNALDATA%/Android/data/%ANDROIDPACKAGE%/files/retroarch.cfg %EXTRA_LIBRETRO%=%INTERNALDATA%/%ANDROIDPACKAGE%/cores/theodore_libretro_android.so %EXTRA_ROM%=%ROM%",
+     "core": "theodore",
+     "default": true
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  }
+ ]
+}

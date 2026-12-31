@@ -1,0 +1,31 @@
+{
+ "id": "dosbox-pure-unleashed",
+ "name": "DOSBox Pure Unleashed",
+ "find": {
+  "linux": {
+   "systempath": [
+    "DOSBoxPure"
+   ],
+   "staticpath": [
+    "~/Applications/DOSBoxPure/DOSBoxPure",
+    "~/.local/share/applications/DOSBoxPure/DOSBoxPure",
+    "~/.local/bin/DOSBoxPure/DOSBoxPure",
+    "~/bin/DOSBoxPure/DOSBoxPure"
+   ]
+  },
+  "windows": {
+   "systempath": [
+    "DOSBoxPure.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\DOSBoxPure\\DOSBoxPure.exe",
+    "%ESPATH%\\..\\Emulators\\DOSBoxPure\\DOSBoxPure.exe"
+   ]
+  },
+  "macos": {
+   "staticpath": [
+    "/Applications/DOSBoxPure.app/Contents/MacOS/DOSBoxPure"
+   ]
+  }
+ }
+}

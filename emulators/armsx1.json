@@ -1,0 +1,11 @@
+{
+ "id": "armsx1",
+ "name": "ARMSX1",
+ "find": {
+  "android": {
+   "androidpackage": [
+    "com.nanodata.armsx/com.armsx2.Main"
+   ]
+  }
+ }
+}

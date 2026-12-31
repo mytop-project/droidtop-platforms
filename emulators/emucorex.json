@@ -1,0 +1,11 @@
+{
+ "id": "emucorex",
+ "name": "EmuCoreX",
+ "find": {
+  "android": {
+   "androidpackage": [
+    "com.sbro.emucorex/.MainActivity"
+   ]
+  }
+ }
+}

@@ -1,0 +1,68 @@
+{
+ "systemId": "emulators",
+ "runners": [
+  {
+   "emulator": "os-shell",
+   "label": "Suspend ES-DE",
+   "os": {
+    "linux": {
+     "command": "%ENABLESHORTCUTS% %EMULATOR_OS-SHELL% %ROM%",
+     "default": true
+    },
+    "windows": {
+     "command": "%HIDEWINDOW% %ESCAPESPECIALS% %EMULATOR_OS-SHELL% /C %ROM%",
+     "default": true
+    },
+    "macos": {
+     "command": "%ENABLESHORTCUTS% %EMULATOR_OS-SHELL% %ROM%",
+     "default": true
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "os-shell",
+   "label": "Keep ES-DE running",
+   "os": {
+    "linux": {
+     "command": "%RUNINBACKGROUND% %ENABLESHORTCUTS% %EMULATOR_OS-SHELL% %ROM%"
+    },
+    "windows": {
+     "command": "%HIDEWINDOW% %ESCAPESPECIALS% %RUNINBACKGROUND% %EMULATOR_OS-SHELL% /C %ROM%"
+    },
+    "macos": {
+     "command": "%RUNINBACKGROUND% %ENABLESHORTCUTS% %EMULATOR_OS-SHELL% %ROM%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "os-shell",
+   "label": "AppImage (Suspend ES-DE)",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_OS-SHELL% -c \"%ROM%\""
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "os-shell",
+   "label": "AppImage (Keep ES-DE running)",
+   "os": {
+    "linux": {
+     "command": "%RUNINBACKGROUND% %EMULATOR_OS-SHELL% -c \"%ROM%\""
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  }
+ ]
+}

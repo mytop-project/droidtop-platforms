@@ -1,0 +1,12 @@
+{
+ "id": "bachatas4",
+ "name": "BachataS4",
+ "find": {
+  "android": {
+   "androidpackage": [
+    "com.bachatas4.android/.DirectLaunchActivity",
+    "com.bachatas4.android.github/com.bachatas4.android.DirectLaunchActivity"
+   ]
+  }
+ }
+}

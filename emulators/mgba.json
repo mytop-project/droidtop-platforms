@@ -1,0 +1,43 @@
+{
+ "id": "mgba",
+ "name": "mGBA",
+ "find": {
+  "linux": {
+   "systempath": [
+    "mgba",
+    "mgba-qt",
+    "io.mgba.mGBA"
+   ],
+   "staticpath": [
+    "~/Applications/mGBA*.AppImage",
+    "~/AppImages/mGBA*.AppImage",
+    "~/.local/share/applications/mGBA*.AppImage",
+    "~/.local/bin/mGBA*.AppImage",
+    "~/bin/mGBA*.AppImage",
+    "/var/lib/flatpak/exports/bin/io.mgba.mGBA",
+    "~/.local/share/flatpak/exports/bin/io.mgba.mGBA"
+   ]
+  },
+  "windows": {
+   "winregistryvalue": [
+    "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\mGBA_is1\\InstallLocation|mGBA.exe"
+   ],
+   "systempath": [
+    "mGBA.exe"
+   ],
+   "staticpath": [
+    "C:\\Program Files\\mGBA\\mGBA.exe",
+    "D:\\Program Files\\mGBA\\mGBA.exe",
+    "%ESPATH%\\Emulators\\mGBA\\mGBA.exe",
+    "%ESPATH%\\..\\Emulators\\mGBA\\mGBA.exe"
+   ]
+  },
+  "macos": {
+   "staticpath": [
+    "/Applications/mGBA.app/Contents/MacOS/mGBA",
+    "/opt/homebrew/bin/mGBA",
+    "/usr/local/bin/mGBA"
+   ]
+  }
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "systemId": "msx2+",
+ "runners": [
+  {
+   "emulator": "openmsx",
+   "label": "openMSX",
+   "os": {
+    "linux": {
+     "batocera": "openmsx"
+    }
+   },
+   "sources": [
+    "batocera"
+   ]
+  },
+  {
+   "emulator": "retroarch",
+   "label": "bluemsx",
+   "os": {
+    "linux": {
+     "core": "bluemsx",
+     "batocera": "libretro/bluemsx"
+    }
+   },
+   "sources": [
+    "batocera"
+   ]
+  },
+  {
+   "emulator": "retroarch",
+   "label": "fmsx",
+   "os": {
+    "linux": {
+     "core": "fmsx",
+     "batocera": "libretro/fmsx"
+    }
+   },
+   "sources": [
+    "batocera"
+   ]
+  }
+ ]
+}

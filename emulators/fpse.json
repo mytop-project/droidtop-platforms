@@ -1,0 +1,11 @@
+{
+ "id": "fpse",
+ "name": "FPse",
+ "find": {
+  "android": {
+   "androidpackage": [
+    "com.emulator.fpse/.Main"
+   ]
+  }
+ }
+}

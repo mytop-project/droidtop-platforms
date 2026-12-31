@@ -1,0 +1,54 @@
+{
+ "systemId": "gaelco",
+ "runners": [
+  {
+   "emulator": "gaelco-loader",
+   "label": "gaelco-loader",
+   "os": {
+    "linux": {
+     "batocera": "gaelco-loader"
+    }
+   },
+   "sources": [
+    "batocera"
+   ]
+  },
+  {
+   "emulator": "mame",
+   "label": "MAME",
+   "os": {
+    "linux": {
+     "batocera": "mame"
+    }
+   },
+   "sources": [
+    "batocera"
+   ]
+  },
+  {
+   "emulator": "odin",
+   "label": "odin",
+   "os": {
+    "linux": {
+     "batocera": "odin"
+    }
+   },
+   "sources": [
+    "batocera"
+   ]
+  },
+  {
+   "emulator": "retroarch",
+   "label": "mame",
+   "os": {
+    "linux": {
+     "core": "mame",
+     "batocera": "libretro/mame"
+    }
+   },
+   "sources": [
+    "batocera"
+   ]
+  }
+ ]
+}

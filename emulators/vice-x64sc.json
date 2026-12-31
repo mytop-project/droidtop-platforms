@@ -1,0 +1,34 @@
+{
+ "id": "vice-x64sc",
+ "name": "VICE x64sc Accurate",
+ "find": {
+  "linux": {
+   "systempath": [
+    "x64sc",
+    "vice-jz.x64sc",
+    "net.sf.VICE"
+   ],
+   "staticpath": [
+    "/var/lib/flatpak/exports/bin/net.sf.VICE",
+    "~/.local/share/flatpak/exports/bin/net.sf.VICE"
+   ]
+  },
+  "windows": {
+   "systempath": [
+    "x64sc.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\VICE\\x64sc.exe",
+    "%ESPATH%\\Emulators\\VICE\\bin\\x64sc.exe",
+    "%ESPATH%\\..\\Emulators\\VICE\\x64sc.exe",
+    "%ESPATH%\\..\\Emulators\\VICE\\bin\\x64sc.exe"
+   ]
+  },
+  "macos": {
+   "staticpath": [
+    "/opt/homebrew/bin/x64sc",
+    "/usr/local/bin/x64sc"
+   ]
+  }
+ }
+}

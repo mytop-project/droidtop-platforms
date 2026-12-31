@@ -1,0 +1,126 @@
+{
+ "systemId": "electron",
+ "runners": [
+  {
+   "emulator": "mame",
+   "label": "MAME [Tape] (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%STARTDIR%=~/.mame %EMULATOR_MAME% -rompath %GAMEDIR%\\;%ROMPATH%/electron electron64 -autoboot_delay \"2\" -autoboot_command \"*T.\\nCH.\\\"\\\"\\n\" -cass1 %ROM%",
+     "default": true,
+     "batocera": "mame"
+    },
+    "windows": {
+     "command": "%HIDEWINDOW% %STARTDIR%=%EMUDIR% %EMULATOR_MAME% -rompath %GAMEDIR%\\;%ROMPATH%\\electron electron64 -autoboot_delay \"2\" -autoboot_command \"*T.\\nCH.\\\"\\\"\\n\" -cass1 %ROM%",
+     "default": true
+    },
+    "macos": {
+     "command": "%STARTDIR%=~/.mame %EMULATOR_MAME% -rompath %GAMEDIR%\\;%ROMPATH%/electron electron64 -autoboot_delay \"2\" -autoboot_command \"*T.\\nCH.\\\"\\\"\\n\" -cass1 %ROM%",
+     "default": true
+    }
+   },
+   "sources": [
+    "es-de",
+    "batocera"
+   ]
+  },
+  {
+   "emulator": "mame",
+   "label": "MAME [Diskette DFS] (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%STARTDIR%=~/.mame %EMULATOR_MAME% -rompath %GAMEDIR%\\;%ROMPATH%/electron electron64 -exp plus1 -cart1 seds -autoboot_delay \"2\" -autoboot_command \"*CAT\\n\\n\\n\\n\\n\\n*EXEC !BOOT\\n\" -flop1 %ROM%"
+    },
+    "windows": {
+     "command": "%HIDEWINDOW% %STARTDIR%=%EMUDIR% %EMULATOR_MAME% -rompath %GAMEDIR%\\;%ROMPATH%\\electron electron64 -exp plus1 -cart1 seds -autoboot_delay \"2\" -autoboot_command \"*CAT\\n\\n\\n\\n\\n\\n*EXEC !BOOT\\n\" -flop1 %ROM%"
+    },
+    "macos": {
+     "command": "%STARTDIR%=~/.mame %EMULATOR_MAME% -rompath %GAMEDIR%\\;%ROMPATH%/electron electron64 -exp plus1 -cart1 seds -autoboot_delay \"2\" -autoboot_command \"*CAT\\n\\n\\n\\n\\n\\n*EXEC !BOOT\\n\" -flop1 %ROM%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "mame",
+   "label": "MAME [Diskette ADFS] (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%STARTDIR%=~/.mame %EMULATOR_MAME% -rompath %GAMEDIR%\\;%ROMPATH%/electron electron64 -exp plus3 -exp:plus3:fdc:1 35dd -autoboot_delay \"2\" -autoboot_command \"*CAT\\n\\n\\n\\n\\n\\n*RUN !BOOT\\n\" -flop1 %ROM%"
+    },
+    "windows": {
+     "command": "%HIDEWINDOW% %STARTDIR%=%EMUDIR% %EMULATOR_MAME% -rompath %GAMEDIR%\\;%ROMPATH%\\electron electron64 -exp plus3 -exp:plus3:fdc:1 35dd -autoboot_delay \"2\" -autoboot_command \"*CAT\\n\\n\\n\\n\\n\\n*RUN !BOOT\\n\" -flop1 %ROM%"
+    },
+    "macos": {
+     "command": "%STARTDIR%=~/.mame %EMULATOR_MAME% -rompath %GAMEDIR%\\;%ROMPATH%/electron electron64 -exp plus3 -exp:plus3:fdc:1 35dd -autoboot_delay \"2\" -autoboot_command \"*CAT\\n\\n\\n\\n\\n\\n*RUN !BOOT\\n\" -flop1 %ROM%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "mame4droid-current",
+   "label": "MAME4droid Current [Tape] (Standalone)",
+   "os": {
+    "android": {
+     "command": "%EMULATOR_MAME4DROID-CURRENT% %ACTION%=android.intent.action.VIEW %EXTRA_cli_params%=\"-rompath '%GAMEDIRRAW%;%ROMPATHRAW%/electron' -autoboot_delay '2' -autoboot_command '*T.\\nCH.\\\"\\\"\\n' -cass1 '%ROMRAW%'\" %DATA%=electron64",
+     "default": true
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "mame4droid-current",
+   "label": "MAME4droid Current [Diskette DFS] (Standalone)",
+   "os": {
+    "android": {
+     "command": "%EMULATOR_MAME4DROID-CURRENT% %ACTION%=android.intent.action.VIEW %EXTRA_cli_params%=\"-rompath '%GAMEDIRRAW%;%ROMPATHRAW%/electron' -exp plus1 -cart1 seds -autoboot_delay '2' -autoboot_command '*CAT\\n\\n\\n\\n\\n\\n*EXEC !BOOT\\n' -flop1 '%ROMRAW%'\" %DATA%=electron64"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "mame4droid-current",
+   "label": "MAME4droid Current [Diskette ADFS] (Standalone)",
+   "os": {
+    "android": {
+     "command": "%EMULATOR_MAME4DROID-CURRENT% %ACTION%=android.intent.action.VIEW %EXTRA_cli_params%=\"-rompath '%GAMEDIRRAW%;%ROMPATHRAW%/electron' -exp plus3 -exp:plus3:fdc:1 35dd -autoboot_delay '2' -autoboot_command '*CAT\\n\\n\\n\\n\\n\\n*RUN !BOOT\\n' -flop1 '%ROMRAW%'\" %DATA%=electron64"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "clk",
+   "label": "clk",
+   "os": {
+    "linux": {
+     "batocera": "clk"
+    }
+   },
+   "sources": [
+    "batocera"
+   ]
+  },
+  {
+   "emulator": "retroarch",
+   "label": "mame",
+   "os": {
+    "linux": {
+     "core": "mame",
+     "batocera": "libretro/mame"
+    }
+   },
+   "sources": [
+    "batocera"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "id": "os-shell",
+ "name": "Shortcut or script",
+ "find": {
+  "linux": {
+   "systempath": [
+    "bash",
+    "sh"
+   ]
+  },
+  "windows": {
+   "systempath": [
+    "cmd.exe"
+   ]
+  },
+  "macos": {
+   "systempath": [
+    "zsh",
+    "bash"
+   ]
+  }
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "systemId": "mugen",
+ "runners": [
+  {
+   "emulator": "os-shell",
+   "label": "Ikemen GO (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%STARTDIR%=%GAMEDIR% %EMULATOR_OS-SHELL% -c \"%ROM%\"",
+     "default": true
+    },
+    "windows": {
+     "command": "%HIDEWINDOW% %ESCAPESPECIALS% %STARTDIR%=%GAMEDIR% %EMULATOR_OS-SHELL% /C %ROM%",
+     "default": true
+    },
+    "macos": {
+     "command": "%STARTDIR%=%GAMEDIR% %EMULATOR_OS-SHELL% -c \"%ROM%\"",
+     "default": true
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "mugen",
+   "label": "mugen",
+   "os": {
+    "linux": {
+     "batocera": "mugen/wine-tkg"
+    }
+   },
+   "sources": [
+    "batocera"
+   ]
+  }
+ ]
+}

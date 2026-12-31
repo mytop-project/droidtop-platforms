@@ -1,0 +1,11 @@
+{
+ "id": "epsxe",
+ "name": "ePSXe",
+ "find": {
+  "android": {
+   "androidpackage": [
+    "com.epsxe.ePSXe/.ePSXe"
+   ]
+  }
+ }
+}

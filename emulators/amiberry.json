@@ -1,0 +1,37 @@
+{
+ "id": "amiberry",
+ "name": "Amiberry",
+ "find": {
+  "linux": {
+   "systempath": [
+    "amiberry",
+    "com.blitterstudio.amiberry"
+   ],
+   "staticpath": [
+    "~/Applications/amiberry/amiberry",
+    "~/.local/share/applications/amiberry/amiberry",
+    "~/.local/bin/amiberry/amiberry",
+    "~/bin/amiberry/amiberry",
+    "/var/lib/flatpak/exports/bin/com.blitterstudio.amiberry",
+    "~/.local/share/flatpak/exports/bin/com.blitterstudio.amiberry"
+   ]
+  },
+  "windows": {
+   "winregistryvalue": [
+    "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\amiberry_is1\\InstallLocation|Amiberry.exe"
+   ],
+   "systempath": [
+    "Amiberry.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\amiberry\\Amiberry.exe",
+    "%ESPATH%\\..\\Emulators\\amiberry\\Amiberry.exe"
+   ]
+  },
+  "macos": {
+   "staticpath": [
+    "/Applications/Amiberry.app/Contents/MacOS/Amiberry"
+   ]
+  }
+ }
+}

@@ -1,0 +1,65 @@
+{
+ "id": "lime3ds",
+ "name": "Lime3DS",
+ "find": {
+  "linux": {
+   "systempath": [
+    "lime3ds",
+    "lime3ds-gui",
+    "lime-qt",
+    "io.github.lime3ds.Lime3DS"
+   ],
+   "staticpath": [
+    "~/Applications/lime3ds.AppImage",
+    "~/AppImages/lime3ds.AppImage",
+    "~/.local/share/applications/lime3ds.AppImage",
+    "~/.local/bin/lime3ds.AppImage",
+    "~/bin/lime3ds.AppImage",
+    "~/Applications/lime3ds-gui*.AppImage",
+    "~/AppImages/lime3ds-gui*.AppImage",
+    "~/.local/share/applications/lime3ds-gui*.AppImage",
+    "~/.local/bin/lime3ds-gui*.AppImage",
+    "~/bin/lime3ds-gui*.AppImage",
+    "~/Applications/lime-qt*.AppImage",
+    "~/AppImages/lime-qt*.AppImage",
+    "~/.local/share/applications/lime-qt*.AppImage",
+    "~/.local/bin/lime-qt*.AppImage",
+    "~/bin/lime-qt*.AppImage",
+    "~/Applications/lime3ds*.AppImage",
+    "~/AppImages/lime3ds*.AppImage",
+    "~/.local/share/applications/lime3ds*.AppImage",
+    "~/.local/bin/lime3ds*.AppImage",
+    "~/bin/lime3ds*.AppImage",
+    "/var/lib/flatpak/exports/bin/io.github.lime3ds.Lime3DS",
+    "~/.local/share/flatpak/exports/bin/io.github.lime3ds.Lime3DS"
+   ]
+  },
+  "windows": {
+   "systempath": [
+    "lime3ds.exe",
+    "lime3ds-gui.exe",
+    "lime-qt.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\lime3ds\\lime3ds.exe",
+    "%ESPATH%\\..\\Emulators\\lime3ds\\lime3ds.exe",
+    "%ESPATH%\\Emulators\\lime3ds\\lime3ds-gui.exe",
+    "%ESPATH%\\..\\Emulators\\lime3ds\\lime3ds-gui.exe",
+    "%ESPATH%\\Emulators\\lime-qt\\lime-qt.exe",
+    "%ESPATH%\\..\\Emulators\\lime-qt\\lime-qt.exe"
+   ]
+  },
+  "macos": {
+   "staticpath": [
+    "/Applications/lime3ds.app/Contents/MacOS/lime3ds",
+    "/Applications/lime3ds-gui.app/Contents/MacOS/lime3ds-gui",
+    "/Applications/lime-qt.app/Contents/MacOS/lime-qt"
+   ]
+  },
+  "android": {
+   "androidpackage": [
+    "io.github.lime3ds.android/.activities.EmulationActivity"
+   ]
+  }
+ }
+}

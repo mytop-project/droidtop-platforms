@@ -1,0 +1,54 @@
+{
+ "systemId": "pc88",
+ "runners": [
+  {
+   "emulator": "retroarch",
+   "label": "QUASI88",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/quasi88_libretro.so %ROM%",
+     "core": "quasi88",
+     "default": true,
+     "batocera": "libretro/quasi88"
+    },
+    "windows": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%\\quasi88_libretro.dll %ROM%",
+     "core": "quasi88",
+     "default": true
+    },
+    "macos": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/quasi88_libretro.dylib %ROM%",
+     "core": "quasi88",
+     "default": true
+    },
+    "android": {
+     "command": "%EMULATOR_RETROARCH% %EXTRA_CONFIGFILE%=%EXTERNALDATA%/Android/data/%ANDROIDPACKAGE%/files/retroarch.cfg %EXTRA_LIBRETRO%=%INTERNALDATA%/%ANDROIDPACKAGE%/cores/quasi88_libretro_android.so %EXTRA_ROM%=%ROM%",
+     "core": "quasi88",
+     "default": true
+    }
+   },
+   "sources": [
+    "es-de",
+    "batocera"
+   ]
+  },
+  {
+   "emulator": "quasi88",
+   "label": "QUASI88 (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_QUASI88% -romdir ~/.quasi88 %ROM%"
+    },
+    "windows": {
+     "command": "%EMULATOR_QUASI88% -romdir %EMUDIR%\\ROM %ROM%"
+    },
+    "macos": {
+     "command": "%EMULATOR_QUASI88% -romdir ~/.quasi88 %ROM%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  }
+ ]
+}

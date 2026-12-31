@@ -1,0 +1,139 @@
+{
+ "systemId": "amigacd32",
+ "runners": [
+  {
+   "emulator": "retroarch",
+   "label": "PUAE",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/puae_libretro.so %ROM%",
+     "core": "puae",
+     "default": true,
+     "batocera": "libretro/puae"
+    },
+    "windows": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%\\puae_libretro.dll %ROM%",
+     "core": "puae",
+     "default": true
+    },
+    "macos": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/puae_libretro.dylib %ROM%",
+     "core": "puae",
+     "default": true
+    },
+    "android": {
+     "command": "%EMULATOR_RETROARCH% %EXTRA_CONFIGFILE%=%EXTERNALDATA%/Android/data/%ANDROIDPACKAGE%/files/retroarch.cfg %EXTRA_LIBRETRO%=%INTERNALDATA%/%ANDROIDPACKAGE%/cores/puae_libretro_android.so %EXTRA_ROM%=%ROM%",
+     "core": "puae",
+     "default": true
+    }
+   },
+   "sources": [
+    "es-de",
+    "batocera"
+   ]
+  },
+  {
+   "emulator": "retroarch",
+   "label": "PUAE 2021",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/puae2021_libretro.so %ROM%",
+     "core": "puae2021"
+    },
+    "windows": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%\\puae2021_libretro.dll %ROM%",
+     "core": "puae2021"
+    },
+    "macos": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/puae2021_libretro.dylib %ROM%",
+     "core": "puae2021"
+    },
+    "android": {
+     "command": "%EMULATOR_RETROARCH% %EXTRA_CONFIGFILE%=%EXTERNALDATA%/Android/data/%ANDROIDPACKAGE%/files/retroarch.cfg %EXTRA_LIBRETRO%=%INTERNALDATA%/%ANDROIDPACKAGE%/cores/puae2021_libretro_android.so %EXTRA_ROM%=%ROM%",
+     "core": "puae2021"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "fs-uae",
+   "label": "FS-UAE (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_FS-UAE% --config:amiga-model=CD32 %ROM%",
+     "batocera": "fsuae"
+    },
+    "windows": {
+     "command": "%EMULATOR_FS-UAE% --config:amiga-model=CD32 %ROM%"
+    },
+    "macos": {
+     "command": "%EMULATOR_FS-UAE% --config:amiga-model=CD32 %ROM%"
+    }
+   },
+   "sources": [
+    "es-de",
+    "batocera"
+   ]
+  },
+  {
+   "emulator": "retroarch",
+   "label": "Amiberry",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/amiberry_libretro.so %ROM%",
+     "core": "amiberry"
+    },
+    "windows": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%\\amiberry_libretro.dll %ROM%",
+     "core": "amiberry"
+    },
+    "macos": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/amiberry_libretro.dylib %ROM%",
+     "core": "amiberry"
+    },
+    "android": {
+     "command": "%EMULATOR_RETROARCH% %EXTRA_CONFIGFILE%=%EXTERNALDATA%/Android/data/%ANDROIDPACKAGE%/files/retroarch.cfg %EXTRA_LIBRETRO%=%INTERNALDATA%/%ANDROIDPACKAGE%/cores/amiberry_libretro_android.so %EXTRA_ROM%=%ROM%",
+     "core": "amiberry"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "amiberry",
+   "label": "Amiberry (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%STARTDIR%=%EMUDIR% %EMULATOR_AMIBERRY% %INJECT%=%BASENAME%.commands --model CD32 --autoload %ROM%",
+     "batocera": "amiberry"
+    },
+    "windows": {
+     "command": "%EMULATOR_AMIBERRY% %INJECT%=%BASENAME%.commands --model CD32 --autoload %ROM%"
+    },
+    "macos": {
+     "command": "%STARTDIR%=%EMUDIR% %EMULATOR_AMIBERRY% %INJECT%=%BASENAME%.commands --model CD32 --autoload %ROM%"
+    }
+   },
+   "sources": [
+    "es-de",
+    "batocera"
+   ]
+  },
+  {
+   "emulator": "retroarch",
+   "label": "uae4arm",
+   "os": {
+    "linux": {
+     "core": "uae4arm",
+     "batocera": "libretro/uae4arm"
+    }
+   },
+   "sources": [
+    "batocera"
+   ]
+  }
+ ]
+}

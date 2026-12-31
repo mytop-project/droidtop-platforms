@@ -1,0 +1,17 @@
+{
+ "systemId": "commanderx16",
+ "runners": [
+  {
+   "emulator": "x16emu",
+   "label": "x16emu",
+   "os": {
+    "linux": {
+     "batocera": "x16emu"
+    }
+   },
+   "sources": [
+    "batocera"
+   ]
+  }
+ ]
+}

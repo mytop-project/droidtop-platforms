@@ -1,0 +1,11 @@
+{
+ "id": "mame4droid",
+ "name": "MAME4droid",
+ "find": {
+  "android": {
+   "androidpackage": [
+    "com.seleuco.mame4droid/.MAME4droid"
+   ]
+  }
+ }
+}

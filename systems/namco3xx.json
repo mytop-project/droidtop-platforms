@@ -1,0 +1,17 @@
+{
+ "systemId": "namco3xx",
+ "runners": [
+  {
+   "emulator": "rpcs3",
+   "label": "RPCS3 Game Serial",
+   "os": {
+    "linux": {
+     "batocera": "rpcs3"
+    }
+   },
+   "sources": [
+    "batocera"
+   ]
+  }
+ ]
+}

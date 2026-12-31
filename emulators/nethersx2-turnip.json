@@ -1,0 +1,11 @@
+{
+ "id": "nethersx2-turnip",
+ "name": "NetherSX2-Turnip",
+ "find": {
+  "android": {
+   "androidpackage": [
+    "xyz.aethersx2.tturnip/xyz.aethersx2.android.EmulationActivity"
+   ]
+  }
+ }
+}

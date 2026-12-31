@@ -1,0 +1,58 @@
+{
+ "id": "retroarch",
+ "name": "RetroArch",
+ "find": {
+  "linux": {
+   "systempath": [
+    "retroarch",
+    "org.libretro.RetroArch"
+   ],
+   "staticpath": [
+    "~/Applications/RetroArch-Linux*.AppImage",
+    "~/AppImages/RetroArch-Linux*.AppImage",
+    "~/.local/share/applications/RetroArch-Linux*.AppImage",
+    "~/.local/bin/RetroArch-Linux*.AppImage",
+    "~/bin/RetroArch-Linux*.AppImage",
+    "/var/lib/flatpak/exports/bin/org.libretro.RetroArch",
+    "~/.local/share/flatpak/exports/bin/org.libretro.RetroArch"
+   ]
+  },
+  "windows": {
+   "winregistrypath": [
+    "retroarch.exe"
+   ],
+   "systempath": [
+    "retroarch.exe"
+   ],
+   "staticpath": [
+    "C:\\RetroArch-Win64\\retroarch.exe",
+    "C:\\RetroArch\\retroarch.exe",
+    "~\\AppData\\Roaming\\RetroArch\\retroarch.exe",
+    "C:\\Program Files\\RetroArch-Win64\\retroarch.exe",
+    "C:\\Program Files\\RetroArch\\retroarch.exe",
+    "C:\\Program Files (x86)\\RetroArch-Win64\\retroarch.exe",
+    "C:\\Program Files (x86)\\RetroArch\\retroarch.exe",
+    "C:\\Program Files (x86)\\Steam\\steamapps\\common\\RetroArch\\retroarch.exe",
+    "D:\\Program Files (x86)\\Steam\\steamapps\\common\\RetroArch\\retroarch.exe",
+    "C:\\Program Files\\Steam\\steamapps\\common\\RetroArch\\retroarch.exe",
+    "D:\\Program Files\\Steam\\steamapps\\common\\RetroArch\\retroarch.exe",
+    "%ESPATH%\\Emulators\\RetroArch-Win64\\retroarch.exe",
+    "%ESPATH%\\Emulators\\RetroArch\\retroarch.exe",
+    "%ESPATH%\\..\\Emulators\\RetroArch-Win64\\retroarch.exe",
+    "%ESPATH%\\..\\Emulators\\RetroArch\\retroarch.exe"
+   ]
+  },
+  "macos": {
+   "staticpath": [
+    "/Applications/RetroArch.app/Contents/MacOS/RetroArch"
+   ]
+  },
+  "android": {
+   "androidpackage": [
+    "com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture",
+    "com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture",
+    "com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture"
+   ]
+  }
+ }
+}

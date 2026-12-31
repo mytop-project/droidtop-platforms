@@ -1,0 +1,36 @@
+{
+ "systemId": "wasm4",
+ "runners": [
+  {
+   "emulator": "retroarch",
+   "label": "WASM-4",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/wasm4_libretro.so %ROM%",
+     "core": "wasm4",
+     "default": true,
+     "batocera": "libretro/wasm4"
+    },
+    "windows": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%\\wasm4_libretro.dll %ROM%",
+     "core": "wasm4",
+     "default": true
+    },
+    "macos": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/wasm4_libretro.dylib %ROM%",
+     "core": "wasm4",
+     "default": true
+    },
+    "android": {
+     "command": "%EMULATOR_RETROARCH% %EXTRA_CONFIGFILE%=%EXTERNALDATA%/Android/data/%ANDROIDPACKAGE%/files/retroarch.cfg %EXTRA_LIBRETRO%=%INTERNALDATA%/%ANDROIDPACKAGE%/cores/wasm4_libretro_android.so %EXTRA_ROM%=%ROM%",
+     "core": "wasm4",
+     "default": true
+    }
+   },
+   "sources": [
+    "es-de",
+    "batocera"
+   ]
+  }
+ ]
+}

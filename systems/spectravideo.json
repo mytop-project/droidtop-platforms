@@ -1,0 +1,48 @@
+{
+ "systemId": "spectravideo",
+ "runners": [
+  {
+   "emulator": "retroarch",
+   "label": "blueMSX",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/bluemsx_libretro.so %ROM%",
+     "core": "bluemsx",
+     "default": true,
+     "batocera": "libretro/bluemsx"
+    },
+    "windows": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%\\bluemsx_libretro.dll %ROM%",
+     "core": "bluemsx",
+     "default": true
+    },
+    "macos": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/bluemsx_libretro.dylib %ROM%",
+     "core": "bluemsx",
+     "default": true
+    },
+    "android": {
+     "command": "%EMULATOR_RETROARCH% %EXTRA_CONFIGFILE%=%EXTERNALDATA%/Android/data/%ANDROIDPACKAGE%/files/retroarch.cfg %EXTRA_LIBRETRO%=%INTERNALDATA%/%ANDROIDPACKAGE%/cores/bluemsx_libretro_android.so %EXTRA_ROM%=%ROM%",
+     "core": "bluemsx",
+     "default": true
+    }
+   },
+   "sources": [
+    "es-de",
+    "batocera"
+   ]
+  },
+  {
+   "emulator": "openmsx",
+   "label": "openMSX",
+   "os": {
+    "linux": {
+     "batocera": "openmsx"
+    }
+   },
+   "sources": [
+    "batocera"
+   ]
+  }
+ ]
+}

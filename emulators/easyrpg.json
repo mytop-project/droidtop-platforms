@@ -1,0 +1,36 @@
+{
+ "id": "easyrpg",
+ "name": "EasyRPG Player",
+ "find": {
+  "linux": {
+   "systempath": [
+    "easyrpg-player",
+    "org.easyrpg.player"
+   ],
+   "staticpath": [
+    "~/Applications/easyrpg/easyrpg-player",
+    "~/.local/share/applications/easyrpg/easyrpg-player",
+    "~/.local/bin/easyrpg/easyrpg-player",
+    "~/bin/easyrpg/easyrpg-player",
+    "/var/lib/flatpak/exports/bin/org.easyrpg.player",
+    "~/.local/share/flatpak/exports/bin/org.easyrpg.player"
+   ]
+  },
+  "windows": {
+   "systempath": [
+    "Player.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\EasyRPG\\Player.exe",
+    "%ESPATH%\\..\\Emulators\\EasyRPG\\Player.exe"
+   ]
+  },
+  "macos": {
+   "staticpath": [
+    "/Applications/EasyRPG Player.app/Contents/MacOS/EasyRPG Player",
+    "/opt/homebrew/bin/easyrpg-player",
+    "/usr/local/bin/easyrpg-player"
+   ]
+  }
+ }
+}

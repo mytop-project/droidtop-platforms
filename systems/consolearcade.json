@@ -1,0 +1,476 @@
+{
+ "systemId": "consolearcade",
+ "runners": [
+  {
+   "emulator": "retroarch",
+   "label": "MAME - Current",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/mame_libretro.so %ROM%",
+     "core": "mame",
+     "default": true
+    },
+    "windows": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%\\mame_libretro.dll %ROM%",
+     "core": "mame",
+     "default": true
+    },
+    "macos": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/mame_libretro.dylib %ROM%",
+     "core": "mame",
+     "default": true
+    },
+    "android": {
+     "command": "%EMULATOR_RETROARCH% %EXTRA_CONFIGFILE%=%EXTERNALDATA%/Android/data/%ANDROIDPACKAGE%/files/retroarch.cfg %EXTRA_LIBRETRO%=%INTERNALDATA%/%ANDROIDPACKAGE%/cores/mamearcade_libretro_android.so %EXTRA_ROM%=%ROM%",
+     "core": "mamearcade",
+     "default": true
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "mame",
+   "label": "MAME (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%STARTDIR%=~/.mame %EMULATOR_MAME% -rompath %GAMEDIR%\\;%ROMPATH%/consolearcade %BASENAME%"
+    },
+    "windows": {
+     "command": "%HIDEWINDOW% %STARTDIR%=%EMUDIR% %EMULATOR_MAME% -rompath %GAMEDIR%\\;%ROMPATH%\\consolearcade %BASENAME%"
+    },
+    "macos": {
+     "command": "%STARTDIR%=~/.mame %EMULATOR_MAME% -rompath %GAMEDIR%\\;%ROMPATH%/consolearcade %BASENAME%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "retroarch",
+   "label": "Flycast",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/flycast_libretro.so %ROM%",
+     "core": "flycast"
+    },
+    "windows": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%\\flycast_libretro.dll %ROM%",
+     "core": "flycast"
+    },
+    "macos": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/flycast_libretro.dylib %ROM%",
+     "core": "flycast"
+    },
+    "android": {
+     "command": "%EMULATOR_RETROARCH% %EXTRA_CONFIGFILE%=%EXTERNALDATA%/Android/data/%ANDROIDPACKAGE%/files/retroarch.cfg %EXTRA_LIBRETRO%=%INTERNALDATA%/%ANDROIDPACKAGE%/cores/flycast_libretro_android.so %EXTRA_ROM%=%ROM%",
+     "core": "flycast"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "flycast",
+   "label": "Flycast (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_FLYCAST% %ROM%"
+    },
+    "windows": {
+     "command": "%EMULATOR_FLYCAST% %ROM%"
+    },
+    "macos": {
+     "command": "%EMULATOR_FLYCAST% %ROM%"
+    },
+    "android": {
+     "command": "%EMULATOR_FLYCAST% %ACTION%=android.intent.action.VIEW %DATA%=%ROMSAF%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "flycast-dojo",
+   "label": "Flycast Dojo (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_FLYCAST-DOJO% %ROM%"
+    },
+    "windows": {
+     "command": "%EMULATOR_FLYCAST-DOJO% %ROM%"
+    },
+    "macos": {
+     "command": "%EMULATOR_FLYCAST-DOJO% %ROM%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "retroarch",
+   "label": "Kronos",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/kronos_libretro.so %ROM%",
+     "core": "kronos"
+    },
+    "windows": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%\\kronos_libretro.dll %ROM%",
+     "core": "kronos"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "mednafen",
+   "label": "Mednafen [Sega Saturn] (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_MEDNAFEN% -force_module ss %ROM%"
+    },
+    "windows": {
+     "command": "%EMULATOR_MEDNAFEN% -force_module ss %ROM%"
+    },
+    "macos": {
+     "command": "%EMULATOR_MEDNAFEN% -force_module ss %ROM%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "pcsx2x6",
+   "label": "PCSX2x6 (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_PCSX2X6% -batch %ROM%"
+    },
+    "windows": {
+     "command": "%EMULATOR_PCSX2X6% -batch %ROM%"
+    },
+    "macos": {
+     "command": "%EMULATOR_PCSX2X6% -batch %ROM%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "play",
+   "label": "Play! Arcade (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_PLAY!% --fullscreen --arcade %GAMEDIR%/%BASENAME%"
+    },
+    "windows": {
+     "command": "%STARTDIR%=%EMUDIR% %EMULATOR_PLAY!% --fullscreen --arcade %GAMEDIR%\\%BASENAME%"
+    },
+    "macos": {
+     "command": "%EMULATOR_PLAY!% --fullscreen --arcade %GAMEDIR%/%BASENAME%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "play",
+   "label": "Play! Disc (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_PLAY!% --fullscreen --disc %ROM%"
+    },
+    "windows": {
+     "command": "%STARTDIR%=%EMUDIR% %EMULATOR_PLAY!% --fullscreen --disc %ROM%"
+    },
+    "macos": {
+     "command": "%EMULATOR_PLAY!% --fullscreen --disc %ROM%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "os-shell",
+   "label": "RPCS3 Shortcut (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%ENABLESHORTCUTS% %EMULATOR_OS-SHELL% %ROM%"
+    },
+    "windows": {
+     "command": "%HIDEWINDOW% %ESCAPESPECIALS% %EMULATOR_OS-SHELL% /C %ROM%"
+    },
+    "macos": {
+     "command": "%RUNINBACKGROUND% %ENABLESHORTCUTS% %EMULATOR_OS-SHELL% %ROM%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "rpcs3",
+   "label": "RPCS3 Game Serial (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RPCS3% --no-gui %RPCS3_GAMEID%:%INJECT%=%BASENAME%.ps3"
+    },
+    "windows": {
+     "command": "%EMULATOR_RPCS3% --no-gui %RPCS3_GAMEID%:%INJECT%=%BASENAME%.ps3"
+    },
+    "macos": {
+     "command": "%EMULATOR_RPCS3% --no-gui %RPCS3_GAMEID%:%INJECT%=%BASENAME%.ps3"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "rpcs3",
+   "label": "RPCS3 ISO (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RPCS3% --no-gui %ROM%"
+    },
+    "windows": {
+     "command": "%EMULATOR_RPCS3% --no-gui %ROM%"
+    },
+    "macos": {
+     "command": "%RUNINBACKGROUND% %EMULATOR_RPCS3% --no-gui %ROM%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "retroarch",
+   "label": "Dolphin",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/dolphin_libretro.so %ROM%",
+     "core": "dolphin"
+    },
+    "windows": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%\\dolphin_libretro.dll %ROM%",
+     "core": "dolphin"
+    },
+    "macos": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/dolphin_libretro.dylib %ROM%",
+     "core": "dolphin"
+    },
+    "android": {
+     "command": "%EMULATOR_RETROARCH% %EXTRA_CONFIGFILE%=%EXTERNALDATA%/Android/data/%ANDROIDPACKAGE%/files/retroarch.cfg %EXTRA_LIBRETRO%=%INTERNALDATA%/%ANDROIDPACKAGE%/cores/dolphin_libretro_android.so %EXTRA_ROM%=%ROM%",
+     "core": "dolphin"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "dolphin",
+   "label": "Dolphin (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%INJECT%=%BASENAME%.esprefix %EMULATOR_DOLPHIN% -b -e %ROM%"
+    },
+    "windows": {
+     "command": "%EMULATOR_DOLPHIN% -b -e %ROM%"
+    },
+    "macos": {
+     "command": "%EMULATOR_DOLPHIN% -b -e %ROM%"
+    },
+    "android": {
+     "command": "%EMULATOR_DOLPHIN% %ACTION%=android.intent.action.MAIN %CATEGORY%=android.intent.category.LEANBACK_LAUNCHER %EXTRA_AutoStartFile%=%ROMSAF%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "triforce",
+   "label": "Triforce (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%INJECT%=%BASENAME%.esprefix %EMULATOR_TRIFORCE% -b -e %ROM%"
+    },
+    "windows": {
+     "command": "%EMULATOR_TRIFORCE% -b -e %ROM%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "xemu",
+   "label": "xemu (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%INJECT%=%BASENAME%.esprefix %EMULATOR_XEMU% -dvd_path %ROM%"
+    },
+    "windows": {
+     "command": "%STARTDIR%=%EMUDIR% %EMULATOR_XEMU% -dvd_path %ROM%"
+    },
+    "macos": {
+     "command": "%EMULATOR_XEMU% -dvd_path %ROM%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "os-shell",
+   "label": "Shortcut or script",
+   "os": {
+    "linux": {
+     "command": "%ENABLESHORTCUTS% %EMULATOR_OS-SHELL% %ROM%"
+    },
+    "windows": {
+     "command": "%HIDEWINDOW% %ESCAPESPECIALS% %EMULATOR_OS-SHELL% /C %ROM%"
+    },
+    "macos": {
+     "command": "%ENABLESHORTCUTS% %EMULATOR_OS-SHELL% %ROM%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "cxbx-reloaded",
+   "label": "Cxbx-Reloaded (Standalone)",
+   "os": {
+    "windows": {
+     "command": "%STARTDIR%=%EMUDIR% %EMULATOR_CXBX-RELOADED% %ROM%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "arcadeduck",
+   "label": "ArcadeDuck (Standalone)",
+   "os": {
+    "windows": {
+     "command": "%EMULATOR_ARCADEDUCK% %ROM%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "mame4droid-current",
+   "label": "MAME4droid Current (Standalone)",
+   "os": {
+    "android": {
+     "command": "%EMULATOR_MAME4DROID-CURRENT% %ACTION%=android.intent.action.VIEW %EXTRA_cli_params%=\"-rompath '%GAMEDIRRAW%;%ROMPATHRAW%/consolearcade'\" %DATA%=%ROMPROVIDER%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "play",
+   "label": "Play! (Standalone)",
+   "os": {
+    "android": {
+     "command": "%EMULATOR_PLAY!% %ACTION%=android.intent.action.VIEW %DATA%=%ROMSAF%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "aps3e",
+   "label": "aPS3e Game Serial (Standalone)",
+   "os": {
+    "android": {
+     "command": "%EMULATOR_APS3E% %ACTION%=aenu.intent.action.APS3E %EXTRA_game_dir%=%EXTERNALDATA%/Android/data/%ANDROIDPACKAGE%/files/aps3e/config/dev_hdd0/game/%INJECT%=%BASENAME%.ps3"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "aps3e",
+   "label": "aPS3e Directory (Standalone)",
+   "os": {
+    "android": {
+     "command": "%EMULATOR_APS3E% %ACTION%=aenu.intent.action.APS3E %EXTRA_game_dir%=%ROM%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "aps3e",
+   "label": "aPS3e ISO (Standalone)",
+   "os": {
+    "android": {
+     "command": "%EMULATOR_APS3E% %ACTION%=aenu.intent.action.APS3E %EXTRA_iso_uri%=%ROMSAF%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "armsx3",
+   "label": "ARMSX3 Game Serial (Standalone)",
+   "os": {
+    "android": {
+     "command": "%EMULATOR_ARMSX3% %ACTION%=android.intent.action.VIEW %EXTRA_title_id%=%INJECT%=%BASENAME%.ps3"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "armsx3",
+   "label": "ARMSX3 Directory or ISO (Standalone)",
+   "os": {
+    "android": {
+     "command": "%EMULATOR_ARMSX3% %EXTRA_path%=%ROM%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "emucorec",
+   "label": "EmuCoreC Directory or ISO (Standalone)",
+   "os": {
+    "android": {
+     "command": "%EMULATOR_EMUCOREC% %EXTRA_gamePath%=%ROM%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  }
+ ]
+}

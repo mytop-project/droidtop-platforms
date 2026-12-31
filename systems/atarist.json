@@ -1,0 +1,106 @@
+{
+ "systemId": "atarist",
+ "runners": [
+  {
+   "emulator": "retroarch",
+   "label": "Hatari",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/hatari_libretro.so %ROM%",
+     "core": "hatari",
+     "default": true,
+     "batocera": "libretro/hatari"
+    },
+    "windows": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%\\hatari_libretro.dll %ROM%",
+     "core": "hatari",
+     "default": true
+    },
+    "macos": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/hatari_libretro.dylib %ROM%",
+     "core": "hatari",
+     "default": true
+    },
+    "android": {
+     "command": "%EMULATOR_RETROARCH% %EXTRA_CONFIGFILE%=%EXTERNALDATA%/Android/data/%ANDROIDPACKAGE%/files/retroarch.cfg %EXTRA_LIBRETRO%=%INTERNALDATA%/%ANDROIDPACKAGE%/cores/hatari_libretro_android.so %EXTRA_ROM%=%ROM%",
+     "core": "hatari",
+     "default": true
+    }
+   },
+   "sources": [
+    "es-de",
+    "batocera"
+   ]
+  },
+  {
+   "emulator": "retroarch",
+   "label": "Hatari 2014",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/hatari2014_libretro.so %ROM%",
+     "core": "hatari2014"
+    },
+    "windows": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%\\hatari2014_libretro.dll %ROM%",
+     "core": "hatari2014"
+    },
+    "macos": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/hatari2014_libretro.dylib %ROM%",
+     "core": "hatari2014"
+    },
+    "android": {
+     "command": "%EMULATOR_RETROARCH% %EXTRA_CONFIGFILE%=%EXTERNALDATA%/Android/data/%ANDROIDPACKAGE%/files/retroarch.cfg %EXTRA_LIBRETRO%=%INTERNALDATA%/%ANDROIDPACKAGE%/cores/hatari2014_libretro_android.so %EXTRA_ROM%=%ROM%",
+     "core": "hatari2014"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "hatari",
+   "label": "Hatari (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_HATARI% %ROM%",
+     "batocera": "hatari"
+    },
+    "windows": {
+     "command": "%EMULATOR_HATARI% %ROM%"
+    },
+    "macos": {
+     "command": "%EMULATOR_HATARI% %ROM%"
+    }
+   },
+   "sources": [
+    "es-de",
+    "batocera"
+   ]
+  },
+  {
+   "emulator": "clk",
+   "label": "clk",
+   "os": {
+    "linux": {
+     "batocera": "clk"
+    }
+   },
+   "sources": [
+    "batocera"
+   ]
+  },
+  {
+   "emulator": "retroarch",
+   "label": "hatarib",
+   "os": {
+    "linux": {
+     "core": "hatarib",
+     "batocera": "libretro/hatarib"
+    }
+   },
+   "sources": [
+    "batocera"
+   ]
+  }
+ ]
+}

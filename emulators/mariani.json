@@ -1,0 +1,11 @@
+{
+ "id": "mariani",
+ "name": "Mariani",
+ "find": {
+  "macos": {
+   "staticpath": [
+    "/Applications/Mariani.app/Contents/MacOS/Mariani"
+   ]
+  }
+ }
+}

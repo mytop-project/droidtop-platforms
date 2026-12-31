@@ -1,0 +1,56 @@
+{
+ "systemId": "tic80",
+ "runners": [
+  {
+   "emulator": "retroarch",
+   "label": "TIC-80",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/tic80_libretro.so %ROM%",
+     "core": "tic80",
+     "default": true,
+     "batocera": "libretro/tic80"
+    },
+    "windows": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%\\tic80_libretro.dll %ROM%",
+     "core": "tic80",
+     "default": true
+    },
+    "macos": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/tic80_libretro.dylib %ROM%",
+     "core": "tic80",
+     "default": true
+    },
+    "android": {
+     "command": "%EMULATOR_RETROARCH% %EXTRA_CONFIGFILE%=%EXTERNALDATA%/Android/data/%ANDROIDPACKAGE%/files/retroarch.cfg %EXTRA_LIBRETRO%=%INTERNALDATA%/%ANDROIDPACKAGE%/cores/tic80_libretro_android.so %EXTRA_ROM%=%ROM%",
+     "core": "tic80",
+     "default": true
+    }
+   },
+   "sources": [
+    "es-de",
+    "batocera"
+   ]
+  },
+  {
+   "emulator": "tic-80",
+   "label": "TIC-80 (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_TIC-80% %ROM% --fullscreen",
+     "batocera": "tic80"
+    },
+    "windows": {
+     "command": "%EMULATOR_TIC-80% %ROM% --fullscreen"
+    },
+    "macos": {
+     "command": "%EMULATOR_TIC-80% %ROM% --fullscreen"
+    }
+   },
+   "sources": [
+    "es-de",
+    "batocera"
+   ]
+  }
+ ]
+}

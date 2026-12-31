@@ -1,0 +1,11 @@
+{
+ "id": "j2me-loader",
+ "name": "J2ME Loader",
+ "find": {
+  "android": {
+   "androidpackage": [
+    "ru.playsoftware.j2meloader/.MainActivity"
+   ]
+  }
+ }
+}

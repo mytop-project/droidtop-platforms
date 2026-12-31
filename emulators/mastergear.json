@@ -1,0 +1,11 @@
+{
+ "id": "mastergear",
+ "name": "MasterGear",
+ "find": {
+  "android": {
+   "androidpackage": [
+    "com.fms.mg/com.fms.emulib.TVActivity"
+   ]
+  }
+ }
+}

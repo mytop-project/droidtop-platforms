@@ -1,0 +1,48 @@
+{
+ "systemId": "3do",
+ "runners": [
+  {
+   "emulator": "retroarch",
+   "label": "Opera",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/opera_libretro.so %ROM%",
+     "core": "opera",
+     "default": true,
+     "batocera": "libretro/opera"
+    },
+    "windows": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%\\opera_libretro.dll %ROM%",
+     "core": "opera",
+     "default": true
+    },
+    "macos": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/opera_libretro.dylib %ROM%",
+     "core": "opera",
+     "default": true
+    },
+    "android": {
+     "command": "%EMULATOR_RETROARCH% %EXTRA_CONFIGFILE%=%EXTERNALDATA%/Android/data/%ANDROIDPACKAGE%/files/retroarch.cfg %EXTRA_LIBRETRO%=%INTERNALDATA%/%ANDROIDPACKAGE%/cores/opera_libretro_android.so %EXTRA_ROM%=%ROM%",
+     "core": "opera",
+     "default": true
+    }
+   },
+   "sources": [
+    "es-de",
+    "batocera"
+   ]
+  },
+  {
+   "emulator": "real3doplayer",
+   "label": "Real3DOPlayer (Standalone)",
+   "os": {
+    "android": {
+     "command": "%EMULATOR_REAL3DOPLAYER% %DATA%=%ROMSAF%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  }
+ ]
+}

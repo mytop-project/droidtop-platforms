@@ -1,0 +1,32 @@
+{
+ "id": "colem",
+ "name": "ColEm",
+ "find": {
+  "linux": {
+   "systempath": [
+    "colem"
+   ],
+   "staticpath": [
+    "~/Applications/colem/colem",
+    "~/.local/share/applications/colem/colem",
+    "~/.local/bin/colem/colem",
+    "~/bin/colem/colem"
+   ]
+  },
+  "windows": {
+   "systempath": [
+    "ColEm.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\ColEm\\ColEm.exe",
+    "%ESPATH%\\..\\Emulators\\ColEm\\ColEm.exe"
+   ]
+  },
+  "android": {
+   "androidpackage": [
+    "com.fms.colem.deluxe/com.fms.emulib.TVActivity",
+    "com.fms.colem/com.fms.emulib.TVActivity"
+   ]
+  }
+ }
+}

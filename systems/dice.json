@@ -1,0 +1,18 @@
+{
+ "systemId": "dice",
+ "runners": [
+  {
+   "emulator": "retroarch",
+   "label": "dice",
+   "os": {
+    "linux": {
+     "core": "dice",
+     "batocera": "libretro/dice"
+    }
+   },
+   "sources": [
+    "batocera"
+   ]
+  }
+ ]
+}

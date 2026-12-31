@@ -1,0 +1,11 @@
+{
+ "id": "snes9x-explus",
+ "name": "Snes9x EX+",
+ "find": {
+  "android": {
+   "androidpackage": [
+    "com.explusalpha.Snes9xPlus/com.imagine.BaseActivity"
+   ]
+  }
+ }
+}

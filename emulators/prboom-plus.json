@@ -1,0 +1,25 @@
+{
+ "id": "prboom-plus",
+ "name": "PrBoom+",
+ "find": {
+  "linux": {
+   "systempath": [
+    "prboom-plus"
+   ]
+  },
+  "windows": {
+   "systempath": [
+    "prboom-plus.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\prboom-plus\\prboom-plus.exe",
+    "%ESPATH%\\..\\Emulators\\prboom-plus\\prboom-plus.exe"
+   ]
+  },
+  "macos": {
+   "staticpath": [
+    "/Applications/PrBoom-Plus.app/Contents/MacOS/PrBoom-Plus"
+   ]
+  }
+ }
+}

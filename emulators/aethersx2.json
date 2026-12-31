@@ -1,0 +1,11 @@
+{
+ "id": "aethersx2",
+ "name": "AetherSX2",
+ "find": {
+  "macos": {
+   "staticpath": [
+    "/Applications/AetherSX2.app/Contents/MacOS/AetherSX2"
+   ]
+  }
+ }
+}

@@ -1,0 +1,11 @@
+{
+ "id": "virtual-virtual-boy",
+ "name": "Virtual Virtual Boy",
+ "find": {
+  "android": {
+   "androidpackage": [
+    "com.simongellis.vvb/.MainActivity"
+   ]
+  }
+ }
+}

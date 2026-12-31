@@ -1,0 +1,11 @@
+{
+ "id": "xenios",
+ "name": "XeniOS",
+ "find": {
+  "macos": {
+   "staticpath": [
+    "/Applications/XeniOS.app/Contents/MacOS/xenios"
+   ]
+  }
+ }
+}

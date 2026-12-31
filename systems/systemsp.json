@@ -1,0 +1,30 @@
+{
+ "systemId": "systemsp",
+ "runners": [
+  {
+   "emulator": "flycast",
+   "label": "Flycast",
+   "os": {
+    "linux": {
+     "batocera": "flycast"
+    }
+   },
+   "sources": [
+    "batocera"
+   ]
+  },
+  {
+   "emulator": "retroarch",
+   "label": "flycast",
+   "os": {
+    "linux": {
+     "core": "flycast",
+     "batocera": "libretro/flycast"
+    }
+   },
+   "sources": [
+    "batocera"
+   ]
+  }
+ ]
+}

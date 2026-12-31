@@ -1,0 +1,15 @@
+{
+ "id": "applewin",
+ "name": "AppleWin",
+ "find": {
+  "windows": {
+   "systempath": [
+    "AppleWin.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\AppleWin\\AppleWin.exe",
+    "%ESPATH%\\..\\Emulators\\AppleWin\\AppleWin.exe"
+   ]
+  }
+ }
+}

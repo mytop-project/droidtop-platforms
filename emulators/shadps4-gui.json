@@ -1,0 +1,29 @@
+{
+ "id": "shadps4-gui",
+ "name": "shadPS4 [GUI] Game Serial",
+ "find": {
+  "linux": {
+   "staticpath": [
+    "~/Applications/shadPS4QtLauncher*.AppImage",
+    "~/AppImages/shadPS4QtLauncher*.AppImage",
+    "~/.local/share/applications/shadPS4QtLauncher*.AppImage",
+    "~/.local/bin/shadPS4QtLauncher*.AppImage",
+    "~/bin/shadPS4QtLauncher*.AppImage"
+   ]
+  },
+  "windows": {
+   "systempath": [
+    "shadPS4QtLauncher.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\shadPS4QtLauncher\\shadPS4QtLauncher.exe",
+    "%ESPATH%\\..\\Emulators\\shadPS4QtLauncher\\shadPS4QtLauncher.exe"
+   ]
+  },
+  "macos": {
+   "staticpath": [
+    "/Applications/shadPS4QtLauncher.app/Contents/MacOS/shadPS4QtLauncher"
+   ]
+  }
+ }
+}

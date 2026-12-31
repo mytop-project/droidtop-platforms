@@ -1,0 +1,93 @@
+{
+ "systemId": "symbian",
+ "runners": [
+  {
+   "emulator": "eka2l1",
+   "label": "EKA2L1 [Nokia N-Gage] (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_EKA2L1% --fullscreen --device RH-29 --run \"%BASENAME%\"",
+     "default": true
+    },
+    "windows": {
+     "command": "%STARTDIR%=%EMUDIR% %EMULATOR_EKA2L1% --fullscreen --device RH-29 --run \"%BASENAME%\"",
+     "default": true
+    },
+    "macos": {
+     "command": "%EMULATOR_EKA2L1% --fullscreen --device RH-29 --run \"%BASENAME%\"",
+     "default": true
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "eka2l1",
+   "label": "EKA2L1 [Nokia N70] (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_EKA2L1% --fullscreen --device RM-84 --run \"%BASENAME%\""
+    },
+    "windows": {
+     "command": "%STARTDIR%=%EMUDIR% %EMULATOR_EKA2L1% --fullscreen --device RM-84 --run \"%BASENAME%\""
+    },
+    "macos": {
+     "command": "%EMULATOR_EKA2L1% --fullscreen --device RM-84 --run \"%BASENAME%\""
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "eka2l1",
+   "label": "EKA2L1 [Nokia N97] (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_EKA2L1% --fullscreen --device RM-507 --run \"%BASENAME%\""
+    },
+    "windows": {
+     "command": "%STARTDIR%=%EMUDIR% %EMULATOR_EKA2L1% --fullscreen --device RM-507 --run \"%BASENAME%\""
+    },
+    "macos": {
+     "command": "%EMULATOR_EKA2L1% --fullscreen --device RM-507 --run \"%BASENAME%\""
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "eka2l1",
+   "label": "EKA2L1 [Custom device] (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_EKA2L1% --fullscreen --device %INJECT%=%BASENAME%.device --run \"%BASENAME%\""
+    },
+    "windows": {
+     "command": "%STARTDIR%=%EMUDIR% %EMULATOR_EKA2L1% --fullscreen --device %INJECT%=%BASENAME%.device --run \"%BASENAME%\""
+    },
+    "macos": {
+     "command": "%EMULATOR_EKA2L1% --fullscreen --device %INJECT%=%BASENAME%.device --run \"%BASENAME%\""
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "eka2l1",
+   "label": "EKA2L1 (Standalone)",
+   "os": {
+    "android": {
+     "command": "%EMULATOR_EKA2L1% %ACTIVITY_CLEAR_TASK% %ACTIVITY_CLEAR_TOP% %ACTION%=android.intent.action.VIEW %DATA%=%ROMPROVIDER%",
+     "default": true
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  }
+ ]
+}

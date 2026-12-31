@@ -1,0 +1,51 @@
+{
+ "id": "ryujinx",
+ "name": "Ryujinx",
+ "find": {
+  "linux": {
+   "systempath": [
+    "Ryujinx",
+    "Ryujinx.Ava",
+    "ryujinx",
+    "io.github.ryubing.Ryujinx",
+    "org.ryujinx.Ryujinx"
+   ],
+   "staticpath": [
+    "~/Applications/*yujinx*.AppImage",
+    "~/AppImages/*yujinx*.AppImage",
+    "~/.local/share/applications/*yujinx*.AppImage",
+    "~/.local/bin/*yujinx*.AppImage",
+    "~/bin/*yujinx*.AppImage",
+    "/var/lib/flatpak/exports/bin/io.github.ryubing.Ryujinx",
+    "~/.local/share/flatpak/exports/bin/io.github.ryubing.Ryujinx",
+    "/var/lib/flatpak/exports/bin/org.ryujinx.Ryujinx",
+    "~/.local/share/flatpak/exports/bin/org.ryujinx.Ryujinx",
+    "~/Applications/publish/Ryujinx",
+    "~/.local/share/applications/publish/Ryujinx",
+    "~/.local/bin/publish/Ryujinx",
+    "~/bin/publish/Ryujinx",
+    "~/Applications/publish/Ryujinx.Ava",
+    "~/.local/share/applications/publish/Ryujinx.Ava",
+    "~/.local/bin/publish/Ryujinx.Ava",
+    "~/bin/publish/Ryujinx.Ava"
+   ]
+  },
+  "windows": {
+   "systempath": [
+    "Ryujinx.exe",
+    "Ryujinx.Ava.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\ryujinx\\Ryujinx.exe",
+    "%ESPATH%\\Emulators\\ryujinx\\Ryujinx.Ava.exe",
+    "%ESPATH%\\..\\Emulators\\ryujinx\\Ryujinx.exe",
+    "%ESPATH%\\..\\Emulators\\ryujinx\\Ryujinx.Ava.exe"
+   ]
+  },
+  "macos": {
+   "staticpath": [
+    "/Applications/Ryujinx.app/Contents/MacOS/Ryujinx"
+   ]
+  }
+ }
+}

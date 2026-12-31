@@ -1,0 +1,51 @@
+{
+ "id": "xenia",
+ "name": "xenia",
+ "find": {
+  "linux": {
+   "systempath": [
+    "xenia",
+    "xenia_canary"
+   ],
+   "staticpath": [
+    "~/Applications/xenia_canary*.AppImage",
+    "~/AppImages/xenia_canary*.AppImage",
+    "~/.local/share/applications/xenia_canary*.AppImage",
+    "~/.local/bin/xenia_canary*.AppImage",
+    "~/bin/xenia_canary*.AppImage",
+    "~/Applications/Xenia_Canary*.AppImage",
+    "~/AppImages/Xenia_Canary*.AppImage",
+    "~/.local/share/applications/Xenia_Canary*.AppImage",
+    "~/.local/bin/Xenia_Canary*.AppImage",
+    "~/bin/Xenia_Canary*.AppImage",
+    "~/Applications/xenia-canary*.AppImage",
+    "~/AppImages/xenia-canary*.AppImage",
+    "~/.local/share/applications/xenia-canary*.AppImage",
+    "~/.local/bin/xenia-canary*.AppImage",
+    "~/bin/xenia-canary*.AppImage",
+    "~/Applications/xenia/xenia",
+    "~/.local/share/applications/xenia/xenia",
+    "~/.local/bin/xenia/xenia",
+    "~/bin/xenia/xenia",
+    "~/Applications/xenia/xenia_canary",
+    "~/.local/share/applications/xenia/xenia_canary",
+    "~/.local/bin/xenia/xenia_canary",
+    "~/bin/xenia/xenia_canary"
+   ]
+  },
+  "windows": {
+   "systempath": [
+    "xenia.exe",
+    "xenia_canary.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\xenia\\xenia.exe",
+    "%ESPATH%\\..\\Emulators\\xenia\\xenia.exe",
+    "%ESPATH%\\Emulators\\xenia_canary\\xenia_canary.exe",
+    "%ESPATH%\\..\\Emulators\\xenia_canary\\xenia_canary.exe",
+    "%ESPATH%\\Emulators\\XeniaManager\\Emulators\\Xenia Canary\\xenia_canary.exe",
+    "%ESPATH%\\..\\Emulators\\XeniaManager\\Emulators\\Xenia Canary\\xenia_canary.exe"
+   ]
+  }
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "systemId": "c128",
+ "runners": [
+  {
+   "emulator": "vice",
+   "label": "vice",
+   "os": {
+    "linux": {
+     "batocera": "vice"
+    }
+   },
+   "sources": [
+    "batocera"
+   ]
+  },
+  {
+   "emulator": "retroarch",
+   "label": "vice_x128",
+   "os": {
+    "linux": {
+     "core": "vice_x128",
+     "batocera": "libretro/vice_x128"
+    }
+   },
+   "sources": [
+    "batocera"
+   ]
+  }
+ ]
+}

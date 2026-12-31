@@ -1,0 +1,36 @@
+{
+ "id": "dosbox-x",
+ "name": "DOSBox-X",
+ "find": {
+  "linux": {
+   "systempath": [
+    "dosbox-x",
+    "com.dosbox_x.DOSBox-X"
+   ],
+   "staticpath": [
+    "/var/lib/flatpak/exports/bin/com.dosbox_x.DOSBox-X",
+    "~/.local/share/flatpak/exports/bin/com.dosbox_x.DOSBox-X"
+   ]
+  },
+  "windows": {
+   "winregistryvalue": [
+    "SOFTWARE\\DOSBox-X\\Path|\\dosbox-x.exe"
+   ],
+   "systempath": [
+    "dosbox-x.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\DOSBox-X\\dosbox-x.exe",
+    "%ESPATH%\\..\\Emulators\\DOSBox-X\\dosbox-x.exe"
+   ]
+  },
+  "macos": {
+   "staticpath": [
+    "/Applications/dosbox-x.app/Contents/MacOS/dosbox-x",
+    "/Applications/dosbox-x.app/Contents/MacOS/DosBox",
+    "/opt/homebrew/bin/dosbox-x",
+    "/usr/local/bin/dosbox-x"
+   ]
+  }
+ }
+}

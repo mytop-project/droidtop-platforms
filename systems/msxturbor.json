@@ -1,0 +1,86 @@
+{
+ "systemId": "msxturbor",
+ "runners": [
+  {
+   "emulator": "retroarch",
+   "label": "blueMSX",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/bluemsx_libretro.so %ROM%",
+     "core": "bluemsx",
+     "default": true,
+     "batocera": "libretro/bluemsx"
+    },
+    "windows": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%\\bluemsx_libretro.dll %ROM%",
+     "core": "bluemsx",
+     "default": true
+    },
+    "macos": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/bluemsx_libretro.dylib %ROM%",
+     "core": "bluemsx",
+     "default": true
+    },
+    "android": {
+     "command": "%EMULATOR_RETROARCH% %EXTRA_CONFIGFILE%=%EXTERNALDATA%/Android/data/%ANDROIDPACKAGE%/files/retroarch.cfg %EXTRA_LIBRETRO%=%INTERNALDATA%/%ANDROIDPACKAGE%/cores/bluemsx_libretro_android.so %EXTRA_ROM%=%ROM%",
+     "core": "bluemsx",
+     "default": true
+    }
+   },
+   "sources": [
+    "es-de",
+    "batocera"
+   ]
+  },
+  {
+   "emulator": "openmsx",
+   "label": "openMSX (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_OPENMSX% -machine Panasonic_FS-A1GT %INJECT%=%BASENAME%.commands %ROM%",
+     "batocera": "openmsx"
+    },
+    "windows": {
+     "command": "%EMULATOR_OPENMSX% -machine Panasonic_FS-A1GT %INJECT%=%BASENAME%.commands %ROM%"
+    },
+    "macos": {
+     "command": "%EMULATOR_OPENMSX% -machine Panasonic_FS-A1GT %INJECT%=%BASENAME%.commands %ROM%"
+    }
+   },
+   "sources": [
+    "es-de",
+    "batocera"
+   ]
+  },
+  {
+   "emulator": "openmsx",
+   "label": "openMSX No Machine (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_OPENMSX% %INJECT%=%BASENAME%.commands %ROM%"
+    },
+    "windows": {
+     "command": "%EMULATOR_OPENMSX% %INJECT%=%BASENAME%.commands %ROM%"
+    },
+    "macos": {
+     "command": "%EMULATOR_OPENMSX% %INJECT%=%BASENAME%.commands %ROM%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "msx-emu",
+   "label": "MSX.emu (Standalone)",
+   "os": {
+    "android": {
+     "command": "%EMULATOR_MSX-EMU% %DATA%=%ROMSAF%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  }
+ ]
+}

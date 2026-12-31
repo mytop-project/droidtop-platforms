@@ -1,0 +1,12 @@
+{
+ "id": "aps3e",
+ "name": "aPS3e Game Serial",
+ "find": {
+  "android": {
+   "androidpackage": [
+    "aenu.aps3e.premium/aenu.aps3e.EmulatorActivity",
+    "aenu.aps3e/aenu.aps3e.EmulatorActivity"
+   ]
+  }
+ }
+}

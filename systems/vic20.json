@@ -1,0 +1,56 @@
+{
+ "systemId": "vic20",
+ "runners": [
+  {
+   "emulator": "retroarch",
+   "label": "VICE xvic",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/vice_xvic_libretro.so %ROM%",
+     "core": "vice_xvic",
+     "default": true,
+     "batocera": "libretro/vice_xvic"
+    },
+    "windows": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%\\vice_xvic_libretro.dll %ROM%",
+     "core": "vice_xvic",
+     "default": true
+    },
+    "macos": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/vice_xvic_libretro.dylib %ROM%",
+     "core": "vice_xvic",
+     "default": true
+    },
+    "android": {
+     "command": "%EMULATOR_RETROARCH% %EXTRA_CONFIGFILE%=%EXTERNALDATA%/Android/data/%ANDROIDPACKAGE%/files/retroarch.cfg %EXTRA_LIBRETRO%=%INTERNALDATA%/%ANDROIDPACKAGE%/cores/vice_xvic_libretro_android.so %EXTRA_ROM%=%ROM%",
+     "core": "vice_xvic",
+     "default": true
+    }
+   },
+   "sources": [
+    "es-de",
+    "batocera"
+   ]
+  },
+  {
+   "emulator": "vice-xvic",
+   "label": "VICE xvic (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_VICE-XVIC% %ROM%",
+     "batocera": "vice"
+    },
+    "windows": {
+     "command": "%EMULATOR_VICE-XVIC% %ROM%"
+    },
+    "macos": {
+     "command": "%EMULATOR_VICE-XVIC% %ROM%"
+    }
+   },
+   "sources": [
+    "es-de",
+    "batocera"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "systemId": "fmtowns",
+ "runners": [
+  {
+   "emulator": "retroarch",
+   "label": "MAME - Current",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/mame_libretro.so \"fmtownshr -rompath \\\"%GAMEDIRRAW%;%ROMPATH%/fmtowns\\\" -cdrom \\\"%GAMEDIRRAW%/%FILENAME%\\\"\"",
+     "core": "mame",
+     "default": true,
+     "batocera": "libretro/mame"
+    },
+    "windows": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%\\mame_libretro.dll \"fmtownshr -rompath \\\"%GAMEDIRRAW%;%ROMPATH%\\fmtowns\\\" -cdrom \\\"%GAMEDIRRAW%\\%FILENAME%\\\"\"",
+     "core": "mame",
+     "default": true
+    },
+    "macos": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/mame_libretro.dylib \"fmtownshr -rompath \\\"%GAMEDIRRAW%;%ROMPATH%/fmtowns\\\" -cdrom \\\"%GAMEDIRRAW%/%FILENAME%\\\"\"",
+     "core": "mame",
+     "default": true
+    }
+   },
+   "sources": [
+    "es-de",
+    "batocera"
+   ]
+  },
+  {
+   "emulator": "mame",
+   "label": "MAME (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%STARTDIR%=~/.mame %EMULATOR_MAME% -rompath %GAMEDIR%\\;%ROMPATH%/fmtowns fmtownshr -cdrom %ROM%",
+     "batocera": "mame"
+    },
+    "windows": {
+     "command": "%HIDEWINDOW% %STARTDIR%=%EMUDIR% %EMULATOR_MAME% -rompath %GAMEDIR%\\;%ROMPATH%\\fmtowns fmtownshr -cdrom %ROM%"
+    },
+    "macos": {
+     "command": "%STARTDIR%=~/.mame %EMULATOR_MAME% -rompath %GAMEDIR%\\;%ROMPATH%/fmtowns fmtownshr -cdrom %ROM%"
+    }
+   },
+   "sources": [
+    "es-de",
+    "batocera"
+   ]
+  },
+  {
+   "emulator": "tsugaru",
+   "label": "Tsugaru (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_TSUGARU% %EMUDIR%/roms -HOSTSHORTCUT ESC 0 0 FORCEQUIT -FULLSCREEN -CD %ROM% %INJECT%=%BASENAME%.cfg",
+     "batocera": "tsugaru"
+    },
+    "windows": {
+     "command": "%EMULATOR_TSUGARU% %EMUDIR%\\roms -HOSTSHORTCUT ESC 0 0 FORCEQUIT -FULLSCREEN -CD %ROM% %INJECT%=%BASENAME%.cfg"
+    }
+   },
+   "sources": [
+    "es-de",
+    "batocera"
+   ]
+  },
+  {
+   "emulator": "mame4droid-current",
+   "label": "MAME4droid Current (Standalone)",
+   "os": {
+    "android": {
+     "command": "%EMULATOR_MAME4DROID-CURRENT% %ACTION%=android.intent.action.VIEW %EXTRA_cli_params%=\"-rompath '%GAMEDIRRAW%;%ROMPATHRAW%/fmtowns' -cdrom '%ROMRAW%'\" %DATA%=fmtownshr",
+     "default": true
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  }
+ ]
+}

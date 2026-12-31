@@ -1,0 +1,22 @@
+{
+ "id": "sm2-emu",
+ "name": "sm2-emu",
+ "find": {
+  "linux": {
+   "systempath": [
+    "sm2-emu"
+   ],
+   "staticpath": [
+    "~/Applications/sm2-emu-x86_64*.AppImage",
+    "~/AppImages/sm2-emu-x86_64*.AppImage",
+    "~/.local/share/applications/sm2-emu-x86_64*.AppImage",
+    "~/.local/bin/sm2-emu-x86_64*.AppImage",
+    "~/bin/sm2-emu-x86_64*.AppImage",
+    "~/Applications/sm2-emu/bin/sm2-emu",
+    "~/.local/share/applications/sm2-emu/bin/sm2-emu",
+    "~/.local/bin/sm2-emu/bin/sm2-emu",
+    "~/bin/sm2-emu/bin/sm2-emu"
+   ]
+  }
+ }
+}

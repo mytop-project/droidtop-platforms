@@ -1,0 +1,29 @@
+{
+ "id": "finalburn-neo",
+ "name": "FinalBurn Neo",
+ "find": {
+  "linux": {
+   "systempath": [
+    "fbneo"
+   ],
+   "staticpath": [
+    "~/Applications/fbneo/fbneo",
+    "~/.local/share/applications/fbneo/fbneo",
+    "~/.local/bin/fbneo/fbneo",
+    "~/bin/fbneo/fbneo"
+   ]
+  },
+  "windows": {
+   "systempath": [
+    "fbneo64.exe",
+    "fbneo.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\fbneo\\fbneo64.exe",
+    "%ESPATH%\\Emulators\\fbneo\\fbneo.exe",
+    "%ESPATH%\\..\\Emulators\\fbneo\\fbneo64.exe",
+    "%ESPATH%\\..\\Emulators\\fbneo\\fbneo.exe"
+   ]
+  }
+ }
+}

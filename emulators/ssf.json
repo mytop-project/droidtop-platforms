@@ -1,0 +1,15 @@
+{
+ "id": "ssf",
+ "name": "SSF",
+ "find": {
+  "windows": {
+   "systempath": [
+    "SSF.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\SSF\\SSF.exe",
+    "%ESPATH%\\..\\Emulators\\SSF\\SSF.exe"
+   ]
+  }
+ }
+}

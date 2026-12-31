@@ -1,0 +1,56 @@
+{
+ "systemId": "openbor",
+ "runners": [
+  {
+   "emulator": "os-shell",
+   "label": "OpenBOR (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%STARTDIR%=%GAMEDIR% %EMULATOR_OS-SHELL% -c \"%ROM%\"",
+     "default": true
+    },
+    "windows": {
+     "command": "%HIDEWINDOW% %ESCAPESPECIALS% %STARTDIR%=%GAMEDIR% %EMULATOR_OS-SHELL% /C %ROM%",
+     "default": true
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "openbor",
+   "label": "OpenBOR (Standalone)",
+   "os": {
+    "macos": {
+     "command": "%EMULATOR_OPENBOR% %INJECT%=%BASENAME%.commands --pak %ROM%",
+     "default": true
+    },
+    "android": {
+     "command": "%EMULATOR_OPENBOR% %ACTION%=android.intent.action.MAIN",
+     "default": true
+    },
+    "linux": {
+     "batocera": "openbor/openbor7530"
+    }
+   },
+   "sources": [
+    "es-de",
+    "batocera"
+   ]
+  },
+  {
+   "emulator": "retroarch",
+   "label": "anybor",
+   "os": {
+    "linux": {
+     "core": "anybor",
+     "batocera": "libretro/anybor"
+    }
+   },
+   "sources": [
+    "batocera"
+   ]
+  }
+ ]
+}

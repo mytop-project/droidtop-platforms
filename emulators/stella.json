@@ -1,0 +1,32 @@
+{
+ "id": "stella",
+ "name": "Stella",
+ "find": {
+  "linux": {
+   "systempath": [
+    "stella",
+    "io.github.stella_emu.Stella"
+   ],
+   "staticpath": [
+    "/var/lib/flatpak/exports/bin/io.github.stella_emu.Stella",
+    "~/.local/share/flatpak/exports/bin/io.github.stella_emu.Stella"
+   ]
+  },
+  "windows": {
+   "systempath": [
+    "Stella.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\Stella\\64-bit\\Stella.exe",
+    "%ESPATH%\\..\\Emulators\\Stella\\64-bit\\Stella.exe"
+   ]
+  },
+  "macos": {
+   "staticpath": [
+    "/Applications/Stella.app/Contents/MacOS/Stella",
+    "/opt/homebrew/bin/Stella",
+    "/usr/local/bin/Stella"
+   ]
+  }
+ }
+}

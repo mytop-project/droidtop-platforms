@@ -1,0 +1,18 @@
+{
+ "systemId": "zc210",
+ "runners": [
+  {
+   "emulator": "retroarch",
+   "label": "zc210",
+   "os": {
+    "linux": {
+     "core": "zc210",
+     "batocera": "libretro/zc210"
+    }
+   },
+   "sources": [
+    "batocera"
+   ]
+  }
+ ]
+}

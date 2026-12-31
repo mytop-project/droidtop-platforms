@@ -1,0 +1,11 @@
+{
+ "id": "c64-emu",
+ "name": "C64.emu",
+ "find": {
+  "android": {
+   "androidpackage": [
+    "com.explusalpha.C64Emu/com.imagine.BaseActivity"
+   ]
+  }
+ }
+}

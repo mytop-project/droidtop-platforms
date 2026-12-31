@@ -1,0 +1,31 @@
+{
+ "id": "pcsx2-legacy",
+ "name": "PCSX2 Legacy",
+ "find": {
+  "linux": {
+   "systempath": [
+    "PCSX2",
+    "pcsx2",
+    "net.pcsx2.PCSX2"
+   ],
+   "staticpath": [
+    "/var/lib/flatpak/exports/bin/net.pcsx2.PCSX2",
+    "~/.local/share/flatpak/exports/bin/net.pcsx2.PCSX2"
+   ]
+  },
+  "windows": {
+   "winregistryvalue": [
+    "SOFTWARE\\PCSX2\\Install_Dir|\\pcsx2.exe"
+   ],
+   "systempath": [
+    "pcsx2.exe"
+   ],
+   "staticpath": [
+    "C:\\Program Files (x86)\\PCSX2\\pcsx2.exe",
+    "D:\\Program Files (x86)\\PCSX2\\pcsx2.exe",
+    "%ESPATH%\\Emulators\\PCSX2\\pcsx2.exe",
+    "%ESPATH%\\..\\Emulators\\PCSX2\\pcsx2.exe"
+   ]
+  }
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "id": "punes",
+ "name": "puNES",
+ "find": {
+  "linux": {
+   "systempath": [
+    "punes",
+    "io.github.punesemu.puNES"
+   ],
+   "staticpath": [
+    "~/Applications/punes/punes",
+    "~/.local/share/applications/punes/punes",
+    "~/.local/bin/punes/punes",
+    "~/bin/punes/punes",
+    "/var/lib/flatpak/exports/bin/io.github.punesemu.puNES",
+    "~/.local/share/flatpak/exports/bin/io.github.punesemu.puNES"
+   ]
+  },
+  "windows": {
+   "systempath": [
+    "punes64.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\punes\\punes64.exe",
+    "%ESPATH%\\..\\Emulators\\punes\\punes64.exe"
+   ]
+  }
+ }
+}

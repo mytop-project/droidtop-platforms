@@ -1,0 +1,35 @@
+{
+ "id": "ares",
+ "name": "ares",
+ "find": {
+  "linux": {
+   "systempath": [
+    "ares",
+    "dev.ares.ares"
+   ],
+   "staticpath": [
+    "~/Applications/ares*.AppImage",
+    "~/AppImages/ares*.AppImage",
+    "~/.local/share/applications/ares*.AppImage",
+    "~/.local/bin/ares*.AppImage",
+    "~/bin/ares*.AppImage",
+    "/var/lib/flatpak/exports/bin/dev.ares.ares",
+    "~/.local/share/flatpak/exports/bin/dev.ares.ares"
+   ]
+  },
+  "windows": {
+   "systempath": [
+    "ares.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\ares\\ares.exe",
+    "%ESPATH%\\..\\Emulators\\ares\\ares.exe"
+   ]
+  },
+  "macos": {
+   "staticpath": [
+    "/Applications/ares.app/Contents/MacOS/ares"
+   ]
+  }
+ }
+}

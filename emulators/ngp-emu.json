@@ -1,0 +1,11 @@
+{
+ "id": "ngp-emu",
+ "name": "NGP.emu",
+ "find": {
+  "android": {
+   "androidpackage": [
+    "com.explusalpha.NgpEmu/com.imagine.BaseActivity"
+   ]
+  }
+ }
+}

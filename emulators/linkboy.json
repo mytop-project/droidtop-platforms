@@ -1,0 +1,11 @@
+{
+ "id": "linkboy",
+ "name": "Linkboy",
+ "find": {
+  "android": {
+   "androidpackage": [
+    "com.pixelrespawn.linkboy/.EmulatorActivity"
+   ]
+  }
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "id": "speccy",
+ "name": "Speccy",
+ "find": {
+  "android": {
+   "androidpackage": [
+    "com.fms.speccy.deluxe/com.fms.emulib.TVActivity",
+    "com.fms.speccy/com.fms.emulib.TVActivity"
+   ]
+  }
+ }
+}

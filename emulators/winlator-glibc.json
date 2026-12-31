@@ -1,0 +1,11 @@
+{
+ "id": "winlator-glibc",
+ "name": "Winlator Cmod Glibc",
+ "find": {
+  "android": {
+   "androidpackage": [
+    "com.winlator/.XServerDisplayActivity"
+   ]
+  }
+ }
+}

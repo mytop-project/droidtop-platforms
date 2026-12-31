@@ -1,0 +1,11 @@
+{
+ "id": "ines",
+ "name": "iNES",
+ "find": {
+  "android": {
+   "androidpackage": [
+    "com.fms.ines.free/com.fms.emulib.TVActivity"
+   ]
+  }
+ }
+}

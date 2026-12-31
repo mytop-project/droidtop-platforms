@@ -1,0 +1,11 @@
+{
+ "id": "msx-emu",
+ "name": "MSX.emu",
+ "find": {
+  "android": {
+   "androidpackage": [
+    "com.explusalpha.MsxEmu/com.imagine.BaseActivity"
+   ]
+  }
+ }
+}

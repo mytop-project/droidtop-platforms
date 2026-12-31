@@ -1,0 +1,36 @@
+{
+ "id": "rpcs3",
+ "name": "RPCS3 Game Serial",
+ "find": {
+  "linux": {
+   "systempath": [
+    "rpcs3",
+    "rpcs3-emu.rpcs3",
+    "net.rpcs3.RPCS3"
+   ],
+   "staticpath": [
+    "~/Applications/rpcs3*.AppImage",
+    "~/AppImages/rpcs3*.AppImage",
+    "~/.local/share/applications/rpcs3*.AppImage",
+    "~/.local/bin/rpcs3*.AppImage",
+    "~/bin/rpcs3*.AppImage",
+    "/var/lib/flatpak/exports/bin/net.rpcs3.RPCS3",
+    "~/.local/share/flatpak/exports/bin/net.rpcs3.RPCS3"
+   ]
+  },
+  "windows": {
+   "systempath": [
+    "rpcs3.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\RPCS3\\rpcs3.exe",
+    "%ESPATH%\\..\\Emulators\\RPCS3\\rpcs3.exe"
+   ]
+  },
+  "macos": {
+   "staticpath": [
+    "/Applications/RPCS3.app/Contents/MacOS/rpcs3"
+   ]
+  }
+ }
+}

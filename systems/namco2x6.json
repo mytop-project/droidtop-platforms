@@ -1,0 +1,17 @@
+{
+ "systemId": "namco2x6",
+ "runners": [
+  {
+   "emulator": "pcsx2x6",
+   "label": "PCSX2x6",
+   "os": {
+    "linux": {
+     "batocera": "pcsx2x6"
+    }
+   },
+   "sources": [
+    "batocera"
+   ]
+  }
+ ]
+}

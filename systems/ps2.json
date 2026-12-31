@@ -1,0 +1,265 @@
+{
+ "systemId": "ps2",
+ "runners": [
+  {
+   "emulator": "retroarch",
+   "label": "PCEE2",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/pcee2_libretro.so %ROM%",
+     "core": "pcee2",
+     "default": true
+    },
+    "windows": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%\\pcee2_libretro.dll %ROM%",
+     "core": "pcee2",
+     "default": true
+    },
+    "macos": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/pcee2_libretro.dylib %ROM%",
+     "core": "pcee2",
+     "default": true
+    },
+    "android": {
+     "command": "%EMULATOR_RETROARCH% %EXTRA_CONFIGFILE%=%EXTERNALDATA%/Android/data/%ANDROIDPACKAGE%/files/retroarch.cfg %EXTRA_LIBRETRO%=%INTERNALDATA%/%ANDROIDPACKAGE%/cores/pcee2_libretro_android.so %EXTRA_ROM%=%ROM%",
+     "core": "pcee2",
+     "default": true
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "retroarch",
+   "label": "LRPS2",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/pcsx2_libretro.so %ROM%",
+     "core": "pcsx2",
+     "batocera": "libretro/pcsx2"
+    },
+    "windows": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%\\pcsx2_libretro.dll %ROM%",
+     "core": "pcsx2"
+    },
+    "macos": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/pcsx2_libretro.dylib %ROM%",
+     "core": "pcsx2"
+    },
+    "android": {
+     "command": "%EMULATOR_RETROARCH% %EXTRA_CONFIGFILE%=%EXTERNALDATA%/Android/data/%ANDROIDPACKAGE%/files/retroarch.cfg %EXTRA_LIBRETRO%=%INTERNALDATA%/%ANDROIDPACKAGE%/cores/pcsx2_libretro_android.so %EXTRA_ROM%=%ROM%",
+     "core": "pcsx2"
+    }
+   },
+   "sources": [
+    "es-de",
+    "batocera"
+   ]
+  },
+  {
+   "emulator": "retroarch",
+   "label": "PCSX2",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/pcsx2_libretro.so %ROM%",
+     "core": "pcsx2"
+    },
+    "windows": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%\\pcsx2_libretro.dll %ROM%",
+     "core": "pcsx2"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "pcsx2",
+   "label": "PCSX2 (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_PCSX2% -batch %ROM%",
+     "batocera": "pcsx2"
+    },
+    "windows": {
+     "command": "%EMULATOR_PCSX2% -batch %ROM%"
+    },
+    "macos": {
+     "command": "%EMULATOR_PCSX2% -batch %ROM%"
+    }
+   },
+   "sources": [
+    "es-de",
+    "batocera"
+   ]
+  },
+  {
+   "emulator": "pcsx2-legacy",
+   "label": "PCSX2 Legacy (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_PCSX2-LEGACY% --nogui %ROM%"
+    },
+    "windows": {
+     "command": "%EMULATOR_PCSX2-LEGACY% --nogui %ROM%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "play",
+   "label": "Play! (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_PLAY!% --fullscreen --disc %ROM%"
+    },
+    "windows": {
+     "command": "%STARTDIR%=%EMUDIR% %EMULATOR_PLAY!% --fullscreen --disc %ROM%"
+    },
+    "macos": {
+     "command": "%EMULATOR_PLAY!% --fullscreen --disc %ROM%"
+    },
+    "android": {
+     "command": "%EMULATOR_PLAY!% %ACTION%=android.intent.action.VIEW %DATA%=%ROMSAF%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "os-shell",
+   "label": "Shortcut or script",
+   "os": {
+    "linux": {
+     "command": "%ENABLESHORTCUTS% %EMULATOR_OS-SHELL% %ROM%"
+    },
+    "windows": {
+     "command": "%HIDEWINDOW% %ESCAPESPECIALS% %EMULATOR_OS-SHELL% /C %ROM%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "pcsx2",
+   "label": "PCSX2 Legacy (Standalone)",
+   "os": {
+    "macos": {
+     "command": "%EMULATOR_PCSX2% --nogui %ROM%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "aethersx2",
+   "label": "AetherSX2 (Standalone)",
+   "os": {
+    "macos": {
+     "command": "%EMULATOR_AETHERSX2% -batch %ROM%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "armsx2",
+   "label": "ARMSX2 (Standalone)",
+   "os": {
+    "macos": {
+     "command": "%EMULATOR_ARMSX2% %ROM%"
+    },
+    "android": {
+     "command": "%EMULATOR_ARMSX2% %ACTION%=android.intent.action.VIEW %DATA%=%ROMSAF%"
+    },
+    "linux": {
+     "batocera": "armsx2"
+    }
+   },
+   "sources": [
+    "es-de",
+    "batocera"
+   ]
+  },
+  {
+   "emulator": "nethersx2",
+   "label": "NetherSX2 (Standalone)",
+   "os": {
+    "android": {
+     "command": "%EMULATOR_NETHERSX2% %ACTIVITY_CLEAR_TASK% %ACTIVITY_CLEAR_TOP% %ACTION%=android.intent.action.MAIN %EXTRA_bootPath%=%ROMSAF%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "nethersx2-turnip",
+   "label": "NetherSX2-Turnip (Standalone)",
+   "os": {
+    "android": {
+     "command": "%EMULATOR_NETHERSX2-TURNIP% %ACTIVITY_CLEAR_TASK% %ACTIVITY_CLEAR_TOP% %ACTION%=android.intent.action.MAIN %EXTRA_bootPath%=%ROMSAF%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "nethersx2-turnip-classic",
+   "label": "NetherSX2-Turnip Classic (Standalone)",
+   "os": {
+    "android": {
+     "command": "%EMULATOR_NETHERSX2-TURNIP-CLASSIC% %ACTIVITY_CLEAR_TASK% %ACTIVITY_CLEAR_TOP% %ACTION%=android.intent.action.MAIN %EXTRA_bootPath%=%ROMSAF%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "nethersx2",
+   "label": "AetherSX2 (Standalone)",
+   "os": {
+    "android": {
+     "command": "%EMULATOR_NETHERSX2% %ACTIVITY_CLEAR_TASK% %ACTIVITY_CLEAR_TOP% %ACTION%=android.intent.action.MAIN %EXTRA_bootPath%=%ROMSAF%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "emucorex",
+   "label": "EmuCoreX (Standalone)",
+   "os": {
+    "android": {
+     "command": "%EMULATOR_EMUCOREX% %ACTIVITY_CLEAR_TASK% %ACTION%=android.intent.action.VIEW %DATA%=%ROMSAF%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "retroarch",
+   "label": "play",
+   "os": {
+    "linux": {
+     "core": "play",
+     "batocera": "libretro/play"
+    }
+   },
+   "sources": [
+    "batocera"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "id": "hakux",
+ "name": "hakuX",
+ "find": {
+  "android": {
+   "androidpackage": [
+    "com.rfandango.haku_x/.LauncherActivity"
+   ]
+  }
+ }
+}

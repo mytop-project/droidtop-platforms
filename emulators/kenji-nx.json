@@ -1,0 +1,11 @@
+{
+ "id": "kenji-nx",
+ "name": "Kenji-NX",
+ "find": {
+  "android": {
+   "androidpackage": [
+    "org.kenjinx.android/.MainActivity"
+   ]
+  }
+ }
+}

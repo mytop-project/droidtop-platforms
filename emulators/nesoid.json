@@ -1,0 +1,11 @@
+{
+ "id": "nesoid",
+ "name": "Nesoid",
+ "find": {
+  "android": {
+   "androidpackage": [
+    "com.androidemu.nes/.EmulatorActivity"
+   ]
+  }
+ }
+}

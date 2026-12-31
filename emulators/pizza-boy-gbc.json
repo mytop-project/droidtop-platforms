@@ -1,0 +1,12 @@
+{
+ "id": "pizza-boy-gbc",
+ "name": "Pizza Boy GBC",
+ "find": {
+  "android": {
+   "androidpackage": [
+    "it.dbtecno.pizzaboypro/it.dbtecno.pizzaboypro.MainActivity",
+    "it.dbtecno.pizzaboy/it.dbtecno.pizzaboy.MainActivity"
+   ]
+  }
+ }
+}

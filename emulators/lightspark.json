@@ -1,0 +1,17 @@
+{
+ "id": "lightspark",
+ "name": "Lightspark",
+ "find": {
+  "linux": {
+   "systempath": [
+    "lightspark"
+   ],
+   "staticpath": [
+    "~/Applications/lightspark/lightspark",
+    "~/.local/share/applications/lightspark/lightspark",
+    "~/.local/bin/lightspark/lightspark",
+    "~/bin/lightspark/lightspark"
+   ]
+  }
+ }
+}

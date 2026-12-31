@@ -1,0 +1,11 @@
+{
+ "id": "jl-mod",
+ "name": "JL-Mod",
+ "find": {
+  "android": {
+   "androidpackage": [
+    "ru.woesss.j2meloader/ru.playsoftware.j2meloader.MainActivity"
+   ]
+  }
+ }
+}

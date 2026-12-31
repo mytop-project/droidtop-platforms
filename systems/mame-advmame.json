@@ -1,0 +1,22 @@
+{
+ "systemId": "mame-advmame",
+ "runners": [
+  {
+   "emulator": "advancemame",
+   "label": "AdvanceMAME (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%STARTDIR%=~/.advance %EMULATOR_ADVANCEMAME% %BASENAME%",
+     "default": true
+    },
+    "windows": {
+     "command": "%STARTDIR%=%EMUDIR% %EMULATOR_ADVANCEMAME% %BASENAME%",
+     "default": true
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  }
+ ]
+}

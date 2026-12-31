@@ -1,0 +1,14 @@
+{
+ "id": "bigpemu-windows",
+ "name": "BigPEmu (Wine)",
+ "find": {
+  "linux": {
+   "staticpath": [
+    "~/Applications/BigPEmu/BigPEmu.exe",
+    "~/.local/share/applications/BigPEmu/BigPEmu.exe",
+    "~/.local/bin/BigPEmu/BigPEmu.exe",
+    "~/bin/BigPEmu/BigPEmu.exe"
+   ]
+  }
+ }
+}

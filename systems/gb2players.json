@@ -1,0 +1,18 @@
+{
+ "systemId": "gb2players",
+ "runners": [
+  {
+   "emulator": "retroarch",
+   "label": "tgbdual",
+   "os": {
+    "linux": {
+     "core": "tgbdual",
+     "batocera": "libretro/tgbdual"
+    }
+   },
+   "sources": [
+    "batocera"
+   ]
+  }
+ ]
+}

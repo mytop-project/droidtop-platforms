@@ -1,0 +1,31 @@
+{
+ "systemId": "megadrive-msu",
+ "runners": [
+  {
+   "emulator": "retroarch",
+   "label": "genesisplusgx",
+   "os": {
+    "linux": {
+     "core": "genesisplusgx",
+     "batocera": "libretro/genesisplusgx"
+    }
+   },
+   "sources": [
+    "batocera"
+   ]
+  },
+  {
+   "emulator": "retroarch",
+   "label": "genesis_plus_gx_wide",
+   "os": {
+    "linux": {
+     "core": "genesis_plus_gx_wide",
+     "batocera": "libretro/genesisplusgx-wide"
+    }
+   },
+   "sources": [
+    "batocera"
+   ]
+  }
+ ]
+}

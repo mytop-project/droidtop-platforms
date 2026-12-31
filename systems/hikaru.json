@@ -1,0 +1,17 @@
+{
+ "systemId": "hikaru",
+ "runners": [
+  {
+   "emulator": "odin",
+   "label": "odin",
+   "os": {
+    "linux": {
+     "batocera": "odin"
+    }
+   },
+   "sources": [
+    "batocera"
+   ]
+  }
+ ]
+}

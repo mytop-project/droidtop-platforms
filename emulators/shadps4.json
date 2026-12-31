@@ -1,0 +1,41 @@
+{
+ "id": "shadps4",
+ "name": "shadPS4 Game Serial",
+ "find": {
+  "linux": {
+   "systempath": [
+    "shadps4"
+   ],
+   "staticpath": [
+    "~/Applications/Shadps4-qt*.AppImage",
+    "~/AppImages/Shadps4-qt*.AppImage",
+    "~/.local/share/applications/Shadps4-qt*.AppImage",
+    "~/.local/bin/Shadps4-qt*.AppImage",
+    "~/bin/Shadps4-qt*.AppImage",
+    "~/Applications/Shadps4-sdl*.AppImage",
+    "~/AppImages/Shadps4-sdl*.AppImage",
+    "~/.local/share/applications/Shadps4-sdl*.AppImage",
+    "~/.local/bin/Shadps4-sdl*.AppImage",
+    "~/bin/Shadps4-sdl*.AppImage",
+    "~/Applications/shadps4/shadps4",
+    "~/.local/share/applications/shadps4/shadps4",
+    "~/.local/bin/shadps4/shadps4",
+    "~/bin/shadps4/shadps4"
+   ]
+  },
+  "windows": {
+   "systempath": [
+    "shadPS4.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\shadPS4\\shadPS4.exe",
+    "%ESPATH%\\..\\Emulators\\shadPS4\\shadPS4.exe"
+   ]
+  },
+  "macos": {
+   "staticpath": [
+    "/Applications/shadps4.app/Contents/MacOS/shadps4"
+   ]
+  }
+ }
+}

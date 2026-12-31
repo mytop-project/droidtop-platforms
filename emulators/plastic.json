@@ -1,0 +1,11 @@
+{
+ "id": "plastic",
+ "name": "Plastic",
+ "find": {
+  "linux": {
+   "systempath": [
+    "plastic"
+   ]
+  }
+ }
+}

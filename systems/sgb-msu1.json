@@ -1,0 +1,31 @@
+{
+ "systemId": "sgb-msu1",
+ "runners": [
+  {
+   "emulator": "retroarch",
+   "label": "bsnes",
+   "os": {
+    "linux": {
+     "core": "bsnes",
+     "batocera": "libretro/bsnes"
+    }
+   },
+   "sources": [
+    "batocera"
+   ]
+  },
+  {
+   "emulator": "retroarch",
+   "label": "bsnes_hd_beta",
+   "os": {
+    "linux": {
+     "core": "bsnes_hd_beta",
+     "batocera": "libretro/bsnes_hd"
+    }
+   },
+   "sources": [
+    "batocera"
+   ]
+  }
+ ]
+}

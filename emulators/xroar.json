@@ -1,0 +1,31 @@
+{
+ "id": "xroar",
+ "name": "XRoar CoCo 2 NTSC",
+ "find": {
+  "linux": {
+   "systempath": [
+    "xroar"
+   ],
+   "staticpath": [
+    "~/Applications/xroar/xroar",
+    "~/.local/share/applications/xroar/xroar",
+    "~/.local/bin/xroar/xroar",
+    "~/bin/xroar/xroar"
+   ]
+  },
+  "windows": {
+   "systempath": [
+    "xroar.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\xroar\\xroar.exe",
+    "%ESPATH%\\..\\Emulators\\xroar\\xroar.exe"
+   ]
+  },
+  "macos": {
+   "staticpath": [
+    "/Applications/XRoar.app/Contents/MacOS/xroar"
+   ]
+  }
+ }
+}

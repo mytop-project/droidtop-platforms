@@ -1,0 +1,16 @@
+{
+ "id": "openbor",
+ "name": "OpenBOR",
+ "find": {
+  "macos": {
+   "staticpath": [
+    "/Applications/OpenBOR Frontend Launcher.app/Contents/MacOS/OpenBORFrontend"
+   ]
+  },
+  "android": {
+   "androidpackage": [
+    "org.openbor.engine/.GameActivity"
+   ]
+  }
+ }
+}

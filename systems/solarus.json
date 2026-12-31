@@ -1,0 +1,28 @@
+{
+ "systemId": "solarus",
+ "runners": [
+  {
+   "emulator": "solarus",
+   "label": "Solarus (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_SOLARUS% %ROM%",
+     "default": true,
+     "batocera": "solarus"
+    },
+    "windows": {
+     "command": "%STARTDIR%=%EMUDIR% %EMULATOR_SOLARUS% %ROM%",
+     "default": true
+    },
+    "macos": {
+     "command": "%EMULATOR_SOLARUS% -fullscreen=yes %ROM%",
+     "default": true
+    }
+   },
+   "sources": [
+    "es-de",
+    "batocera"
+   ]
+  }
+ ]
+}

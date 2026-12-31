@@ -1,0 +1,24 @@
+{
+ "id": "jgenesis",
+ "name": "jgenesis",
+ "find": {
+  "linux": {
+   "staticpath": [
+    "~/Applications/jgenesis-cli*.AppImage",
+    "~/AppImages/jgenesis-cli*.AppImage",
+    "~/.local/share/applications/jgenesis-cli*.AppImage",
+    "~/.local/bin/jgenesis-cli*.AppImage",
+    "~/bin/jgenesis-cli*.AppImage"
+   ]
+  },
+  "windows": {
+   "systempath": [
+    "jgenesis-cli.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\jgenesis\\jgenesis-cli.exe",
+    "%ESPATH%\\..\\Emulators\\jgenesis\\jgenesis-cli.exe"
+   ]
+  }
+ }
+}

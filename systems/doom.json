@@ -1,0 +1,120 @@
+{
+ "systemId": "doom",
+ "runners": [
+  {
+   "emulator": "retroarch",
+   "label": "PrBoom",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/prboom_libretro.so %ROM%",
+     "core": "prboom",
+     "default": true
+    },
+    "windows": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%\\prboom_libretro.dll %ROM%",
+     "core": "prboom",
+     "default": true
+    },
+    "macos": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/prboom_libretro.dylib %ROM%",
+     "core": "prboom",
+     "default": true
+    },
+    "android": {
+     "command": "%EMULATOR_RETROARCH% %EXTRA_CONFIGFILE%=%EXTERNALDATA%/Android/data/%ANDROIDPACKAGE%/files/retroarch.cfg %EXTRA_LIBRETRO%=%INTERNALDATA%/%ANDROIDPACKAGE%/cores/prboom_libretro_android.so %EXTRA_ROM%=%ROM%",
+     "core": "prboom",
+     "default": true
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "prboom-plus",
+   "label": "PrBoom+ (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_PRBOOM-PLUS% -iwad %ROM%"
+    },
+    "windows": {
+     "command": "%EMULATOR_PRBOOM-PLUS% -iwad %ROM%"
+    },
+    "macos": {
+     "command": "%EMULATOR_PRBOOM-PLUS% -iwad %ROM%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "retroarch",
+   "label": "Boom 3",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/boom3_libretro.so %ROM%",
+     "core": "boom3"
+    },
+    "windows": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%\\boom3_libretro.dll %ROM%",
+     "core": "boom3"
+    },
+    "android": {
+     "command": "%EMULATOR_RETROARCH% %EXTRA_CONFIGFILE%=%EXTERNALDATA%/Android/data/%ANDROIDPACKAGE%/files/retroarch.cfg %EXTRA_LIBRETRO%=%INTERNALDATA%/%ANDROIDPACKAGE%/cores/boom3_libretro_android.so %EXTRA_ROM%=%ROM%",
+     "core": "boom3"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "retroarch",
+   "label": "Boom 3 xp",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/boom3_xp_libretro.so %ROM%",
+     "core": "boom3_xp"
+    },
+    "windows": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%\\boom3_xp_libretro.dll %ROM%",
+     "core": "boom3_xp"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "os-shell",
+   "label": "Shortcut or script",
+   "os": {
+    "linux": {
+     "command": "%ENABLESHORTCUTS% %EMULATOR_OS-SHELL% %ROM%"
+    },
+    "windows": {
+     "command": "%HIDEWINDOW% %ESCAPESPECIALS% %EMULATOR_OS-SHELL% /C %ROM%"
+    },
+    "macos": {
+     "command": "%ENABLESHORTCUTS% %EMULATOR_OS-SHELL% %ROM%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "idtech4a",
+   "label": "idTech4A++ (Standalone)",
+   "os": {
+    "android": {
+     "command": "%EMULATOR_IDTECH4A++% %ACTIVITY_CLEAR_TASK% %EXTRA_game%=%INJECT%=%ROM% %EXTRA_command%=%INJECT%=%BASENAME%.commands"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  }
+ ]
+}
