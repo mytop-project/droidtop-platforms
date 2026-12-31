@@ -28,3 +28,23 @@ jobs:
         run: python3 -m unittest discover -s generator -p 'test_aliases.py' -v
       - name: platform compatibility evidence
         run: python3 -m unittest discover -s generator -p 'test_compatibility.py' -v
+      - name: schema and cross-reference checks
+        run: python3 -m unittest discover -s generator -p 'test_references.py' -v
+      # The dataset generators write rows into the tree that build.py composes; their tests keep a regenerated
+      # tree the same shape and order, so a rerun reproduces what consumers bundle.
+      - name: tree writers and dataset generators
+        run: python3 -m unittest discover -s generator -p 'test_tree.py' -v
+      # build.py --check above compares against what is committed; building twice from a clean checkout must also
+      # give the same files (index.json's generatedAt aside), or a consumer pinning a commit could not reproduce it.
+      - name: generated files are reproducible
+        run: |
+          python3 generator/build.py
+          git diff --exit-code -- . ':(exclude)index.json'
+          python3 - <<'PY'
+          import json, subprocess
+          committed = json.loads(subprocess.check_output(["git", "show", "HEAD:index.json"]))
+          built = json.load(open("index.json"))
+          for doc in (committed, built):
+              doc.pop("generatedAt", None)
+          assert committed == built, "index.json differs from the committed one beyond generatedAt"
+          PY

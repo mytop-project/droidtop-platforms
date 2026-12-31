@@ -34,6 +34,8 @@ import re
 import sys
 from datetime import datetime, timezone
 
+import references
+
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 LEGACY_DIR = ROOT / "legacy"
 INDEX_PATH = ROOT / "index.json"
@@ -386,12 +388,16 @@ def name_key(name):
     return re.sub(r"[^0-9a-z]+", "", name.casefold())
 
 
-def alias_problems(platforms):
+def alias_problems(platforms, engine_ids=()):
     """``aliases`` are other names a launcher or an emulator frontend writes for the same system (Lutris's "Super
     Nintendo Entertainment System" for ES-DE's snes). Each is a non-empty text, and none may be another system's id,
-    name or alias once normalised (name_key), or the apps could not tell which system a name means."""
+    name or alias once normalised (name_key), or the apps could not tell which system a name means. Engines are
+    systems too (a player's systemId may name one), so an alias may not be an engine's id either. An alias that
+    repeats the platform's own id, name or another of its aliases says nothing and is refused as a likely slip."""
     problems = []
     owners = {}
+    for engine_id in engine_ids:
+        owners.setdefault(name_key(engine_id), set()).add("engine " + engine_id)
     for _, path, _, platform in platforms:
         for name in (platform.get("id"), platform.get("name")):
             if name:
@@ -403,11 +409,17 @@ def alias_problems(platforms):
         if not isinstance(aliases, list) or not all(isinstance(a, str) and name_key(a) for a in aliases):
             problems.append(path + ": aliases must be a list of non-empty names")
             continue
+        own = {name_key(n) for n in (platform.get("id"), platform.get("name")) if n}
         for alias in aliases:
-            others = owners.get(name_key(alias), set()) - {platform.get("id")}
+            key = name_key(alias)
+            if key in own:
+                problems.append(path + ": the alias " + repr(alias) + " repeats this platform's own id, name or alias")
+                continue
+            own.add(key)
+            others = owners.get(key, set()) - {platform.get("id")}
             if others:
                 problems.append(path + ": the alias " + repr(alias) + " is also a name of " + ", ".join(sorted(others)))
-            owners.setdefault(name_key(alias), set()).add(platform.get("id"))
+            owners.setdefault(key, set()).add(platform.get("id"))
     return problems
 
 
@@ -434,23 +446,23 @@ def compatibility_problems(value):
     return problems
 
 
-def validate(collections):
-    """The rules a single file cannot check for itself.
+def validate(collections, unresolved=None):
+    """The rules a single file cannot check for itself, and the shapes the apps' parsers need (references.py).
 
-    Deliberately NOT here: "every player's systemId is a platform" and "every
-    BIOS set names a platform". The collections come from three independent
-    upstream vocabularies -- ES-DE's system ids (platforms), Batocera's
-    (BIOS), and Daijisho's plus droidtop's own engine ids (players) -- and
-    dozens of real, working rows legitimately name an id no other collection
-    has (`3ds`, `wiiware`, `kirikiri`, `bbc`). A check that fails on those
-    would only teach people to stop running it.
+    A player's systemId must be a platform's or an engine's id, and a BIOS set's id a platform's. The collections
+    come from three independent upstream vocabularies -- ES-DE's system ids (platforms), Batocera's (BIOS), and
+    Daijisho's plus droidtop's own engine ids (players) -- so dozens of existing rows name an id no other
+    collection has (`3ds`, `wiiware`, `bbc`). Those are listed in generator/unresolved-references.json rather than
+    failing the build: a NEW unresolved id fails, and so does a listed one that resolves or is gone, so the list
+    only shrinks. droidtop looks both up by the exact id, so a listed row is one no app offers today.
     """
+    if unresolved is None:
+        unresolved = references.load_unresolved()
     problems = []
     for _, path, _, engine in collections["engines"][1]:
-        if not isinstance(engine.get("detect", []), list):
-            problems.append(path + ": detect must be a list of rules")
         if not isinstance(engine.get("strategies", []), list):
             problems.append(path + ": strategies must be a list")
+        problems.extend(path + ": " + p for p in references.engine_problems(engine))
         if "saves" in engine:
             problems.extend(path + ": " + p for p in saves_problems("engine", engine["saves"]))
         if "runners" in engine:
@@ -471,10 +483,16 @@ def validate(collections):
     for _, path, _, platform in collections["platforms"][1]:
         if not platform.get("name"):
             problems.append(path + ": missing name")
-    problems.extend(alias_problems(collections["platforms"][1]))
+        problems.extend(path + ": " + p for p in references.platform_problems(platform))
+    problems.extend(alias_problems(collections["platforms"][1], [i for i, _, _, _ in collections["engines"][1]]))
     for _, path, _, system in collections["bios"][1]:
-        if not isinstance(system.get("files"), list):
-            problems.append(path + ": files must be a list")
+        problems.extend(path + ": " + p for p in references.bios_problems(system))
+    for _, path, _, device in collections["hardware"][1]:
+        problems.extend(path + ": " + p for p in references.hardware_problems(device))
+    for controller_id, path, _, _ in collections["controllers"][1]:
+        problems.extend(path + ": " + p for p in references.controller_problems(controller_id))
+    problems.extend(references.package_problems(collections["players"][1]))
+    problems.extend(references.reference_problems(collections, unresolved))
     if problems:
         raise SystemExit("\n".join(problems))
 
