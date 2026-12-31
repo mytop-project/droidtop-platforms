@@ -458,6 +458,8 @@ def validate(collections, unresolved=None):
     """
     if unresolved is None:
         unresolved = references.load_unresolved()
+    # A caller may pass only the collections it cares about (the unit tests do); a missing one is empty.
+    collections = {name: collections.get(name, ({}, [])) for name in COLLECTIONS}
     problems = []
     for _, path, _, engine in collections["engines"][1]:
         if not isinstance(engine.get("strategies", []), list):
