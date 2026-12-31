@@ -1,0 +1,34 @@
+name: Immutable plug-in channel checks
+on:
+  push:
+    branches: [develop]
+    paths:
+      - .github/workflows/droidtop-plugin-channel.yml
+      - .github/workflows/plugin-channel-check.yml
+      - tools/plugin_channel_release.py
+      - tools/test_plugin_channel_release.py
+      - tools/plugin_line.py
+      - tools/test_plugin_line.py
+  pull_request:
+    paths:
+      - .github/workflows/droidtop-plugin-channel.yml
+      - .github/workflows/plugin-channel-check.yml
+      - tools/plugin_channel_release.py
+      - tools/test_plugin_channel_release.py
+      - tools/plugin_line.py
+      - tools/test_plugin_line.py
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  native-channel-contract:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - name: Test canonical composition and immutable signed release contract
+        run: |
+          python3 -m unittest discover -s tools -p 'test_plugin_channel_release.py' -v
+          python3 -m unittest discover -s tools -p 'test_plugin_line.py' -v

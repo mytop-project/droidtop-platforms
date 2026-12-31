@@ -1,0 +1,424 @@
+name: Droidtop immutable signed plug-in channel
+
+# Additive release path for canonical unstable/testing/stable composed branches.
+# Legacy droidtop-plugin-bundle.yml remains unchanged for its pinned callers.
+# Keep unsigned build and isolated sign jobs equivalent to the legacy builder;
+# only this final publisher holds contents:write. No moved tags or overwritten
+# release assets. The existing catalog recognizes unstable prerelease tags and
+# testing prereleases; published stable releases are non-prereleases.
+on:
+  workflow_call:
+    inputs:
+      tool-ref:
+        description: Exact oniidroid-platforms commit pinned by this caller.
+        type: string
+        required: true
+      host-ref:
+        description: Exact OniiDroid host API commit used to compile the plug-in.
+        type: string
+        required: true
+      plugin-dir:
+        description: Directory holding build.sh and sign.sh in the calling repository.
+        type: string
+        default: "."
+      prepare-script:
+        description: Optional preparation script relative to plugin-dir.
+        type: string
+        default: ""
+      artifact-name:
+        description: Signed bundle artifact name.
+        type: string
+        default: plugin-bundle
+      payload:
+        description: Paths relative to build/ required by the native sign job.
+        type: string
+        default: classes.jar
+      release-tag-suffix:
+        description: Optional immutable tag suffix for a repository with multiple plug-ins.
+        type: string
+        default: ""
+    secrets:
+      PLUGIN_SIGNING_KEY:
+        description: This plug-in origin private signing key, only for the sign job.
+        required: true
+      PLUGIN_SIGNING_CERT:
+        description: Optional matching origin certificate, only for the sign job.
+        required: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: plugin-channel-${{ github.repository }}-${{ github.ref }}-${{ inputs.release-tag-suffix }}
+  cancel-in-progress: false
+
+env:
+  NDK_VERSION: "27.0.12077973"
+
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: read
+    steps:
+      - name: Validate exact public source inputs
+        env:
+          TOOL_REF: ${{ inputs.tool-ref }}
+          HOST_REF: ${{ inputs.host-ref }}
+        run: |
+          set -euo pipefail
+          test "$GITHUB_SERVER_URL" = https://github.com
+          case "$GITHUB_REF_NAME" in unstable|testing|stable) ;; *) exit 1;; esac
+          test "$GITHUB_REF" = "refs/heads/$GITHUB_REF_NAME"
+          [[ "$GITHUB_SHA" =~ ^[0-9a-f]{40}$ && "$TOOL_REF" =~ ^[0-9a-f]{40}$ && "$HOST_REF" =~ ^[0-9a-f]{40}$ ]]
+      - name: Check out pinned platform tooling
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          repository: mytop-project/oniidroid-platforms
+          ref: ${{ inputs.tool-ref }}
+          path: tool
+          persist-credentials: false
+          fetch-depth: 1
+      - name: Verify canonical line composition
+        env:
+          HOST_REF: ${{ inputs.host-ref }}
+        run: |
+          set -euo pipefail
+          git init -q plugin
+          cd plugin
+          git remote add origin "https://github.com/$GITHUB_REPOSITORY.git"
+          test "$(git ls-remote origin "$GITHUB_REF" | cut -f1)" = "$GITHUB_SHA"
+          git fetch -q --filter=blob:none origin refs/heads/develop:refs/remotes/origin/develop
+          git fetch -q --filter=blob:none --depth=1 origin "$GITHUB_SHA"
+          python3 ../tool/tools/plugin_channel_release.py verify-source "$GITHUB_REF_NAME" "$GITHUB_SHA" "$HOST_REF" --tool ../tool/tools/plugin_line.py --output ../composition.json
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: ${{ inputs.artifact-name }}-composition
+          path: composition.json
+          if-no-files-found: error
+
+  build:
+    needs: verify
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: read
+    env:
+      ANDROID_SDK_ROOT: ${{ github.workspace }}/.android-sdk
+    steps:
+      - name: Free disk space
+        # Building :plugin-host downloads an NDK next to droidtop's submodules and Gradle caches, and a
+        # runner's free space is not always enough (flutter and gpu fixture builds died with "No space
+        # left on device" preparing the NDK). The preinstalled toolchains below are not used here.
+        run: sudo rm -rf /usr/local/lib/android /usr/share/dotnet /opt/ghc /opt/hostedtoolcache/CodeQL
+
+      - name: Check out droidtop (for :plugin-host's own compiled API)
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          repository: mytop-project/oniidroid
+          ref: ${{ inputs.host-ref }}
+          submodules: recursive
+          fetch-depth: 1
+          persist-credentials: false
+
+      - name: Check out this plugin
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          path: plugin-repo
+          ref: ${{ github.sha }}
+          fetch-depth: 1
+          persist-credentials: false
+
+      - name: Verify exact build checkouts
+        env:
+          HOST_REF: ${{ inputs.host-ref }}
+        run: |
+          test "$(git rev-parse HEAD)" = "$HOST_REF"
+          test "$(git -C plugin-repo rev-parse HEAD)" = "$GITHUB_SHA"
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@cf277c60eb25467037889841efdb72551f06f6c3 # v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      # Deliberately not droidtop's .github/actions/android-setup: that action
+      # also builds droidtop's cross-compiled desktop-mode vendor dependencies,
+      # which :plugin-host does not need. This installs what
+      # :plugin-host:assembleDebug requires: a plain Android SDK and the NDK its
+      # native/ CMake build wants.
+      - name: Cache Android SDK/NDK
+        id: sdk-cache
+        uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830 # v4
+        with:
+          path: ${{ env.ANDROID_SDK_ROOT }}
+          key: droidtop-plugin-android-sdk-ndk${{ env.NDK_VERSION }}-v1
+
+      - name: Install Android SDK + NDK
+        if: steps.sdk-cache.outputs.cache-hit != 'true'
+        run: |
+          mkdir -p "$ANDROID_SDK_ROOT/cmdline-tools"
+          curl -sL https://dl.google.com/android/repository/commandlinetools-linux-11076708_latest.zip -o /tmp/cmdline-tools.zip
+          unzip -q /tmp/cmdline-tools.zip -d "$ANDROID_SDK_ROOT/cmdline-tools"
+          mv "$ANDROID_SDK_ROOT/cmdline-tools/cmdline-tools" "$ANDROID_SDK_ROOT/cmdline-tools/latest"
+          rm /tmp/cmdline-tools.zip
+          SDKMANAGER="$ANDROID_SDK_ROOT/cmdline-tools/latest/bin/sdkmanager"
+          (yes || true) | "$SDKMANAGER" --sdk_root="$ANDROID_SDK_ROOT" --licenses > /dev/null
+          "$SDKMANAGER" --sdk_root="$ANDROID_SDK_ROOT" \
+            "platform-tools" "platforms;android-36" "build-tools;36.0.0" "ndk;${NDK_VERSION}"
+
+      - name: Validate Gradle wrappers
+        # droidtop's vendor/SDL2/android-project wrapper (SDL's sample Android
+        # project, which this build never runs) is not on Gradle's list of
+        # release checksums; droidtop's own android-setup allows exactly this
+        # one checksum for the same reason.
+        uses: gradle/actions/wrapper-validation@ed408507eac070d1f99cc633dbcf757c94c7933a # v4
+        with:
+          min-wrapper-count: 1
+          allow-checksums: 2c23278a62dc9f96ab11bee897d9f53e6479d6419135e4560ce822a6431df5e5
+
+      - name: Set up Gradle
+        uses: gradle/actions/setup-gradle@ed408507eac070d1f99cc633dbcf757c94c7933a # v4
+        with:
+          cache-cleanup: on-success
+          validate-wrappers: false
+
+      # droidtop's :net-core depends on the aria2 download engine. A droidtop that carries
+      # build-scripts/fetch-aria2-engine.sh still takes it as a pinned AAR (mytop-project/tracker#72). A droidtop that
+      # carries vendor/mytop-android builds the engine from that submodule instead: libaria2 for each ABI, into
+      # .aria2-out, where the :aria2-engine module's CMake finds it (mytop-project/mytop-android build/build.sh).
+      - name: Get droidtop's aria2 download engine
+        run: |
+          set -eu
+          if [ -f build-scripts/fetch-aria2-engine.sh ]; then
+            bash build-scripts/fetch-aria2-engine.sh
+          else
+            for abi in arm64-v8a x86_64; do
+              [ -f ".aria2-out/$abi/prefix/lib/libaria2.a" ] || bash vendor/mytop-android/build/build.sh "$abi" ".aria2-out/$abi"
+            done
+          fi
+
+      # droidtop's :plugin-host builds the SQLite amalgamation into its native library (a plugin's SQLite
+      # is droidtop's own, mytop-project/tracker#741), which droidtop's own CI fetches with this script, checked
+      # against plugin-host/sqlite.pin. Without it CMake stops with "The bundled SQLite is missing".
+      - name: Fetch the SQLite droidtop builds in
+        run: |
+          if [ -f build-scripts/fetch-sqlite.sh ]; then bash build-scripts/fetch-sqlite.sh; fi
+
+      - name: Build droidtop's :plugin-host
+        env:
+          ANDROID_HOME: ${{ env.ANDROID_SDK_ROOT }}
+          ANDROID_NDK_HOME: ${{ env.ANDROID_SDK_ROOT }}/ndk/${{ env.NDK_VERSION }}
+        run: ./gradlew :plugin-host:assembleDebug --stacktrace --configure-on-demand
+
+      - name: Extract the :plugin-host classpath
+        run: |
+          mkdir -p "$RUNNER_TEMP/plugin-host-classes"
+          unzip -q -o plugin-host/build/outputs/aar/plugin-host-debug.aar classes.jar -d "$RUNNER_TEMP/plugin-host-classes"
+          echo "PLUGIN_HOST_CLASSPATH=$RUNNER_TEMP/plugin-host-classes/classes.jar" >> "$GITHUB_ENV"
+
+      - name: Install kotlinc
+        # Pinned to droidtop's own "kotlin" entry in gradle/libs.versions.toml,
+        # so the plugin compiles against the language version :plugin-host does.
+        run: |
+          KOTLIN_VERSION=$(grep '^kotlin = ' gradle/libs.versions.toml | cut -d '"' -f2)
+          echo "Using kotlinc $KOTLIN_VERSION"
+          curl -sL "https://github.com/JetBrains/kotlin/releases/download/v${KOTLIN_VERSION}/kotlin-compiler-${KOTLIN_VERSION}.zip" -o "$RUNNER_TEMP/kotlinc.zip"
+          unzip -q "$RUNNER_TEMP/kotlinc.zip" -d "$RUNNER_TEMP"
+          echo "$RUNNER_TEMP/kotlinc/bin" >> "$GITHUB_PATH"
+
+      - name: Prepare the plugin's extra compile classpath
+        if: inputs.prepare-script != ''
+        working-directory: plugin-repo/${{ inputs.plugin-dir }}
+        env:
+          DROIDTOP_DIR: ${{ github.workspace }}
+          PREPARE_SCRIPT: ${{ inputs.prepare-script }}
+        run: bash "$PREPARE_SCRIPT"
+
+      - name: Build the plugin payload
+        working-directory: plugin-repo/${{ inputs.plugin-dir }}
+        env:
+          ANDROID_JAR: ${{ env.ANDROID_SDK_ROOT }}/platforms/android-36/android.jar
+        run: |
+          export PATH="$ANDROID_SDK_ROOT/build-tools/36.0.0:$PATH"
+          ./build.sh
+
+      - name: Check op names (warning only)
+        # The naming rule of droidtop docs/plugin-api.md 3 "Naming" (mytop-project/tracker#459), the same rule as droidtop's
+        # HostOpNames.check: an op is lower-case words joined by _, starting with a verb; no bare nouns, no past tenses.
+        # droidtop cannot hold a plugin to it, so this only warns; the build never fails on a name.
+        working-directory: plugin-repo/${{ inputs.plugin-dir }}
+        run: |
+          python3 - <<'PY'
+          import json, re
+          m = json.load(open("build/manifest.json"))
+          nouns = {"status", "state", "info", "keys", "usage", "path", "volumes", "systems", "available", "recording", "http"}
+          def check(op):
+              if not re.fullmatch(r"[a-z][a-z0-9]*(_[a-z0-9]+)*", op): return "is not lower-case words joined by _"
+              verb = op.split("_")[0]
+              if verb.endswith("ed") and verb != "seed": return "reads as an event; name what the call does"
+              if verb in nouns: return "is a noun; name what the call does (get_%s, list_%s)" % (op, op)
+              return None
+          ops = [("exports " + e.get("api", "?"), o.get("op", "")) for e in m.get("exports", []) for o in e.get("ops", [])]
+          ops += [("linkOps of " + p.get("point", "?"), o.get("op", "")) for p in m.get("provides", []) for o in p.get("linkOps", [])]
+          for where, op in ops:
+              why = check(op)
+              if why: print("::warning title=Op name::%s: '%s' %s (docs/plugin-api.md 3 Naming)" % (where, op, why))
+          print("checked %d op names" % len(ops))
+          PY
+
+      - name: Resolve the plugin directory
+        # upload-artifact refuses a path with a "." segment, and plugin-dir is
+        # "." for a repository that is just the plugin.
+        id: dir
+        env:
+          PLUGIN_DIR: ${{ inputs.plugin-dir }}
+        run: |
+          d=$(realpath -m --relative-to=. "plugin-repo/$PLUGIN_DIR")
+          echo "prefix=$d/" >> "$GITHUB_OUTPUT"
+
+      - name: List the payload to upload
+        id: payload
+        env:
+          PREFIX: ${{ steps.dir.outputs.prefix }}
+          PAYLOAD: ${{ inputs.payload }}
+        run: |
+          set -eu
+          {
+            echo "paths<<PAYLOAD_END"
+            echo "${PREFIX}build/manifest.json"
+            for p in $PAYLOAD; do echo "${PREFIX}build/$p"; done
+            echo "PAYLOAD_END"
+          } >> "$GITHUB_OUTPUT"
+
+      - name: Upload the unsigned plugin payload
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: ${{ inputs.artifact-name }}-unsigned
+          path: ${{ steps.payload.outputs.paths }}
+          if-no-files-found: error
+
+  sign:
+    # The only job that holds the key. No Gradle, no kotlinc, no third-party
+    # action: GitHub's own checkout and artifact actions pinned by commit, and
+    # the repository's sign.sh over the downloaded payload.
+    needs: build
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: read
+    outputs:
+      signed: ${{ steps.sign.outputs.signed }}
+    steps:
+      - name: Check out this plugin (for sign.sh)
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 1
+          persist-credentials: false
+      - name: Verify exact signing source
+        run: test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+      - name: Resolve the plugin directory
+        id: dir
+        env:
+          PLUGIN_DIR: ${{ inputs.plugin-dir }}
+        run: |
+          d=$(realpath -m --relative-to=. "$PLUGIN_DIR")
+          if [ "$d" = . ]; then echo "prefix=" >> "$GITHUB_OUTPUT"; else echo "prefix=$d/" >> "$GITHUB_OUTPUT"; fi
+      - name: Download the unsigned payload
+        uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
+        with:
+          name: ${{ inputs.artifact-name }}-unsigned
+          path: ${{ steps.dir.outputs.prefix }}build
+      - name: Sign the bundle
+        id: sign
+        working-directory: ${{ inputs.plugin-dir }}
+        env:
+          SIGNING_KEY_PEM: ${{ secrets.PLUGIN_SIGNING_KEY }}
+          SIGNING_CERT: ${{ secrets.PLUGIN_SIGNING_CERT }}
+        run: |
+          set -eu
+          if [ "$GITHUB_EVENT_NAME" = pull_request ] || [ -z "$SIGNING_KEY_PEM" ]; then
+            echo "signed=false" >> "$GITHUB_OUTPUT"
+            echo "Unsigned bundle: signing is skipped on pull requests and whenever the PLUGIN_SIGNING_KEY secret is absent (forks). The payload stays an unsigned artifact." >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          trap 'rm -f -- "${RUNNER_TEMP:?}/k.pem" "${RUNNER_TEMP:?}/origin.cert"' EXIT
+          umask 077
+          printf '%s' "$SIGNING_KEY_PEM" > "$RUNNER_TEMP/k.pem"
+          export PLUGIN_SIGNING_KEY="$RUNNER_TEMP/k.pem"
+          if [ -n "$SIGNING_CERT" ]; then
+            printf '%s' "$SIGNING_CERT" > "$RUNNER_TEMP/origin.cert"
+            export PLUGIN_SIGNING_CERT="$RUNNER_TEMP/origin.cert"
+          fi
+          ./sign.sh
+          echo "signed=true" >> "$GITHUB_OUTPUT"
+          {
+            echo "Signed bundle: $(ls ./*.droidplugin.tar.xz)"
+            if [ -n "$SIGNING_CERT" ]; then echo "origin.cert included."; else echo "No PLUGIN_SIGNING_CERT secret: no origin.cert in the bundle."; fi
+          } >> "$GITHUB_STEP_SUMMARY"
+      - name: Upload the signed plugin bundle
+        if: steps.sign.outputs.signed == 'true'
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: ${{ inputs.artifact-name }}
+          path: ${{ steps.dir.outputs.prefix }}*.droidplugin.tar.xz
+          if-no-files-found: error
+
+  publish:
+    needs: [verify, sign]
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - name: Require native signing success
+        env:
+          SIGNED: ${{ needs.sign.outputs.signed }}
+        run: test "$SIGNED" = true
+      - name: Check out pinned platform tooling
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          repository: mytop-project/oniidroid-platforms
+          ref: ${{ inputs.tool-ref }}
+          path: tool
+          persist-credentials: false
+          fetch-depth: 1
+      - name: Check out native catalog signature verifier
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          repository: Droidtop/enginehost
+          ref: bed4f8c3a300c5f8bc55dd4bd184e38ab9c7beda
+          path: enginehost-tooling
+          persist-credentials: false
+          sparse-checkout: |
+            scripts
+            app/src/main/assets/trust
+      - name: Install native catalog signature verification dependency
+        run: python3 -m pip install --user --break-system-packages 'cryptography>=42'
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
+        with:
+          name: ${{ inputs.artifact-name }}-composition
+          path: proof
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
+        with:
+          name: ${{ inputs.artifact-name }}
+          path: bundle
+      - name: Publish immutable signed channel release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG_SUFFIX: ${{ inputs.release-tag-suffix }}
+          ENGINEHOST_TOOLING: ${{ github.workspace }}/enginehost-tooling
+        run: |
+          set -euo pipefail
+          test "$GITHUB_SERVER_URL" = https://github.com
+          case "$GITHUB_REF_NAME" in unstable|testing|stable) ;; *) exit 1;; esac
+          test "$GITHUB_REF" = "refs/heads/$GITHUB_REF_NAME"
+          tag=$(python3 tool/tools/plugin_channel_release.py release-info "$GITHUB_REF_NAME" "$GITHUB_SHA" --suffix "$TAG_SUFFIX" --directory bundle --proof proof/composition.json)
+          (cd bundle && sha256sum --check SHA256SUMS)
+          test "$(gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/$GITHUB_REF_NAME" --jq .object.sha)" = "$GITHUB_SHA"
+          # POST ref is an atomic creation, never an update. An existing ref
+          # (including a tag for a previous failed publication) fails closed.
+          gh api --method POST "repos/$GITHUB_REPOSITORY/git/refs" -f "ref=refs/tags/$tag" -f "sha=$GITHUB_SHA" >/dev/null
+          test "$(gh api "repos/$GITHUB_REPOSITORY/git/ref/tags/$tag" --jq .object.sha)" = "$GITHUB_SHA"
+          test "$(gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/$GITHUB_REF_NAME" --jq .object.sha)" = "$GITHUB_SHA"
+          args=(--repo "$GITHUB_REPOSITORY" --verify-tag --title "$GITHUB_REF_NAME plug-in $GITHUB_SHA" --notes "Signed bundle from exact $GITHUB_REF_NAME source $GITHUB_SHA; composition and checksum attached.")
+          if test "$GITHUB_REF_NAME" != stable; then args+=(--prerelease --latest=false); else args+=(--latest); fi
+          gh release create "$tag" bundle/*.droidplugin.tar.xz bundle/SHA256SUMS bundle/release-info.json "${args[@]}"
