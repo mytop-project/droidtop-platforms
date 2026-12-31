@@ -1,6 +1,6 @@
 {
  "id": "daijishou-3ds-org-citra-citra-emu",
- "systemId": "3ds",
+ "systemId": "n3ds",
  "label": "3ds - Citra Nightly",
  "pkg": "org.citra.citra_emu",
  "argumentsTemplate": "-n org.citra.citra_emu/org.citra.citra_emu.activities.EmulationActivity -a android.intent.action.VIEW -d {file.uri} --activity-clear-task --activity-clear-top",

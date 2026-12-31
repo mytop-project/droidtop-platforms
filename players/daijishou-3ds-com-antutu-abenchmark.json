@@ -1,6 +1,6 @@
 {
  "id": "daijishou-3ds-com-antutu-abenchmark",
- "systemId": "3ds",
+ "systemId": "n3ds",
  "label": "3ds - org.citra.emu - antutu",
  "pkg": "com.antutu.ABenchMark",
  "argumentsTemplate": "-n com.antutu.ABenchMark/org.citra.emu.ui.EmulationActivity -a android.intent.action.VIEW -e GamePath {file.path} --activity-clear-task --activity-clear-top",

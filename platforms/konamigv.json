@@ -1,0 +1,10 @@
+{
+ "id": "konamigv",
+ "name": "Konami GV",
+ "extensions": [
+  "7z",
+  "zip"
+ ],
+ "retroArchCore": null,
+ "theme": "konamigv"
+}

@@ -1,0 +1,24 @@
+{
+ "systemId": "gc",
+ "name": "Nintendo GameCube",
+ "files": [
+  {
+   "file": "bios/GC/EUR/IPL.bin",
+   "md5": [
+    "db92574caab77a7ec99d4605fd6f2450"
+   ]
+  },
+  {
+   "file": "bios/GC/JAP/IPL.bin",
+   "md5": [
+    "b17148254a5799684c7d783206504926"
+   ]
+  },
+  {
+   "file": "bios/GC/USA/IPL.bin",
+   "md5": [
+    "b17148254a5799684c7d783206504926"
+   ]
+  }
+ ]
+}

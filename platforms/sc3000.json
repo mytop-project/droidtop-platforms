@@ -1,0 +1,15 @@
+{
+ "id": "sc3000",
+ "name": "Sega SC-3000",
+ "extensions": [
+  "7z",
+  "bin",
+  "bit",
+  "cas",
+  "sg",
+  "wav",
+  "zip"
+ ],
+ "retroArchCore": null,
+ "theme": "sc-3000"
+}

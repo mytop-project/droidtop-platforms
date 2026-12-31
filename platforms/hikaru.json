@@ -1,0 +1,10 @@
+{
+ "id": "hikaru",
+ "name": "Hikaru",
+ "extensions": [
+  "7z",
+  "zip"
+ ],
+ "retroArchCore": null,
+ "theme": "hikaru"
+}

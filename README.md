@@ -45,6 +45,7 @@ Console data is generated from other frontends' own maintained databases:
 
 - ES-DE mobile's `es_systems.xml` and `es_find_rules.xml` (MIT): platforms and most players.
 - Batocera's `batocera-systems` (GPL): the BIOS registry, the same data Batocera's missing-firmware checker uses.
+- Batocera's `es_systems.yml` and its emulators' `*.emulator.yml` / `*.core.yml` (GPL): the platforms ES-DE has no system for (old computers, arcade boards, MSU variants), with the file extensions Batocera's own builder gives them.
 - Daijisho's public Start-Arguments wiki: the original player seed.
 
 Engine rows, Windows and Linux entries and hardware facts are droidtop's own. No upstream frontend maintains them.

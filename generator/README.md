@@ -8,6 +8,13 @@ Everything here is run by hand or by CI; the output is reviewed and committed, n
 - `build.py` validates the tree and regenerates `index.json`, `legacy/*.json` and the repository-root `*-database.json`.
   `build.py --check` fails when they differ from the tree (CI, and the pre-commit hook `install-hooks.sh` links in).
   It also holds the validation of `setup`, `saves` and `install` rows (docs/FORMAT.md).
+- `references.py` holds the checks build.py runs on top of those: the shape droidtop's and Enginehost's parsers need
+  (engine `detect` conditions, launch strategies, the Enginehost target, hardware, controller file names, BIOS file
+  entries, platform extensions), rows of one package that must agree (`setup`, `saves`, `install`, compatibility
+  requirements), and ids one row names in another collection. Ids that do not resolve today (a player's `systemId`
+  that no platform or engine has, a BIOS set no platform has, a recommendation for such a system) are listed in
+  `unresolved-references.json`; a new one fails, and so does a listed one that resolves or is gone, so the list only
+  shrinks. Fix a row by giving it the id its platform has; never add to the list without saying why in the commit.
 
 ## Dataset generators
 
@@ -32,7 +39,8 @@ Each writes **rows into the tree** (one file per id, named in the collection's `
 
 ## Tests
 
-`python3 -m unittest discover -s generator -p 'test_*.py'`. `test_jws.py` needs `ENGINEHOST_TOOLING` and `openssl`, and skips
+`python3 -m unittest discover -s generator -p 'test_*.py'`. `test_references.py` builds a small synthetic tree
+and breaks one thing in it per test, so each check has a fixture that fails it. `test_jws.py` needs `ENGINEHOST_TOOLING` and `openssl`, and skips
 without them.
 
 Not here yet: iiSU, whose source format and licence are still to be researched.

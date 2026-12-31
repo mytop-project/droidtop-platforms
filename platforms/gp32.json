@@ -1,0 +1,11 @@
+{
+ "id": "gp32",
+ "name": "GamePark GP32",
+ "extensions": [
+  "7z",
+  "smc",
+  "zip"
+ ],
+ "retroArchCore": null,
+ "theme": "gp32"
+}

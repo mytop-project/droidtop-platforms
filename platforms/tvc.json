@@ -1,0 +1,13 @@
+{
+ "id": "tvc",
+ "name": "Videoton TVC",
+ "extensions": [
+  "cas",
+  "dsk",
+  "img",
+  "tap",
+  "zip"
+ ],
+ "retroArchCore": null,
+ "theme": "tvc"
+}

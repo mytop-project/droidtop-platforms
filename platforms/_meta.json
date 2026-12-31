@@ -1,4 +1,4 @@
 {
  "version": 1,
- "source": "ES-DE es_systems.xml (linux), MIT -- regenerate with generator/from_esde_systems.py"
+ "source": "ES-DE es_systems.xml (linux), MIT -- regenerate with generator/from_esde_systems.py; systems ES-DE lacks from Batocera's es_systems.yml and emulator files (GPL) -- generator/from_batocera_systems.py"
 }

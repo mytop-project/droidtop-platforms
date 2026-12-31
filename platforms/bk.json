@@ -1,0 +1,14 @@
+{
+ "id": "bk",
+ "name": "Elektronika BK",
+ "extensions": [
+  "7z",
+  "bin",
+  "bkd",
+  "dsk",
+  "img",
+  "zip"
+ ],
+ "retroArchCore": null,
+ "theme": "bk"
+}

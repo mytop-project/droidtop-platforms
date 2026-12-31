@@ -1,0 +1,14 @@
+{
+ "id": "mc10",
+ "name": "Tandy Radio Shack MC-10",
+ "extensions": [
+  "7z",
+  "bin",
+  "cas",
+  "rom",
+  "wav",
+  "zip"
+ ],
+ "retroArchCore": null,
+ "theme": "mc10"
+}

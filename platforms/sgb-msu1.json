@@ -1,0 +1,13 @@
+{
+ "id": "sgb-msu1",
+ "name": "Nintendo Super Game Boy MSU1",
+ "extensions": [
+  "7z",
+  "gb",
+  "gbc",
+  "squashfs",
+  "zip"
+ ],
+ "retroArchCore": null,
+ "theme": "sgb-msu1"
+}

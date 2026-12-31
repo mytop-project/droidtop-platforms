@@ -1,0 +1,30 @@
+{
+ "id": "atom",
+ "name": "Acorn Computers Atom",
+ "extensions": [
+  "1dd",
+  "40t",
+  "7z",
+  "atm",
+  "bin",
+  "cqi",
+  "cqm",
+  "csw",
+  "d77",
+  "d88",
+  "dfi",
+  "dsk",
+  "hfe",
+  "imd",
+  "mfi",
+  "mfm",
+  "rom",
+  "tap",
+  "td0",
+  "uef",
+  "wav",
+  "zip"
+ ],
+ "retroArchCore": null,
+ "theme": "atom"
+}

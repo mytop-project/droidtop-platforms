@@ -1,6 +1,6 @@
 {
  "id": "daijishou-ws-com-explusalpha-swanemu",
- "systemId": "ws",
+ "systemId": "wonderswan",
  "label": "ws - com.explusalpha.SwanEmu",
  "pkg": "com.explusalpha.SwanEmu",
  "argumentsTemplate": "-n com.explusalpha.SwanEmu/com.imagine.BaseActivity -a android.intent.action.VIEW -d {file.uri} -t application/zip",

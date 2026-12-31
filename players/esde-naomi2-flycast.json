@@ -33,5 +33,13 @@
    }
   ],
   "source": "flyinghead/flycast README.md, Downloads and Install > Android (Google Play link, GitHub Releases, builds page)"
+ },
+ "compatibility": {
+  "v": 1,
+  "scope": "platform",
+  "recommended": true,
+  "reason": "NAOMI 2 emulator; the correct game set and NAOMI 2 firmware are required. Android 5.0+ is the minimum for the current stable release, not a guarantee for any title or device.",
+  "minAndroidApi": 21,
+  "source": "https://github.com/flyinghead/flycast/blob/5aa091fde632fb332c8d8c34e280d62dc951954c/shell/android-studio/flycast/build.gradle.kts#L20-L22"
  }
 }

@@ -1,0 +1,19 @@
+{
+ "id": "pet",
+ "name": "Commodore PET",
+ "extensions": [
+  "7z",
+  "a0",
+  "b0",
+  "crt",
+  "d64",
+  "d81",
+  "m3u",
+  "prg",
+  "t64",
+  "tap",
+  "zip"
+ ],
+ "retroArchCore": null,
+ "theme": "pet"
+}

@@ -1,0 +1,10 @@
+{
+ "id": "pyxel",
+ "name": "pyxel",
+ "extensions": [
+  "py",
+  "pyxapp"
+ ],
+ "retroArchCore": null,
+ "theme": "pyxel"
+}

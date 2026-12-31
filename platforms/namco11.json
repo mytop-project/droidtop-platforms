@@ -1,0 +1,10 @@
+{
+ "id": "namco11",
+ "name": "Namco System 11",
+ "extensions": [
+  "7z",
+  "zip"
+ ],
+ "retroArchCore": null,
+ "theme": "namco11"
+}

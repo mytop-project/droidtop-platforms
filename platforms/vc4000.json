@@ -1,0 +1,14 @@
+{
+ "id": "vc4000",
+ "name": "Interton VC 4000",
+ "extensions": [
+  "7z",
+  "bin",
+  "pgm",
+  "rom",
+  "tvc",
+  "zip"
+ ],
+ "retroArchCore": null,
+ "theme": "vc4000"
+}

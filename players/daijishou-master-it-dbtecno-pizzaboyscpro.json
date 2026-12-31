@@ -1,6 +1,6 @@
 {
  "id": "daijishou-master-it-dbtecno-pizzaboyscpro",
- "systemId": "master",
+ "systemId": "mastersystem",
  "label": "master - Pizza Boy SC Pro",
  "pkg": "it.dbtecno.pizzaboyscpro",
  "argumentsTemplate": "-n it.dbtecno.pizzaboyscpro/.MainActivity -e rom_uri {file.path} --activity-clear-task --activity-clear-top",

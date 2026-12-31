@@ -1,0 +1,16 @@
+{
+ "id": "pc80",
+ "name": "NEC PC-8001",
+ "extensions": [
+  "1dd",
+  "7z",
+  "bin",
+  "d77",
+  "d88",
+  "dsk",
+  "n80",
+  "zip"
+ ],
+ "retroArchCore": null,
+ "theme": "pc80"
+}

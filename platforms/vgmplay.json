@@ -1,0 +1,12 @@
+{
+ "id": "vgmplay",
+ "name": "Video Game Music Player",
+ "extensions": [
+  "7z",
+  "vgm",
+  "vgz",
+  "zip"
+ ],
+ "retroArchCore": null,
+ "theme": "vgmplay"
+}

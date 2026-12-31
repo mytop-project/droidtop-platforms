@@ -1,0 +1,10 @@
+{
+ "id": "singe",
+ "name": "Singe",
+ "extensions": [
+  "daphne",
+  "squashfs"
+ ],
+ "retroArchCore": null,
+ "theme": "singe"
+}

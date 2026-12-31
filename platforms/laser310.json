@@ -1,0 +1,13 @@
+{
+ "id": "laser310",
+ "name": "VTech Laser 310",
+ "extensions": [
+  "7z",
+  "cas",
+  "vz",
+  "wav",
+  "zip"
+ ],
+ "retroArchCore": null,
+ "theme": "laser310"
+}

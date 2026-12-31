@@ -1,0 +1,11 @@
+{
+ "id": "gamepock",
+ "name": "Epoch Game Pocket Computer",
+ "extensions": [
+  "7z",
+  "bin",
+  "zip"
+ ],
+ "retroArchCore": null,
+ "theme": "gamepock"
+}

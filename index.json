@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-28T05:30:27Z",
+ "generatedAt": "2026-12-31T15:41:05Z",
  "collections": {
   "engines": {
    "key": "engines",
@@ -16,7 +16,7 @@
    "form": "array",
    "version": 1,
    "meta": {
-    "source": "ES-DE es_systems.xml (linux), MIT -- regenerate with generator/from_esde_systems.py"
+    "source": "ES-DE es_systems.xml (linux), MIT -- regenerate with generator/from_esde_systems.py; systems ES-DE lacks from Batocera's es_systems.yml and emulator files (GPL) -- generator/from_batocera_systems.py"
    },
    "legacy": "platforms-database.json"
   },
@@ -61,102 +61,102 @@
   {
    "path": "engines/renpy.json",
    "collection": "engines",
-   "sha256": "08f2ab2ed6ee0d6cabb6dc9b05b7e5339e9052dea7bdceafd137705c6746dd13"
+   "sha256": "34db6b5a85548bd1820fac625f263fee2028f0f05f82229cd686d9f12242bc5d"
   },
   {
    "path": "engines/rpgmaker-mv.json",
    "collection": "engines",
-   "sha256": "d260f31e7cc30e03a5f395b52cff74a3d21f77024f08f448c2418b6414980b4b"
+   "sha256": "9a9e7e0e5261d16de42af5d46febd5b41df92536652c73275ea2f8eb9a95e16a"
   },
   {
    "path": "engines/rpgmaker-mz.json",
    "collection": "engines",
-   "sha256": "c202c7491a2b9f9eeb4fec65f579055dba1a8564083720e20d4b324f28de5423"
+   "sha256": "e952c5f68866f96783ee864500a2144cf5242e637f07abc75c9f44da10de1f1a"
   },
   {
    "path": "engines/rpgmaker-mvmz.json",
    "collection": "engines",
-   "sha256": "59f01ad6116e40932321c196eae52c6a6697bd73a1ebb2842fbb5760ebf60db7"
+   "sha256": "8249ab20a0692ae42394ade04089c44bb3181d09fd4669cd5aa8fdce2bc24c77"
   },
   {
    "path": "engines/rpgmaker-vxace.json",
    "collection": "engines",
-   "sha256": "0d6fbeb8b39e071687d3f29090978cf4ed2b138b6f268f7921f05947f892f2e1"
+   "sha256": "1c4dfac7bc37cda31d0700fef87e126564c61be769510189bc76d2282f0a7a77"
   },
   {
    "path": "engines/rpgmaker-vx.json",
    "collection": "engines",
-   "sha256": "8c0a506fddb8e01180166c143bd5a270967b319c2adb5bed171695cb563c275c"
+   "sha256": "0e81ced75f4619cff8c76b890f857538603208033a0ff9940dd5032e05963eff"
   },
   {
    "path": "engines/rpgmaker-xp.json",
    "collection": "engines",
-   "sha256": "2daa878cf29a9647196a92392e061f47b07863fd61a2b50a5d43dabde53c5533"
+   "sha256": "5a44852178e78a1c236bf7486696aa89029a351165e1a710213fe7027e179149"
   },
   {
    "path": "engines/rpgmaker-2000-2003.json",
    "collection": "engines",
-   "sha256": "8179b515716b6013e824bd7b941849ee3bd106e1ecc2ccbbc239e0a265da63ff"
+   "sha256": "bc91a872d62f39900f5dd02309dd6549693949a1404860cb24a68cab4e001ffc"
   },
   {
    "path": "engines/kirikiri.json",
    "collection": "engines",
-   "sha256": "c9b6e32f5d1b2f5b7123af14f7fe08d06040dca1471690385d2077f43ea10d99"
+   "sha256": "5c93f8834040156d34cfb2f68064a7b42a7fc3f32758e76d7abb1034d3c032ac"
   },
   {
    "path": "engines/august.json",
    "collection": "engines",
-   "sha256": "9ed113d3b929f735e2d98ba6def16ab278bca8936f14e6fa6854f5e7559b26de"
+   "sha256": "edb806ab7362bac9042cc6e7935011889d14329f842018f4272ece560647f126"
   },
   {
    "path": "engines/buriko.json",
    "collection": "engines",
-   "sha256": "901b9b0a9f40b4b2dd68fd3b60de034762bd8e5ccebff512c12e05731b46454a"
+   "sha256": "4e5a90c06ea6b0fcad6ec125b49317e40855752a083d9350c633380d286947b4"
   },
   {
    "path": "engines/catsystem2.json",
    "collection": "engines",
-   "sha256": "6ce53f7c6433d0e749a57fbf9121c2b88727bfe6c3c1fb09c37181e13bfc5a7b"
+   "sha256": "a5361ca1b7cd7b5d47f68623748fa5865c9cc2746f86dcd463c90bb1868f5e57"
   },
   {
    "path": "engines/cmvs.json",
    "collection": "engines",
-   "sha256": "3bdb1bdd710ca33e3d45889b1535e09973c98aa7babd897d65b766142866a484"
+   "sha256": "fa4f78ad96ede66cbcd24d939839a6b58ecdd63cf3e77222b4c478e82059df60"
   },
   {
    "path": "engines/cmvs-ps3.json",
    "collection": "engines",
-   "sha256": "bf1577574f40e46ffce7784b98991d88208a7f63bc6e01c9836cfba02061eb55"
+   "sha256": "f0fe2e85dcb57f23b01078e7a185cd6addf59df567b069639ffa010ef1d0e49a"
   },
   {
    "path": "engines/cmvs-ps2.json",
    "collection": "engines",
-   "sha256": "8f2e7cf193df84d519770461d07d2111092be04045f0897c4e8520a2136744d4"
+   "sha256": "b1e434d5111510f0e4b7ae2cfa140d4d15d91060e3c87e4c9b0b3686b51b570a"
   },
   {
    "path": "engines/flash-air.json",
    "collection": "engines",
-   "sha256": "28b569907b82c2f1d700572ca40cec31d4111f86b7541f95ebaa6fb9bf6a478f"
+   "sha256": "1a158c5ec396cadc9afe2b84b4c6596145bb1fde139676e0d0c0030da35a5ae0"
   },
   {
    "path": "engines/godot.json",
    "collection": "engines",
-   "sha256": "a25792cbc254df7ac0de0ead3cd97b4067e7d6d9cf231cf060e4e6debff0e34e"
+   "sha256": "91df11d940ab6381d093a8668856a55c0d7db89d0328a801b8d8467adb5623d3"
   },
   {
    "path": "engines/nscripter.json",
    "collection": "engines",
-   "sha256": "d2afad1115c30b52a7e848758e604d58976f4a10bbe4637c3ae59630fac7569e"
+   "sha256": "6ba0ea75759f85164e47076562ee28c5195ccfb4a52fa0a0745c5fbf877c932c"
   },
   {
    "path": "engines/ags.json",
    "collection": "engines",
-   "sha256": "4b0c8f12951f7fdd0c204d843fa2a2fdcc75a70418f3563e7247bc17d4e56a04"
+   "sha256": "d641a122a5b1501dae97cae4b236f17d4d2e57dc286d68a364051652e368353e"
   },
   {
    "path": "engines/love2d.json",
    "collection": "engines",
-   "sha256": "65b25586b58c1b54a0d8b45f5ba6db7632904981670f38736c710e8b3b1a94fd"
+   "sha256": "81c088517120ae40eb0039a2bf8cdf4b91c77b948fed41f90f23c0202e3fff10"
   },
   {
    "path": "engines/alicesoft-system4.json",
@@ -386,7 +386,7 @@
   {
    "path": "engines/renpy-fallback.json",
    "collection": "engines",
-   "sha256": "12094a99df26e5dcb48761fa7030f733b40518031de79c1b828ddea867fc2312"
+   "sha256": "12cc681ca793930aca2de440bf197b460a0e798e2574685c6b92195a2f06824f"
   },
   {
    "path": "engines/unreal.json",
@@ -406,12 +406,12 @@
   {
    "path": "engines/flash-swf.json",
    "collection": "engines",
-   "sha256": "61447d1af03b586b9b77438954a60fa286b02ffd3f6dc35b92e36bd9813cba7a"
+   "sha256": "9308b4f26f396268c86169357878179ab8f4a2b9c0844da9dfd0513f3daed49a"
   },
   {
    "path": "engines/html.json",
    "collection": "engines",
-   "sha256": "526667e19cb27911bfd6d66cc50e9f2fdf239b48efb475421f392c1fadf782a2"
+   "sha256": "fbbc2103df084b34c9a0c04955517fda8518c32bc56635b16114b44c01bd9ab7"
   },
   {
    "path": "platforms/3do.json",
@@ -1361,7 +1361,7 @@
   {
    "path": "platforms/xbox360.json",
    "collection": "platforms",
-   "sha256": "e4bf13be85bf90729f9330f072bd63e5685b3992dec2e33836880c6a020336eb"
+   "sha256": "a9ee3791a09a10b79eb3b8e1b61aa684d239274f98b60c56b16540a7da2ebd70"
   },
   {
    "path": "platforms/xboxone.json",
@@ -1389,6 +1389,401 @@
    "sha256": "2a82192f58a57235417fec8e69f6fb29a0b232ac6330ca2f97f06bf8097b718f"
   },
   {
+   "path": "platforms/advision.json",
+   "collection": "platforms",
+   "sha256": "18aca842dc7ed0ca0f32b0cee151036e14112abf80f60ce9877157089f64bd5d"
+  },
+  {
+   "path": "platforms/apfm1000.json",
+   "collection": "platforms",
+   "sha256": "724cc84220eda92b43c2b5ec8395d6f87387238504461e151aa388559b940cbf"
+  },
+  {
+   "path": "platforms/atom.json",
+   "collection": "platforms",
+   "sha256": "f8906384d4a28a813db0e7926874d05d34146ff4310e3dbc422ba1a44408b42d"
+  },
+  {
+   "path": "platforms/beena.json",
+   "collection": "platforms",
+   "sha256": "ae237cc300d13f3cf68aec4fe891dfc68c63a5123d1ceb5cf4b0c1167211dd9e"
+  },
+  {
+   "path": "platforms/bennugd.json",
+   "collection": "platforms",
+   "sha256": "b60eb73530f9a3d7c57a38cf7331f192e4ad7be55909d5435d9852fe709e3f14"
+  },
+  {
+   "path": "platforms/bk.json",
+   "collection": "platforms",
+   "sha256": "ac1ccd90a0d53b02ef7318e7eb06b17122e30aada917f7d3c20db4cc15a4ad25"
+  },
+  {
+   "path": "platforms/c128.json",
+   "collection": "platforms",
+   "sha256": "38ab10b7e4a4524f27a10fb5ac673277357c92ab52d76273276a634604b6040e"
+  },
+  {
+   "path": "platforms/camplynx.json",
+   "collection": "platforms",
+   "sha256": "ea67253692fe5d66e3e0088464ae1e7dd778f7775f5ebfc3a10d9413e694ebcc"
+  },
+  {
+   "path": "platforms/cassettevision.json",
+   "collection": "platforms",
+   "sha256": "2f6eae4b9f124d7f11b9b3c613658d1b6b6bfae92b3d3094a79931d5fdee1989"
+  },
+  {
+   "path": "platforms/cave3rd.json",
+   "collection": "platforms",
+   "sha256": "33d7b55ad0e343dcfc7cfae0dfdabf42545c6569589a8d895bea64a5f2efe500"
+  },
+  {
+   "path": "platforms/cgenie.json",
+   "collection": "platforms",
+   "sha256": "5b2bb1d467ec550ef6f79174c8ba17119443050682730efb4846e80a502f03a2"
+  },
+  {
+   "path": "platforms/chihiro.json",
+   "collection": "platforms",
+   "sha256": "b617115f7473b8d7a4a17185b0a900f2c499469ddc2914216800f0895a1ff571"
+  },
+  {
+   "path": "platforms/colortvgame.json",
+   "collection": "platforms",
+   "sha256": "519795342ed74d1d9f0e65928a902f299a585828fd746da769b19fc3ea0641ea"
+  },
+  {
+   "path": "platforms/commanderx16.json",
+   "collection": "platforms",
+   "sha256": "ed556348691b090f337c2f8bd03412a8f7239f2044af7b32df11d83a5fde7c7b"
+  },
+  {
+   "path": "platforms/ctvboy.json",
+   "collection": "platforms",
+   "sha256": "8b1f44c8a24848c16f49f23a4a7bcf6c85b2153df0f15a8910f042fe8ad1a534"
+  },
+  {
+   "path": "platforms/dice.json",
+   "collection": "platforms",
+   "sha256": "af4315d2b7f4dce0f6cd19c9a98ff85cd368cfb2881a566d2ecf3a34bd6c4328"
+  },
+  {
+   "path": "platforms/enterprise.json",
+   "collection": "platforms",
+   "sha256": "c7f18b9b7daa482217963cfb921dc225b7b15ce6599b90d5bb2b51785a7e6ba4"
+  },
+  {
+   "path": "platforms/gaelco.json",
+   "collection": "platforms",
+   "sha256": "643266fbbb3284ad91298ace0be1b4c77c48f63756ccaa9c7ad9b7c87a0f2207"
+  },
+  {
+   "path": "platforms/gamepock.json",
+   "collection": "platforms",
+   "sha256": "50cfc0fc0e8884b5308717a435edb6297dc1d1c55b94a3e7956f53c8d6307fd1"
+  },
+  {
+   "path": "platforms/gametank.json",
+   "collection": "platforms",
+   "sha256": "f6eafd9edc9e2d5b58bbdb543cb599e20425940d51121fdec447f38eacd52411"
+  },
+  {
+   "path": "platforms/gb2players.json",
+   "collection": "platforms",
+   "sha256": "4bac6e8279e158fbe9131c0660400f24f0e472bbb69057e61dd37b27b6bb0774"
+  },
+  {
+   "path": "platforms/gbc2players.json",
+   "collection": "platforms",
+   "sha256": "220caeaf83eb88fb703ea4634fdabdc07c54b01635ecb27f6f8e1047cda0528f"
+  },
+  {
+   "path": "platforms/gp32.json",
+   "collection": "platforms",
+   "sha256": "6263d065d78cafb8accacd9fa227f8dcc1a1e03ada876a9a50daac2a0e669e3a"
+  },
+  {
+   "path": "platforms/hikaru.json",
+   "collection": "platforms",
+   "sha256": "e22779b27eebaefb7c75011dd97a1a30089745de23389cca9d5eee52d85a6a72"
+  },
+  {
+   "path": "platforms/konami573.json",
+   "collection": "platforms",
+   "sha256": "c83fe73f6e3465fb816d6ed7dfb387b555fa5c8d3855c0a0dadaeda42aa3b3bc"
+  },
+  {
+   "path": "platforms/konamigq.json",
+   "collection": "platforms",
+   "sha256": "7fa76d45c99c69a34580a6a40b4c1b7cbbcd63e3216380ea311fac16e9ef6751"
+  },
+  {
+   "path": "platforms/konamigv.json",
+   "collection": "platforms",
+   "sha256": "d0c2cd76638dae900d93e8c0eebf39e6e247da1736622df1c83565e4f30ddee1"
+  },
+  {
+   "path": "platforms/konamitwinkle.json",
+   "collection": "platforms",
+   "sha256": "1d6eae9573de82283260c1f300659a55b7887af0933046c7f085ed6ac6ee010a"
+  },
+  {
+   "path": "platforms/laser310.json",
+   "collection": "platforms",
+   "sha256": "3307d37fcf907404c7102304bd15e1d84c16ad1d7ccc6b742af7ea668410978e"
+  },
+  {
+   "path": "platforms/lindbergh.json",
+   "collection": "platforms",
+   "sha256": "4941112ff0f40e97c1d9ff51dd99b44bf93c107a19889905f87ebca6f7020ee7"
+  },
+  {
+   "path": "platforms/loopy.json",
+   "collection": "platforms",
+   "sha256": "114405f59ec526014ae8de97a56eac4a207195aea746d1b2db880808179bb12c"
+  },
+  {
+   "path": "platforms/mc10.json",
+   "collection": "platforms",
+   "sha256": "359a97b510cb160b51d95dd0132a5f3be47da5166fa045d80575652d7dae1427"
+  },
+  {
+   "path": "platforms/megadrive-msu.json",
+   "collection": "platforms",
+   "sha256": "4ded74fdfc514b3eeaa5f1591491ccc384cb2d088870f8f987933a8f6b40cc63"
+  },
+  {
+   "path": "platforms/model1.json",
+   "collection": "platforms",
+   "sha256": "94baa0a7437fd9c25b150d9dd4dc5db419bfeab8b9ff7f59bb5f7aef1849edcb"
+  },
+  {
+   "path": "platforms/msx2+.json",
+   "collection": "platforms",
+   "sha256": "16eba63b944c15d3abc2129ed71ca5600f75eece0be5f179225e720c3127fb89"
+  },
+  {
+   "path": "platforms/mz2000.json",
+   "collection": "platforms",
+   "sha256": "ed02bf7a37f9ece9797ae86e2a9706dffad2efab0b8768958b3f1e513e3ce19c"
+  },
+  {
+   "path": "platforms/mz2500.json",
+   "collection": "platforms",
+   "sha256": "73502be7e538b06a5df0132797bc796a1e8d5f5d4d12fee775a1a5684f4f23c6"
+  },
+  {
+   "path": "platforms/mz700.json",
+   "collection": "platforms",
+   "sha256": "0b50c32884940e4639ee198de13b31408932cd40888cec932390720a6f2258dd"
+  },
+  {
+   "path": "platforms/mz800.json",
+   "collection": "platforms",
+   "sha256": "4b38d451a62b5e3d946f5f7a3d7e112c7ceb064184155f5281e9e874ecd18ca5"
+  },
+  {
+   "path": "platforms/mz80k.json",
+   "collection": "platforms",
+   "sha256": "8bf5864c9896189c6331bdb418901f78c40b9c1f5872ac6bfc596275164fa5e9"
+  },
+  {
+   "path": "platforms/namco10.json",
+   "collection": "platforms",
+   "sha256": "caacc8f7ade9017ebc1944b734c668fadbbe5751453778ee5f9e02d6a6084cb2"
+  },
+  {
+   "path": "platforms/namco11.json",
+   "collection": "platforms",
+   "sha256": "022f2855af4bb09acba5087497d2b170fefe92aae43eddbcf7545efdb30c8ac8"
+  },
+  {
+   "path": "platforms/namco12.json",
+   "collection": "platforms",
+   "sha256": "9607eaad268533080cceb559bbdf3bba4b153d9eff5e3425dcc997fe2367ceaf"
+  },
+  {
+   "path": "platforms/namco22.json",
+   "collection": "platforms",
+   "sha256": "9b5d4eb6079d4c69596b9e6813ee7098816220b0fadec50231cc76ca881d2432"
+  },
+  {
+   "path": "platforms/namco2x6.json",
+   "collection": "platforms",
+   "sha256": "d1eef523f0a7e9fcc5a6402e506dee9fa83494c9b0812a9fc0daf680cffdeb28"
+  },
+  {
+   "path": "platforms/namco3xx.json",
+   "collection": "platforms",
+   "sha256": "fe1a6c0013f04df58d9c7e6f9d8f962a248b436246055cccd4486839314d3889"
+  },
+  {
+   "path": "platforms/pc60.json",
+   "collection": "platforms",
+   "sha256": "06b43cdaea97b9eb22d6b77fd2be769b39caef1e08b6a32d4ff7863513597733"
+  },
+  {
+   "path": "platforms/pc80.json",
+   "collection": "platforms",
+   "sha256": "c1e91644a35cf95f42899f18c6aed94331815efef4135dd916e40f69082d6c37"
+  },
+  {
+   "path": "platforms/pcw.json",
+   "collection": "platforms",
+   "sha256": "3d2266a35428a26e8388603a8d629063be4a1f8111166c9e8bf43d85d7bd790c"
+  },
+  {
+   "path": "platforms/pdp1.json",
+   "collection": "platforms",
+   "sha256": "73e0a7b97548245f96cea221e822db5d14e877cb48e624b0f932afb81219cde7"
+  },
+  {
+   "path": "platforms/pet.json",
+   "collection": "platforms",
+   "sha256": "00a1f552fe0942966d10c8e5e5f44ead087f0106855b983fabe30151ffed13c8"
+  },
+  {
+   "path": "platforms/pico.json",
+   "collection": "platforms",
+   "sha256": "01112db9ce5a0b5fd1412f629f171535e921890b12ad10ae56438d968db558a9"
+  },
+  {
+   "path": "platforms/pv2000.json",
+   "collection": "platforms",
+   "sha256": "6d79be7a343edd031ac93dbfe27749efa7e4f00a2997988ea7f798f113d0c673"
+  },
+  {
+   "path": "platforms/pyxel.json",
+   "collection": "platforms",
+   "sha256": "c15ad11146bf4f3e462d9cae477f7964d4450f728c1103b26645d7ee0449fc5a"
+  },
+  {
+   "path": "platforms/rawthrills.json",
+   "collection": "platforms",
+   "sha256": "4fdd8440119a4e2e613ee8bd869cbdacf47f1c53a7b7f76f8c30c127c2a53d36"
+  },
+  {
+   "path": "platforms/rx78.json",
+   "collection": "platforms",
+   "sha256": "64a8dced23a275dc3101273ff6c23924d3c12ddfebb9fe739170569391dd70e0"
+  },
+  {
+   "path": "platforms/sc3000.json",
+   "collection": "platforms",
+   "sha256": "3ee146468fb937deb56218b512f7dd6c0eddbfef631d6b54322eb6195548e709"
+  },
+  {
+   "path": "platforms/segaai.json",
+   "collection": "platforms",
+   "sha256": "e8ea7ce4aa61591a5e91c2fbbabdd0245b9f4fe99f2ac5134dad269a1559f372"
+  },
+  {
+   "path": "platforms/sgb-msu1.json",
+   "collection": "platforms",
+   "sha256": "a469646103fe4e2d311c06fcda93d5c9ba2fbbc6d9ff818e637510d5de575336"
+  },
+  {
+   "path": "platforms/singe.json",
+   "collection": "platforms",
+   "sha256": "1313a27c58d56b5ace4d374d7909ead9fa4a7ae9333c80cff376d2898628829b"
+  },
+  {
+   "path": "platforms/snes-msu1.json",
+   "collection": "platforms",
+   "sha256": "7b8802cff9c6b31b3167160062075bcdf8efb027e2fdccce59f864f260246dfe"
+  },
+  {
+   "path": "platforms/socrates.json",
+   "collection": "platforms",
+   "sha256": "32ec52229203011c2b2547cc3afaa5cd2f8f008e7011135cabceb79006fec746"
+  },
+  {
+   "path": "platforms/sv8000.json",
+   "collection": "platforms",
+   "sha256": "ceaf16944c1dd6024abd68fe9713a8a68f6f80e7c53ff76b8f459b99b5e30d46"
+  },
+  {
+   "path": "platforms/systemsp.json",
+   "collection": "platforms",
+   "sha256": "0d0c5daf94a35f91e634d079dd6b5454caee4aae68a093f55c9c728d35fa40ae"
+  },
+  {
+   "path": "platforms/taitofx1.json",
+   "collection": "platforms",
+   "sha256": "2519de26fff55ed875a0e0b8d524389664b07471d36cc66f184e9b87141b9e39"
+  },
+  {
+   "path": "platforms/taitognet.json",
+   "collection": "platforms",
+   "sha256": "c352c529957bd3e7f3ef3840191cae4de42b90a5c23eb0d19593b9495396030b"
+  },
+  {
+   "path": "platforms/tecmotps.json",
+   "collection": "platforms",
+   "sha256": "ac549ac2a12e964291fb016118f4ba07ee238eed23e4298f2d553d0e75cac214"
+  },
+  {
+   "path": "platforms/tutor.json",
+   "collection": "platforms",
+   "sha256": "718bfd98c0e8bb2d1e075c3d497a1b7666d1b16aa8f9fe775e3c1df94194352d"
+  },
+  {
+   "path": "platforms/tvc.json",
+   "collection": "platforms",
+   "sha256": "44edf9a761a200eab10d78d5f24b6a1d0dcaa0bbd9df1c3167f36765935810ae"
+  },
+  {
+   "path": "platforms/tvgames.json",
+   "collection": "platforms",
+   "sha256": "73b017c0db2ca09c014e4dc2c6a6fa848a9c6e0d827946aad17df49544176299"
+  },
+  {
+   "path": "platforms/vc4000.json",
+   "collection": "platforms",
+   "sha256": "a67e883274ac08d4b59a803122abfc16ab4a2b58770e49731576e910a0df5c7f"
+  },
+  {
+   "path": "platforms/vemulator.json",
+   "collection": "platforms",
+   "sha256": "a1d346f3378ab0eda0afdb75792dc3a4293c2e4cbeba8555a1ff0aa0733548ba"
+  },
+  {
+   "path": "platforms/vgmplay.json",
+   "collection": "platforms",
+   "sha256": "bd4c16735878e41e8aa85bb1d923666281ed14077d38b2a250c3398fb24af431"
+  },
+  {
+   "path": "platforms/videopacplus.json",
+   "collection": "platforms",
+   "sha256": "2b3eeb14ffeb0ef02116288559dd2fc6c75904f3a387acbd0bfb92e10c98630d"
+  },
+  {
+   "path": "platforms/vis.json",
+   "collection": "platforms",
+   "sha256": "ad92de8bcf36ce55a9184ce5fe8aa1ceaf869cd3c44a43225065c05ddb29cb5a"
+  },
+  {
+   "path": "platforms/xegs.json",
+   "collection": "platforms",
+   "sha256": "c6153982dce0e46c3ca788a9fb075886753751d56b7a6a915b4163ffbed75e4c"
+  },
+  {
+   "path": "platforms/zc210.json",
+   "collection": "platforms",
+   "sha256": "6c32e153432e899335eac1e6fa3bf6667872a046449cd5ce42e09dd2d84225e0"
+  },
+  {
+   "path": "platforms/zn1.json",
+   "collection": "platforms",
+   "sha256": "b7157a18ca309be349dd60337514cf2a7645621bd2bc0e6ebcffcfe174fc8c84"
+  },
+  {
+   "path": "platforms/zn2.json",
+   "collection": "platforms",
+   "sha256": "e5624bc0948bdb80059b3e1b42d8835232d3ffa101b17307eb337d98f269885f"
+  },
+  {
    "path": "players/arcadia-com-amigan-droidarcadia-droidarcadia.json",
    "collection": "players",
    "sha256": "cc3c696da45ee6d591fc7d69155026d3030150b7767a931a62f77bdfa8a8cb28"
@@ -1406,7 +1801,7 @@
   {
    "path": "players/atomiswave-io-recompiled-redream-io-recompiled-redream.json",
    "collection": "players",
-   "sha256": "d942e20615f858c168ced7925047f63cf832a998c41e59c36f520567ec3100b7"
+   "sha256": "f76f7e99f24ec9cc86ef8eebb1ec708136a66552dede6c84560bc51429a218f8"
   },
   {
    "path": "players/atomiswave-com-reicast-emulator-com-reicast-emulator.json",
@@ -1416,7 +1811,7 @@
   {
    "path": "players/atomiswave-com-flycast-emulator-com-flycast-emulator.json",
    "collection": "players",
-   "sha256": "291cb72d08538eef89f48e4372fea2efdb1bf08d78616f96637e529d6e51f746"
+   "sha256": "ccec2f15f65e44884ead8547751eeee4d19e36a2d6ee6284b786ca9db41b5364"
   },
   {
    "path": "players/atomiswave-com-flycast-emulator-com-flycast-emulator-dev-build.json",
@@ -1446,7 +1841,7 @@
   {
    "path": "players/dreamcast-io-recompiled-redream-io-recompiled-redream.json",
    "collection": "players",
-   "sha256": "3ccbec0bb2acdad2b4800df8bb58d631347d054a412d843ce2b4474e541f892e"
+   "sha256": "4a8af3c3ff0ba90d3b3fc544b519da50015da2fe650d81efb26769b83d096b28"
   },
   {
    "path": "players/dreamcast-com-reicast-emulator-com-reicast-emulator.json",
@@ -1456,7 +1851,7 @@
   {
    "path": "players/dreamcast-com-flycast-emulator-com-flycast-emulator.json",
    "collection": "players",
-   "sha256": "efa3c7c43b471994e098cfd71a88da40504dbc5711168bf4015c1ba95057eced"
+   "sha256": "73f0ae29a38f996af6a7279736b696aa91890382e312de8bfba6068f754419c5"
   },
   {
    "path": "players/dreamcast-com-flycast-emulator-com-flycast-emulator-dev-build.json",
@@ -1586,7 +1981,7 @@
   {
    "path": "players/gc-org-dolphinemu-dolphinemu-org-dolphinemu-dolphinemu.json",
    "collection": "players",
-   "sha256": "06f46b957eff131321c8dd1d7f06406c479daee3497408b28754f5349603bbdd"
+   "sha256": "de3042b932e83b1f12ae581c5116a2faa57c4a9b4e0f302d41a5d5fe317667e7"
   },
   {
    "path": "players/gc-org-dolphinemu-mmjr3-dolphin-mmjr3.json",
@@ -1656,7 +2051,7 @@
   {
    "path": "players/naomi-com-flycast-emulator-com-flycast-emulator.json",
    "collection": "players",
-   "sha256": "0a12e7000639850c2500bae77da895eb5c891e6cba967070fbbc44932fa46732"
+   "sha256": "75e9bdaa085e88ed18ec140984ef2a91efb18d140158e3cbf3134693d1c21e35"
   },
   {
    "path": "players/naomi-com-flycast-emulator-com-flycast-emulator-dev-build.json",
@@ -1761,12 +2156,12 @@
   {
    "path": "players/psp-org-ppsspp-ppsspp-ppsspp.json",
    "collection": "players",
-   "sha256": "5abb9b61371549ad19abce519fea6a4d930ff116494e90a917b359ec1753322f"
+   "sha256": "76c8f2666a5e3864bdaad3f876ebe1e7272ca7ad9c19c8d70b579930513a6576"
   },
   {
    "path": "players/psp-org-ppsspp-ppssppgold-ppsspp-gold.json",
    "collection": "players",
-   "sha256": "1d4b2eb8367fd3631a15901b2a7fcbe7d9bf6b3a68105af8f5e8bb37b84e7dc9"
+   "sha256": "f8c9eca2b9f6936fd7e54e2788f13775ed3bdd6e7e64b6614b221cb33610f5a5"
   },
   {
    "path": "players/psp-org-ppsspp-ppsspplegacy-ppsspp-legacy.json",
@@ -1916,7 +2311,7 @@
   {
    "path": "players/triforce-org-dolphinemu-dolphinemu-dolphin.json",
    "collection": "players",
-   "sha256": "ed44fbd09108e38ca6003eb2a4bfebfc25dd18c84161ad67a81d6955ea9e5a24"
+   "sha256": "a1d1d8a6fb263cf731b1dec19838471df2ceb9d3dba2ff8c78864693f002525d"
   },
   {
    "path": "players/virtualboy-com-simongellis-vvb-vvs.json",
@@ -1941,7 +2336,7 @@
   {
    "path": "players/wii-org-dolphinemu-dolphinemu-org-dolphinemu-dolphinemu.json",
    "collection": "players",
-   "sha256": "f90cbff393086b5e67f364bb3b8016b649da2e69f513f1d2e908da5c978d6520"
+   "sha256": "83c800c2853efae476001aa8462e00a897487537687adb0eab59c2442e705371"
   },
   {
    "path": "players/wii-org-dolphinemu-mmjr3-dolphin-mmjr3.json",
@@ -2066,7 +2461,7 @@
   {
    "path": "players/esde-dreamcast-redream.json",
    "collection": "players",
-   "sha256": "7a385ef34f75eedcaaab2821d814e57ef6790e5f735df8fbcf228e1d5fc107af"
+   "sha256": "6d59648db13c76075017d670458a90bc0500701d6efc56b00b4d94ec4dc5a87b"
   },
   {
    "path": "players/esde-famicom-nes-emu.json",
@@ -2421,7 +2816,7 @@
   {
    "path": "players/esde-naomi2-flycast.json",
    "collection": "players",
-   "sha256": "786cdd0571ff19b2dec0e30dd624c34648f74bec5542470f9939e47ad88d4b74"
+   "sha256": "14747a94ea6d394a841c09cdfb12d3b9b407b27bccf7ea56bbf393eacf2e1ee6"
   },
   {
    "path": "players/esde-naomigd-flycast.json",
@@ -2431,7 +2826,7 @@
   {
    "path": "players/esde-nds-melonds.json",
    "collection": "players",
-   "sha256": "dfe2004d16dfad665bd25771bf6643fb586f95f1db3096ad98f6149eb5664e61"
+   "sha256": "8ff3f9c3920a52e3e363d81041ed073740db17f17538ede9f7dddc7ceaf0117a"
   },
   {
    "path": "players/esde-nds-melonds-nightly.json",
@@ -2836,17 +3231,17 @@
   {
    "path": "players/daijishou-jaguar-ru-vastness-altmer-iratajaguar.json",
    "collection": "players",
-   "sha256": "726815b4e4a73acc8f92c57536eadc744e2823b5c1b66eecf2149c0e32a8f746"
+   "sha256": "9662928942e135b32f353ed148cfec0c2943e14416f8a4642c5f125c5747510c"
   },
   {
    "path": "players/daijishou-jaguarcd-ru-vastness-altmer-iratajaguar.json",
    "collection": "players",
-   "sha256": "4a930b4f942eb822bee36597d0b2ee43fe6e7b259193640c288ae248e59c3616"
+   "sha256": "e6a0d1adefb2c9d970398d0a23973efe4c6fe93ac3ac7b58d9f5bd31d685f09e"
   },
   {
    "path": "players/daijishou-lynx-com-explusalpha-lynxemu.json",
    "collection": "players",
-   "sha256": "17620c71dc7938dbaac89effe44991adb92785c1f138bc687fd979567417383a"
+   "sha256": "a46d16263e5ea6697d45550232c7b2b1b7270ccf96ccc8b73c2df0383ec24362"
   },
   {
    "path": "players/daijishou-ebook-com-foobnix-pdf-reader.json",
@@ -2881,87 +3276,62 @@
   {
    "path": "players/daijishou-tgcd-com-pceemu.json",
    "collection": "players",
-   "sha256": "168a83369feaf2e8245e09fb86de9eab6005b142322f3d84b4e458f4dfd2f5da"
+   "sha256": "09f1c2e294bc93f6486e86d91cbac2ef4593e4461becc5f0438248bb2f3a3ff7"
   },
   {
    "path": "players/daijishou-3ds-io-github-lime3ds-android.json",
    "collection": "players",
-   "sha256": "04e07c7783a03fd144ae283617b9eb3b205c75b5509d67f21b0e744f0c6c015b"
+   "sha256": "bd275a5fd1567c4da8338eea8c82bbc471e1a9d42c9d58a4084d3501538bf6ed"
   },
   {
    "path": "players/daijishou-3ds-io-github-borked3ds-android.json",
    "collection": "players",
-   "sha256": "f5ac334c9b8c29529b5246330e180888e9ede73f1478ddaf41d3855446faf232"
+   "sha256": "666c9b20667ff009f81644861c2cb3d328775cc960246819d2060c1f38f7f2eb"
   },
   {
    "path": "players/daijishou-3ds-org-citra-citra-emu.json",
    "collection": "players",
-   "sha256": "d153008336e39d39549318c632a4876241da7fb92fd3fb2cb7c0aec2656642d9"
+   "sha256": "5f46d861ea7bcb7605db634c3a22c6457a06db9e1757186db046b338f733cd7a"
   },
   {
    "path": "players/daijishou-3ds-org-citra-citra-emu-canary.json",
    "collection": "players",
-   "sha256": "6ed7b31596d536f2bb8dda8e2910f6f4f6d3d724fe4c92454299aec503c8e38f"
+   "sha256": "8186d9a85b879629ef86eea93a810344b08296333b8df8a5b2c0863d3d860dbe"
   },
   {
    "path": "players/daijishou-3ds-org-gamerytb-lemonade-canary.json",
    "collection": "players",
-   "sha256": "131ad3b07f325e832c63e1698928a77efa969410ee995372951ef457fb51dd6e"
+   "sha256": "a9a6e24749be85a643d0b88d1784f3edd04e453cea4340ee35621deda411ea8e"
   },
   {
    "path": "players/daijishou-3ds-io-github-lime3ds-android-2.json",
    "collection": "players",
-   "sha256": "5beb1f051543fa86705c1e88ff1ac1ebf9ed4849fa2e31a6c1851340dce57697"
+   "sha256": "bf50c9d2e51053364a9aa47ef24d10c2ed0ae072226e9f39b0e6f5bfe8988436"
   },
   {
    "path": "players/daijishou-3ds-io-github-mandarine3ds-mandarine.json",
    "collection": "players",
-   "sha256": "a7d9df50fe4f3eb14692a9aad71accd6ed0271d6d96bd9cdd989cbdcc68aae2f"
+   "sha256": "cc0d5d5dcdbaf079bbfbb54e242eee2e15e5e62c49fa25fcb685e8dd14f813e0"
   },
   {
    "path": "players/daijishou-3ds-com-antutu-abenchmark.json",
    "collection": "players",
-   "sha256": "5eac259b4a973da0610a119a813339d0b98545bbc1e7cb7765eda612b84601fd"
+   "sha256": "ad5ac7421da0a48540c18b505e04827b05a488dd43b6b3bc28f30af74d975d87"
   },
   {
    "path": "players/daijishou-3ds-com-antutu-abenchmark-2.json",
    "collection": "players",
-   "sha256": "c0e5cb52be9a0b8dcd118342570a9c993af1e14a5e3c3fa5d07303b4911a5e47"
+   "sha256": "64ca06291c49eaeb989af974ceb98b3d83ce663695b29b14c70ac3c43a962ede"
   },
   {
    "path": "players/daijishou-3ds-org-citra-emu.json",
    "collection": "players",
-   "sha256": "4805ca3e517c1ea73101584a81920f4bb977fde2c2260490a6dc9306acb1e983"
+   "sha256": "5db6d61bd7961b5a6c48ab07b68b7beccbccb2e03adf53927f981ca75979f33b"
   },
   {
    "path": "players/daijishou-3ds-org-citra-citra-emu-2.json",
    "collection": "players",
-   "sha256": "1800f7ff41fa285e0e8379bbe55b06d3f006f19d5117ef005353c5c90c956a18"
-  },
-  {
-   "path": "players/daijishou-ndsi-me-magnum-melonds.json",
-   "collection": "players",
-   "sha256": "c0d0b8e053cd2b961cd73ab4b52128d7fd89b0c4b57dc068c6b6851079d24dc7"
-  },
-  {
-   "path": "players/daijishou-ndsi-com-dsemu-drastic.json",
-   "collection": "players",
-   "sha256": "c316ecc558d0a39ae60aa0e3a5521d8b05e8d029e702c38cbb60b775b15ab212"
-  },
-  {
-   "path": "players/daijishou-ndsi-me-magnum-melonds-nightly.json",
-   "collection": "players",
-   "sha256": "3327968a8db14542bd4ff3dac96f1f8664f7fa0f360c5ad87bdc46f3c0180c8e"
-  },
-  {
-   "path": "players/daijishou-ndsi-me-magnum-melonds-dev.json",
-   "collection": "players",
-   "sha256": "397f30a1449700347e2dfa2f65ab88ffa5764792213c069b72eb6944257dbc82"
-  },
-  {
-   "path": "players/daijishou-ndsi-com-hydra-noods.json",
-   "collection": "players",
-   "sha256": "e622f5e578276e60f2839eb82ac17c521f17b5fbd9ef7e234de668a46e7a588c"
+   "sha256": "300c408040216b4760f31d36e012d37420070a80bb56fccd0866ab8d3ad15bcd"
   },
   {
    "path": "players/daijishou-famicom-com-explusalpha-nesemu.json",
@@ -3019,11 +3389,6 @@
    "sha256": "3cd133158e94d5420cd0062c8e8a90cdb4964bd504bf6d067adba2f641ee83af"
   },
   {
-   "path": "players/daijishou-snesmsu1-com-explusalpha-snes9xplus.json",
-   "collection": "players",
-   "sha256": "bd1fe0426e0c0ef0d6bf0f1536fbaeaa53fea5e6741a8e170ca53fda6e12ef33"
-  },
-  {
    "path": "players/daijishou-switch-org-sudachi-sudachi-emu.json",
    "collection": "players",
    "sha256": "3952a0541cf53f2e2d70c1d4c01f1a6d8fc7cd45ec443c53ab6fb0015a85fbce"
@@ -3054,46 +3419,6 @@
    "sha256": "a31d9bb2591fc74229206785ca81e7c1e7a7bea2853da0307bed0fa47a7483f4"
   },
   {
-   "path": "players/daijishou-wiiware-org-dolphinemu-dolphinemu.json",
-   "collection": "players",
-   "sha256": "a7ecf9174a31330271ccbc544e2a710c290f2a0224e74181b836150e16b2ed5b"
-  },
-  {
-   "path": "players/daijishou-wiiware-org-dolphinemu-dolphinemu-debug.json",
-   "collection": "players",
-   "sha256": "c531030a811bd44e66d1fa318f9173eb5d1b555e1676b12c956427dd452cfe67"
-  },
-  {
-   "path": "players/daijishou-wiiware-org-dolphinemu-handheld.json",
-   "collection": "players",
-   "sha256": "bb71cf5e8e79910b8344f6cfe9a1d0f3bbb1d861eda79fb4eb60889557a193fe"
-  },
-  {
-   "path": "players/daijishou-wiiware-org-mm-jr.json",
-   "collection": "players",
-   "sha256": "4adfe81e649f26d8fca6c6b6dcb6f9515c7354ba0bfc2070c66828dbeaff8c6b"
-  },
-  {
-   "path": "players/daijishou-wiiware-org-mm-j.json",
-   "collection": "players",
-   "sha256": "627f64a69fdefe95a0615ed799e2fe53b488801053ef0bfb99d42a8b81aa4981"
-  },
-  {
-   "path": "players/daijishou-wiiware-org-dolphinemu-mmjr.json",
-   "collection": "players",
-   "sha256": "26b85cd40a229e2301788e1ca7c99d5404b8fdee53106f3f5223635b3cf5f28d"
-  },
-  {
-   "path": "players/daijishou-wiiware-org-dolphinemu-mmjr3.json",
-   "collection": "players",
-   "sha256": "967c477b71ade881c8e7f414bd4846650f734162fc1bd28567d142dcc37d3cf1"
-  },
-  {
-   "path": "players/daijishou-wiiware-org-dolphin-ishiirukadark.json",
-   "collection": "players",
-   "sha256": "7fa961a7b081def1ed70767eaf66f4cef636db17cc9b9ea40af60c7a26114a16"
-  },
-  {
    "path": "players/daijishou-gamegear-it-dbtecno-pizzaboyscpro.json",
    "collection": "players",
    "sha256": "e2dc81ab1e5abc403f64f6dc4fee0a67aae1caf5d34328d418d07a78b401a118"
@@ -3106,12 +3431,12 @@
   {
    "path": "players/daijishou-master-com-explusalpha-mdemu.json",
    "collection": "players",
-   "sha256": "c34a4321b8d6215f950128f35f15e730af4ea35cc1c450f6bf6a852682cf5969"
+   "sha256": "654298f48e7481e8e76642f67c70631388b7573a0115df82978db05cc9f07757"
   },
   {
    "path": "players/daijishou-master-it-dbtecno-pizzaboyscpro.json",
    "collection": "players",
-   "sha256": "56cf17440508e3984cf5cd667e92278400dc3f1a667e88741d1748d7a686658c"
+   "sha256": "b7c57272f26dff6225ab31a90b1837ff1d72fd5e958c001e4ab2fb638a499ff0"
   },
   {
    "path": "players/daijishou-megadrive-com-explusalpha-mdemu.json",
@@ -3137,21 +3462,6 @@
    "path": "players/daijishou-ps3-aenu-aps3e.json",
    "collection": "players",
    "sha256": "7828f7073f9619fd3b537e1453eff5bfc42cb99da2ce41d5da775fd2912d0b1a"
-  },
-  {
-   "path": "players/daijishou-pspminis-org-ppsspp-ppsspp.json",
-   "collection": "players",
-   "sha256": "a264ed4f405df40502f3c214d2e5a864d459c320c7d803228df8fe1e63dae690"
-  },
-  {
-   "path": "players/daijishou-pspminis-org-ppsspp-ppssppgold.json",
-   "collection": "players",
-   "sha256": "7ad8cdb36ba6e989110351c33e2fe7eb4e64b4362fa36b1c7c7a274388d83f38"
-  },
-  {
-   "path": "players/daijishou-pspminis-org-ppsspp-ppsspplegacy.json",
-   "collection": "players",
-   "sha256": "9c087e1e9307cf872d14a0042bae4d20ba1979a9f2094dbca553852204bab288"
   },
   {
    "path": "players/daijishou-videos-org-videolan-vlc.json",
@@ -3181,12 +3491,12 @@
   {
    "path": "players/daijishou-ws-com-explusalpha-swanemu.json",
    "collection": "players",
-   "sha256": "54d219393d602d137d5184e919c719d77ee435f213fe05eb60382f5346e48a8c"
+   "sha256": "c25aad5394c985180842da57d9823e8a07ea2c9d8f77a1411e8d0df62e9899de"
   },
   {
    "path": "players/daijishou-wsc-com-explusalpha-swanemu.json",
    "collection": "players",
-   "sha256": "d6f562e12d318fbb313dd03a43c15dd117eb981d7449930af89d8ff589025635"
+   "sha256": "00b2f0a73a7e4b8cfded7d878630b8573791d5f335a0cd15c81bf23e35e36f64"
   },
   {
    "path": "players/esde-adam-mame4droid-current.json",
@@ -3306,7 +3616,7 @@
   {
    "path": "players/esde-consolearcade-dolphin.json",
    "collection": "players",
-   "sha256": "5fa0879ecd2d660d24c9f0c9f11c285aa0dbd94115339d51aef6d14341d7cd11"
+   "sha256": "59d7dcbeb44d4d7bbb9aeec1f81076b514dc5b88178535b2a710abc492a55d35"
   },
   {
    "path": "players/esde-cps-mame4droid-current.json",
@@ -3426,7 +3736,7 @@
   {
    "path": "players/esde-gc-dolphin.json",
    "collection": "players",
-   "sha256": "a21531e6031d5b100bd3e9899edc7fcdae311e8b6fae2a96488add367b5d5ca8"
+   "sha256": "2a62ac5d8dcfc06736e1f9035f795431c7dbca7a9e42d34076c7bd4464a33537"
   },
   {
    "path": "players/esde-gmaster-mame4droid-current.json",
@@ -3521,7 +3831,7 @@
   {
    "path": "players/esde-psp-ppsspp.json",
    "collection": "players",
-   "sha256": "7652c2ad45cd0d1d0a16361d41aa373b2f132a9edbcf9373727b11ea46894e15"
+   "sha256": "e44172bfe86577fcb299f10c7e8e101be9e59b5cc339ee38ce00017952f85c21"
   },
   {
    "path": "players/esde-psx-duckstation.json",
@@ -3576,7 +3886,7 @@
   {
    "path": "players/esde-triforce-dolphin.json",
    "collection": "players",
-   "sha256": "20d0db37d0b4bef67c17919e3c62d673ccb422a2b9503934e0993c8a334259bb"
+   "sha256": "573a6f0a860b54df04f264ec26bb420d081b9416ab14584ad74065750f91fc2c"
   },
   {
    "path": "players/esde-type-x-winnative.json",
@@ -3601,7 +3911,7 @@
   {
    "path": "players/esde-wii-dolphin.json",
    "collection": "players",
-   "sha256": "cec574691cf2b362cb5f8b7d602718ee99e87acc68b7c07b19193a1a85aafc9d"
+   "sha256": "ce5ff6d1244ae895a6b6d36879199a3a9e522ad167d74832c4fcc80e2fa46c96"
   },
   {
    "path": "players/esde-windows-winnative.json",
@@ -3719,24 +4029,19 @@
    "sha256": "5ca333e90ff06f360ed5557d78715b22c0b7a97f7afde81c3d46dcf1f28a4751"
   },
   {
+   "path": "bios/amiga.json",
+   "collection": "bios",
+   "sha256": "b77ddd4289e344e1e870fadea418b32504bd59aabf2172faa2c1ca8f85628b88"
+  },
+  {
    "path": "bios/amiga1200.json",
    "collection": "bios",
    "sha256": "cf2c955c2de54318d637cee6e711fcd408f7c72148baf18cff1468a842694339"
   },
   {
-   "path": "bios/amiga500.json",
-   "collection": "bios",
-   "sha256": "56b914d809d466a837bc3eea2e0e25cf5f3895a21baf3f5402cea219a177e487"
-  },
-  {
    "path": "bios/amigacd32.json",
    "collection": "bios",
    "sha256": "1b7117314c8061ed92b5c543c9e5b0fb7e6d86f020f0acb552ca968ac19214b4"
-  },
-  {
-   "path": "bios/amigacdtv.json",
-   "collection": "bios",
-   "sha256": "a38977e57ee1b16a35a8597a6e7813948efc2b8c9e85b35523d611ed2a4723d5"
   },
   {
    "path": "bios/apfm1000.json",
@@ -3759,9 +4064,9 @@
    "sha256": "65b9de27d871f620e5b2ee506b81cede31b58251efb8af78f37c3fe9b678b3d4"
   },
   {
-   "path": "bios/astrocade.json",
+   "path": "bios/astrocde.json",
    "collection": "bios",
-   "sha256": "506abaa47ed74110782e1bf79545beb8d721f26d5386fa4818a11173aedbb0a2"
+   "sha256": "1ca40cfb088833a4a30d8a8dfb45d46d8271111cdf78c2e9e7dca75a1608b0fa"
   },
   {
    "path": "bios/atari5200.json",
@@ -3772,6 +4077,11 @@
    "path": "bios/atari800.json",
    "collection": "bios",
    "sha256": "1ef92b0a15c321bf66bbca45417e0c82a790a3bcc4e512c86a2a8a3ea7b8ec02"
+  },
+  {
+   "path": "bios/atarilynx.json",
+   "collection": "bios",
+   "sha256": "9787911d9e87d6c3a89c63fd2a83afc8286679cc1c7ccc1eb7e1649eddd63af1"
   },
   {
    "path": "bios/atarist.json",
@@ -3789,9 +4099,9 @@
    "sha256": "053cf91cddd5f40f481cf9ed5e284e543dd5aa346ad72b7486e59b4e6f175d8e"
   },
   {
-   "path": "bios/bbc.json",
+   "path": "bios/bbcmicro.json",
    "collection": "bios",
-   "sha256": "8dd69d721d75cf3b7085376b2114097825f2102c60ffe3f4ea84aadb2eecf247"
+   "sha256": "ad878d0074aa24a97cf585cbfc84fc1bff0172b4dd110564d50bade0c986b01c"
   },
   {
    "path": "bios/beena.json",
@@ -3809,9 +4119,14 @@
    "sha256": "badec7dd7ec3c9ec0a2f346cf1860f3e0be5ce4c8f54a8c585b281f65e01d048"
   },
   {
-   "path": "bios/cdi.json",
+   "path": "bios/cdimono1.json",
    "collection": "bios",
-   "sha256": "4809d3b4d2d1e8242a781d4f4e7870d73bbdc4f2557f5f8eb75e08d28807c586"
+   "sha256": "29f5407bc40e1a720b9dac4b51f9194d8d80c9695663637d866584ae5999ad12"
+  },
+  {
+   "path": "bios/cdtv.json",
+   "collection": "bios",
+   "sha256": "dece7dfa63f6afba21866016ad555c7541df2b46855336c2ea73111058ca5afc"
   },
   {
    "path": "bios/cgenie.json",
@@ -3844,9 +4159,9 @@
    "sha256": "86e420f265c5278aaf8decea629b2064c4cf6d436501cf4a820081ef675201c0"
   },
   {
-   "path": "bios/dragon64.json",
+   "path": "bios/dragon32.json",
    "collection": "bios",
-   "sha256": "25d7240cc8f8a9cee9c0a572012619c83f62630f3215d38abacdb53ac0fba8f1"
+   "sha256": "96a945b6acc5be2c2a9a540d6214c610e215150fca9f33a9c306dfd139198fa0"
   },
   {
    "path": "bios/dreamcast.json",
@@ -3889,11 +4204,6 @@
    "sha256": "84373a6de82c090f914ca221b54d4f407b7d1c6fe9f95ac5141cf078620f9551"
   },
   {
-   "path": "bios/gamecube.json",
-   "collection": "bios",
-   "sha256": "f16a17051cd962c5524980f75c46904e6ac0823bb7095cd5fef489a65d751cc3"
-  },
-  {
    "path": "bios/gamepock.json",
    "collection": "bios",
    "sha256": "d89f4f82635eb64e5d79ba913f61fa80afb8646108afcef66bcec7aa2acce70a"
@@ -3902,6 +4212,11 @@
    "path": "bios/gba.json",
    "collection": "bios",
    "sha256": "c52dc5e9a7860012346ef60916e0a0f135a5a8e32e24d3f2be5fd91096f49fc7"
+  },
+  {
+   "path": "bios/gc.json",
+   "collection": "bios",
+   "sha256": "7a79bb7eab885d7d837146a5c4b8fce429ae1b166d91a93408d114210b97c6ad"
   },
   {
    "path": "bios/gmaster.json",
@@ -3937,11 +4252,6 @@
    "path": "bios/loopy.json",
    "collection": "bios",
    "sha256": "07f8772051857e294822e17bffe39507db12800486ff3a63356ba7d94870e115"
-  },
-  {
-   "path": "bios/lynx.json",
-   "collection": "bios",
-   "sha256": "74a52c6c8ca2e48298b70c5fb03236b1ba49b679bf091bc70edfea7ce3f77d75"
   },
   {
    "path": "bios/macintosh.json",
@@ -4044,9 +4354,9 @@
    "sha256": "0dfa108857c8acf54c34cb1d1d805c9ac981cef148283806850d47a658ecca0a"
   },
   {
-   "path": "bios/oricatmos.json",
+   "path": "bios/oric.json",
    "collection": "bios",
-   "sha256": "8fa80ad4e78fa2c2cac3ba38c54ff0ac569ac2c0c03dfedf943f8cd8b8f63977"
+   "sha256": "894ec494b46660547cbe60ed5e71d802a724cae779b46b4b82c7441726b8cb8f"
   },
   {
    "path": "bios/pc60.json",
@@ -4179,9 +4489,9 @@
    "sha256": "03652693d49fb8cdfd2e8d02bf9f0bdb02e2511726abfe2a1565c94e47670db1"
   },
   {
-   "path": "bios/trs80.json",
+   "path": "bios/trs-80.json",
    "collection": "bios",
-   "sha256": "1e13b0c387f579932521499b267832ac210f5b263b98cd1553359bf36272f035"
+   "sha256": "ae404b9a6b2759dfc6144a8797c8ed79bebe9a9773aa97fa1a90558ea841d336"
   },
   {
    "path": "bios/tutor.json",

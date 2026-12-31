@@ -1,0 +1,15 @@
+{
+ "id": "vis",
+ "name": "Tandy Video Information System",
+ "extensions": [
+  "cdr",
+  "chd",
+  "cue",
+  "gdi",
+  "iso",
+  "nrg",
+  "toc"
+ ],
+ "retroArchCore": null,
+ "theme": "vis"
+}

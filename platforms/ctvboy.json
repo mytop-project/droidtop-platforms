@@ -1,0 +1,11 @@
+{
+ "id": "ctvboy",
+ "name": "Gakken Compact Vision TV Boy",
+ "extensions": [
+  "7z",
+  "bin",
+  "zip"
+ ],
+ "retroArchCore": null,
+ "theme": "ctvboy"
+}

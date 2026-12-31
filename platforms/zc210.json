@@ -1,0 +1,9 @@
+{
+ "id": "zc210",
+ "name": "Zelda Classic",
+ "extensions": [
+  "qst"
+ ],
+ "retroArchCore": null,
+ "theme": "zeldac"
+}

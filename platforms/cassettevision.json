@@ -1,0 +1,10 @@
+{
+ "id": "cassettevision",
+ "name": "Epoch Cassette Vision",
+ "extensions": [
+  "bin777",
+  "zip"
+ ],
+ "retroArchCore": null,
+ "theme": "cassettevision"
+}

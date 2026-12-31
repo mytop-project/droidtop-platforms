@@ -1,0 +1,14 @@
+{
+ "id": "mz80k",
+ "name": "Sharp MZ-80K",
+ "extensions": [
+  "7z",
+  "m12",
+  "mzf",
+  "mzt",
+  "wav",
+  "zip"
+ ],
+ "retroArchCore": null,
+ "theme": "mz80k"
+}

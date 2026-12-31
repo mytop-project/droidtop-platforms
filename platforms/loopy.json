@@ -1,0 +1,12 @@
+{
+ "id": "loopy",
+ "name": "Casio Loopy",
+ "extensions": [
+  "7z",
+  "bin",
+  "ic1",
+  "zip"
+ ],
+ "retroArchCore": null,
+ "theme": "loopy"
+}

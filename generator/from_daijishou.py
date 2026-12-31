@@ -44,12 +44,34 @@ if not exp_dir.is_dir():
 players = []
 report = []
 
+# Daijishou shortname -> the platform id here for the same system. The machine is named by the shortname's heading on
+# Daijishou's Start-Arguments wiki page (WIKI_URL) against the platform's ES-DE name in platforms/<id>.json; jaguarcd's
+# rows are labelled "jaguarcd - IrataJaguar", the Jaguar CD side of the IrataJaguar emulator. The row id keeps the
+# shortname, so an id never changes; only systemId does. ndsi, pspminis, snesmsu1 and wiiware are software for the
+# platform they map to (ES-DE lists .dsi under nds), and every row Daijishou gives them repeats one already on that
+# platform, so the shape dedupe below drops them. Shortnames with no platform here (ebook, videos, moonlight, vc4000)
+# keep their own id and stay listed in unresolved-references.json.
+SHORTNAME_TO_PLATFORM = {
+    "3ds": "n3ds",                 # Nintendo 3DS
+    "jaguar": "atarijaguar",       # Atari Jaguar
+    "jaguarcd": "atarijaguarcd",   # Atari Jaguar CD
+    "lynx": "atarilynx",           # Atari Lynx
+    "master": "mastersystem",      # Sega Master System
+    "tgcd": "tg-cd",               # TurboGrafx CD
+    "ws": "wonderswan",            # WonderSwan
+    "wsc": "wonderswancolor",      # WonderSwan Color
+    "ndsi": "nds",                 # Nintendo DSi
+    "pspminis": "psp",             # PlayStation Portable Minis
+    "snesmsu1": "snes",            # Super Nintendo Entertainment System MSU1
+    "wiiware": "wii",              # Nintendo WiiWare
+}
+
 def add(system_id, label, pkg, template, kill=False):
     if "retroarch" in pkg:
         return
     players.append({
         "id": f"daijishou-{system_id}-{re.sub('[^a-z0-9]+', '-', pkg.lower())}",
-        "systemId": system_id,
+        "systemId": SHORTNAME_TO_PLATFORM.get(system_id, system_id),
         "label": label,
         "pkg": pkg,
         "argumentsTemplate": template

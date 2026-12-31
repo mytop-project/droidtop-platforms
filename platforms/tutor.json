@@ -1,0 +1,12 @@
+{
+ "id": "tutor",
+ "name": "Tomy Tutor",
+ "extensions": [
+  "7z",
+  "bin",
+  "wav",
+  "zip"
+ ],
+ "retroArchCore": null,
+ "theme": "tutor"
+}

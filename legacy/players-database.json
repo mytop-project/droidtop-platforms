@@ -37,10 +37,11 @@
     "sources": [
      {
       "kind": "play",
-      "id": "io.recompiled.redream"
+      "id": "io.recompiled.redream",
+      "official": true
      }
     ],
-    "source": "https://play.google.com/store/apps/details?id=io.recompiled.redream. The listing loads for this exact package id (developer: Recompiled LLC); the project's own statement of where it is distributed was not read, so `official` is not set."
+    "source": "https://redream.io/ Get for Android links the developer's exact Google Play package io.recompiled.redream (Recompiled LLC)."
    }
   },
   {
@@ -69,7 +70,7 @@
   {
    "id": "atomiswave-com-flycast-emulator-com-flycast-emulator",
    "systemId": "atomiswave",
-   "label": "com.flycast.emulator",
+   "label": "Flycast (Standalone)",
    "pkg": "com.flycast.emulator",
    "argumentsTemplate": "-n com.flycast.emulator/com.flycast.emulator.MainActivity -a android.intent.action.VIEW -d {file.uri}",
    "storagePathTemplate": "-n com.flycast.emulator/com.flycast.emulator.MainActivity -a android.intent.action.VIEW -d {file.path}",
@@ -106,8 +107,9 @@
     "v": 1,
     "scope": "platform",
     "recommended": true,
-    "reason": "Atomiswave emulator; the correct game set and firmware are required.",
-    "source": "https://github.com/flyinghead/flycast"
+    "reason": "Atomiswave emulator; the correct game set and firmware are required. Android 5.0+ is the minimum for the current stable release, not a guarantee for any title or device.",
+    "minAndroidApi": 21,
+    "source": "https://github.com/flyinghead/flycast/blob/5aa091fde632fb332c8d8c34e280d62dc951954c/shell/android-studio/flycast/build.gradle.kts#L20-L22"
    }
   },
   {
@@ -191,7 +193,7 @@
   {
    "id": "dreamcast-io-recompiled-redream-io-recompiled-redream",
    "systemId": "dreamcast",
-   "label": "io.recompiled.redream",
+   "label": "Redream (Standalone)",
    "pkg": "io.recompiled.redream",
    "argumentsTemplate": "-n io.recompiled.redream/.MainActivity -a android.intent.action.VIEW -d {file.uri}",
    "killPackageProcesses": false,
@@ -200,10 +202,11 @@
     "sources": [
      {
       "kind": "play",
-      "id": "io.recompiled.redream"
+      "id": "io.recompiled.redream",
+      "official": true
      }
     ],
-    "source": "https://play.google.com/store/apps/details?id=io.recompiled.redream. The listing loads for this exact package id (developer: Recompiled LLC); the project's own statement of where it is distributed was not read, so `official` is not set."
+    "source": "https://redream.io/ Get for Android links the developer's exact Google Play package io.recompiled.redream (Recompiled LLC)."
    }
   },
   {
@@ -232,7 +235,7 @@
   {
    "id": "dreamcast-com-flycast-emulator-com-flycast-emulator",
    "systemId": "dreamcast",
-   "label": "com.flycast.emulator",
+   "label": "Flycast (Standalone)",
    "pkg": "com.flycast.emulator",
    "argumentsTemplate": "-n com.flycast.emulator/com.flycast.emulator.MainActivity -a android.intent.action.VIEW -d {file.uri}",
    "storagePathTemplate": "-n com.flycast.emulator/com.flycast.emulator.MainActivity -a android.intent.action.VIEW -d {file.path}",
@@ -269,8 +272,9 @@
     "v": 1,
     "scope": "platform",
     "recommended": true,
-    "reason": "Dedicated Dreamcast emulator; results depend on the title and device.",
-    "source": "https://github.com/flyinghead/flycast"
+    "reason": "Dedicated Dreamcast emulator; Android 5.0+ is the minimum for the current stable release, not a guarantee for any title or device.",
+    "minAndroidApi": 21,
+    "source": "https://github.com/flyinghead/flycast/blob/5aa091fde632fb332c8d8c34e280d62dc951954c/shell/android-studio/flycast/build.gradle.kts#L20-L22"
    }
   },
   {
@@ -756,6 +760,12 @@
     "v": 1,
     "sources": [
      {
+      "kind": "page",
+      "url": "https://dolphin-emu.org/download/",
+      "official": true,
+      "channel": "stable"
+     },
+     {
       "kind": "play",
       "id": "org.dolphinemu.dolphinemu"
      },
@@ -764,7 +774,7 @@
       "id": "org.dolphinemu.dolphinemu"
      }
     ],
-    "source": "https://play.google.com/store/apps/details?id=org.dolphinemu.dolphinemu; https://f-droid.org/en/packages/org.dolphinemu.dolphinemu/; https://github.com/dolphin-emu/dolphin. The Play listing links dolphin-emu.org; the F-Droid listing's source is github.com/dolphin-emu/dolphin (versionName 2603a). dolphin-emu.org/download is behind a browser check, so which source the project calls official is NOT confirmed; `official` is not set. No GitHub releases."
+    "source": "https://play.google.com/store/apps/details?id=org.dolphinemu.dolphinemu; https://f-droid.org/en/packages/org.dolphinemu.dolphinemu/; https://github.com/dolphin-emu/dolphin. The Play listing links dolphin-emu.org; the F-Droid listing's source is github.com/dolphin-emu/dolphin (versionName 2603a). dolphin-emu.org/download is behind a browser check, so which source the project calls official is NOT confirmed; `official` is not set. No GitHub releases.; https://dolphin-emu.org/download/ publishes Android stable releases."
    }
   },
   {
@@ -1010,7 +1020,7 @@
   {
    "id": "naomi-com-flycast-emulator-com-flycast-emulator",
    "systemId": "naomi",
-   "label": "com.flycast.emulator",
+   "label": "Flycast (Standalone)",
    "pkg": "com.flycast.emulator",
    "argumentsTemplate": "-n com.flycast.emulator/com.flycast.emulator.MainActivity -a android.intent.action.VIEW -d {file.uri}",
    "storagePathTemplate": "-n com.flycast.emulator/com.flycast.emulator.MainActivity -a android.intent.action.VIEW -d {file.path}",
@@ -1047,8 +1057,9 @@
     "v": 1,
     "scope": "platform",
     "recommended": true,
-    "reason": "NAOMI emulator; the correct game set and firmware are required.",
-    "source": "https://github.com/flyinghead/flycast"
+    "reason": "NAOMI emulator; the correct game set and firmware are required. Android 5.0+ is the minimum for the current stable release, not a guarantee for any title or device.",
+    "minAndroidApi": 21,
+    "source": "https://github.com/flyinghead/flycast/blob/5aa091fde632fb332c8d8c34e280d62dc951954c/shell/android-studio/flycast/build.gradle.kts#L20-L22"
    }
   },
   {
@@ -1487,8 +1498,8 @@
     "v": 1,
     "scope": "platform",
     "recommended": true,
-    "reason": "Official PSP emulator; the free and Gold builds have the same gameplay features.",
-    "source": "https://www.ppsspp.org/docs/getting-started/introduction/"
+    "reason": "Dedicated PSP emulator; the free edition has the same gameplay features as the optional paid Gold edition.",
+    "source": "https://www.ppsspp.org/docs/reference/whygold/"
    }
   },
   {
@@ -1508,6 +1519,13 @@
      }
     ],
     "source": "https://www.ppsspp.org/download/; https://play.google.com/store/apps/details?id=org.ppsspp.ppssppgold. ppsspp.org/download lists the Play id as the paid version; no APK or F-Droid for Gold."
+   },
+   "compatibility": {
+    "v": 1,
+    "scope": "platform",
+    "recommended": true,
+    "reason": "Dedicated PSP emulator; the paid Gold edition has the same gameplay features as the free edition, and is not required for play.",
+    "source": "https://www.ppsspp.org/docs/reference/whygold/"
    }
   },
   {
@@ -2217,6 +2235,12 @@
     "v": 1,
     "sources": [
      {
+      "kind": "page",
+      "url": "https://dolphin-emu.org/download/",
+      "official": true,
+      "channel": "stable"
+     },
+     {
       "kind": "play",
       "id": "org.dolphinemu.dolphinemu"
      },
@@ -2225,7 +2249,7 @@
       "id": "org.dolphinemu.dolphinemu"
      }
     ],
-    "source": "https://play.google.com/store/apps/details?id=org.dolphinemu.dolphinemu; https://f-droid.org/en/packages/org.dolphinemu.dolphinemu/; https://github.com/dolphin-emu/dolphin. The Play listing links dolphin-emu.org; the F-Droid listing's source is github.com/dolphin-emu/dolphin (versionName 2603a). dolphin-emu.org/download is behind a browser check, so which source the project calls official is NOT confirmed; `official` is not set. No GitHub releases."
+    "source": "https://play.google.com/store/apps/details?id=org.dolphinemu.dolphinemu; https://f-droid.org/en/packages/org.dolphinemu.dolphinemu/; https://github.com/dolphin-emu/dolphin. The Play listing links dolphin-emu.org; the F-Droid listing's source is github.com/dolphin-emu/dolphin (versionName 2603a). dolphin-emu.org/download is behind a browser check, so which source the project calls official is NOT confirmed; `official` is not set. No GitHub releases.; https://dolphin-emu.org/download/ publishes Android stable releases."
    }
   },
   {
@@ -2335,6 +2359,12 @@
     "v": 1,
     "sources": [
      {
+      "kind": "page",
+      "url": "https://dolphin-emu.org/download/",
+      "official": true,
+      "channel": "stable"
+     },
+     {
       "kind": "play",
       "id": "org.dolphinemu.dolphinemu"
      },
@@ -2343,7 +2373,7 @@
       "id": "org.dolphinemu.dolphinemu"
      }
     ],
-    "source": "https://play.google.com/store/apps/details?id=org.dolphinemu.dolphinemu; https://f-droid.org/en/packages/org.dolphinemu.dolphinemu/; https://github.com/dolphin-emu/dolphin. The Play listing links dolphin-emu.org; the F-Droid listing's source is github.com/dolphin-emu/dolphin (versionName 2603a). dolphin-emu.org/download is behind a browser check, so which source the project calls official is NOT confirmed; `official` is not set. No GitHub releases."
+    "source": "https://play.google.com/store/apps/details?id=org.dolphinemu.dolphinemu; https://f-droid.org/en/packages/org.dolphinemu.dolphinemu/; https://github.com/dolphin-emu/dolphin. The Play listing links dolphin-emu.org; the F-Droid listing's source is github.com/dolphin-emu/dolphin (versionName 2603a). dolphin-emu.org/download is behind a browser check, so which source the project calls official is NOT confirmed; `official` is not set. No GitHub releases.; https://dolphin-emu.org/download/ publishes Android stable releases."
    }
   },
   {
@@ -2797,10 +2827,19 @@
     "sources": [
      {
       "kind": "play",
-      "id": "io.recompiled.redream"
+      "id": "io.recompiled.redream",
+      "official": true
      }
     ],
-    "source": "https://play.google.com/store/apps/details?id=io.recompiled.redream. The listing loads for this exact package id (developer: Recompiled LLC); the project's own statement of where it is distributed was not read, so `official` is not set."
+    "source": "https://redream.io/ Get for Android links the developer's exact Google Play package io.recompiled.redream (Recompiled LLC)."
+   },
+   "compatibility": {
+    "v": 1,
+    "scope": "platform",
+    "recommended": true,
+    "reason": "Dedicated Dreamcast emulator. Android 5.0+ on 32-bit or 64-bit ARM requires OpenGL ES 3.1 and 512 MB RAM; the built-in replacement BIOS can be used.",
+    "minAndroidApi": 21,
+    "source": "https://redream.io/help"
    }
   },
   {
@@ -4196,6 +4235,14 @@
      }
     ],
     "source": "flyinghead/flycast README.md, Downloads and Install > Android (Google Play link, GitHub Releases, builds page)"
+   },
+   "compatibility": {
+    "v": 1,
+    "scope": "platform",
+    "recommended": true,
+    "reason": "NAOMI 2 emulator; the correct game set and NAOMI 2 firmware are required. Android 5.0+ is the minimum for the current stable release, not a guarantee for any title or device.",
+    "minAndroidApi": 21,
+    "source": "https://github.com/flyinghead/flycast/blob/5aa091fde632fb332c8d8c34e280d62dc951954c/shell/android-studio/flycast/build.gradle.kts#L20-L22"
    }
   },
   {
@@ -4267,7 +4314,8 @@
     "scope": "platform",
     "recommended": true,
     "reason": "Dedicated Nintendo DS emulator; performance and firmware requirements vary by title.",
-    "source": "https://github.com/rafaelvcaetano/melonDS-android"
+    "minAndroidApi": 24,
+    "source": "https://github.com/rafaelvcaetano/melonDS-android/blob/5ec3648d68382dea9c17d6fbf02544e5c2c0afed/buildSrc/src/main/kotlin/AppConfig.kt#L4"
    }
   },
   {
@@ -5721,7 +5769,7 @@
   },
   {
    "id": "daijishou-jaguar-ru-vastness-altmer-iratajaguar",
-   "systemId": "jaguar",
+   "systemId": "atarijaguar",
    "label": "jaguar - IrataJaguar",
    "pkg": "ru.vastness.altmer.iratajaguar",
    "argumentsTemplate": "-n ru.vastness.altmer.iratajaguar/ru.vastness.altmer.iratajaguar.MainActivity -e rom {file.path} --activity-clear-task --activity-clear-top",
@@ -5729,7 +5777,7 @@
   },
   {
    "id": "daijishou-jaguarcd-ru-vastness-altmer-iratajaguar",
-   "systemId": "jaguarcd",
+   "systemId": "atarijaguarcd",
    "label": "jaguarcd - IrataJaguar",
    "pkg": "ru.vastness.altmer.iratajaguar",
    "argumentsTemplate": "-n ru.vastness.altmer.iratajaguar/ru.vastness.altmer.iratajaguar.MainActivity -e rom {file.path} --activity-clear-task --activity-clear-top",
@@ -5737,7 +5785,7 @@
   },
   {
    "id": "daijishou-lynx-com-explusalpha-lynxemu",
-   "systemId": "lynx",
+   "systemId": "atarilynx",
    "label": "lynx - com.explusalpha.LynxEmu",
    "pkg": "com.explusalpha.LynxEmu",
    "argumentsTemplate": "-n com.explusalpha.LynxEmu/com.imagine.BaseActivity -a android.intent.action.VIEW -d {file.uri} -t application/zip",
@@ -5878,7 +5926,7 @@
   },
   {
    "id": "daijishou-tgcd-com-pceemu",
-   "systemId": "tgcd",
+   "systemId": "tg-cd",
    "label": "tgcd - com.PceEmu",
    "pkg": "com.PceEmu",
    "argumentsTemplate": "-n com.PceEmu/com.imagine.BaseActivity -a android.intent.action.VIEW -d {file.uri} -t application/zip",
@@ -5901,7 +5949,7 @@
   },
   {
    "id": "daijishou-3ds-io-github-lime3ds-android",
-   "systemId": "3ds",
+   "systemId": "n3ds",
    "label": "3ds - azahar",
    "pkg": "io.github.lime3ds.android",
    "argumentsTemplate": "-n io.github.lime3ds.android/org.citra.citra_emu.activities.EmulationActivity -a android.intent.action.VIEW -d {file.uri} --activity-clear-task --activity-clear-top",
@@ -5920,7 +5968,7 @@
   },
   {
    "id": "daijishou-3ds-io-github-borked3ds-android",
-   "systemId": "3ds",
+   "systemId": "n3ds",
    "label": "3ds - Borked 3DS",
    "pkg": "io.github.borked3ds.android",
    "argumentsTemplate": "-n io.github.borked3ds.android/.activities.EmulationActivity -a android.intent.action.VIEW -d {file.uri} --activity-clear-task --activity-clear-top",
@@ -5939,7 +5987,7 @@
   },
   {
    "id": "daijishou-3ds-org-citra-citra-emu",
-   "systemId": "3ds",
+   "systemId": "n3ds",
    "label": "3ds - Citra Nightly",
    "pkg": "org.citra.citra_emu",
    "argumentsTemplate": "-n org.citra.citra_emu/org.citra.citra_emu.activities.EmulationActivity -a android.intent.action.VIEW -d {file.uri} --activity-clear-task --activity-clear-top",
@@ -5947,7 +5995,7 @@
   },
   {
    "id": "daijishou-3ds-org-citra-citra-emu-canary",
-   "systemId": "3ds",
+   "systemId": "n3ds",
    "label": "3ds - Citra Canary",
    "pkg": "org.citra.citra_emu.canary",
    "argumentsTemplate": "-n org.citra.citra_emu.canary/org.citra.citra_emu.activities.EmulationActivity -a android.intent.action.VIEW -d {file.uri} --activity-clear-task --activity-clear-top",
@@ -5955,7 +6003,7 @@
   },
   {
    "id": "daijishou-3ds-org-gamerytb-lemonade-canary",
-   "systemId": "3ds",
+   "systemId": "n3ds",
    "label": "3ds - Lemonade Alpha",
    "pkg": "org.gamerytb.lemonade.canary",
    "argumentsTemplate": "-n org.gamerytb.lemonade.canary/org.citra.citra_emu.activities.EmulationActivity -a android.intent.action.VIEW -d {file.uri} --activity-clear-task --activity-clear-top",
@@ -5963,7 +6011,7 @@
   },
   {
    "id": "daijishou-3ds-io-github-lime3ds-android-2",
-   "systemId": "3ds",
+   "systemId": "n3ds",
    "label": "3ds - Lime 3DS",
    "pkg": "io.github.lime3ds.android",
    "argumentsTemplate": "-n io.github.lime3ds.android/.activities.EmulationActivity -a android.intent.action.VIEW -d {file.uri} --activity-clear-task --activity-clear-top",
@@ -5982,7 +6030,7 @@
   },
   {
    "id": "daijishou-3ds-io-github-mandarine3ds-mandarine",
-   "systemId": "3ds",
+   "systemId": "n3ds",
    "label": "3ds - Mandarine",
    "pkg": "io.github.mandarine3ds.mandarine",
    "argumentsTemplate": "-n io.github.mandarine3ds.mandarine/.activities.EmulationActivity -a android.intent.action.VIEW -d {file.uri} --activity-clear-task --activity-clear-top",
@@ -5990,7 +6038,7 @@
   },
   {
    "id": "daijishou-3ds-com-antutu-abenchmark",
-   "systemId": "3ds",
+   "systemId": "n3ds",
    "label": "3ds - org.citra.emu - antutu",
    "pkg": "com.antutu.ABenchMark",
    "argumentsTemplate": "-n com.antutu.ABenchMark/org.citra.emu.ui.EmulationActivity -a android.intent.action.VIEW -e GamePath {file.path} --activity-clear-task --activity-clear-top",
@@ -5998,7 +6046,7 @@
   },
   {
    "id": "daijishou-3ds-com-antutu-abenchmark-2",
-   "systemId": "3ds",
+   "systemId": "n3ds",
    "label": "3ds - org.citra.emu - storage access antutu",
    "pkg": "com.antutu.ABenchMark",
    "argumentsTemplate": "-n com.antutu.ABenchMark/org.citra.emu.ui.EmulationActivity -a android.intent.action.VIEW -e GamePath {file.uri} --activity-clear-task --activity-clear-top",
@@ -6006,7 +6054,7 @@
   },
   {
    "id": "daijishou-3ds-org-citra-emu",
-   "systemId": "3ds",
+   "systemId": "n3ds",
    "label": "3ds - org.citra.emu",
    "pkg": "org.citra.emu",
    "argumentsTemplate": "-n org.citra.emu/org.citra.emu.ui.EmulationActivity -a android.intent.action.VIEW -e GamePath {file.path} --activity-clear-task --activity-clear-top",
@@ -6025,115 +6073,11 @@
   },
   {
    "id": "daijishou-3ds-org-citra-citra-emu-2",
-   "systemId": "3ds",
+   "systemId": "n3ds",
    "label": "3ds - org.citra.citra_emu",
    "pkg": "org.citra.citra_emu",
    "argumentsTemplate": "-n org.citra.citra_emu/org.citra.citra_emu.ui.EmulationActivity -a android.intent.action.VIEW -e GamePath {file.path} --activity-clear-task --activity-clear-top",
    "killPackageProcesses": false
-  },
-  {
-   "id": "daijishou-ndsi-me-magnum-melonds",
-   "systemId": "ndsi",
-   "label": "ndsi - MelonDS",
-   "pkg": "me.magnum.melonds",
-   "argumentsTemplate": "-a me.magnum.melonds.LAUNCH_ROM -n me.magnum.melonds/.ui.emulator.EmulatorActivity -e uri {file.uri}",
-   "killPackageProcesses": false,
-   "setup": {
-    "biosManual": "Settings > Custom BIOS/Firmware > BIOS directory",
-    "source": "melonDS-android c42995c: a folder the person picks (https://github.com/rafaelvcaetano/melonDS-android/blob/c42995caff0144f37ad9791dc9bc96d82e8a6f65/app/src/main/res/xml/pref_custom_firmware.xml#L29-L39)."
-   },
-   "install": {
-    "v": 1,
-    "sources": [
-     {
-      "kind": "play",
-      "id": "me.magnum.melonds",
-      "official": true
-     },
-     {
-      "kind": "github",
-      "repo": "rafaelvcaetano/melonDS-android",
-      "official": true
-     }
-    ],
-    "source": "melonDS-android README.md: the Google Play and GitHub releases/latest badges"
-   },
-   "compatibility": {
-    "v": 1,
-    "scope": "platform",
-    "recommended": true,
-    "reason": "Dedicated DSi emulator; DSi mode needs the appropriate system firmware.",
-    "source": "https://github.com/rafaelvcaetano/melonDS-android"
-   }
-  },
-  {
-   "id": "daijishou-ndsi-com-dsemu-drastic",
-   "systemId": "ndsi",
-   "label": "ndsi - Drastic",
-   "pkg": "com.dsemu.drastic",
-   "argumentsTemplate": "-n com.dsemu.drastic/.DraSticActivity -d {file.uri} --activity-clear-task --activity-clear-top",
-   "killPackageProcesses": false
-  },
-  {
-   "id": "daijishou-ndsi-me-magnum-melonds-nightly",
-   "systemId": "ndsi",
-   "label": "ndsi - MelonDS Nightly",
-   "pkg": "me.magnum.melonds.nightly",
-   "argumentsTemplate": "-a me.magnum.melonds.nightly.LAUNCH_ROM -n me.magnum.melonds.nightly/me.magnum.melonds.ui.emulator.EmulatorActivity -e uri {file.uri}",
-   "killPackageProcesses": true,
-   "setup": {
-    "biosManual": "Settings > Custom BIOS/Firmware > BIOS directory",
-    "source": "melonDS-android c42995c: a folder the person picks (https://github.com/rafaelvcaetano/melonDS-android/blob/c42995caff0144f37ad9791dc9bc96d82e8a6f65/app/src/main/res/xml/pref_custom_firmware.xml#L29-L39)."
-   },
-   "install": {
-    "v": 1,
-    "sources": [
-     {
-      "kind": "github",
-      "repo": "rafaelvcaetano/melonDS-android",
-      "channel": "nightly",
-      "official": true
-     }
-    ],
-    "source": "melonDS-android README.md: 'you can install nightly builds ... releases/tag/nightly-release'"
-   }
-  },
-  {
-   "id": "daijishou-ndsi-me-magnum-melonds-dev",
-   "systemId": "ndsi",
-   "label": "ndsi - MelonDS Dev (Dual Screen Fork)",
-   "pkg": "me.magnum.melonds.dev",
-   "argumentsTemplate": "-a me.magnum.melonds.dev.LAUNCH_ROM -n me.magnum.melonds.dev/me.magnum.melonds.ui.emulator.EmulatorActivity -e uri {file.uri}",
-   "killPackageProcesses": true,
-   "setup": {
-    "biosManual": "Settings > Custom BIOS/Firmware > BIOS directory",
-    "source": "melonDS-android c42995c: a folder the person picks (https://github.com/rafaelvcaetano/melonDS-android/blob/c42995caff0144f37ad9791dc9bc96d82e8a6f65/app/src/main/res/xml/pref_custom_firmware.xml#L29-L39)."
-   }
-  },
-  {
-   "id": "daijishou-ndsi-com-hydra-noods",
-   "systemId": "ndsi",
-   "label": "ndsi - NooDS",
-   "pkg": "com.hydra.noods",
-   "argumentsTemplate": "-n com.hydra.noods/.FileBrowser -e LaunchPath {file.path}",
-   "killPackageProcesses": false,
-   "setup": {
-    "biosFolder": "/storage/emulated/0/Android/data/{pkg}/files",
-    "biosFlat": true,
-    "biosManual": "the paths in noods.ini in its files folder (no BIOS screen on Android)",
-    "source": "NooDS 4cb1439: the base folder is getExternalFilesDir(null) (https://github.com/Hydr8gon/NooDS/blob/4cb1439c330248b26cdf5f8dbcfa4e5ac53dcda0/src/ui/android/java/com/hydra/noods/FileBrowser.java#L99) and the default BIOS paths there are bios7.bin, bios9.bin, firmware.bin and gba_bios.bin (https://github.com/Hydr8gon/NooDS/blob/4cb1439c330248b26cdf5f8dbcfa4e5ac53dcda0/src/core/settings.cpp#L84-L104)."
-   },
-   "install": {
-    "v": 1,
-    "sources": [
-     {
-      "kind": "github",
-      "repo": "Hydr8gon/NooDS",
-      "official": true
-     }
-    ],
-    "source": "Hydr8gon/NooDS README.md, Downloads: Android is one of the platforms, builds on the releases page"
-   }
   },
   {
    "id": "daijishou-famicom-com-explusalpha-nesemu",
@@ -6326,29 +6270,6 @@
    }
   },
   {
-   "id": "daijishou-snesmsu1-com-explusalpha-snes9xplus",
-   "systemId": "snesmsu1",
-   "label": "snesmsu1 - com.explusalpha.Snes9xPlus",
-   "pkg": "com.explusalpha.Snes9xPlus",
-   "argumentsTemplate": "-n com.explusalpha.Snes9xPlus/com.imagine.BaseActivity -a android.intent.action.VIEW -d {file.uri} -t application/zip",
-   "storagePathTemplate": "-n com.explusalpha.Snes9xPlus/com.imagine.BaseActivity -a android.intent.action.VIEW -d {file.path} -t application/zip",
-   "killPackageProcesses": false,
-   "setup": {
-    "biosManual": "Options > File Paths > BS-X BIOS and Sufami Turbo BIOS",
-    "source": "EmuEx 1c12fac: files the person picks (https://github.com/Rakashazi/emu-ex-plus-alpha/blob/1c12fac5ce49badaadff2e2f210dcc30b89f4943/Snes9x/src/main/EmuMenuViews.cc#L345-L397)."
-   },
-   "install": {
-    "v": 1,
-    "sources": [
-     {
-      "kind": "play",
-      "id": "com.explusalpha.Snes9xPlus"
-     }
-    ],
-    "source": "https://play.google.com/store/apps/details?id=com.explusalpha.Snes9xPlus. The listing loads for this exact package id (developer: Robert Broglia); the project's own statement of where it is distributed was not read, so `official` is not set."
-   }
-  },
-  {
    "id": "daijishou-switch-org-sudachi-sudachi-emu",
    "systemId": "switch",
    "label": "switch - Sudachi (Mainline)",
@@ -6399,135 +6320,6 @@
    "killPackageProcesses": false
   },
   {
-   "id": "daijishou-wiiware-org-dolphinemu-dolphinemu",
-   "systemId": "wiiware",
-   "label": "wiiware - Dolphin (Official)",
-   "pkg": "org.dolphinemu.dolphinemu",
-   "argumentsTemplate": "-n org.dolphinemu.dolphinemu/.ui.main.MainActivity -a android.intent.action.MAIN -e AutoStartFile {file.uri}",
-   "storagePathTemplate": "-n org.dolphinemu.dolphinemu/.ui.main.MainActivity -a android.intent.action.MAIN -e AutoStartFile {file.path}",
-   "killPackageProcesses": false,
-   "setup": {
-    "biosManual": "its user folder (Android/data/org.dolphinemu.dolphinemu/files): GC/<region>/IPL.bin and Triforce/segaboot.gcm",
-    "source": "Dolphin 8d2ad1a: fixed subfolders under getExternalFilesDir(null) that droidtop's flat copy does not fill (https://github.com/dolphin-emu/dolphin/blob/8d2ad1a662472955497e5bb79d7b9ec6999e1f0d/Source/Core/Core/HW/DVD/AMMediaboard.cpp#L477-L505). Config, read at the same commit: Dolphin.ini is Config/Dolphin.ini in the user directory (Common/CommonPaths.h#L51, #L104; Common/FileUtil.cpp#L847, #L887), which on Android is getExternalFilesDir(null) unless the person chose the legacy dolphin-emu folder (Android/.../utils/DirectoryInitialization.kt#L94-L112, where this file is NOT the one Dolphin reads); [Core] GFXBackend (Core/Core/Config/MainSettings.cpp#L250-L251) takes the backends' config names Vulkan and OGL (Core/VideoBackends/Vulkan/VideoBackend.h#L22, OGL/VideoBackend.h#L24; Android arrays.xml#L197-L208); [Core] SkipIPL (MainSettings.cpp#L42) is a bool Dolphin reads case-insensitively and writes as True/False (Common/StringUtil.cpp#L269-L275, #L320); menu places from Android SettingsFragmentPresenter.kt#L349-L350, #L365, #L793-L803, #L1571-L1580 and strings.xml#L70-L71, #L83-L85, #L219.",
-    "config": {
-     "file": "/storage/emulated/0/Android/data/{pkg}/files/Config/Dolphin.ini",
-     "format": "ini",
-     "settings": [
-      {
-       "id": "gfx-backend",
-       "label": "Video backend",
-       "about": "Which graphics API Dolphin draws with.",
-       "section": "Core",
-       "key": "GFXBackend",
-       "options": [
-        {
-         "value": "Vulkan",
-         "label": "Vulkan"
-        },
-        {
-         "value": "OGL",
-         "label": "OpenGL"
-        }
-       ],
-       "manual": "Settings > Graphics Settings > General > Video Backend"
-      },
-      {
-       "id": "skip-ipl",
-       "label": "Skip the GameCube menu",
-       "about": "Start a GameCube game without the GameCube boot screen.",
-       "section": "Core",
-       "key": "SkipIPL",
-       "options": [
-        {
-         "value": "True",
-         "label": "Skip it"
-        },
-        {
-         "value": "False",
-         "label": "Show it"
-        }
-       ],
-       "manual": "Settings > Config > GameCube > IPL Settings > Skip Main Menu"
-      }
-     ]
-    }
-   },
-   "install": {
-    "v": 1,
-    "sources": [
-     {
-      "kind": "play",
-      "id": "org.dolphinemu.dolphinemu"
-     },
-     {
-      "kind": "fdroid",
-      "id": "org.dolphinemu.dolphinemu"
-     }
-    ],
-    "source": "https://play.google.com/store/apps/details?id=org.dolphinemu.dolphinemu; https://f-droid.org/en/packages/org.dolphinemu.dolphinemu/; https://github.com/dolphin-emu/dolphin. The Play listing links dolphin-emu.org; the F-Droid listing's source is github.com/dolphin-emu/dolphin (versionName 2603a). dolphin-emu.org/download is behind a browser check, so which source the project calls official is NOT confirmed; `official` is not set. No GitHub releases."
-   }
-  },
-  {
-   "id": "daijishou-wiiware-org-dolphinemu-dolphinemu-debug",
-   "systemId": "wiiware",
-   "label": "wiiware - Dolphin (Debug)",
-   "pkg": "org.dolphinemu.dolphinemu.debug",
-   "argumentsTemplate": "-n org.dolphinemu.dolphinemu.debug/org.dolphinemu.dolphinemu.ui.main.MainActivity -a android.intent.action.MAIN -e AutoStartFile {file.uri}",
-   "storagePathTemplate": "-n org.dolphinemu.dolphinemu.debug/org.dolphinemu.dolphinemu.ui.main.MainActivity -a android.intent.action.MAIN -e AutoStartFile {file.path}",
-   "killPackageProcesses": false
-  },
-  {
-   "id": "daijishou-wiiware-org-dolphinemu-handheld",
-   "systemId": "wiiware",
-   "label": "wiiware - Dolphin handheld",
-   "pkg": "org.dolphinemu.handheld",
-   "argumentsTemplate": "-n org.dolphinemu.handheld/org.dolphinemu.dolphinemu.ui.main.MainActivity -a android.intent.action.VIEW -e AutoStartFile {file.uri}",
-   "storagePathTemplate": "-n org.dolphinemu.handheld/org.dolphinemu.dolphinemu.ui.main.MainActivity -a android.intent.action.VIEW -e AutoStartFile {file.path}",
-   "killPackageProcesses": false
-  },
-  {
-   "id": "daijishou-wiiware-org-mm-jr",
-   "systemId": "wiiware",
-   "label": "wiiware - Dolphin Dolphin (MMJR)",
-   "pkg": "org.mm.jr",
-   "argumentsTemplate": "-n org.mm.jr/org.dolphinemu.dolphinemu.ui.main.MainActivity -a android.intent.action.VIEW -e AutoStartFile {file.path}",
-   "killPackageProcesses": false
-  },
-  {
-   "id": "daijishou-wiiware-org-mm-j",
-   "systemId": "wiiware",
-   "label": "wiiware - Dolphin (MMJ - weihuoya)",
-   "pkg": "org.mm.j",
-   "argumentsTemplate": "-n org.mm.j/org.dolphinemu.dolphinemu.ui.main.MainActivity -a android.intent.action.VIEW -e AutoStartFile {file.path}",
-   "killPackageProcesses": false
-  },
-  {
-   "id": "daijishou-wiiware-org-dolphinemu-mmjr",
-   "systemId": "wiiware",
-   "label": "wiiware - Dolphin (MMJR2)",
-   "pkg": "org.dolphinemu.mmjr",
-   "argumentsTemplate": "-n org.dolphinemu.mmjr/org.dolphinemu.dolphinemu.ui.main.MainActivity -a android.intent.action.VIEW -e AutoStartFile {file.uri}",
-   "storagePathTemplate": "-n org.dolphinemu.mmjr/org.dolphinemu.dolphinemu.ui.main.MainActivity -a android.intent.action.VIEW -e AutoStartFile {file.path}",
-   "killPackageProcesses": false
-  },
-  {
-   "id": "daijishou-wiiware-org-dolphinemu-mmjr3",
-   "systemId": "wiiware",
-   "label": "wiiware - Dolphin mmjr3",
-   "pkg": "org.dolphinemu.mmjr3",
-   "argumentsTemplate": "-n org.dolphinemu.mmjr3/org.dolphinemu.dolphinemu.ui.main.MainActivity -a android.intent.action.VIEW -e AutoStartFile {file.uri}",
-   "storagePathTemplate": "-n org.dolphinemu.mmjr3/org.dolphinemu.dolphinemu.ui.main.MainActivity -a android.intent.action.VIEW -e AutoStartFile {file.path}",
-   "killPackageProcesses": false
-  },
-  {
-   "id": "daijishou-wiiware-org-dolphin-ishiirukadark",
-   "systemId": "wiiware",
-   "label": "wiiware - Dolphin Ishiiruka",
-   "pkg": "org.dolphin.ishiirukadark",
-   "argumentsTemplate": "-n org.dolphin.ishiirukadark/org.dolphinemu.dolphinemu.ui.main.MainActivity -a android.intent.action.VIEW -e AutoStartFile {file.path}",
-   "killPackageProcesses": false
-  },
-  {
    "id": "daijishou-gamegear-it-dbtecno-pizzaboyscpro",
    "systemId": "gamegear",
    "label": "gamegear - Pizza Boy SC Pro",
@@ -6565,7 +6357,7 @@
   },
   {
    "id": "daijishou-master-com-explusalpha-mdemu",
-   "systemId": "master",
+   "systemId": "mastersystem",
    "label": "master - com.explusalpha.MdEmu",
    "pkg": "com.explusalpha.MdEmu",
    "argumentsTemplate": "-n com.explusalpha.MdEmu/com.imagine.BaseActivity -a android.intent.action.VIEW -d {file.uri} -t application/zip",
@@ -6588,7 +6380,7 @@
   },
   {
    "id": "daijishou-master-it-dbtecno-pizzaboyscpro",
-   "systemId": "master",
+   "systemId": "mastersystem",
    "label": "master - Pizza Boy SC Pro",
    "pkg": "it.dbtecno.pizzaboyscpro",
    "argumentsTemplate": "-n it.dbtecno.pizzaboyscpro/.MainActivity -e rom_uri {file.path} --activity-clear-task --activity-clear-top",
@@ -6699,65 +6491,6 @@
    }
   },
   {
-   "id": "daijishou-pspminis-org-ppsspp-ppsspp",
-   "systemId": "pspminis",
-   "label": "pspminis - PPSSPP",
-   "pkg": "org.ppsspp.ppsspp",
-   "argumentsTemplate": "-n org.ppsspp.ppsspp/.PpssppActivity -a android.intent.action.VIEW -c android.intent.category.DEFAULT -d {file.uri} -t application/octet-stream --activity-clear-task --activity-clear-top --activity-no-history",
-   "killPackageProcesses": false,
-   "install": {
-    "v": 1,
-    "sources": [
-     {
-      "kind": "page",
-      "url": "https://www.ppsspp.org/devbuilds",
-      "official": true,
-      "channel": "nightly"
-     }
-    ],
-    "source": "hrydgard/ppsspp README.md: 'To download fresh development builds for Android, Windows and Mac, go to the /devbuilds page'"
-   }
-  },
-  {
-   "id": "daijishou-pspminis-org-ppsspp-ppssppgold",
-   "systemId": "pspminis",
-   "label": "pspminis - PPSSPP Gold",
-   "pkg": "org.ppsspp.ppssppgold",
-   "argumentsTemplate": "-n org.ppsspp.ppssppgold/org.ppsspp.ppsspp.PpssppActivity -a android.intent.action.VIEW -c android.intent.category.DEFAULT -d {file.uri} -t application/octet-stream --activity-clear-task --activity-clear-top --activity-no-history",
-   "killPackageProcesses": false,
-   "install": {
-    "v": 1,
-    "sources": [
-     {
-      "kind": "play",
-      "id": "org.ppsspp.ppssppgold",
-      "official": true
-     }
-    ],
-    "source": "https://www.ppsspp.org/download/; https://play.google.com/store/apps/details?id=org.ppsspp.ppssppgold. ppsspp.org/download lists the Play id as the paid version; no APK or F-Droid for Gold."
-   }
-  },
-  {
-   "id": "daijishou-pspminis-org-ppsspp-ppsspplegacy",
-   "systemId": "pspminis",
-   "label": "pspminis - PPSSPP Legacy",
-   "pkg": "org.ppsspp.ppsspplegacy",
-   "argumentsTemplate": "-n org.ppsspp.ppsspplegacy/org.ppsspp.ppsspp.PpssppActivity -a android.intent.action.VIEW -c android.intent.category.DEFAULT -d {file.uri} -t application/octet-stream --activity-clear-task --activity-clear-top --activity-no-history",
-   "killPackageProcesses": false,
-   "install": {
-    "v": 1,
-    "sources": [
-     {
-      "kind": "page",
-      "url": "https://www.ppsspp.org/docs/reference/legacy-edition",
-      "official": true,
-      "channel": "nightly"
-     }
-    ],
-    "source": "https://www.ppsspp.org/docs/reference/legacy-edition; https://www.ppsspp.org/legacybuilds/. APK only, from the buildbot AndroidLegacy build (1.17.1-980+); cannot be on Play. The docs page does not print the package id."
-   }
-  },
-  {
    "id": "daijishou-videos-org-videolan-vlc",
    "systemId": "videos",
    "label": "videos - VLC for Android",
@@ -6862,7 +6595,7 @@
   },
   {
    "id": "daijishou-ws-com-explusalpha-swanemu",
-   "systemId": "ws",
+   "systemId": "wonderswan",
    "label": "ws - com.explusalpha.SwanEmu",
    "pkg": "com.explusalpha.SwanEmu",
    "argumentsTemplate": "-n com.explusalpha.SwanEmu/com.imagine.BaseActivity -a android.intent.action.VIEW -d {file.uri} -t application/zip",
@@ -6881,7 +6614,7 @@
   },
   {
    "id": "daijishou-wsc-com-explusalpha-swanemu",
-   "systemId": "wsc",
+   "systemId": "wonderswancolor",
    "label": "wsc - com.explusalpha.SwanEmu",
    "pkg": "com.explusalpha.SwanEmu",
    "argumentsTemplate": "-n com.explusalpha.SwanEmu/com.imagine.BaseActivity -a android.intent.action.VIEW -d {file.uri} -t application/zip",
@@ -7577,6 +7310,12 @@
     "v": 1,
     "sources": [
      {
+      "kind": "page",
+      "url": "https://dolphin-emu.org/download/",
+      "official": true,
+      "channel": "stable"
+     },
+     {
       "kind": "play",
       "id": "org.dolphinemu.dolphinemu"
      },
@@ -7585,7 +7324,7 @@
       "id": "org.dolphinemu.dolphinemu"
      }
     ],
-    "source": "https://play.google.com/store/apps/details?id=org.dolphinemu.dolphinemu; https://f-droid.org/en/packages/org.dolphinemu.dolphinemu/; https://github.com/dolphin-emu/dolphin. The Play listing links dolphin-emu.org; the F-Droid listing's source is github.com/dolphin-emu/dolphin (versionName 2603a). dolphin-emu.org/download is behind a browser check, so which source the project calls official is NOT confirmed; `official` is not set. No GitHub releases."
+    "source": "https://play.google.com/store/apps/details?id=org.dolphinemu.dolphinemu; https://f-droid.org/en/packages/org.dolphinemu.dolphinemu/; https://github.com/dolphin-emu/dolphin. The Play listing links dolphin-emu.org; the F-Droid listing's source is github.com/dolphin-emu/dolphin (versionName 2603a). dolphin-emu.org/download is behind a browser check, so which source the project calls official is NOT confirmed; `official` is not set. No GitHub releases.; https://dolphin-emu.org/download/ publishes Android stable releases."
    }
   },
   {
@@ -8268,8 +8007,10 @@
     "v": 1,
     "scope": "platform",
     "recommended": true,
-    "reason": "Dedicated GameCube emulator; performance depends on the title and device.",
-    "source": "https://dolphin-emu.org/docs/faq/"
+    "reason": "Dedicated GameCube emulator. Current Android releases require Android 7 or later and a 64-bit system; performance depends on the title and device.",
+    "source": "https://dolphin-emu.org/docs/faq/",
+    "minAndroidApi": 24,
+    "requires64Bit": true
    }
   },
   {
@@ -8742,7 +8483,7 @@
   {
    "id": "esde-psp-ppsspp",
    "systemId": "psp",
-   "label": "PPSSPP (Standalone)",
+   "label": "PPSSPP Gold (Standalone)",
    "pkg": "org.ppsspp.ppssppgold",
    "argumentsTemplate": "-n org.ppsspp.ppssppgold/org.ppsspp.ppsspp.PpssppActivity -a android.intent.action.VIEW -c android.intent.category.DEFAULT -d {file.uri}",
    "killPackageProcesses": false,
@@ -9067,6 +8808,12 @@
     "v": 1,
     "sources": [
      {
+      "kind": "page",
+      "url": "https://dolphin-emu.org/download/",
+      "official": true,
+      "channel": "stable"
+     },
+     {
       "kind": "play",
       "id": "org.dolphinemu.dolphinemu"
      },
@@ -9075,7 +8822,7 @@
       "id": "org.dolphinemu.dolphinemu"
      }
     ],
-    "source": "https://play.google.com/store/apps/details?id=org.dolphinemu.dolphinemu; https://f-droid.org/en/packages/org.dolphinemu.dolphinemu/; https://github.com/dolphin-emu/dolphin. The Play listing links dolphin-emu.org; the F-Droid listing's source is github.com/dolphin-emu/dolphin (versionName 2603a). dolphin-emu.org/download is behind a browser check, so which source the project calls official is NOT confirmed; `official` is not set. No GitHub releases."
+    "source": "https://play.google.com/store/apps/details?id=org.dolphinemu.dolphinemu; https://f-droid.org/en/packages/org.dolphinemu.dolphinemu/; https://github.com/dolphin-emu/dolphin. The Play listing links dolphin-emu.org; the F-Droid listing's source is github.com/dolphin-emu/dolphin (versionName 2603a). dolphin-emu.org/download is behind a browser check, so which source the project calls official is NOT confirmed; `official` is not set. No GitHub releases.; https://dolphin-emu.org/download/ publishes Android stable releases."
    }
   },
   {
@@ -9245,8 +8992,10 @@
     "v": 1,
     "scope": "platform",
     "recommended": true,
-    "reason": "Dedicated Wii emulator; performance and controller requirements vary by title.",
-    "source": "https://dolphin-emu.org/docs/faq/"
+    "reason": "Dedicated Wii emulator. Current Android releases require Android 7 or later and a 64-bit system; performance and controller requirements vary by title.",
+    "source": "https://dolphin-emu.org/docs/faq/",
+    "minAndroidApi": 24,
+    "requires64Bit": true
    }
   },
   {

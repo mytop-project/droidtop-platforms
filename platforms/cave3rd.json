@@ -1,0 +1,10 @@
+{
+ "id": "cave3rd",
+ "name": "Cave CV1000",
+ "extensions": [
+  "7z",
+  "zip"
+ ],
+ "retroArchCore": null,
+ "theme": "cave3rd"
+}

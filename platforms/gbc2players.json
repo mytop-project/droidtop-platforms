@@ -1,0 +1,13 @@
+{
+ "id": "gbc2players",
+ "name": "Nintendo Game Boy Color (2 players)",
+ "extensions": [
+  "7z",
+  "gb2",
+  "gbc",
+  "gbc2",
+  "zip"
+ ],
+ "retroArchCore": null,
+ "theme": "gbc2players"
+}

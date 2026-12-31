@@ -3,6 +3,7 @@
 Run: python3 -m unittest discover -s generator -p 'test_*.py'
 """
 import copy
+import json
 import os
 import sys
 import unittest
@@ -95,7 +96,7 @@ class Runners(unittest.TestCase):
                 "core": {"repo": "Droidtop/enginehost-renpy-plugin"},
                 "install": {
                     "v": 1,
-                    "sources": [{"kind": "github", "repo": "Droidtop/enginehost", "asset": "^enginehost-latest\\.apk$"}],
+                    "sources": [{"kind": "github", "repo": "Enginehost-project/enginehost", "asset": "^enginehost-latest\\.apk$", "abis": ["arm64-v8a", "x86_64"]}],
                     "source": "README.md Install",
                 },
             },
@@ -104,6 +105,31 @@ class Runners(unittest.TestCase):
 
     def test_a_complete_row_is_accepted(self):
         self.assertEqual(build.runners_problems(self.good(), self.CORES), [])
+
+    def test_verified_enginehost_app_locator_does_not_rename_signed_cores(self):
+        registered = build.registered_cores()
+        found = 0
+        for path in (build.ROOT / "engines").glob("*.json"):
+            if path.name.startswith("_"):
+                continue
+            row = json.loads(path.read_text(encoding="utf-8"))
+            runners = row.get("runners", {})
+            host = runners.get("enginehost")
+            if not host:
+                continue
+            found += 1
+            with self.subTest(engine=path.stem):
+                self.assertEqual(build.runners_problems(runners, registered), [])
+                # The old signed origin must remain exactly as registered;
+                # only the independently installed application moved.
+                self.assertTrue(host["core"]["repo"].startswith("Droidtop/enginehost-"))
+                self.assertEqual(host["install"]["sources"], [{
+                    "kind": "github", "repo": "Enginehost-project/enginehost",
+                    "asset": r"^enginehost-latest\.apk$", "official": True,
+                    "abis": ["arm64-v8a", "x86_64"],
+                }])
+                self.assertIn("Android 8.0+", host["install"]["source"])
+        self.assertGreater(found, 0)
 
     def test_a_core_must_be_registered(self):
         runners = self.good()

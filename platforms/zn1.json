@@ -1,0 +1,10 @@
+{
+ "id": "zn1",
+ "name": "Sony ZN-1",
+ "extensions": [
+  "7z",
+  "zip"
+ ],
+ "retroArchCore": null,
+ "theme": "zn1"
+}

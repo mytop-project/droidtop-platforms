@@ -1,9 +1,0 @@
-{
- "id": "daijishou-wiiware-org-dolphinemu-handheld",
- "systemId": "wiiware",
- "label": "wiiware - Dolphin handheld",
- "pkg": "org.dolphinemu.handheld",
- "argumentsTemplate": "-n org.dolphinemu.handheld/org.dolphinemu.dolphinemu.ui.main.MainActivity -a android.intent.action.VIEW -e AutoStartFile {file.uri}",
- "storagePathTemplate": "-n org.dolphinemu.handheld/org.dolphinemu.dolphinemu.ui.main.MainActivity -a android.intent.action.VIEW -e AutoStartFile {file.path}",
- "killPackageProcesses": false
-}

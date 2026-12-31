@@ -85,60 +85,7 @@
     }
    ]
   },
-  "amiga1200": {
-   "name": "Amiga 1200",
-   "files": [
-    {
-     "file": "bios/amiga/kick39106.A1200",
-     "md5": [
-      "b7cc148386aa631136f510cd29e42fc3"
-     ]
-    },
-    {
-     "file": "bios/amiga/kick40068.A1200",
-     "md5": [
-      "646773759326fbac3b2311fd8c8793ee"
-     ]
-    },
-    {
-     "file": "bios/amiga/kick40068.A4000",
-     "md5": [
-      "9bdedde6a4f33555b4a270c8ca53297d"
-     ]
-    },
-    {
-     "file": "bios/amiga/amiga-os-300-a1200.rom",
-     "md5": [
-      "b7cc148386aa631136f510cd29e42fc3"
-     ]
-    },
-    {
-     "file": "bios/amiga/amiga-os-310-a1200.rom",
-     "md5": [
-      "646773759326fbac3b2311fd8c8793ee"
-     ]
-    },
-    {
-     "file": "bios/amiga/amiga-os-310-a3000.rom",
-     "md5": [
-      "413590e50098a056cfec418d3df0212d"
-     ]
-    },
-    {
-     "file": "bios/amiga/amiga-os-310-a4000.rom",
-     "md5": [
-      "9bdedde6a4f33555b4a270c8ca53297d"
-     ]
-    },
-    {
-     "file": "bios/amiga/amiga-os-310.rom",
-     "md5": [
-      "730888fb1bd9a3606d51f772ed136528"
-     ]
-    }
-   ]
-  },
-  "amiga500": {
+  "amiga": {
    "name": "Amiga 500",
    "files": [
     {
@@ -203,6 +150,59 @@
     }
    ]
   },
+  "amiga1200": {
+   "name": "Amiga 1200",
+   "files": [
+    {
+     "file": "bios/amiga/kick39106.A1200",
+     "md5": [
+      "b7cc148386aa631136f510cd29e42fc3"
+     ]
+    },
+    {
+     "file": "bios/amiga/kick40068.A1200",
+     "md5": [
+      "646773759326fbac3b2311fd8c8793ee"
+     ]
+    },
+    {
+     "file": "bios/amiga/kick40068.A4000",
+     "md5": [
+      "9bdedde6a4f33555b4a270c8ca53297d"
+     ]
+    },
+    {
+     "file": "bios/amiga/amiga-os-300-a1200.rom",
+     "md5": [
+      "b7cc148386aa631136f510cd29e42fc3"
+     ]
+    },
+    {
+     "file": "bios/amiga/amiga-os-310-a1200.rom",
+     "md5": [
+      "646773759326fbac3b2311fd8c8793ee"
+     ]
+    },
+    {
+     "file": "bios/amiga/amiga-os-310-a3000.rom",
+     "md5": [
+      "413590e50098a056cfec418d3df0212d"
+     ]
+    },
+    {
+     "file": "bios/amiga/amiga-os-310-a4000.rom",
+     "md5": [
+      "9bdedde6a4f33555b4a270c8ca53297d"
+     ]
+    },
+    {
+     "file": "bios/amiga/amiga-os-310.rom",
+     "md5": [
+      "730888fb1bd9a3606d51f772ed136528"
+     ]
+    }
+   ]
+  },
   "amigacd32": {
    "name": "Amiga CD32",
    "files": [
@@ -228,35 +228,6 @@
      "file": "bios/amiga/amiga-ext-310-cd32.rom",
      "md5": [
       "bb72565701b1b6faece07d68ea5da639"
-     ]
-    }
-   ]
-  },
-  "amigacdtv": {
-   "name": "Amiga CDTV",
-   "files": [
-    {
-     "file": "bios/amiga/kick34005.A500",
-     "md5": [
-      "82a21c1890cae844b3df741f2762d48d"
-     ]
-    },
-    {
-     "file": "bios/amiga/kick34005.CDTV",
-     "md5": [
-      "89da1838a24460e4b93f4f0c5d92d48d"
-     ]
-    },
-    {
-     "file": "bios/amiga/amiga-os-130.rom",
-     "md5": [
-      "82a21c1890cae844b3df741f2762d48d"
-     ]
-    },
-    {
-     "file": "bios/amiga/amiga-ext-130-cdtv.rom",
-     "md5": [
-      "89da1838a24460e4b93f4f0c5d92d48d"
      ]
     }
    ]
@@ -409,7 +380,7 @@
     }
    ]
   },
-  "astrocade": {
+  "astrocde": {
    "name": "Bally Astrocade",
    "files": [
     {
@@ -456,6 +427,17 @@
      "file": "bios/ATARIBAS.ROM",
      "md5": [
       "0bac0c6a50104045d902df4503a4c30b"
+     ]
+    }
+   ]
+  },
+  "atarilynx": {
+   "name": "Lynx",
+   "files": [
+    {
+     "file": "bios/lynxboot.img",
+     "md5": [
+      "fcd403db69f54290b51035d82f835e7b"
      ]
     }
    ]
@@ -705,7 +687,7 @@
     }
    ]
   },
-  "bbc": {
+  "bbcmicro": {
    "name": "BBC Micro",
    "files": [
     {
@@ -915,7 +897,7 @@
     }
    ]
   },
-  "cdi": {
+  "cdimono1": {
    "name": "Phillips CD-i",
    "files": [
     {
@@ -926,6 +908,35 @@
       "ac0d468be366779c9df633be98da250a",
       "3e59b8a9a423d3ecd612a32fe4e2d748",
       "3d20cf7550f1b723158b42a1fd5bac62"
+     ]
+    }
+   ]
+  },
+  "cdtv": {
+   "name": "Amiga CDTV",
+   "files": [
+    {
+     "file": "bios/amiga/kick34005.A500",
+     "md5": [
+      "82a21c1890cae844b3df741f2762d48d"
+     ]
+    },
+    {
+     "file": "bios/amiga/kick34005.CDTV",
+     "md5": [
+      "89da1838a24460e4b93f4f0c5d92d48d"
+     ]
+    },
+    {
+     "file": "bios/amiga/amiga-os-130.rom",
+     "md5": [
+      "82a21c1890cae844b3df741f2762d48d"
+     ]
+    },
+    {
+     "file": "bios/amiga/amiga-ext-130-cdtv.rom",
+     "md5": [
+      "89da1838a24460e4b93f4f0c5d92d48d"
      ]
     }
    ]
@@ -1085,7 +1096,7 @@
     }
    ]
   },
-  "dragon64": {
+  "dragon32": {
    "name": "Dragon 64",
    "files": [
     {
@@ -1386,29 +1397,6 @@
     }
    ]
   },
-  "gamecube": {
-   "name": "Nintendo GameCube",
-   "files": [
-    {
-     "file": "bios/GC/EUR/IPL.bin",
-     "md5": [
-      "db92574caab77a7ec99d4605fd6f2450"
-     ]
-    },
-    {
-     "file": "bios/GC/JAP/IPL.bin",
-     "md5": [
-      "b17148254a5799684c7d783206504926"
-     ]
-    },
-    {
-     "file": "bios/GC/USA/IPL.bin",
-     "md5": [
-      "b17148254a5799684c7d783206504926"
-     ]
-    }
-   ]
-  },
   "gamepock": {
    "name": "Epoch Game Pocket Computer",
    "files": [
@@ -1445,6 +1433,29 @@
      "file": "bios/sgb_bios.bin",
      "md5": [
       "d574d4f9c12f305074798f54c091a8b4"
+     ]
+    }
+   ]
+  },
+  "gc": {
+   "name": "Nintendo GameCube",
+   "files": [
+    {
+     "file": "bios/GC/EUR/IPL.bin",
+     "md5": [
+      "db92574caab77a7ec99d4605fd6f2450"
+     ]
+    },
+    {
+     "file": "bios/GC/JAP/IPL.bin",
+     "md5": [
+      "b17148254a5799684c7d783206504926"
+     ]
+    },
+    {
+     "file": "bios/GC/USA/IPL.bin",
+     "md5": [
+      "b17148254a5799684c7d783206504926"
      ]
     }
    ]
@@ -1554,17 +1565,6 @@
       "0e1d8dc0110ecf8201c0cef11ef4a858",
       "d527e3ed1bf9bd0661154c202a65c5bd",
       "c0f1c899c9ca098663d046d60779711d"
-     ]
-    }
-   ]
-  },
-  "lynx": {
-   "name": "Lynx",
-   "files": [
-    {
-     "file": "bios/lynxboot.img",
-     "md5": [
-      "fcd403db69f54290b51035d82f835e7b"
      ]
     }
    ]
@@ -2163,7 +2163,7 @@
     }
    ]
   },
-  "oricatmos": {
+  "oric": {
    "name": "Oric Atmos",
    "files": [
     {
@@ -2698,7 +2698,7 @@
     }
    ]
   },
-  "trs80": {
+  "trs-80": {
    "name": "TRS-80",
    "files": [
     {

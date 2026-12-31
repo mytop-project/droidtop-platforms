@@ -1,0 +1,10 @@
+{
+ "id": "model1",
+ "name": "Model 1",
+ "extensions": [
+  "7z",
+  "zip"
+ ],
+ "retroArchCore": null,
+ "theme": "model1"
+}

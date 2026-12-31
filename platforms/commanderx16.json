@@ -1,0 +1,11 @@
+{
+ "id": "commanderx16",
+ "name": "Commander X16",
+ "extensions": [
+  "bas",
+  "img",
+  "prg"
+ ],
+ "retroArchCore": null,
+ "theme": "commanderx16"
+}

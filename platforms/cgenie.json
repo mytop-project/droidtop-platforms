@@ -1,0 +1,12 @@
+{
+ "id": "cgenie",
+ "name": "EACA Colour Genie",
+ "extensions": [
+  "7z",
+  "cas",
+  "wav",
+  "zip"
+ ],
+ "retroArchCore": null,
+ "theme": "cgenie"
+}

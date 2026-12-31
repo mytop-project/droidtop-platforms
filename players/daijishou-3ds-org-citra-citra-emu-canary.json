@@ -1,6 +1,6 @@
 {
  "id": "daijishou-3ds-org-citra-citra-emu-canary",
- "systemId": "3ds",
+ "systemId": "n3ds",
  "label": "3ds - Citra Canary",
  "pkg": "org.citra.citra_emu.canary",
  "argumentsTemplate": "-n org.citra.citra_emu.canary/org.citra.citra_emu.activities.EmulationActivity -a android.intent.action.VIEW -d {file.uri} --activity-clear-task --activity-clear-top",

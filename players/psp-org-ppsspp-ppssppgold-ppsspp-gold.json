@@ -15,5 +15,12 @@
    }
   ],
   "source": "https://www.ppsspp.org/download/; https://play.google.com/store/apps/details?id=org.ppsspp.ppssppgold. ppsspp.org/download lists the Play id as the paid version; no APK or F-Droid for Gold."
+ },
+ "compatibility": {
+  "v": 1,
+  "scope": "platform",
+  "recommended": true,
+  "reason": "Dedicated PSP emulator; the paid Gold edition has the same gameplay features as the free edition, and is not required for play.",
+  "source": "https://www.ppsspp.org/docs/reference/whygold/"
  }
 }

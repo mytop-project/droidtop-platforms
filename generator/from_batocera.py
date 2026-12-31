@@ -22,11 +22,27 @@ import tree  # noqa: E402
 SRC = os.path.join(os.path.dirname(__file__), "sources", "batocera-systems")
 
 # Batocera system key -> ES-DE / droidtop system id, where they differ.
-# Only real, known renames; identical ids pass through untouched.
+# Only real, known renames; identical ids pass through untouched. Each target is the platform here for the same
+# machine, by its name in platforms/<id>.json (ES-DE's es_systems.xml) against Batocera's "name" for the key:
 ID_MAP = {
     "3do": "3do",
     "odyssey2": "videopac",
+    "amiga500": "amiga",        # "Amiga 500" -> "Commodore Amiga" (ES-DE has no amiga500; amiga600 and amiga1200 stay)
+    "amigacdtv": "cdtv",        # "Amiga CDTV" -> "Commodore CDTV"
+    "astrocade": "astrocde",    # "Bally Astrocade" -> "Bally Astrocade"
+    "bbc": "bbcmicro",          # "BBC Micro" -> "Acorn Computers BBC Micro"
+    "cdi": "cdimono1",          # "Phillips CD-i" -> "Philips CD-i" (the set is MAME's cdimono1.zip)
+    "dragon64": "dragon32",     # "Dragon 64" -> "Dragon Data Dragon 32": Batocera's one Dragon system also lists the
+                                # Dragon 32's own d32.rom and dragon32.zip, and ES-DE's one Dragon system is dragon32
+    "gamecube": "gc",           # "Nintendo GameCube" -> "Nintendo GameCube"
+    "lynx": "atarilynx",        # "Lynx" (lynxboot.img) -> "Atari Lynx"
+    "oricatmos": "oric",        # "Oric Atmos" -> "Tangerine Computer Systems Oric" (ES-DE's one Oric system)
+    "trs80": "trs-80",          # "TRS-80" -> "Tandy TRS-80"
 }
+# Every other Batocera key is its own platform: from_batocera_systems.py adds a platform for each Batocera system ES-DE
+# has no system for. gsplus is the one left over: it is not a Batocera system but the firmware of the GSplus emulator
+# for the Apple IIGS, and merging it into apple2gs would show one emulator's firmware as missing for another, since
+# droidtop checks every file of a set (generator/unresolved-references.json).
 
 
 def convert(systems):
