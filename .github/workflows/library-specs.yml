@@ -29,6 +29,10 @@ name: Library specs
 # where the pin predates the library's published spec. Name one library with
 # library and submodule (or from) to check only that one. Each library's own CI
 # keeps the other half (library-spec.yml).
+#
+# A program with a compat.toml (mytop-project/tracker#1035) declares the range of each library it accepts; then each
+# pin must lie inside its range, and each library is compared with its newest release inside that range. A caller
+# that also wants the pins moved there adds library-locks.yml after this job.
 on:
   workflow_call:
     inputs:
@@ -104,6 +108,12 @@ jobs:
           read -r -a dirs <<< "$SOURCES"
           [ "$(jq length "$RUNNER_TEMP/deps.json")" -gt 0 ] || { echo "No mytop-project library found." >> "$GITHUB_STEP_SUMMARY"; exit 0; }
           failed=""; current=""; unreleased=""; ahead=""
+          # compat.toml (mytop-project/tracker#1035): each lock must lie inside the range the program declares, and
+          # "newest release" means the newest inside that range; one outside it is never taken without a code change.
+          echo '[]' > "$RUNNER_TEMP/ranges.json"
+          if [ -f compat.toml ]; then
+            python3 "$tool" ranges --program . --json "$RUNNER_TEMP/ranges.json" || failed="$failed compat.toml"
+          fi
           # Each library's tags come from ls-remote; only the two commits compared are fetched, without file contents
           # (git fetches the spec files it reads on demand), so a large fork among the pins costs one listing.
           tag_sha() { awk -v t="refs/tags/$1" '$2 == t "^{}" {p=$1} $2 == t {d=$1} END {print (p != "" ? p : d)}'; }
@@ -112,7 +122,12 @@ jobs:
               echo "::warning::could not reach $repo"; echo "### $repo: could not reach it" >> "$GITHUB_STEP_SUMMARY"; continue
             fi
             to=$TO
-            if [ -z "$to" ]; then
+            ranged=$(jq -r --arg r "$repo" '.[] | select(.repo == $r) | .newest_in_range // "none"' "$RUNNER_TEMP/ranges.json")
+            if [ -z "$to" ] && [ "$ranged" = "none" ]; then
+              echo "### $repo: no release inside the range in compat.toml" >> "$GITHUB_STEP_SUMMARY"; continue
+            elif [ -z "$to" ] && [ -n "$ranged" ]; then
+              to=$ranged
+            elif [ -z "$to" ]; then
               to=$(printf '%s\n' "$refs" | awk '{print $2}' | sed -n 's|^refs/tags/\(v[0-9]*\.[0-9]*\.[0-9]*\)$|\1|p' | sort -V | tail -n 1)
             fi
             if [ -z "$to" ]; then unreleased="$unreleased ${repo#*/}"; continue; fi
@@ -149,4 +164,4 @@ jobs:
             [ -z "$ahead" ] || echo "Pinned ahead of the newest release (proved ancestor, no downgrade):$ahead"
             [ -z "$unreleased" ] || echo "No vX.Y.Z release to compare with:$unreleased"
           } | tee -a "$GITHUB_STEP_SUMMARY"
-          if [ -n "$failed" ]; then echo "::error::moving to the newest release breaks this program for:$failed"; exit 1; fi
+          if [ -n "$failed" ]; then echo "::error::out of range, or moving to the newest release in range breaks this program, for:$failed"; exit 1; fi

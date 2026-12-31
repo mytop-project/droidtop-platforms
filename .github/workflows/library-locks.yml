@@ -1,0 +1,76 @@
+name: Library locks
+
+# Moves a program's library locks to the newest release inside the ranges its compat.toml declares
+# (mytop-project/tracker#1035; the owner, 2026-12-31: "We need libraries to include a range of compatibility, not
+# direct version ties"). The lock (a submodule commit, a Cargo git tag or rev, a pin file) stays the exact version
+# built, so builds stay reproducible; this job keeps it moving inside the range, so nobody waits on a manual bump.
+# A release outside the range is never taken: widening a range is a code change in the program.
+#
+# Call it after library-specs.yml, so a lock only moves when the specs say the newer release doesn't break the
+# program, both pinned at the same commit:
+#
+#   jobs:
+#     libraries:
+#       uses: mytop-project/oniidroid-platforms/.github/workflows/library-specs.yml@<sha>
+#       with:
+#         platforms-ref: <sha>
+#     locks:
+#       needs: libraries
+#       permissions:
+#         contents: write
+#       uses: mytop-project/oniidroid-platforms/.github/workflows/library-locks.yml@<sha>
+#       with:
+#         platforms-ref: <sha>
+#
+# The commit goes to the branch the caller runs on (develop). Cargo.lock is not rewritten here; the program's next CI
+# build resolves it.
+on:
+  workflow_call:
+    inputs:
+      platforms-ref:
+        description: The droidtop-platforms commit to take tools/library_specs.py from; pass the one this file is pinned at.
+        type: string
+        default: develop
+      only:
+        description: Only these libraries (owner/name, space separated). Empty means every library in compat.toml.
+        type: string
+        default: ""
+
+permissions:
+  contents: write
+
+jobs:
+  move:
+    runs-on: ubuntu-latest
+    steps:
+      - name: The program (without its submodules)
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          path: program
+      - name: The tool
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          repository: mytop-project/oniidroid-platforms
+          ref: ${{ inputs.platforms-ref }}
+          path: platforms
+          sparse-checkout: tools
+          persist-credentials: false
+      - name: Move each lock to the newest release inside its range
+        env:
+          ONLY: ${{ inputs.only }}
+          BRANCH: ${{ github.ref_name }}
+        run: |
+          set -euo pipefail
+          cd program
+          [ -f compat.toml ] || { echo "No compat.toml; nothing to move." >> "$GITHUB_STEP_SUMMARY"; exit 0; }
+          read -r -a only <<< "$ONLY"
+          if [ ${#only[@]} -gt 0 ]; then
+            python3 ../platforms/tools/library_specs.py move-locks --program . --only "${only[@]}"
+          else
+            python3 ../platforms/tools/library_specs.py move-locks --program .
+          fi
+          # move-locks stages exactly what it changed; nothing else in the checkout is added.
+          if git diff --cached --quiet; then exit 0; fi
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+            commit -q -m "Move library locks to the newest releases inside compat.toml's ranges"
+          git push origin "HEAD:$BRANCH"

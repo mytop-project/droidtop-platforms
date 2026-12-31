@@ -29,6 +29,12 @@ file that uses the type; a changed constructor counts when the type is followed 
 implemented by a file that declares a class extending it (": Name", "implements Name") or, for AIDL, uses
 Name.Stub. Rust crates are not covered: cargo-semver-checks guards them inside each library.
 
+Compatibility ranges (mytop-project/tracker#1035), from compat.toml:
+
+  rules       also checks a library's [protocols.NAME] current and minimum against its last release.
+  ranges      --program DIR [--json FILE]   each lock a program's [libraries."owner/name"] names lies inside its range.
+  move-locks  --program DIR [--only REPO ...]   moves those locks to the newest release inside the range, staged.
+
 Run the tests: python3 -m unittest discover -s tools -p 'test_*.py'
 """
 import argparse
@@ -535,6 +541,10 @@ def rules(library, from_rev, version):
                              capture_output=True, text=True)
         from_rev = run.stdout.strip()
     if not from_rev:
+        try:
+            protocols_of(compat_at(library, None), COMPAT)
+        except CompatError as e:
+            return 1, f"### Library spec\n\n**Fails:** {e}\n"
         return 0, "### Library spec\n\nNothing released yet; nothing to compare.\n"
     changes, missing = known_changes(library, from_rev, "HEAD")
     lines = [f"### Library spec since {from_rev}", ""]
@@ -558,6 +568,17 @@ def rules(library, from_rev, version):
         else:
             lines += ["", f"**Fails:** breaking spec changes since {from_rev}, but the version ({version or 'unknown'})"
                       " is not a breaking version after it (a new major, or in 0.x a new minor)."]
+            code = 1
+    try:
+        old_p = protocols_of(compat_at(library, from_rev), f"{COMPAT} at {from_rev}")
+        new_p = protocols_of(compat_at(library, None), COMPAT)
+    except CompatError as e:
+        return 1, "\n".join(lines + ["", f"**Fails:** {e}"]) + "\n"
+    if old_p or new_p:
+        fails, notes = protocol_rules(old_p, new_p, bool(version) and is_breaking_version(from_rev, version))
+        lines += ["", "Protocols (compat.toml, mytop-project/tracker#1035):"] + [f"- {n}" for n in notes]
+        if fails:
+            lines += [""] + [f"**Fails:** {f}" for f in fails]
             code = 1
     return code, "\n".join(lines) + "\n"
 
@@ -593,6 +614,322 @@ def deps(program):
             if ref and repo not in found:
                 found[repo] = {"repo": repo, "from": ref.group(1), "submodule": ""}
     return sorted(found.values(), key=lambda d: d["repo"])
+
+
+# --- Compatibility ranges (mytop-project/tracker#1035) ------------------------------------------------------------
+#
+# The owner, 2026-12-31: "We need libraries to include a range of compatibility, not direct version ties."
+# A library's compat.toml says which protocol versions a release speaks ([protocols.NAME] current, minimum);
+# a program's compat.toml says which versions of each library it accepts ([libraries."owner/name"] range, lock).
+# The lock (a submodule commit, a Cargo rev or tag, a pin file) is the exact version built; it must lie in the range.
+
+COMPAT = "compat.toml"
+RELEASE_TAG = re.compile(r"^v(\d+)\.(\d+)\.(\d+)$")
+
+
+class CompatError(ValueError):
+    pass
+
+
+def parse_toml(text, where):
+    import tomllib
+    try:
+        return tomllib.loads(text)
+    except tomllib.TOMLDecodeError as e:
+        raise CompatError(f"{where}: {e}") from None
+
+
+def compat_at(library, rev):
+    """The library's compat.toml at REV (a git revision, or None for the working tree), or {} when it has none."""
+    if rev is None:
+        path = os.path.join(library, COMPAT)
+        if not os.path.exists(path):
+            return {}
+        return parse_toml(open(path, encoding="utf-8").read(), COMPAT)
+    run = subprocess.run(["git", "-C", library, "show", f"{rev}:{COMPAT}"], capture_output=True, text=True)
+    return parse_toml(run.stdout, f"{COMPAT} at {rev}") if run.returncode == 0 else {}
+
+
+def parse_version(text):
+    """'v1.2.3', '1.2', '0.5.23-dev.1019' -> (major, minor, patch, release) where release is 0 for a pre-release."""
+    m = re.fullmatch(r"v?(\d+)(?:\.(\d+))?(?:\.(\d+))?(-[\w.]+)?", text.strip())
+    if not m:
+        raise CompatError(f"not a version: {text!r}")
+    return int(m.group(1)), int(m.group(2) or 0), int(m.group(3) or 0), 0 if m.group(4) else 1
+
+
+def caret_upper(v, parts):
+    """The first version a caret range excludes: ^1.2 -> 2.0.0, ^0.7 -> 0.8.0, ^0.0.3 -> 0.0.4."""
+    major, minor, patch = v[:3]
+    if major > 0 or parts == 1:
+        return (major + 1, 0, 0, 0)
+    if minor > 0 or parts == 2:
+        return (0, minor + 1, 0, 0)
+    return (0, 0, patch + 1, 0)
+
+
+def parse_range(text):
+    """A semver range as Cargo writes it: comparators joined by commas ('>=0.7, <0.8'), or a bare or ^ version
+    meaning the caret range ('0.7' == '>=0.7.0, <0.8.0'). -> list of (op, version)"""
+    if not isinstance(text, str) or not text.strip():
+        raise CompatError("a range must be a non-empty string")
+    out = []
+    for part in (p.strip() for p in text.split(",")):
+        m = re.fullmatch(r"(>=|<=|>|<|=|\^)?\s*(v?\d+(?:\.\d+){0,2}(?:-[\w.]+)?)", part)
+        if not m:
+            raise CompatError(f"not a range: {text!r}")
+        op, v = m.group(1) or "^", m.group(2)
+        ver = parse_version(v)
+        if op == "^":
+            parts = len(v.lstrip("v").split("-")[0].split("."))
+            out += [(">=", ver[:3] + (0,)), ("<", caret_upper(ver, parts))]
+        else:
+            out.append((op, ver))
+    lows = [v for op, v in out if op in (">=", ">", "=")]
+    if not any(op in ("<", "<=", "=") for op, _ in out):
+        raise CompatError(f"{text!r} has no upper bound: say where the next breaking version starts")
+    if not lows:
+        raise CompatError(f"{text!r} has no lower bound: say the oldest version that works")
+    return out
+
+
+def in_range(version, comparators):
+    v = parse_version(version) if isinstance(version, str) else version
+    checks = {">=": lambda a, b: a >= b, ">": lambda a, b: a > b, "<=": lambda a, b: a <= b,
+              "<": lambda a, b: a < b, "=": lambda a, b: a[:3] == b[:3]}
+    return all(checks[op](v, bound) for op, bound in comparators)
+
+
+def parse_protocol_range(text):
+    """'17..=18', '17..19' or a single '18' -> (low, high) inclusive."""
+    s = str(text).strip()
+    m = re.fullmatch(r"(\d+)\s*\.\.(=?)\s*(\d+)", s)
+    if m:
+        low, high = int(m.group(1)), int(m.group(3)) - (0 if m.group(2) else 1)
+    elif s.isdigit():
+        low = high = int(s)
+    else:
+        raise CompatError(f"not a protocol range: {text!r} (write it as 17..=18)")
+    if low > high:
+        raise CompatError(f"empty protocol range: {text!r}")
+    return low, high
+
+
+def protocols_of(compat, where):
+    out = {}
+    for name, p in (compat.get("protocols") or {}).items():
+        if not isinstance(p, dict) or not isinstance(p.get("current"), int) or not isinstance(p.get("minimum"), int):
+            raise CompatError(f"{where}: [protocols.{name}] needs whole numbers current and minimum")
+        if p["minimum"] > p["current"]:
+            raise CompatError(f"{where}: [protocols.{name}] minimum {p['minimum']} is above current {p['current']}")
+        out[name] = (p["minimum"], p["current"])
+    return out
+
+
+def protocol_rules(old, new, breaking):
+    """Since the last release: current never goes down; minimum never goes above the last release's current (that
+    would force both sides to update together); raising minimum, or dropping a protocol, needs a breaking version.
+    old and new map a protocol's name to (minimum, current). -> (failures, notes)"""
+    fails, notes = [], []
+    for name, (nmin, ncur) in sorted(new.items()):
+        if name not in old:
+            notes.append(f"protocol {name}: speaks {nmin} to {ncur} (newly declared)")
+            continue
+        omin, ocur = old[name]
+        notes.append(f"protocol {name}: {omin} to {ocur} -> {nmin} to {ncur}")
+        if ncur < ocur:
+            fails.append(f"protocol {name}: current went down from {ocur} to {ncur}; a release never speaks an older "
+                         "protocol than the one before it.")
+        if nmin > ocur:
+            fails.append(f"protocol {name}: minimum {nmin} is above the last release's current {ocur}, so the two "
+                         "releases share no version and every device would have to update at once. Keep minimum at "
+                         f"{ocur} or lower for at least this release.")
+        elif nmin > omin and not breaking:
+            fails.append(f"protocol {name}: minimum rose from {omin} to {nmin}, which stops older devices connecting; "
+                         "that needs a breaking version, and the CHANGELOG must say which devices stop working.")
+        elif nmin > omin:
+            notes.append(f"protocol {name}: minimum rose to {nmin} in a breaking version: the CHANGELOG must say "
+                         "which devices stop working.")
+    for name in sorted(old.keys() - new.keys()):
+        if not breaking:
+            fails.append(f"protocol {name}: no longer declared; dropping a protocol needs a breaking version.")
+    return fails, notes
+
+
+# The program's side.
+
+def release_tags(refs_text):
+    """vX.Y.Z tags and their commits from `git ls-remote --tags` output. -> {tag: sha}"""
+    tags, peeled = {}, {}
+    for line in refs_text.splitlines():
+        if "\t" not in line and " " not in line:
+            continue
+        sha, ref = line.split(None, 1)
+        if not ref.startswith("refs/tags/"):
+            continue
+        name = ref[len("refs/tags/"):]
+        if name.endswith("^{}"):
+            peeled[name[:-3]] = sha
+        elif RELEASE_TAG.match(name):
+            tags[name] = sha
+    return {t: peeled.get(t, s) for t, s in tags.items()}
+
+
+def newest(tags, comparators=None):
+    ok = [t for t in tags if comparators is None or in_range(t, comparators)]
+    return max(ok, key=parse_version) if ok else None
+
+
+def cargo_locks(program, repo):
+    """Every Cargo git dependency on REPO: [(file, line number, ref kind, ref)]."""
+    found = []
+    pat = re.compile(r'git\s*=\s*"https://github\.com/' + re.escape(repo) + r'(?:\.git)?"([^}\n]*)')
+    for root, subdirs, names in os.walk(program):
+        subdirs[:] = [d for d in subdirs if d not in (".git", "target", "build", "vendor", "node_modules")]
+        if "Cargo.toml" not in names:
+            continue
+        path = os.path.join(root, "Cargo.toml")
+        for n, line in enumerate(open(path, encoding="utf-8"), 1):
+            m = pat.search(line)
+            if m:
+                ref = re.search(r'\b(tag|rev)\s*=\s*"([^"]+)"', m.group(1))
+                found.append((path, n, ref.group(1) if ref else "", ref.group(2) if ref else ""))
+    return found
+
+
+def read_lock(program, repo, lock):
+    """What a lock says the program builds: a tag name or a commit. -> (ref, where) """
+    kind, _, arg = lock.partition(":")
+    if kind == "submodule":
+        tree = git(program, "ls-tree", "HEAD", "--", arg).split()
+        if len(tree) < 3 or tree[1] != "commit":
+            raise CompatError(f"{arg} is not a submodule")
+        return tree[2], arg
+    if kind == "cargo":
+        locks = cargo_locks(program, repo)
+        if not locks:
+            raise CompatError(f"no Cargo git dependency on {repo}")
+        refs = {ref for _, _, _, ref in locks}
+        if "" in refs:
+            raise CompatError(f"a Cargo dependency on {repo} has no tag or rev")
+        if len(refs) > 1:
+            raise CompatError(f"the Cargo dependencies on {repo} disagree ({', '.join(sorted(refs))}); "
+                              "keep one library at one version")
+        return refs.pop(), "Cargo.toml"
+    if kind == "file":
+        path = os.path.join(program, arg)
+        if not os.path.exists(path):
+            raise CompatError(f"{arg} does not exist")
+        words = [w for line in open(path, encoding="utf-8") for w in line.split("#")[0].split()]
+        if not words:
+            raise CompatError(f"{arg} is empty")
+        return words[0], arg
+    raise CompatError(f"lock {lock!r}: write submodule:PATH, cargo or file:PATH")
+
+
+def describe(repo, sha, url=None):
+    """The newest release tag at or before SHA, from a commit-only fetch of the library. -> tag or None"""
+    import tempfile
+    with tempfile.TemporaryDirectory() as d:
+        subprocess.run(["git", "init", "-q", d], check=True)
+        url = url or f"https://github.com/{repo}"
+        fetched = subprocess.run(["git", "-C", d, "fetch", "-q", "--filter=tree:0", "--tags", url, sha],
+                                 capture_output=True, text=True)
+        if fetched.returncode != 0:
+            return None
+        run = subprocess.run(["git", "-C", d, "describe", "--tags", "--abbrev=0", "--match", "v[0-9]*.[0-9]*.[0-9]*",
+                              sha], capture_output=True, text=True)
+        tag = run.stdout.strip()
+        return tag if RELEASE_TAG.match(tag) else None
+
+
+def check_ranges(program, refs_for=None, describe_for=None):
+    """Each library the program's compat.toml names: is its lock inside the range, and which releases are in it?
+    -> (exit code, report, [result dicts])"""
+    path = os.path.join(program, COMPAT)
+    if not os.path.exists(path):
+        return 0, "", []
+    refs_for = refs_for or (lambda repo: git(program, "ls-remote", "--tags", f"https://github.com/{repo}"))
+    describe_for = describe_for or describe
+    compat = parse_toml(open(path, encoding="utf-8").read(), COMPAT)
+    lines, results, code = ["### Compatibility ranges (compat.toml)", ""], [], 0
+    for name, p in (compat.get("protocols") or {}).items():
+        try:
+            low, high = parse_protocol_range((p or {}).get("range", ""))
+            lines.append(f"- protocol {name}: accepts {low} to {high}")
+        except CompatError as e:
+            lines.append(f"- **protocol {name}:** {e}")
+            code = 1
+    for repo, entry in (compat.get("libraries") or {}).items():
+        res = {"repo": repo, "range": (entry or {}).get("range", ""), "lock": (entry or {}).get("lock", "")}
+        results.append(res)
+        try:
+            comparators = parse_range(res["range"])
+            ref, where = read_lock(program, repo, res["lock"])
+            tags = release_tags(refs_for(repo))
+            if ref in tags or RELEASE_TAG.match(ref) or re.fullmatch(r"v\d+\.\d+\.\d+-[\w.]+", ref):
+                version, exact = ref, True
+            else:
+                by_sha = [t for t, s in tags.items() if s == ref]
+                if by_sha:
+                    version, exact = newest(by_sha), True
+                else:
+                    version, exact = describe_for(repo, ref), False
+            res.update(locked=ref, version=version, newest_in_range=newest(tags, comparators), newest=newest(tags))
+            res["newest_in_range_sha"] = tags.get(res["newest_in_range"]) if res["newest_in_range"] else None
+            shown = version if exact else (f"a commit after {version}" if version else "a commit with no release before it")
+            if version is None or not in_range(version, comparators):
+                res["ok"] = False
+                code = 1
+                lines.append(f"- **{repo}:** {where} is at {shown}, outside the range this program accepts "
+                             f"({res['range']}).")
+            else:
+                res["ok"] = True
+                lines.append(f"- {repo}: {where} is at {shown}, inside {res['range']}.")
+            if res["newest_in_range"] and res["newest_in_range"] != version:
+                lines.append(f"  - newest release in range: {res['newest_in_range']}")
+            if res["newest"] and res["newest"] != res["newest_in_range"]:
+                lines.append(f"  - newest release, outside the range: {res['newest']} (widening the range is a code "
+                             "change here, after checking that release)")
+        except (CompatError, subprocess.CalledProcessError) as e:
+            res["ok"] = False
+            code = 1
+            msg = e.stderr.strip() if isinstance(e, subprocess.CalledProcessError) and e.stderr else str(e)
+            lines.append(f"- **{repo}:** {msg}")
+    return code, "\n".join(lines) + "\n", results
+
+
+def move_lock(program, repo, lock, tag, sha):
+    """Move one lock to TAG (commit SHA) and stage it. Submodules move in the index only (no checkout needed);
+    Cargo deps get tag = TAG; pin files get TAG. -> True when something changed"""
+    kind, _, arg = lock.partition(":")
+    if kind == "submodule":
+        current = git(program, "ls-tree", "HEAD", "--", arg).split()[2]
+        if current == sha:
+            return False
+        git(program, "update-index", "--cacheinfo", f"160000,{sha},{arg}")
+        return True
+    if kind == "cargo":
+        changed = False
+        for path, n, _, ref in cargo_locks(program, repo):
+            if ref == tag:
+                continue
+            lines = open(path, encoding="utf-8").read().split("\n")
+            lines[n - 1] = re.sub(r'\b(?:tag|rev)\s*=\s*"[^"]+"', f'tag = "{tag}"', lines[n - 1], count=1)
+            open(path, "w", encoding="utf-8").write("\n".join(lines))
+            git(program, "add", "--", os.path.relpath(path, program))
+            changed = True
+        return changed
+    if kind == "file":
+        path = os.path.join(program, arg)
+        text = open(path, encoding="utf-8").read()
+        first = next((w for line in text.splitlines() for w in line.split("#")[0].split()), None)
+        if first == tag:
+            return False
+        open(path, "w", encoding="utf-8").write(text.replace(first, tag, 1) if first else tag + "\n")
+        git(program, "add", "--", arg)
+        return True
+    raise CompatError(f"lock {lock!r}: write submodule:PATH, cargo or file:PATH")
 
 
 # --- Output ------------------------------------------------------------------------------------------------------
@@ -657,6 +994,12 @@ def main(argv=None):
     r.add_argument("--version", default="", help="default: read from Cargo.toml or gradle.properties")
     d = sub.add_parser("deps", help="list the mytop-project libraries a program uses, as JSON")
     d.add_argument("--program", default=".")
+    g = sub.add_parser("ranges", help="a program's side: each lock in compat.toml lies inside its range")
+    g.add_argument("--program", default=".")
+    g.add_argument("--json", default="", help="also write the results here, for the workflow")
+    m = sub.add_parser("move-locks", help="move each lock in compat.toml to the newest release inside its range")
+    m.add_argument("--program", default=".")
+    m.add_argument("--only", nargs="*", default=None, help="only these libraries (owner/name)")
     a = sub.add_parser("release-ancestor", help="prove a selected release tag is older than the pin from a compare response")
     a.add_argument("--from", dest="from_rev", required=True)
     a.add_argument("--to", dest="to_rev", required=True)
@@ -679,6 +1022,27 @@ def main(argv=None):
         return code
     if a.cmd == "deps":
         print(json.dumps(deps(a.program), indent=1))
+        return 0
+    if a.cmd in ("ranges", "move-locks"):
+        try:
+            code, text, results = check_ranges(a.program)
+        except CompatError as e:
+            emit(f"### Compatibility ranges\n\n**Fails:** {e}\n")
+            return 1
+        if a.cmd == "ranges":
+            emit(text)
+            if a.json:
+                with open(a.json, "w", encoding="utf-8") as f:
+                    json.dump(results, f, indent=1)
+            return code
+        moved = []
+        for r in results:
+            if a.only is not None and r["repo"] not in a.only:
+                continue
+            if r.get("newest_in_range") and r.get("newest_in_range_sha") and r["newest_in_range"] != r.get("version"):
+                if move_lock(a.program, r["repo"], r["lock"], r["newest_in_range"], r["newest_in_range_sha"]):
+                    moved.append(f"{r['repo']} {r.get('version') or r.get('locked')} -> {r['newest_in_range']}")
+        emit("### Locks moved inside their ranges\n\n" + ("\n".join(f"- {m}" for m in moved) or "- none") + "\n")
         return 0
     if a.cmd == "release-ancestor":
         try:
