@@ -1,0 +1,23 @@
+{
+ "id": "gopher2600",
+ "name": "Gopher2600",
+ "find": {
+  "linux": {
+   "staticpath": [
+    "~/Applications/gopher2600/gopher2600_linux_amd64",
+    "~/.local/share/applications/gopher2600/gopher2600_linux_amd64",
+    "~/.local/bin/gopher2600/gopher2600_linux_amd64",
+    "~/bin/gopher2600/gopher2600_linux_amd64"
+   ]
+  },
+  "windows": {
+   "systempath": [
+    "gopher2600_windows_amd64.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\gopher2600\\gopher2600_windows_amd64.exe",
+    "%ESPATH%\\..\\Emulators\\gopher2600\\gopher2600_windows_amd64.exe"
+   ]
+  }
+ }
+}

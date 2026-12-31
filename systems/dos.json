@@ -1,0 +1,199 @@
+{
+ "systemId": "dos",
+ "runners": [
+  {
+   "emulator": "retroarch",
+   "label": "DOSBox-Pure",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/dosbox_pure_libretro.so %ROM%",
+     "core": "dosbox_pure",
+     "default": true,
+     "batocera": "libretro/dosbox_pure"
+    },
+    "windows": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%\\dosbox_pure_libretro.dll %ROM%",
+     "core": "dosbox_pure",
+     "default": true
+    },
+    "macos": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/dosbox_pure_libretro.dylib %ROM%",
+     "core": "dosbox_pure",
+     "default": true
+    },
+    "android": {
+     "command": "%EMULATOR_RETROARCH% %EXTRA_CONFIGFILE%=%EXTERNALDATA%/Android/data/%ANDROIDPACKAGE%/files/retroarch.cfg %EXTRA_LIBRETRO%=%INTERNALDATA%/%ANDROIDPACKAGE%/cores/dosbox_pure_libretro_android.so %EXTRA_ROM%=%ROM%",
+     "core": "dosbox_pure",
+     "default": true
+    }
+   },
+   "sources": [
+    "es-de",
+    "batocera"
+   ]
+  },
+  {
+   "emulator": "dosbox-pure-unleashed",
+   "label": "DOSBox Pure Unleashed (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%STARTDIR%=%GAMEDIR% %EMULATOR_DOSBOX-PURE-UNLEASHED% %ROM%"
+    },
+    "windows": {
+     "command": "%STARTDIR%=%GAMEDIR% %EMULATOR_DOSBOX-PURE-UNLEASHED% %ROM%"
+    },
+    "macos": {
+     "command": "%STARTDIR%=%GAMEDIR% %EMULATOR_DOSBOX-PURE-UNLEASHED% %ROM%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "retroarch",
+   "label": "DOSBox-Core",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/dosbox_core_libretro.so %ROM%",
+     "core": "dosbox_core"
+    },
+    "windows": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%\\dosbox_core_libretro.dll %ROM%",
+     "core": "dosbox_core"
+    },
+    "macos": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/dosbox_core_libretro.dylib %ROM%",
+     "core": "dosbox_core"
+    },
+    "android": {
+     "command": "%EMULATOR_RETROARCH% %EXTRA_CONFIGFILE%=%EXTERNALDATA%/Android/data/%ANDROIDPACKAGE%/files/retroarch.cfg %EXTRA_LIBRETRO%=%INTERNALDATA%/%ANDROIDPACKAGE%/cores/dosbox_core_libretro_android.so %EXTRA_ROM%=%ROM%",
+     "core": "dosbox_core"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "retroarch",
+   "label": "DOSBox-SVN",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/dosbox_svn_libretro.so %ROM%",
+     "core": "dosbox_svn"
+    },
+    "windows": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%\\dosbox_svn_libretro.dll %ROM%",
+     "core": "dosbox_svn"
+    },
+    "macos": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/dosbox_svn_libretro.dylib %ROM%",
+     "core": "dosbox_svn"
+    },
+    "android": {
+     "command": "%EMULATOR_RETROARCH% %EXTRA_CONFIGFILE%=%EXTERNALDATA%/Android/data/%ANDROIDPACKAGE%/files/retroarch.cfg %EXTRA_LIBRETRO%=%INTERNALDATA%/%ANDROIDPACKAGE%/cores/dosbox_svn_libretro_android.so %EXTRA_ROM%=%ROM%",
+     "core": "dosbox_svn"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "dosbox-x",
+   "label": "DOSBox-X (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%STARTDIR%=%GAMEDIR% %EMULATOR_DOSBOX-X% %ROM%",
+     "batocera": "dosbox-x"
+    },
+    "windows": {
+     "command": "%STARTDIR%=%GAMEDIR% %EMULATOR_DOSBOX-X% %ROM%"
+    },
+    "macos": {
+     "command": "%STARTDIR%=%GAMEDIR% %EMULATOR_DOSBOX-X% %ROM%"
+    }
+   },
+   "sources": [
+    "es-de",
+    "batocera"
+   ]
+  },
+  {
+   "emulator": "dosbox-staging",
+   "label": "DOSBox Staging (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%STARTDIR%=%GAMEDIR% %EMULATOR_DOSBOX-STAGING% %ROM%",
+     "batocera": "dosbox_staging"
+    },
+    "windows": {
+     "command": "%STARTDIR%=%GAMEDIR% %EMULATOR_DOSBOX-STAGING% %ROM%"
+    },
+    "macos": {
+     "command": "%STARTDIR%=%GAMEDIR% %EMULATOR_DOSBOX-STAGING% %ROM%"
+    }
+   },
+   "sources": [
+    "es-de",
+    "batocera"
+   ]
+  },
+  {
+   "emulator": "dreamm",
+   "label": "DREAMM (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%STARTDIR%=%GAMEDIR% %EMULATOR_DREAMM% ."
+    },
+    "windows": {
+     "command": "%STARTDIR%=%GAMEDIR% %EMULATOR_DREAMM% ."
+    },
+    "macos": {
+     "command": "%STARTDIR%=%GAMEDIR% %EMULATOR_DREAMM% ."
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "retroarch",
+   "label": "VirtualXT",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/virtualxt_libretro.so %ROM%",
+     "core": "virtualxt"
+    },
+    "windows": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%\\virtualxt_libretro.dll %ROM%",
+     "core": "virtualxt"
+    },
+    "macos": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/virtualxt_libretro.dylib %ROM%",
+     "core": "virtualxt"
+    },
+    "android": {
+     "command": "%EMULATOR_RETROARCH% %EXTRA_CONFIGFILE%=%EXTERNALDATA%/Android/data/%ANDROIDPACKAGE%/files/retroarch.cfg %EXTRA_LIBRETRO%=%INTERNALDATA%/%ANDROIDPACKAGE%/cores/virtualxt_libretro_android.so %EXTRA_ROM%=%ROM%",
+     "core": "virtualxt"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "dosbox",
+   "label": "dosbox",
+   "os": {
+    "linux": {
+     "batocera": "dosbox"
+    }
+   },
+   "sources": [
+    "batocera"
+   ]
+  }
+ ]
+}

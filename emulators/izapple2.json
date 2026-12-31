@@ -1,0 +1,23 @@
+{
+ "id": "izapple2",
+ "name": "izapple2",
+ "find": {
+  "linux": {
+   "staticpath": [
+    "~/Applications/izapple2/izapple2sdl_linux_amd64",
+    "~/.local/share/applications/izapple2/izapple2sdl_linux_amd64",
+    "~/.local/bin/izapple2/izapple2sdl_linux_amd64",
+    "~/bin/izapple2/izapple2sdl_linux_amd64"
+   ]
+  },
+  "windows": {
+   "systempath": [
+    "izapple2sdl_windows_amd64.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\izapple2\\izapple2sdl_windows_amd64.exe",
+    "%ESPATH%\\..\\Emulators\\izapple2\\izapple2sdl_windows_amd64.exe"
+   ]
+  }
+ }
+}

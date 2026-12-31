@@ -1,0 +1,26 @@
+{
+ "id": "advancemame",
+ "name": "AdvanceMAME",
+ "find": {
+  "linux": {
+   "systempath": [
+    "advmame"
+   ],
+   "staticpath": [
+    "~/Applications/advancemame/advmame",
+    "~/.local/share/applications/advancemame/advmame",
+    "~/.local/bin/advancemame/advmame",
+    "~/bin/advancemame/advmame"
+   ]
+  },
+  "windows": {
+   "systempath": [
+    "advmame.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\AdvanceMAME\\advmame.exe",
+    "%ESPATH%\\..\\Emulators\\AdvanceMAME\\advmame.exe"
+   ]
+  }
+ }
+}

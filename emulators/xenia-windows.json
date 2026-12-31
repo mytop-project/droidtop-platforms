@@ -1,0 +1,18 @@
+{
+ "id": "xenia-windows",
+ "name": "xenia (Wine)",
+ "find": {
+  "linux": {
+   "staticpath": [
+    "~/Applications/xenia/xenia.exe",
+    "~/.local/share/applications/xenia/xenia.exe",
+    "~/.local/bin/xenia/xenia.exe",
+    "~/bin/xenia/xenia.exe",
+    "~/Applications/xenia/xenia_canary.exe",
+    "~/.local/share/applications/xenia/xenia_canary.exe",
+    "~/.local/bin/xenia/xenia_canary.exe",
+    "~/bin/xenia/xenia_canary.exe"
+   ]
+  }
+ }
+}

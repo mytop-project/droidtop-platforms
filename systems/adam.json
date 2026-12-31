@@ -1,0 +1,162 @@
+{
+ "systemId": "adam",
+ "runners": [
+  {
+   "emulator": "mame",
+   "label": "MAME [Diskette] (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%STARTDIR%=~/.mame %EMULATOR_MAME% -rompath %GAMEDIR%\\;%ROMPATH%/adam adam -flop1 %ROM%",
+     "default": true,
+     "batocera": "mame"
+    },
+    "windows": {
+     "command": "%HIDEWINDOW% %STARTDIR%=%EMUDIR% %EMULATOR_MAME% -rompath %GAMEDIR%\\;%ROMPATH%\\adam adam -flop1 %ROM%",
+     "default": true
+    },
+    "macos": {
+     "command": "%STARTDIR%=~/.mame %EMULATOR_MAME% -rompath %GAMEDIR%\\;%ROMPATH%/adam adam -flop1 %ROM%",
+     "default": true
+    }
+   },
+   "sources": [
+    "es-de",
+    "batocera"
+   ]
+  },
+  {
+   "emulator": "mame",
+   "label": "MAME [Tape] (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%STARTDIR%=~/.mame %EMULATOR_MAME% -rompath %GAMEDIR%\\;%ROMPATH%/adam adam -cass1 %ROM%"
+    },
+    "windows": {
+     "command": "%HIDEWINDOW% %STARTDIR%=%EMUDIR% %EMULATOR_MAME% -rompath %GAMEDIR%\\;%ROMPATH%\\adam adam -cass1 %ROM%"
+    },
+    "macos": {
+     "command": "%STARTDIR%=~/.mame %EMULATOR_MAME% -rompath %GAMEDIR%\\;%ROMPATH%/adam adam -cass1 %ROM%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "mame",
+   "label": "MAME [Cartridge] (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%STARTDIR%=~/.mame %EMULATOR_MAME% -rompath %GAMEDIR%\\;%ROMPATH%/adam adam -cart1 %ROM%"
+    },
+    "windows": {
+     "command": "%HIDEWINDOW% %STARTDIR%=%EMUDIR% %EMULATOR_MAME% -rompath %GAMEDIR%\\;%ROMPATH%\\adam adam -cart1 %ROM%"
+    },
+    "macos": {
+     "command": "%STARTDIR%=~/.mame %EMULATOR_MAME% -rompath %GAMEDIR%\\;%ROMPATH%/adam adam -cart1 %ROM%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "mame",
+   "label": "MAME [Software list] (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%STARTDIR%=~/.mame %EMULATOR_MAME% -rompath %GAMEDIR%\\;%ROMPATH%/adam adam %BASENAME%"
+    },
+    "windows": {
+     "command": "%HIDEWINDOW% %STARTDIR%=%EMUDIR% %EMULATOR_MAME% -rompath %GAMEDIR%\\;%ROMPATH%\\adam adam %BASENAME%"
+    },
+    "macos": {
+     "command": "%STARTDIR%=~/.mame %EMULATOR_MAME% -rompath %GAMEDIR%\\;%ROMPATH%/adam adam %BASENAME%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "colem",
+   "label": "ColEm (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_COLEM% %INJECT%=%BASENAME%.commands -adam %ROM%"
+    },
+    "windows": {
+     "command": "%EMULATOR_COLEM% %INJECT%=%BASENAME%.commands -adam %ROM%"
+    },
+    "android": {
+     "command": "%EMULATOR_COLEM% %ACTIVITY_CLEAR_TASK% %ACTIVITY_CLEAR_TOP% %ACTION%=android.intent.action.VIEW %DATA%=%ROMSAF%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "mame4droid-current",
+   "label": "MAME4droid Current [Diskette] (Standalone)",
+   "os": {
+    "android": {
+     "command": "%EMULATOR_MAME4DROID-CURRENT% %ACTION%=android.intent.action.VIEW %EXTRA_cli_params%=\"-rompath '%GAMEDIRRAW%;%ROMPATHRAW%/adam' -flop1 '%ROMRAW%'\" %DATA%=adam",
+     "default": true
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "mame4droid-current",
+   "label": "MAME4droid Current [Tape] (Standalone)",
+   "os": {
+    "android": {
+     "command": "%EMULATOR_MAME4DROID-CURRENT% %ACTION%=android.intent.action.VIEW %EXTRA_cli_params%=\"-rompath '%GAMEDIRRAW%;%ROMPATHRAW%/adam' -cass1 '%ROMRAW%'\" %DATA%=adam"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "mame4droid-current",
+   "label": "MAME4droid Current [Cartridge] (Standalone)",
+   "os": {
+    "android": {
+     "command": "%EMULATOR_MAME4DROID-CURRENT% %ACTION%=android.intent.action.VIEW %EXTRA_cli_params%=\"-rompath '%GAMEDIRRAW%;%ROMPATHRAW%/adam' -cart1 '%ROMRAW%'\" %DATA%=adam"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "mame4droid-current",
+   "label": "MAME4droid Current [Software list] (Standalone)",
+   "os": {
+    "android": {
+     "command": "%EMULATOR_MAME4DROID-CURRENT% %ACTION%=android.intent.action.VIEW %EXTRA_cli_params%=\"-rompath '%GAMEDIRRAW%;%ROMPATHRAW%/adam' %BASENAME%\" %DATA%=adam"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "retroarch",
+   "label": "mame",
+   "os": {
+    "linux": {
+     "core": "mame",
+     "batocera": "libretro/mame"
+    }
+   },
+   "sources": [
+    "batocera"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "id": "m64plus-fz",
+ "name": "M64Plus FZ",
+ "find": {
+  "android": {
+   "androidpackage": [
+    "org.mupen64plusae.v3.fzurita.amazon/paulscode.android.mupen64plusae.SplashActivity",
+    "org.mupen64plusae.v3.fzurita.pro/paulscode.android.mupen64plusae.SplashActivity",
+    "org.mupen64plusae.v3.fzurita/paulscode.android.mupen64plusae.SplashActivity"
+   ]
+  }
+ }
+}

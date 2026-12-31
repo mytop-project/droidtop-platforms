@@ -1,0 +1,95 @@
+{
+ "systemId": "sega32xna",
+ "runners": [
+  {
+   "emulator": "retroarch",
+   "label": "PicoDrive",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/picodrive_libretro.so %ROM%",
+     "core": "picodrive",
+     "default": true
+    },
+    "windows": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%\\picodrive_libretro.dll %ROM%",
+     "core": "picodrive",
+     "default": true
+    },
+    "macos": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/picodrive_libretro.dylib %ROM%",
+     "core": "picodrive",
+     "default": true
+    },
+    "android": {
+     "command": "%EMULATOR_RETROARCH% %EXTRA_CONFIGFILE%=%EXTERNALDATA%/Android/data/%ANDROIDPACKAGE%/files/retroarch.cfg %EXTRA_LIBRETRO%=%INTERNALDATA%/%ANDROIDPACKAGE%/cores/picodrive_libretro_android.so %EXTRA_ROM%=%ROM%",
+     "core": "picodrive",
+     "default": true
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "retroarch",
+   "label": "BlastEm",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/blastem_libretro.so %ROM%",
+     "core": "blastem"
+    },
+    "windows": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%\\blastem_libretro.dll %ROM%",
+     "core": "blastem"
+    },
+    "macos": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/blastem_libretro.dylib %ROM%",
+     "core": "blastem"
+    },
+    "android": {
+     "command": "%EMULATOR_RETROARCH% %EXTRA_CONFIGFILE%=%EXTERNALDATA%/Android/data/%ANDROIDPACKAGE%/files/retroarch.cfg %EXTRA_LIBRETRO%=%INTERNALDATA%/%ANDROIDPACKAGE%/cores/blastem_libretro_android.so %EXTRA_ROM%=%ROM%",
+     "core": "blastem"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "blastem",
+   "label": "BlastEm (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_BLASTEM% -m 32x %ROM%"
+    },
+    "windows": {
+     "command": "%EMULATOR_BLASTEM% -m 32x %ROM%"
+    },
+    "macos": {
+     "command": "%EMULATOR_BLASTEM% -m 32x %ROM%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "ares",
+   "label": "ares (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_ARES% --fullscreen --system \"Mega 32X\" %ROM%"
+    },
+    "windows": {
+     "command": "%EMULATOR_ARES% --fullscreen --system \"Mega 32X\" %ROM%"
+    },
+    "macos": {
+     "command": "%EMULATOR_ARES% --fullscreen --system \"Mega 32X\" %ROM%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  }
+ ]
+}

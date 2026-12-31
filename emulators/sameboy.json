@@ -1,0 +1,30 @@
+{
+ "id": "sameboy",
+ "name": "SameBoy",
+ "find": {
+  "linux": {
+   "systempath": [
+    "sameboy",
+    "io.github.sameboy.SameBoy"
+   ],
+   "staticpath": [
+    "/var/lib/flatpak/exports/bin/io.github.sameboy.SameBoy",
+    "~/.local/share/flatpak/exports/bin/io.github.sameboy.SameBoy"
+   ]
+  },
+  "windows": {
+   "systempath": [
+    "sameboy.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\sameboy\\sameboy.exe",
+    "%ESPATH%\\..\\Emulators\\sameboy\\sameboy.exe"
+   ]
+  },
+  "macos": {
+   "staticpath": [
+    "/Applications/SameBoy.app/Contents/MacOS/SameBoy"
+   ]
+  }
+ }
+}

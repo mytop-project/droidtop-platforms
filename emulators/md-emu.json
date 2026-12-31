@@ -1,0 +1,11 @@
+{
+ "id": "md-emu",
+ "name": "MD.emu",
+ "find": {
+  "android": {
+   "androidpackage": [
+    "com.explusalpha.MdEmu/com.imagine.BaseActivity"
+   ]
+  }
+ }
+}

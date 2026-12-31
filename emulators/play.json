@@ -1,0 +1,41 @@
+{
+ "id": "play",
+ "name": "Play! Arcade",
+ "find": {
+  "linux": {
+   "systempath": [
+    "org.purei.Play"
+   ],
+   "staticpath": [
+    "~/Applications/Play!*.AppImage",
+    "~/AppImages/Play!*.AppImage",
+    "~/.local/share/applications/Play!*.AppImage",
+    "~/.local/bin/Play!*.AppImage",
+    "~/bin/Play!*.AppImage",
+    "/var/lib/flatpak/exports/bin/org.purei.Play",
+    "~/.local/share/flatpak/exports/bin/org.purei.Play"
+   ]
+  },
+  "windows": {
+   "systempath": [
+    "Play.exe"
+   ],
+   "staticpath": [
+    "C:\\Program Files\\Play\\Play.exe",
+    "D:\\Program Files\\Play\\Play.exe",
+    "%ESPATH%\\Emulators\\Play\\Play.exe",
+    "%ESPATH%\\..\\Emulators\\Play\\Play.exe"
+   ]
+  },
+  "macos": {
+   "staticpath": [
+    "/Applications/Play.app/Contents/MacOS/Play"
+   ]
+  },
+  "android": {
+   "androidpackage": [
+    "com.virtualapplications.play/.MainActivity"
+   ]
+  }
+ }
+}

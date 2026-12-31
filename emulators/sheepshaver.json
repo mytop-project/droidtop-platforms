@@ -1,0 +1,32 @@
+{
+ "id": "sheepshaver",
+ "name": "SheepShaver",
+ "find": {
+  "linux": {
+   "systempath": [
+    "SheepShaver"
+   ],
+   "staticpath": [
+    "~/Applications/SheepShaver*.AppImage",
+    "~/AppImages/SheepShaver*.AppImage",
+    "~/.local/share/applications/SheepShaver*.AppImage",
+    "~/.local/bin/SheepShaver*.AppImage",
+    "~/bin/SheepShaver*.AppImage"
+   ]
+  },
+  "windows": {
+   "systempath": [
+    "SheepShaver.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\SheepShaver\\SheepShaver.exe",
+    "%ESPATH%\\..\\Emulators\\SheepShaver\\SheepShaver.exe"
+   ]
+  },
+  "macos": {
+   "staticpath": [
+    "/Applications/SheepShaver.app/Contents/MacOS/SheepShaver"
+   ]
+  }
+ }
+}

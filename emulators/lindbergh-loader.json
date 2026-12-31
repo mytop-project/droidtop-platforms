@@ -1,0 +1,25 @@
+{
+ "id": "lindbergh-loader",
+ "name": "Lindbergh Loader",
+ "find": {
+  "linux": {
+   "systempath": [
+    "lindbergh",
+    "com.github.lindberghloader"
+   ],
+   "staticpath": [
+    "~/Applications/lindbergh-loader*.AppImage",
+    "~/AppImages/lindbergh-loader*.AppImage",
+    "~/.local/share/applications/lindbergh-loader*.AppImage",
+    "~/.local/bin/lindbergh-loader*.AppImage",
+    "~/bin/lindbergh-loader*.AppImage",
+    "~/Applications/lindbergh/lindbergh",
+    "~/.local/share/applications/lindbergh/lindbergh",
+    "~/.local/bin/lindbergh/lindbergh",
+    "~/bin/lindbergh/lindbergh",
+    "/var/lib/flatpak/exports/bin/com.github.lindberghloader",
+    "~/.local/share/flatpak/exports/bin/com.github.lindberghloader"
+   ]
+  }
+ }
+}

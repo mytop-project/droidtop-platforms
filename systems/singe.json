@@ -1,0 +1,17 @@
+{
+ "systemId": "singe",
+ "runners": [
+  {
+   "emulator": "hypseus-singe",
+   "label": "Hypseus [Daphne]",
+   "os": {
+    "linux": {
+     "batocera": "hypseus-singe"
+    }
+   },
+   "sources": [
+    "batocera"
+   ]
+  }
+ ]
+}

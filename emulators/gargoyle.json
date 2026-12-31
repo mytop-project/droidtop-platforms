@@ -1,0 +1,35 @@
+{
+ "id": "gargoyle",
+ "name": "Gargoyle",
+ "find": {
+  "linux": {
+   "systempath": [
+    "gargoyle",
+    "io.github.garglk.Gargoyle"
+   ],
+   "staticpath": [
+    "~/Applications/Gargoyle*.AppImage",
+    "~/AppImages/Gargoyle*.AppImage",
+    "~/.local/share/applications/Gargoyle*.AppImage",
+    "~/.local/bin/Gargoyle*.AppImage",
+    "~/bin/Gargoyle*.AppImage",
+    "/var/lib/flatpak/exports/bin/io.github.garglk.Gargoyle",
+    "~/.local/share/flatpak/exports/bin/io.github.garglk.Gargoyle"
+   ]
+  },
+  "windows": {
+   "systempath": [
+    "gargoyle.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\gargoyle\\gargoyle.exe",
+    "%ESPATH%\\..\\Emulators\\gargoyle\\gargoyle.exe"
+   ]
+  },
+  "macos": {
+   "staticpath": [
+    "/Applications/Gargoyle.app/Contents/MacOS/Gargoyle"
+   ]
+  }
+ }
+}

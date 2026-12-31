@@ -1,0 +1,11 @@
+{
+ "id": "infinity",
+ "name": "Infinity",
+ "find": {
+  "android": {
+   "androidpackage": [
+    "me.dt2dev.infinity/.SchemeActivity"
+   ]
+  }
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "id": "triforce",
+ "name": "Triforce",
+ "find": {
+  "linux": {
+   "systempath": [
+    "dolphin-emu-triforce"
+   ],
+   "staticpath": [
+    "~/Applications/dolphin-emu-triforce*.AppImage",
+    "~/AppImages/dolphin-emu-triforce*.AppImage",
+    "~/.local/share/applications/dolphin-emu-triforce*.AppImage",
+    "~/.local/bin/dolphin-emu-triforce*.AppImage",
+    "~/bin/dolphin-emu-triforce*.AppImage"
+   ]
+  },
+  "windows": {
+   "systempath": [
+    "Triforce.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\Triforce\\DolphinWX.exe",
+    "%ESPATH%\\..\\Emulators\\Triforce\\DolphinWX.exe"
+   ]
+  }
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "systemId": "kodi",
+ "runners": [
+  {
+   "emulator": "os-shell",
+   "label": "Kodi (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%RUNINBACKGROUND% %ENABLESHORTCUTS% %EMULATOR_OS-SHELL% %ROM%",
+     "default": true
+    },
+    "windows": {
+     "command": "%HIDEWINDOW% %ESCAPESPECIALS% %RUNINBACKGROUND% %EMULATOR_OS-SHELL% /C %ROM%",
+     "default": true
+    },
+    "macos": {
+     "command": "%RUNINBACKGROUND% %ENABLESHORTCUTS% %EMULATOR_OS-SHELL% %ROM%",
+     "default": true
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  }
+ ]
+}

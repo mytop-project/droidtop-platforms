@@ -1,0 +1,219 @@
+{
+ "systemId": "macintosh",
+ "runners": [
+  {
+   "emulator": "mame",
+   "label": "MAME Mac SE Bootable (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%STARTDIR%=~/.mame %EMULATOR_MAME% -rompath %GAMEDIR%\\;%ROMPATH%/macintosh macse -flop1 %ROM%",
+     "default": true,
+     "batocera": "mame"
+    },
+    "windows": {
+     "command": "%HIDEWINDOW% %STARTDIR%=%EMUDIR% %EMULATOR_MAME% -rompath %GAMEDIR%\\;%ROMPATH%\\macintosh macse -flop1 %ROM%",
+     "default": true
+    },
+    "macos": {
+     "command": "%STARTDIR%=~/.mame %EMULATOR_MAME% -rompath %GAMEDIR%\\;%ROMPATH%/macintosh macse -flop1 %ROM%",
+     "default": true
+    }
+   },
+   "sources": [
+    "es-de",
+    "batocera"
+   ]
+  },
+  {
+   "emulator": "mame",
+   "label": "MAME Mac SE Boot Disk (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%STARTDIR%=~/.mame %EMULATOR_MAME% -rompath %GAMEDIR%\\;%ROMPATH%/macintosh macse -flop1 %GAMEDIR%/boot.dsk -flop2 %ROM%"
+    },
+    "windows": {
+     "command": "%HIDEWINDOW% %STARTDIR%=%EMUDIR% %EMULATOR_MAME% -rompath %GAMEDIR%\\;%ROMPATH%\\macintosh macse -flop1 %GAMEDIR%\\boot.dsk -flop2 %ROM%"
+    },
+    "macos": {
+     "command": "%STARTDIR%=~/.mame %EMULATOR_MAME% -rompath %GAMEDIR%\\;%ROMPATH%/macintosh macse -flop1 %GAMEDIR%/boot.dsk -flop2 %ROM%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "mame",
+   "label": "MAME Mac Plus Bootable (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%STARTDIR%=~/.mame %EMULATOR_MAME% -rompath %GAMEDIR%\\;%ROMPATH%/macintosh macplus -flop1 %ROM%"
+    },
+    "windows": {
+     "command": "%HIDEWINDOW% %STARTDIR%=%EMUDIR% %EMULATOR_MAME% -rompath %GAMEDIR%\\;%ROMPATH%\\macintosh macplus -flop1 %ROM%"
+    },
+    "macos": {
+     "command": "%STARTDIR%=~/.mame %EMULATOR_MAME% -rompath %GAMEDIR%\\;%ROMPATH%/macintosh macplus -flop1 %ROM%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "mame",
+   "label": "MAME Mac Plus Boot Disk (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%STARTDIR%=~/.mame %EMULATOR_MAME% -rompath %GAMEDIR%\\;%ROMPATH%/macintosh macplus -flop1 %GAMEDIR%/boot.dsk -flop2 %ROM%"
+    },
+    "windows": {
+     "command": "%HIDEWINDOW% %STARTDIR%=%EMUDIR% %EMULATOR_MAME% -rompath %GAMEDIR%\\;%ROMPATH%\\macintosh macplus -flop1 %GAMEDIR%\\boot.dsk -flop2 %ROM%"
+    },
+    "macos": {
+     "command": "%STARTDIR%=~/.mame %EMULATOR_MAME% -rompath %GAMEDIR%\\;%ROMPATH%/macintosh macplus -flop1 %GAMEDIR%/boot.dsk -flop2 %ROM%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "basiliskii",
+   "label": "Basilisk II (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_BASILISKII% --nogui true"
+    },
+    "windows": {
+     "command": "%STARTDIR%=%EMUDIR% %EMULATOR_BASILISKII% --nogui true"
+    },
+    "macos": {
+     "command": "%EMULATOR_BASILISKII% --nogui true"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "sheepshaver",
+   "label": "SheepShaver (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_SHEEPSHAVER% --nogui true"
+    },
+    "windows": {
+     "command": "%STARTDIR%=%EMUDIR% %EMULATOR_SHEEPSHAVER%"
+    },
+    "macos": {
+     "command": "%EMULATOR_SHEEPSHAVER% --nogui true"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "retroarch",
+   "label": "Mini vMac",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/minivmac_libretro.so %ROM%",
+     "core": "minivmac",
+     "batocera": "libretro/minivmac"
+    },
+    "windows": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%\\minivmac_libretro.dll %ROM%",
+     "core": "minivmac"
+    },
+    "macos": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/minivmac_libretro.dylib %ROM%",
+     "core": "minivmac"
+    },
+    "android": {
+     "command": "%EMULATOR_RETROARCH% %EXTRA_CONFIGFILE%=%EXTERNALDATA%/Android/data/%ANDROIDPACKAGE%/files/retroarch.cfg %EXTRA_LIBRETRO%=%INTERNALDATA%/%ANDROIDPACKAGE%/cores/minivmac_libretro_android.so %EXTRA_ROM%=%ROM%",
+     "core": "minivmac"
+    }
+   },
+   "sources": [
+    "es-de",
+    "batocera"
+   ]
+  },
+  {
+   "emulator": "mame4droid-current",
+   "label": "MAME4droid Current Mac SE Bootable (Standalone)",
+   "os": {
+    "android": {
+     "command": "%EMULATOR_MAME4DROID-CURRENT% %ACTION%=android.intent.action.VIEW %EXTRA_cli_params%=\"-rompath '%GAMEDIRRAW%;%ROMPATHRAW%/macintosh' -flop1 '%ROMRAW%'\" %DATA%=macse",
+     "default": true
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "mame4droid-current",
+   "label": "MAME4droid Current Mac SE Boot Disk (Standalone)",
+   "os": {
+    "android": {
+     "command": "%EMULATOR_MAME4DROID-CURRENT% %ACTION%=android.intent.action.VIEW %EXTRA_cli_params%=\"-rompath '%GAMEDIRRAW%;%ROMPATHRAW%/macintosh' -flop1 %GAMEDIRRAW%/boot.dsk -flop2 '%ROMRAW%'\" %DATA%=macse"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "mame4droid-current",
+   "label": "MAME4droid Current Mac Plus Bootable (Standalone)",
+   "os": {
+    "android": {
+     "command": "%EMULATOR_MAME4DROID-CURRENT% %ACTION%=android.intent.action.VIEW %EXTRA_cli_params%=\"-rompath '%GAMEDIRRAW%;%ROMPATHRAW%/macintosh' -flop1 '%ROMRAW%'\" %DATA%=macplus"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "mame4droid-current",
+   "label": "MAME4droid Current Mac Plus Boot Disk (Standalone)",
+   "os": {
+    "android": {
+     "command": "%EMULATOR_MAME4DROID-CURRENT% %ACTION%=android.intent.action.VIEW %EXTRA_cli_params%=\"-rompath '%GAMEDIRRAW%;%ROMPATHRAW%/macintosh' -flop1 %GAMEDIRRAW%/boot.dsk -flop2 '%ROMRAW%'\" %DATA%=macplus"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "clk",
+   "label": "clk",
+   "os": {
+    "linux": {
+     "batocera": "clk"
+    }
+   },
+   "sources": [
+    "batocera"
+   ]
+  },
+  {
+   "emulator": "retroarch",
+   "label": "mame",
+   "os": {
+    "linux": {
+     "core": "mame",
+     "batocera": "libretro/mame"
+    }
+   },
+   "sources": [
+    "batocera"
+   ]
+  }
+ ]
+}

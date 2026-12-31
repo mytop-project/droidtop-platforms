@@ -1,0 +1,41 @@
+{
+ "id": "flycast",
+ "name": "Flycast",
+ "find": {
+  "linux": {
+   "systempath": [
+    "flycast",
+    "org.flycast.Flycast"
+   ],
+   "staticpath": [
+    "~/Applications/flycast-x86*.AppImage",
+    "~/AppImages/flycast-x86*.AppImage",
+    "~/.local/share/applications/flycast-x86*.AppImage",
+    "~/.local/bin/flycast-x86*.AppImage",
+    "~/bin/flycast-x86*.AppImage",
+    "/var/lib/flatpak/exports/bin/org.flycast.Flycast",
+    "~/.local/share/flatpak/exports/bin/org.flycast.Flycast"
+   ]
+  },
+  "windows": {
+   "systempath": [
+    "flycast.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\flycast\\flycast.exe",
+    "%ESPATH%\\..\\Emulators\\flycast\\flycast.exe"
+   ]
+  },
+  "macos": {
+   "staticpath": [
+    "/Applications/Flycast.app/Contents/MacOS/Flycast"
+   ]
+  },
+  "android": {
+   "androidpackage": [
+    "com.flycast.emulator/com.flycast.emulator.MainActivity",
+    "com.flycast.emulator/com.reicast.emulator.MainActivity"
+   ]
+  }
+ }
+}

@@ -1,0 +1,384 @@
+{
+ "systemId": "snesna",
+ "runners": [
+  {
+   "emulator": "retroarch",
+   "label": "Snes9x - Current",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/snes9x_libretro.so %ROM%",
+     "core": "snes9x",
+     "default": true
+    },
+    "windows": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%\\snes9x_libretro.dll %ROM%",
+     "core": "snes9x",
+     "default": true
+    },
+    "macos": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/snes9x_libretro.dylib %ROM%",
+     "core": "snes9x",
+     "default": true
+    },
+    "android": {
+     "command": "%EMULATOR_RETROARCH% %EXTRA_CONFIGFILE%=%EXTERNALDATA%/Android/data/%ANDROIDPACKAGE%/files/retroarch.cfg %EXTRA_LIBRETRO%=%INTERNALDATA%/%ANDROIDPACKAGE%/cores/snes9x_libretro_android.so %EXTRA_ROM%=%ROM%",
+     "core": "snes9x",
+     "default": true
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "retroarch",
+   "label": "Snes9x 2010",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/snes9x2010_libretro.so %ROM%",
+     "core": "snes9x2010"
+    },
+    "windows": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%\\snes9x2010_libretro.dll %ROM%",
+     "core": "snes9x2010"
+    },
+    "macos": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/snes9x2010_libretro.dylib %ROM%",
+     "core": "snes9x2010"
+    },
+    "android": {
+     "command": "%EMULATOR_RETROARCH% %EXTRA_CONFIGFILE%=%EXTERNALDATA%/Android/data/%ANDROIDPACKAGE%/files/retroarch.cfg %EXTRA_LIBRETRO%=%INTERNALDATA%/%ANDROIDPACKAGE%/cores/snes9x2010_libretro_android.so %EXTRA_ROM%=%ROM%",
+     "core": "snes9x2010"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "retroarch",
+   "label": "Snes9x 2005 Plus",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/snes9x2005_plus_libretro.so %ROM%",
+     "core": "snes9x2005_plus"
+    },
+    "windows": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%\\snes9x2005_plus_libretro.dll %ROM%",
+     "core": "snes9x2005_plus"
+    },
+    "macos": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/snes9x2005_plus_libretro.dylib %ROM%",
+     "core": "snes9x2005_plus"
+    },
+    "android": {
+     "command": "%EMULATOR_RETROARCH% %EXTRA_CONFIGFILE%=%EXTERNALDATA%/Android/data/%ANDROIDPACKAGE%/files/retroarch.cfg %EXTRA_LIBRETRO%=%INTERNALDATA%/%ANDROIDPACKAGE%/cores/snes9x2005_plus_libretro_android.so %EXTRA_ROM%=%ROM%",
+     "core": "snes9x2005_plus"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "snes9x",
+   "label": "Snes9x (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_SNES9X% %ROM%"
+    },
+    "windows": {
+     "command": "%EMULATOR_SNES9X% %ROM%"
+    },
+    "macos": {
+     "command": "%EMULATOR_SNES9X% %ROM%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "retroarch",
+   "label": "bsnes",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/bsnes_libretro.so %ROM%",
+     "core": "bsnes"
+    },
+    "windows": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%\\bsnes_libretro.dll %ROM%",
+     "core": "bsnes"
+    },
+    "macos": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/bsnes_libretro.dylib %ROM%",
+     "core": "bsnes"
+    },
+    "android": {
+     "command": "%EMULATOR_RETROARCH% %EXTRA_CONFIGFILE%=%EXTERNALDATA%/Android/data/%ANDROIDPACKAGE%/files/retroarch.cfg %EXTRA_LIBRETRO%=%INTERNALDATA%/%ANDROIDPACKAGE%/cores/bsnes_libretro_android.so %EXTRA_ROM%=%ROM%",
+     "core": "bsnes"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "retroarch",
+   "label": "bsnes-hd",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/bsnes_hd_beta_libretro.so %ROM%",
+     "core": "bsnes_hd_beta"
+    },
+    "windows": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%\\bsnes_hd_beta_libretro.dll %ROM%",
+     "core": "bsnes_hd_beta"
+    },
+    "macos": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/bsnes_hd_beta_libretro.dylib %ROM%",
+     "core": "bsnes_hd_beta"
+    },
+    "android": {
+     "command": "%EMULATOR_RETROARCH% %EXTRA_CONFIGFILE%=%EXTERNALDATA%/Android/data/%ANDROIDPACKAGE%/files/retroarch.cfg %EXTRA_LIBRETRO%=%INTERNALDATA%/%ANDROIDPACKAGE%/cores/bsnes_hd_beta_libretro_android.so %EXTRA_ROM%=%ROM%",
+     "core": "bsnes_hd_beta"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "retroarch",
+   "label": "bsnes-jg",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/bsnes-jg_libretro.so %ROM%",
+     "core": "bsnes-jg"
+    },
+    "windows": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%\\bsnes-jg_libretro.dll %ROM%",
+     "core": "bsnes-jg"
+    },
+    "macos": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/bsnes-jg_libretro.dylib %ROM%",
+     "core": "bsnes-jg"
+    },
+    "android": {
+     "command": "%EMULATOR_RETROARCH% %EXTRA_CONFIGFILE%=%EXTERNALDATA%/Android/data/%ANDROIDPACKAGE%/files/retroarch.cfg %EXTRA_LIBRETRO%=%INTERNALDATA%/%ANDROIDPACKAGE%/cores/bsnes-jg_libretro_android.so %EXTRA_ROM%=%ROM%",
+     "core": "bsnes-jg"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "retroarch",
+   "label": "bsnes-mercury Accuracy",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/bsnes_mercury_accuracy_libretro.so %ROM%",
+     "core": "bsnes_mercury_accuracy"
+    },
+    "windows": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%\\bsnes_mercury_accuracy_libretro.dll %ROM%",
+     "core": "bsnes_mercury_accuracy"
+    },
+    "macos": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/bsnes_mercury_accuracy_libretro.dylib %ROM%",
+     "core": "bsnes_mercury_accuracy"
+    },
+    "android": {
+     "command": "%EMULATOR_RETROARCH% %EXTRA_CONFIGFILE%=%EXTERNALDATA%/Android/data/%ANDROIDPACKAGE%/files/retroarch.cfg %EXTRA_LIBRETRO%=%INTERNALDATA%/%ANDROIDPACKAGE%/cores/bsnes_mercury_accuracy_libretro_android.so %EXTRA_ROM%=%ROM%",
+     "core": "bsnes_mercury_accuracy"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "bsnes",
+   "label": "bsnes (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_BSNES% --fullscreen %ROM%"
+    },
+    "windows": {
+     "command": "%EMULATOR_BSNES% --fullscreen %ROM%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "retroarch",
+   "label": "Beetle Supafaust",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/mednafen_supafaust_libretro.so %ROM%",
+     "core": "mednafen_supafaust"
+    },
+    "windows": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%\\mednafen_supafaust_libretro.dll %ROM%",
+     "core": "mednafen_supafaust"
+    },
+    "android": {
+     "command": "%EMULATOR_RETROARCH% %EXTRA_CONFIGFILE%=%EXTERNALDATA%/Android/data/%ANDROIDPACKAGE%/files/retroarch.cfg %EXTRA_LIBRETRO%=%INTERNALDATA%/%ANDROIDPACKAGE%/cores/mednafen_supafaust_libretro_android.so %EXTRA_ROM%=%ROM%",
+     "core": "mednafen_supafaust"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "retroarch",
+   "label": "Mesen-S",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/mesen-s_libretro.so %ROM%",
+     "core": "mesen-s"
+    },
+    "windows": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%\\mesen-s_libretro.dll %ROM%",
+     "core": "mesen-s"
+    },
+    "macos": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/mesen-s_libretro.dylib %ROM%",
+     "core": "mesen-s"
+    },
+    "android": {
+     "command": "%EMULATOR_RETROARCH% %EXTRA_CONFIGFILE%=%EXTERNALDATA%/Android/data/%ANDROIDPACKAGE%/files/retroarch.cfg %EXTRA_LIBRETRO%=%INTERNALDATA%/%ANDROIDPACKAGE%/cores/mesen-s_libretro_android.so %EXTRA_ROM%=%ROM%",
+     "core": "mesen-s"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "mesen",
+   "label": "Mesen (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_MESEN% --fullscreen %ROM%"
+    },
+    "windows": {
+     "command": "%EMULATOR_MESEN% --fullscreen %ROM%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "retroarch",
+   "label": "MesenCE",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/mesen2_libretro.so %ROM%",
+     "core": "mesen2"
+    },
+    "windows": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%\\mesen2_libretro.dll %ROM%",
+     "core": "mesen2"
+    },
+    "macos": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/mesen2_libretro.dylib %ROM%",
+     "core": "mesen2"
+    },
+    "android": {
+     "command": "%EMULATOR_RETROARCH% %EXTRA_CONFIGFILE%=%EXTERNALDATA%/Android/data/%ANDROIDPACKAGE%/files/retroarch.cfg %EXTRA_LIBRETRO%=%INTERNALDATA%/%ANDROIDPACKAGE%/cores/mesen2_libretro_android.so %EXTRA_ROM%=%ROM%",
+     "core": "mesen2"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "mednafen",
+   "label": "Mednafen (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_MEDNAFEN% -force_module snes %ROM%"
+    },
+    "windows": {
+     "command": "%EMULATOR_MEDNAFEN% -force_module snes %ROM%"
+    },
+    "macos": {
+     "command": "%EMULATOR_MEDNAFEN% -force_module snes %ROM%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "ares",
+   "label": "ares (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_ARES% --fullscreen --system \"Super Famicom\" %ROM%"
+    },
+    "windows": {
+     "command": "%EMULATOR_ARES% --fullscreen --system \"Super Famicom\" %ROM%"
+    },
+    "macos": {
+     "command": "%EMULATOR_ARES% --fullscreen --system \"Super Famicom\" %ROM%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "jgenesis",
+   "label": "jgenesis (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_JGENESIS% --file-path %ROM%"
+    },
+    "windows": {
+     "command": "%EMULATOR_JGENESIS% --file-path %ROM%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "superzsnes",
+   "label": "SUPER ZSNES (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_SUPERZSNES% %ROM%"
+    },
+    "windows": {
+     "command": "%EMULATOR_SUPERZSNES% %ROM%"
+    },
+    "macos": {
+     "command": "%EMULATOR_SUPERZSNES% %ROM%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "snes9x-explus",
+   "label": "Snes9x EX+ (Standalone)",
+   "os": {
+    "android": {
+     "command": "%EMULATOR_SNES9X-EXPLUS% %DATA%=%ROMSAF%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  }
+ ]
+}

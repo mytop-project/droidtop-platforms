@@ -1,0 +1,42 @@
+{
+ "systemId": "konamigv",
+ "runners": [
+  {
+   "emulator": "arcadeduck",
+   "label": "ArcadeDuck",
+   "os": {
+    "linux": {
+     "batocera": "arcadeduck"
+    }
+   },
+   "sources": [
+    "batocera"
+   ]
+  },
+  {
+   "emulator": "mame",
+   "label": "MAME",
+   "os": {
+    "linux": {
+     "batocera": "mame"
+    }
+   },
+   "sources": [
+    "batocera"
+   ]
+  },
+  {
+   "emulator": "retroarch",
+   "label": "mame",
+   "os": {
+    "linux": {
+     "core": "mame",
+     "batocera": "libretro/mame"
+    }
+   },
+   "sources": [
+    "batocera"
+   ]
+  }
+ ]
+}

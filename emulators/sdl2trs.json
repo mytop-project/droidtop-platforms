@@ -1,0 +1,26 @@
+{
+ "id": "sdl2trs",
+ "name": "sdl2trs DOS Diskette",
+ "find": {
+  "linux": {
+   "systempath": [
+    "sdl2trs"
+   ],
+   "staticpath": [
+    "~/Applications/sdl2trs/sdl2trs",
+    "~/.local/share/applications/sdl2trs/sdl2trs",
+    "~/.local/bin/sdl2trs/sdl2trs",
+    "~/bin/sdl2trs/sdl2trs"
+   ]
+  },
+  "windows": {
+   "systempath": [
+    "sdl2trs64.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\sdl2trs\\sdl2trs64.exe",
+    "%ESPATH%\\..\\Emulators\\sdl2trs\\sdl2trs64.exe"
+   ]
+  }
+ }
+}

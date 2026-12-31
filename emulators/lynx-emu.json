@@ -1,0 +1,11 @@
+{
+ "id": "lynx-emu",
+ "name": "Lynx.emu",
+ "find": {
+  "android": {
+   "androidpackage": [
+    "com.explusalpha.LynxEmu/com.imagine.BaseActivity"
+   ]
+  }
+ }
+}

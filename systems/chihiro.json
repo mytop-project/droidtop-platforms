@@ -1,0 +1,17 @@
+{
+ "systemId": "chihiro",
+ "runners": [
+  {
+   "emulator": "xemu-chihiro",
+   "label": "xemu-chihiro",
+   "os": {
+    "linux": {
+     "batocera": "xemu-chihiro"
+    }
+   },
+   "sources": [
+    "batocera"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "systemId": "gp32",
+ "runners": [
+  {
+   "emulator": "mame",
+   "label": "MAME",
+   "os": {
+    "linux": {
+     "batocera": "mame"
+    }
+   },
+   "sources": [
+    "batocera"
+   ]
+  },
+  {
+   "emulator": "retroarch",
+   "label": "gp32emu",
+   "os": {
+    "linux": {
+     "core": "gp32emu",
+     "batocera": "libretro/gp32emu"
+    }
+   },
+   "sources": [
+    "batocera"
+   ]
+  },
+  {
+   "emulator": "retroarch",
+   "label": "mame",
+   "os": {
+    "linux": {
+     "core": "mame",
+     "batocera": "libretro/mame"
+    }
+   },
+   "sources": [
+    "batocera"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,159 @@
+{
+ "systemId": "daphne",
+ "runners": [
+  {
+   "emulator": "hypseus-singe",
+   "label": "Hypseus [Daphne] (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_HYPSEUS-SINGE% %BASENAME% vldp -framefile %GAMEDIR%/%BASENAME%.txt %INJECT%=%BASENAME%.commands",
+     "default": true,
+     "batocera": "hypseus-singe"
+    },
+    "windows": {
+     "command": "%EMULATOR_HYPSEUS-SINGE% %BASENAME% vldp -framefile %GAMEDIR%\\%BASENAME%.txt %INJECT%=%BASENAME%.commands",
+     "default": true
+    },
+    "macos": {
+     "command": "%EMULATOR_HYPSEUS-SINGE% %BASENAME% vldp -framefile %GAMEDIR%/%BASENAME%.txt %INJECT%=%BASENAME%.commands",
+     "default": true
+    }
+   },
+   "sources": [
+    "es-de",
+    "batocera"
+   ]
+  },
+  {
+   "emulator": "hypseus-singe",
+   "label": "Hypseus [Singe] (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_HYPSEUS-SINGE% singe vldp -framefile %GAMEDIR%/%BASENAME%.txt -script %GAMEDIR%/%BASENAME%.singe %INJECT%=%BASENAME%.commands"
+    },
+    "windows": {
+     "command": "%EMULATOR_HYPSEUS-SINGE% singe vldp -framefile %GAMEDIR%\\%BASENAME%.txt -script %GAMEDIR%\\%BASENAME%.singe %INJECT%=%BASENAME%.commands"
+    },
+    "macos": {
+     "command": "%EMULATOR_HYPSEUS-SINGE% singe vldp -framefile %GAMEDIR%/%BASENAME%.txt -script %GAMEDIR%/%BASENAME%.singe %INJECT%=%BASENAME%.commands"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "hypseus-singe",
+   "label": "Hypseus [Singe ZLUA] (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_HYPSEUS-SINGE% singe vldp -zlua %GAMEDIR%/%BASENAME%.zip -framefile %GAMEDIR%/%BASENAME%.txt -ramdir ram/ %INJECT%=%BASENAME%.commands"
+    },
+    "windows": {
+     "command": "%EMULATOR_HYPSEUS-SINGE% singe vldp -zlua %GAMEDIR%/%BASENAME%.zip -framefile %GAMEDIR%/%BASENAME%.txt %INJECT%=%BASENAME%.commands"
+    },
+    "macos": {
+     "command": "%EMULATOR_HYPSEUS-SINGE% singe vldp -zlua %GAMEDIR%/%BASENAME%.zip -framefile %GAMEDIR%/%BASENAME%.txt -ramdir ram/ %INJECT%=%BASENAME%.commands"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "retroarch",
+   "label": "MAME - Current",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/mame_libretro.so %ROM%",
+     "core": "mame"
+    },
+    "windows": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%\\mame_libretro.dll %ROM%",
+     "core": "mame"
+    },
+    "macos": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/mame_libretro.dylib %ROM%",
+     "core": "mame"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "mame",
+   "label": "MAME (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%STARTDIR%=~/.mame %EMULATOR_MAME% -rompath %GAMEDIR%\\;%ROMPATH%/daphne %BASENAME%"
+    },
+    "windows": {
+     "command": "%HIDEWINDOW% %STARTDIR%=%EMUDIR% %EMULATOR_MAME% -rompath %GAMEDIR%\\;%ROMPATH%\\daphne %BASENAME%"
+    },
+    "macos": {
+     "command": "%STARTDIR%=~/.mame %EMULATOR_MAME% -rompath %GAMEDIR%\\;%ROMPATH%/daphne %BASENAME%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "retroarch",
+   "label": "DirkSimple",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/dirksimple_libretro.so %ROM%",
+     "core": "dirksimple"
+    },
+    "windows": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%\\dirksimple_libretro.dll %ROM%",
+     "core": "dirksimple"
+    },
+    "macos": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/dirksimple_libretro.dylib %ROM%",
+     "core": "dirksimple"
+    },
+    "android": {
+     "command": "%EMULATOR_RETROARCH% %EXTRA_CONFIGFILE%=%EXTERNALDATA%/Android/data/%ANDROIDPACKAGE%/files/retroarch.cfg %EXTRA_LIBRETRO%=%INTERNALDATA%/%ANDROIDPACKAGE%/cores/dirksimple_libretro_android.so %EXTRA_ROM%=%ROM%",
+     "core": "dirksimple"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "ares",
+   "label": "ares [Mega LD] (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_ARES% --fullscreen --system \"Mega LD\" %ROM%"
+    },
+    "windows": {
+     "command": "%EMULATOR_ARES% --fullscreen --system \"Mega LD\" %ROM%"
+    },
+    "macos": {
+     "command": "%EMULATOR_ARES% --fullscreen --system \"Mega LD\" %ROM%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "mame4droid-current",
+   "label": "MAME4droid Current (Standalone)",
+   "os": {
+    "android": {
+     "command": "%EMULATOR_MAME4DROID-CURRENT% %ACTION%=android.intent.action.VIEW %EXTRA_cli_params%=\"-rompath '%GAMEDIRRAW%;%ROMPATHRAW%/daphne'\" %DATA%=%ROMPROVIDER%",
+     "default": true
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  }
+ ]
+}

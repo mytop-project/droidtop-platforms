@@ -1,0 +1,145 @@
+{
+ "systemId": "apple2gs",
+ "runners": [
+  {
+   "emulator": "retroarch",
+   "label": "MAME - Current",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/mame_libretro.so \"apple2gs -rompath \\\"%GAMEDIRRAW%;%ROMPATH%/apple2gs\\\" -gameio joy -flop3 \\\"%GAMEDIRRAW%/%FILENAME%\\\"\"",
+     "core": "mame",
+     "default": true,
+     "batocera": "libretro/mame"
+    },
+    "windows": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%\\mame_libretro.dll \"apple2gs -rompath \\\"%GAMEDIRRAW%;%ROMPATH%\\apple2gs\\\" -gameio joy -flop3 \\\"%GAMEDIRRAW%\\%FILENAME%\\\"\"",
+     "core": "mame",
+     "default": true
+    },
+    "macos": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/mame_libretro.dylib \"apple2gs -rompath \\\"%GAMEDIRRAW%;%ROMPATH%/apple2gs\\\" -gameio joy -flop3 \\\"%GAMEDIRRAW%/%FILENAME%\\\"\"",
+     "core": "mame",
+     "default": true
+    }
+   },
+   "sources": [
+    "es-de",
+    "batocera"
+   ]
+  },
+  {
+   "emulator": "retroarch",
+   "label": "MAME - Current [Software list]",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/mame_libretro.so \"apple2gs -rompath \\\"%GAMEDIRRAW%;%ROMPATH%/apple2gs\\\" -gameio joy %BASENAME%\"",
+     "core": "mame"
+    },
+    "windows": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%\\mame_libretro.dll \"apple2gs -rompath \\\"%GAMEDIRRAW%;%ROMPATH%\\apple2gs\\\" -gameio joy %BASENAME%\"",
+     "core": "mame"
+    },
+    "macos": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/mame_libretro.dylib \"apple2gs -rompath \\\"%GAMEDIRRAW%;%ROMPATH%/apple2gs\\\" -gameio joy %BASENAME%\"",
+     "core": "mame"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "mame",
+   "label": "MAME (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%STARTDIR%=~/.mame %EMULATOR_MAME% -rompath %GAMEDIR%\\;%ROMPATH%/apple2gs apple2gs -gameio joy -flop3 %ROM%",
+     "batocera": "mame"
+    },
+    "windows": {
+     "command": "%HIDEWINDOW% %STARTDIR%=%EMUDIR% %EMULATOR_MAME% -rompath %GAMEDIR%\\;%ROMPATH%\\apple2gs apple2gs -gameio joy -flop3 %ROM%"
+    },
+    "macos": {
+     "command": "%STARTDIR%=~/.mame %EMULATOR_MAME% -rompath %GAMEDIR%\\;%ROMPATH%/apple2gs apple2gs -gameio joy -flop3 %ROM%"
+    }
+   },
+   "sources": [
+    "es-de",
+    "batocera"
+   ]
+  },
+  {
+   "emulator": "mame",
+   "label": "MAME [Software list] (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%STARTDIR%=~/.mame %EMULATOR_MAME% -rompath %GAMEDIR%\\;%ROMPATH%/apple2gs apple2gs -gameio joy %BASENAME%"
+    },
+    "windows": {
+     "command": "%HIDEWINDOW% %STARTDIR%=%EMUDIR% %EMULATOR_MAME% -rompath %GAMEDIR%\\;%ROMPATH%\\apple2gs apple2gs -gameio joy %BASENAME%"
+    },
+    "macos": {
+     "command": "%STARTDIR%=~/.mame %EMULATOR_MAME% -rompath %GAMEDIR%\\;%ROMPATH%/apple2gs apple2gs -gameio joy %BASENAME%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "kegs",
+   "label": "KEGS (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_KEGS% %INJECT%=%BASENAME%.commands -s7d1 %ROM%"
+    },
+    "windows": {
+     "command": "%STARTDIR%=%EMUDIR% %EMULATOR_KEGS% %INJECT%=%BASENAME%.commands -s7d1 %ROM%"
+    },
+    "macos": {
+     "command": "%EMULATOR_KEGS% %INJECT%=%BASENAME%.commands -s7d1 %ROM%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "mame4droid-current",
+   "label": "MAME4droid Current (Standalone)",
+   "os": {
+    "android": {
+     "command": "%EMULATOR_MAME4DROID-CURRENT% %ACTION%=android.intent.action.VIEW %EXTRA_cli_params%=\"-rompath '%GAMEDIRRAW%;%ROMPATHRAW%/apple2gs' -gameio joy -flop3 '%ROMRAW%'\" %DATA%=apple2gs",
+     "default": true
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "mame4droid-current",
+   "label": "MAME4droid Current [Software list] (Standalone)",
+   "os": {
+    "android": {
+     "command": "%EMULATOR_MAME4DROID-CURRENT% %ACTION%=android.intent.action.VIEW %EXTRA_cli_params%=\"-rompath '%GAMEDIRRAW%;%ROMPATHRAW%/apple2gs' -gameio joy %BASENAME%\" %DATA%=apple2gs"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "gsplus",
+   "label": "gsplus",
+   "os": {
+    "linux": {
+     "batocera": "gsplus"
+    }
+   },
+   "sources": [
+    "batocera"
+   ]
+  }
+ ]
+}

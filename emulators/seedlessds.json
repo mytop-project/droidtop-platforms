@@ -1,0 +1,11 @@
+{
+ "id": "seedlessds",
+ "name": "SeedlessDS",
+ "find": {
+  "android": {
+   "androidpackage": [
+    "com.seedlessds.app/.LaunchGame"
+   ]
+  }
+ }
+}

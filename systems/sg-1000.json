@@ -1,0 +1,212 @@
+{
+ "systemId": "sg-1000",
+ "runners": [
+  {
+   "emulator": "retroarch",
+   "label": "Genesis Plus GX",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/genesis_plus_gx_libretro.so %ROM%",
+     "core": "genesis_plus_gx",
+     "default": true
+    },
+    "windows": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%\\genesis_plus_gx_libretro.dll %ROM%",
+     "core": "genesis_plus_gx",
+     "default": true
+    },
+    "macos": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/genesis_plus_gx_libretro.dylib %ROM%",
+     "core": "genesis_plus_gx",
+     "default": true
+    },
+    "android": {
+     "command": "%EMULATOR_RETROARCH% %EXTRA_CONFIGFILE%=%EXTERNALDATA%/Android/data/%ANDROIDPACKAGE%/files/retroarch.cfg %EXTRA_LIBRETRO%=%INTERNALDATA%/%ANDROIDPACKAGE%/cores/genesis_plus_gx_libretro_android.so %EXTRA_ROM%=%ROM%",
+     "core": "genesis_plus_gx",
+     "default": true
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "retroarch",
+   "label": "Genesis Plus GX Wide",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/genesis_plus_gx_wide_libretro.so %ROM%",
+     "core": "genesis_plus_gx_wide"
+    },
+    "windows": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%\\genesis_plus_gx_wide_libretro.dll %ROM%",
+     "core": "genesis_plus_gx_wide"
+    },
+    "macos": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/genesis_plus_gx_wide_libretro.dylib %ROM%",
+     "core": "genesis_plus_gx_wide"
+    },
+    "android": {
+     "command": "%EMULATOR_RETROARCH% %EXTRA_CONFIGFILE%=%EXTERNALDATA%/Android/data/%ANDROIDPACKAGE%/files/retroarch.cfg %EXTRA_LIBRETRO%=%INTERNALDATA%/%ANDROIDPACKAGE%/cores/genesis_plus_gx_wide_libretro_android.so %EXTRA_ROM%=%ROM%",
+     "core": "genesis_plus_gx_wide"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "retroarch",
+   "label": "Gearsystem",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/gearsystem_libretro.so %ROM%",
+     "core": "gearsystem",
+     "batocera": "libretro/gearsystem"
+    },
+    "windows": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%\\gearsystem_libretro.dll %ROM%",
+     "core": "gearsystem"
+    },
+    "macos": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/gearsystem_libretro.dylib %ROM%",
+     "core": "gearsystem"
+    },
+    "android": {
+     "command": "%EMULATOR_RETROARCH% %EXTRA_CONFIGFILE%=%EXTERNALDATA%/Android/data/%ANDROIDPACKAGE%/files/retroarch.cfg %EXTRA_LIBRETRO%=%INTERNALDATA%/%ANDROIDPACKAGE%/cores/gearsystem_libretro_android.so %EXTRA_ROM%=%ROM%",
+     "core": "gearsystem"
+    }
+   },
+   "sources": [
+    "es-de",
+    "batocera"
+   ]
+  },
+  {
+   "emulator": "retroarch",
+   "label": "BlastEm",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/blastem_libretro.so %ROM%",
+     "core": "blastem"
+    },
+    "windows": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%\\blastem_libretro.dll %ROM%",
+     "core": "blastem"
+    },
+    "macos": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/blastem_libretro.dylib %ROM%",
+     "core": "blastem"
+    },
+    "android": {
+     "command": "%EMULATOR_RETROARCH% %EXTRA_CONFIGFILE%=%EXTERNALDATA%/Android/data/%ANDROIDPACKAGE%/files/retroarch.cfg %EXTRA_LIBRETRO%=%INTERNALDATA%/%ANDROIDPACKAGE%/cores/blastem_libretro_android.so %EXTRA_ROM%=%ROM%",
+     "core": "blastem"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "blastem",
+   "label": "BlastEm (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_BLASTEM% -m sg %ROM%"
+    },
+    "windows": {
+     "command": "%EMULATOR_BLASTEM% -m sg %ROM%"
+    },
+    "macos": {
+     "command": "%EMULATOR_BLASTEM% -m sg %ROM%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "retroarch",
+   "label": "blueMSX",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/bluemsx_libretro.so %ROM%",
+     "core": "bluemsx"
+    },
+    "windows": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%\\bluemsx_libretro.dll %ROM%",
+     "core": "bluemsx"
+    },
+    "macos": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/bluemsx_libretro.dylib %ROM%",
+     "core": "bluemsx"
+    },
+    "android": {
+     "command": "%EMULATOR_RETROARCH% %EXTRA_CONFIGFILE%=%EXTERNALDATA%/Android/data/%ANDROIDPACKAGE%/files/retroarch.cfg %EXTRA_LIBRETRO%=%INTERNALDATA%/%ANDROIDPACKAGE%/cores/bluemsx_libretro_android.so %EXTRA_ROM%=%ROM%",
+     "core": "bluemsx"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "mesen",
+   "label": "Mesen (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_MESEN% --fullscreen %ROM%"
+    },
+    "windows": {
+     "command": "%EMULATOR_MESEN% --fullscreen %ROM%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "ares",
+   "label": "ares (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_ARES% --fullscreen --system \"SG-1000\" %ROM%"
+    },
+    "windows": {
+     "command": "%EMULATOR_ARES% --fullscreen --system \"SG-1000\" %ROM%"
+    },
+    "macos": {
+     "command": "%EMULATOR_ARES% --fullscreen --system \"SG-1000\" %ROM%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "mastergear",
+   "label": "MasterGear (Standalone)",
+   "os": {
+    "android": {
+     "command": "%EMULATOR_MASTERGEAR% %ACTIVITY_CLEAR_TASK% %ACTIVITY_CLEAR_TOP% %ACTION%=android.intent.action.VIEW %DATA%=%ROMSAF%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "retroarch",
+   "label": "genesisplusgx",
+   "os": {
+    "linux": {
+     "core": "genesisplusgx",
+     "batocera": "libretro/genesisplusgx"
+    }
+   },
+   "sources": [
+    "batocera"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "systemId": "samcoupe",
+ "runners": [
+  {
+   "emulator": "simcoupe",
+   "label": "SimCoupé (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_SIMCOUPE% %ROM%",
+     "default": true
+    },
+    "windows": {
+     "command": "%EMULATOR_SIMCOUPE% %ROM%",
+     "default": true
+    },
+    "macos": {
+     "command": "%EMULATOR_SIMCOUPE% %ROM%",
+     "default": true
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "speccy",
+   "label": "Speccy (Standalone)",
+   "os": {
+    "android": {
+     "command": "%EMULATOR_SPECCY% %ACTIVITY_CLEAR_TASK% %ACTIVITY_CLEAR_TOP% %ACTION%=android.intent.action.VIEW %DATA%=%ROMSAF%",
+     "default": true
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "mame",
+   "label": "MAME",
+   "os": {
+    "linux": {
+     "batocera": "mame"
+    }
+   },
+   "sources": [
+    "batocera"
+   ]
+  },
+  {
+   "emulator": "samcoupe",
+   "label": "samcoupe",
+   "os": {
+    "linux": {
+     "batocera": "samcoupe"
+    }
+   },
+   "sources": [
+    "batocera"
+   ]
+  },
+  {
+   "emulator": "retroarch",
+   "label": "mame",
+   "os": {
+    "linux": {
+     "core": "mame",
+     "batocera": "libretro/mame"
+    }
+   },
+   "sources": [
+    "batocera"
+   ]
+  }
+ ]
+}

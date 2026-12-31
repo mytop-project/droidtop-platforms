@@ -1,0 +1,36 @@
+{
+ "id": "skyemu",
+ "name": "SkyEmu",
+ "find": {
+  "linux": {
+   "systempath": [
+    "SkyEmu"
+   ],
+   "staticpath": [
+    "~/Applications/SkyEmu/SkyEmu",
+    "~/.local/share/applications/SkyEmu/SkyEmu",
+    "~/.local/bin/SkyEmu/SkyEmu",
+    "~/bin/SkyEmu/SkyEmu"
+   ]
+  },
+  "windows": {
+   "systempath": [
+    "SkyEmu.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\SkyEmu\\SkyEmu.exe",
+    "%ESPATH%\\..\\Emulators\\SkyEmu\\SkyEmu.exe"
+   ]
+  },
+  "macos": {
+   "staticpath": [
+    "/Applications/SkyEmu.app/Contents/MacOS/SkyEmu"
+   ]
+  },
+  "android": {
+   "androidpackage": [
+    "com.sky.SkyEmu/.EnhancedNativeActivity"
+   ]
+  }
+ }
+}

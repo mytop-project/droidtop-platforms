@@ -1,0 +1,31 @@
+{
+ "id": "geargrafx",
+ "name": "Geargrafx",
+ "find": {
+  "linux": {
+   "systempath": [
+    "geargrafx"
+   ],
+   "staticpath": [
+    "~/Applications/geargrafx/geargrafx",
+    "~/.local/share/applications/geargrafx/geargrafx",
+    "~/.local/bin/geargrafx/geargrafx",
+    "~/bin/geargrafx/geargrafx"
+   ]
+  },
+  "windows": {
+   "systempath": [
+    "Geargrafx.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\Geargrafx\\Geargrafx.exe",
+    "%ESPATH%\\..\\Emulators\\Geargrafx\\Geargrafx.exe"
+   ]
+  },
+  "macos": {
+   "staticpath": [
+    "/Applications/Geargrafx.app/Contents/MacOS/geargrafx"
+   ]
+  }
+ }
+}

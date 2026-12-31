@@ -1,0 +1,11 @@
+{
+ "id": "my-boy",
+ "name": "My Boy!",
+ "find": {
+  "android": {
+   "androidpackage": [
+    "com.fastemulator.gba/.EmulatorActivity"
+   ]
+  }
+ }
+}

@@ -1,0 +1,87 @@
+{
+ "systemId": "channelf",
+ "runners": [
+  {
+   "emulator": "retroarch",
+   "label": "FreeChaF",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/freechaf_libretro.so %ROM%",
+     "core": "freechaf",
+     "default": true,
+     "batocera": "libretro/freechaf"
+    },
+    "windows": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%\\freechaf_libretro.dll %ROM%",
+     "core": "freechaf",
+     "default": true
+    },
+    "macos": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/freechaf_libretro.dylib %ROM%",
+     "core": "freechaf",
+     "default": true
+    },
+    "android": {
+     "command": "%EMULATOR_RETROARCH% %EXTRA_CONFIGFILE%=%EXTERNALDATA%/Android/data/%ANDROIDPACKAGE%/files/retroarch.cfg %EXTRA_LIBRETRO%=%INTERNALDATA%/%ANDROIDPACKAGE%/cores/freechaf_libretro_android.so %EXTRA_ROM%=%ROM%",
+     "core": "freechaf",
+     "default": true
+    }
+   },
+   "sources": [
+    "es-de",
+    "batocera"
+   ]
+  },
+  {
+   "emulator": "retroarch",
+   "label": "MAME - Current",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/mame_libretro.so \"channelf -rompath \\\"%GAMEDIRRAW%;%ROMPATH%/channelf\\\" -cart \\\"%ROMRAW%\\\"\"",
+     "core": "mame"
+    },
+    "windows": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%\\mame_libretro.dll \"channelf -rompath \\\"%GAMEDIRRAW%;%ROMPATH%\\channelf\\\" -cart \\\"%ROMRAW%\\\"\"",
+     "core": "mame"
+    },
+    "macos": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/mame_libretro.dylib \"channelf -rompath \\\"%GAMEDIRRAW%;%ROMPATH%/channelf\\\" -cart \\\"%ROMRAW%\\\"\"",
+     "core": "mame"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "mame",
+   "label": "MAME (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%STARTDIR%=~/.mame %EMULATOR_MAME% -rompath %GAMEDIR%\\;%ROMPATH%/channelf channelf -cart %ROM%"
+    },
+    "windows": {
+     "command": "%HIDEWINDOW% %STARTDIR%=%EMUDIR% %EMULATOR_MAME% -rompath %GAMEDIR%\\;%ROMPATH%\\channelf channelf -cart %ROM%"
+    },
+    "macos": {
+     "command": "%STARTDIR%=~/.mame %EMULATOR_MAME% -rompath %GAMEDIR%\\;%ROMPATH%/channelf channelf -cart %ROM%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "mame4droid-current",
+   "label": "MAME4droid Current (Standalone)",
+   "os": {
+    "android": {
+     "command": "%EMULATOR_MAME4DROID-CURRENT% %ACTION%=android.intent.action.VIEW %EXTRA_cli_params%=\"-rompath '%GAMEDIRRAW%;%ROMPATHRAW%/channelf' -cart '%ROMRAW%'\" %DATA%=channelf"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  }
+ ]
+}

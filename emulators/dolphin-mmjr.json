@@ -1,0 +1,11 @@
+{
+ "id": "dolphin-mmjr",
+ "name": "Dolphin MMJR",
+ "find": {
+  "android": {
+   "androidpackage": [
+    "org.mm.jr/org.dolphinemu.dolphinemu.ui.main.MainActivity"
+   ]
+  }
+ }
+}

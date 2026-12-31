@@ -1,0 +1,36 @@
+{
+ "id": "redream",
+ "name": "Redream",
+ "find": {
+  "linux": {
+   "systempath": [
+    "redream"
+   ],
+   "staticpath": [
+    "~/Applications/redream/redream",
+    "~/.local/share/applications/redream/redream",
+    "~/.local/bin/redream/redream",
+    "~/bin/redream/redream"
+   ]
+  },
+  "windows": {
+   "systempath": [
+    "redream.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\redream\\redream.exe",
+    "%ESPATH%\\..\\Emulators\\redream\\redream.exe"
+   ]
+  },
+  "macos": {
+   "staticpath": [
+    "/Applications/redream.app/Contents/MacOS/redream"
+   ]
+  },
+  "android": {
+   "androidpackage": [
+    "io.recompiled.redream/.MainActivity"
+   ]
+  }
+ }
+}

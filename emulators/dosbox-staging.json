@@ -1,0 +1,32 @@
+{
+ "id": "dosbox-staging",
+ "name": "DOSBox Staging",
+ "find": {
+  "linux": {
+   "systempath": [
+    "dosbox-staging",
+    "io.github.dosbox-staging"
+   ],
+   "staticpath": [
+    "/var/lib/flatpak/exports/bin/io.github.dosbox-staging",
+    "~/.local/share/flatpak/exports/bin/io.github.dosbox-staging"
+   ]
+  },
+  "windows": {
+   "systempath": [
+    "dosbox.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\dosbox-staging\\dosbox.exe",
+    "%ESPATH%\\..\\Emulators\\dosbox-staging\\dosbox.exe"
+   ]
+  },
+  "macos": {
+   "staticpath": [
+    "/Applications/dosbox-staging.app/Contents/MacOS/dosbox",
+    "/opt/homebrew/bin/dosbox-staging",
+    "/usr/local/bin/dosbox-staging"
+   ]
+  }
+ }
+}

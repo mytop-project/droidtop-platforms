@@ -1,0 +1,36 @@
+{
+ "systemId": "zx81",
+ "runners": [
+  {
+   "emulator": "retroarch",
+   "label": "EightyOne",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/81_libretro.so %ROM%",
+     "core": "81",
+     "default": true,
+     "batocera": "libretro/81"
+    },
+    "windows": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%\\81_libretro.dll %ROM%",
+     "core": "81",
+     "default": true
+    },
+    "macos": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/81_libretro.dylib %ROM%",
+     "core": "81",
+     "default": true
+    },
+    "android": {
+     "command": "%EMULATOR_RETROARCH% %EXTRA_CONFIGFILE%=%EXTERNALDATA%/Android/data/%ANDROIDPACKAGE%/files/retroarch.cfg %EXTRA_LIBRETRO%=%INTERNALDATA%/%ANDROIDPACKAGE%/cores/81_libretro_android.so %EXTRA_ROM%=%ROM%",
+     "core": "81",
+     "default": true
+    }
+   },
+   "sources": [
+    "es-de",
+    "batocera"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "id": "2600-emu",
+ "name": "2600.emu",
+ "find": {
+  "android": {
+   "androidpackage": [
+    "com.explusalpha.A2600Emu/com.imagine.BaseActivity"
+   ]
+  }
+ }
+}

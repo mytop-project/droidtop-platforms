@@ -1,0 +1,17 @@
+{
+ "systemId": "lindbergh",
+ "runners": [
+  {
+   "emulator": "linuxloader",
+   "label": "linuxloader",
+   "os": {
+    "linux": {
+     "batocera": "linuxloader"
+    }
+   },
+   "sources": [
+    "batocera"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "id": "oricutron",
+ "name": "Oricutron",
+ "find": {
+  "linux": {
+   "systempath": [
+    "Oricutron"
+   ],
+   "staticpath": [
+    "~/Applications/oricutron/Oricutron",
+    "~/.local/share/applications/oricutron/Oricutron",
+    "~/.local/bin/oricutron/Oricutron",
+    "~/bin/oricutron/Oricutron"
+   ]
+  },
+  "windows": {
+   "systempath": [
+    "oricutron.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\Oricutron\\oricutron.exe",
+    "%ESPATH%\\..\\Emulators\\Oricutron\\oricutron.exe"
+   ]
+  },
+  "macos": {
+   "staticpath": [
+    "/Applications/Oricutron.app/Contents/MacOS/Oricutron"
+   ]
+  }
+ }
+}

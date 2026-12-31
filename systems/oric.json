@@ -1,0 +1,84 @@
+{
+ "systemId": "oric",
+ "runners": [
+  {
+   "emulator": "mame",
+   "label": "MAME (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%STARTDIR%=~/.mame %EMULATOR_MAME% -rompath %GAMEDIR%\\;%ROMPATH%/oric oric1 -autoboot_delay \"4\" -autoboot_command \"cload\\\"\\\"\\n\" -cass %ROM%",
+     "default": true,
+     "batocera": "mame"
+    },
+    "windows": {
+     "command": "%HIDEWINDOW% %STARTDIR%=%EMUDIR% %EMULATOR_MAME% -rompath %GAMEDIR%\\;%ROMPATH%\\oric oric1 -autoboot_delay \"4\" -autoboot_command \"cload\\\"\\\"\\n\" -cass %ROM%",
+     "default": true
+    },
+    "macos": {
+     "command": "%STARTDIR%=~/.mame %EMULATOR_MAME% -rompath %GAMEDIR%\\;%ROMPATH%/oric oric1 -autoboot_delay \"4\" -autoboot_command \"cload\\\"\\\"\\n\" -cass %ROM%",
+     "default": true
+    }
+   },
+   "sources": [
+    "es-de",
+    "batocera"
+   ]
+  },
+  {
+   "emulator": "oricutron",
+   "label": "Oricutron (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%STARTDIR%=%EMUDIR% %EMULATOR_ORICUTRON% %ROM%"
+    },
+    "windows": {
+     "command": "%STARTDIR%=%EMUDIR% %EMULATOR_ORICUTRON% %ROM%"
+    },
+    "macos": {
+     "command": "%STARTDIR%=%EMUDIR% %EMULATOR_ORICUTRON% %ROM%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "mame4droid-current",
+   "label": "MAME4droid Current (Standalone)",
+   "os": {
+    "android": {
+     "command": "%EMULATOR_MAME4DROID-CURRENT% %ACTION%=android.intent.action.VIEW %EXTRA_cli_params%=\"-rompath '%GAMEDIRRAW%;%ROMPATHRAW%/oric' -autoboot_delay '4' -autoboot_command 'cload\\\"\\\"\\n' -cass '%ROMRAW%'\" %DATA%=oric1",
+     "default": true
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "clk",
+   "label": "clk",
+   "os": {
+    "linux": {
+     "batocera": "clk"
+    }
+   },
+   "sources": [
+    "batocera"
+   ]
+  },
+  {
+   "emulator": "retroarch",
+   "label": "mame",
+   "os": {
+    "linux": {
+     "core": "mame",
+     "batocera": "libretro/mame"
+    }
+   },
+   "sources": [
+    "batocera"
+   ]
+  }
+ ]
+}

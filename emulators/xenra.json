@@ -1,0 +1,12 @@
+{
+ "id": "xenra",
+ "name": "Xenra",
+ "find": {
+  "android": {
+   "androidpackage": [
+    "Ali.Xanite.green/Ali.Xanite.LauncherActivity",
+    "Ali.Xanite/Ali.Xanite.LauncherActivity"
+   ]
+  }
+ }
+}

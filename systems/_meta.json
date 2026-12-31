@@ -1,0 +1,5 @@
+{
+ "version": 1,
+ "source": "ES-DE es_systems.xml, linux/windows/macos/android (MIT) at 6cfa6f8d830fe913e30112e9041d62bb185d4741; Batocera *.emulator.yml and *.core.yml (GPL) at 96f4540bf5769d64351af38d08671fc1d46ca210 -- regenerate with generator/from_runners.py",
+ "commands": "ES-DE's own launch commands and variables (%EMULATOR_X%, %CORE_RETROARCH%, %ROM%, ...), verbatim"
+}

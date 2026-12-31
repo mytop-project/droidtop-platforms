@@ -1,0 +1,34 @@
+{
+ "id": "cpcemu",
+ "name": "CPCemu",
+ "find": {
+  "linux": {
+   "systempath": [
+    "cpcemu"
+   ],
+   "staticpath": [
+    "~/Applications/cpcemu/cpcemu",
+    "~/.local/share/applications/cpcemu/cpcemu",
+    "~/.local/bin/cpcemu/cpcemu",
+    "~/bin/cpcemu/cpcemu"
+   ]
+  },
+  "windows": {
+   "winregistryvalue": [
+    "SOFTWARE\\WOW6432Node\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\CPCEMU_is1\\InstallLocation|cpcemu.exe"
+   ],
+   "systempath": [
+    "cpcemu.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\cpcemu\\cpcemu.exe",
+    "%ESPATH%\\..\\Emulators\\cpcemu\\cpcemu.exe"
+   ]
+  },
+  "macos": {
+   "staticpath": [
+    "/Applications/CPCemuMacOS.app/Contents/MacOS/CPCemuMacOS"
+   ]
+  }
+ }
+}

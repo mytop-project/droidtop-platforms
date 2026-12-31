@@ -1,0 +1,139 @@
+{
+ "systemId": "amstradcpc",
+ "runners": [
+  {
+   "emulator": "retroarch",
+   "label": "Caprice32",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/cap32_libretro.so %ROM%",
+     "core": "cap32",
+     "default": true,
+     "batocera": "libretro/cap32"
+    },
+    "windows": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%\\cap32_libretro.dll %ROM%",
+     "core": "cap32",
+     "default": true
+    },
+    "macos": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/cap32_libretro.dylib %ROM%",
+     "core": "cap32",
+     "default": true
+    },
+    "android": {
+     "command": "%EMULATOR_RETROARCH% %EXTRA_CONFIGFILE%=%EXTERNALDATA%/Android/data/%ANDROIDPACKAGE%/files/retroarch.cfg %EXTRA_LIBRETRO%=%INTERNALDATA%/%ANDROIDPACKAGE%/cores/cap32_libretro_android.so %EXTRA_ROM%=%ROM%",
+     "core": "cap32",
+     "default": true
+    }
+   },
+   "sources": [
+    "es-de",
+    "batocera"
+   ]
+  },
+  {
+   "emulator": "retroarch",
+   "label": "CrocoDS",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/crocods_libretro.so %ROM%",
+     "core": "crocods"
+    },
+    "windows": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%\\crocods_libretro.dll %ROM%",
+     "core": "crocods"
+    },
+    "macos": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/crocods_libretro.dylib %ROM%",
+     "core": "crocods"
+    },
+    "android": {
+     "command": "%EMULATOR_RETROARCH% %EXTRA_CONFIGFILE%=%EXTERNALDATA%/Android/data/%ANDROIDPACKAGE%/files/retroarch.cfg %EXTRA_LIBRETRO%=%INTERNALDATA%/%ANDROIDPACKAGE%/cores/crocods_libretro_android.so %EXTRA_ROM%=%ROM%",
+     "core": "crocods"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "cpcemu",
+   "label": "CPCemu (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%STARTDIR%=~/.CPCemu %EMULATOR_CPCEMU% %ROM%"
+    },
+    "windows": {
+     "command": "%EMULATOR_CPCEMU% %ROM%"
+    },
+    "macos": {
+     "command": "%STARTDIR%=\"~/Library/Application Support/CPCemu\" %EMULATOR_CPCEMU% %ROM%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "ace-dl",
+   "label": "ACE-DL (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_ACE-DL% %INJECT%=%BASENAME%.commands %ROM%"
+    },
+    "windows": {
+     "command": "%EMULATOR_ACE-DL% %INJECT%=%BASENAME%.commands %ROM%"
+    },
+    "macos": {
+     "command": "%EMULATOR_ACE-DL% %INJECT%=%BASENAME%.commands %ROM%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "mame",
+   "label": "MAME (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%STARTDIR%=~/.mame %EMULATOR_MAME% -rompath %GAMEDIR%\\;%ROMPATH%/amstradcpc cpc6128 -flop1 %ROM%"
+    },
+    "windows": {
+     "command": "%HIDEWINDOW% %STARTDIR%=%EMUDIR% %EMULATOR_MAME% -rompath %GAMEDIR%\\;%ROMPATH%\\amstradcpc cpc6128 -flop1 %ROM%"
+    },
+    "macos": {
+     "command": "%STARTDIR%=~/.mame %EMULATOR_MAME% -rompath %GAMEDIR%\\;%ROMPATH%/amstradcpc cpc6128 -flop1 %ROM%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "mame4droid-current",
+   "label": "MAME4droid Current (Standalone)",
+   "os": {
+    "android": {
+     "command": "%EMULATOR_MAME4DROID-CURRENT% %ACTION%=android.intent.action.VIEW %EXTRA_cli_params%=\"-rompath '%GAMEDIRRAW%;%ROMPATHRAW%/amstradcpc' -flop1 '%ROMRAW%'\" %DATA%=cpc6128"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "clk",
+   "label": "clk",
+   "os": {
+    "linux": {
+     "batocera": "clk"
+    }
+   },
+   "sources": [
+    "batocera"
+   ]
+  }
+ ]
+}

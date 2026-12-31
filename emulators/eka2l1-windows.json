@@ -1,0 +1,14 @@
+{
+ "id": "eka2l1-windows",
+ "name": "EKA2L1 [Mounted] (Wine)",
+ "find": {
+  "linux": {
+   "staticpath": [
+    "~/Applications/EKA2L1/eka2l1_qt.exe",
+    "~/.local/share/applications/EKA2L1/eka2l1_qt.exe",
+    "~/.local/bin/EKA2L1/eka2l1_qt.exe",
+    "~/bin/EKA2L1/eka2l1_qt.exe"
+   ]
+  }
+ }
+}

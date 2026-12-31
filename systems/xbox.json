@@ -1,0 +1,101 @@
+{
+ "systemId": "xbox",
+ "runners": [
+  {
+   "emulator": "xemu",
+   "label": "xemu (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%INJECT%=%BASENAME%.esprefix %EMULATOR_XEMU% -dvd_path %ROM%",
+     "default": true,
+     "batocera": "xemu"
+    },
+    "windows": {
+     "command": "%STARTDIR%=%EMUDIR% %EMULATOR_XEMU% -dvd_path %ROM%",
+     "default": true
+    },
+    "macos": {
+     "command": "%EMULATOR_XEMU% -dvd_path %ROM%",
+     "default": true
+    }
+   },
+   "sources": [
+    "es-de",
+    "batocera"
+   ]
+  },
+  {
+   "emulator": "cxbx-reloaded",
+   "label": "Cxbx-Reloaded (Standalone)",
+   "os": {
+    "windows": {
+     "command": "%STARTDIR%=%EMUDIR% %EMULATOR_CXBX-RELOADED% %ROM%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "os-shell",
+   "label": "Shortcut or script",
+   "os": {
+    "windows": {
+     "command": "%HIDEWINDOW% %ESCAPESPECIALS% %EMULATOR_OS-SHELL% /C %ROM%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "x1-box",
+   "label": "X1 BOX (Standalone)",
+   "os": {
+    "android": {
+     "command": "%EMULATOR_X1-BOX% %ACTION%=android.intent.action.VIEW %DATA%=%ROMSAF%",
+     "default": true
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "hakux",
+   "label": "hakuX (Standalone)",
+   "os": {
+    "android": {
+     "command": "%EMULATOR_HAKUX% %ACTION%=android.intent.action.VIEW %DATA%=%ROMSAF%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "xenra",
+   "label": "Xenra (Standalone)",
+   "os": {
+    "android": {
+     "command": "%EMULATOR_XENRA% %DATA%=%ROMSAF%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "xbased",
+   "label": "xbased",
+   "os": {
+    "linux": {
+     "batocera": "xbased"
+    }
+   },
+   "sources": [
+    "batocera"
+   ]
+  }
+ ]
+}

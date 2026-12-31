@@ -1,0 +1,11 @@
+{
+ "id": "super3",
+ "name": "SUPER3",
+ "find": {
+  "android": {
+   "androidpackage": [
+    "com.izzy2lost.super3/com.izzy2lost.super3.MainActivity"
+   ]
+  }
+ }
+}

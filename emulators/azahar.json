@@ -1,0 +1,46 @@
+{
+ "id": "azahar",
+ "name": "Azahar",
+ "find": {
+  "linux": {
+   "systempath": [
+    "azahar",
+    "org.azahar_emu.Azahar"
+   ],
+   "staticpath": [
+    "~/Applications/azahar*.AppImage",
+    "~/AppImages/azahar*.AppImage",
+    "~/.local/share/applications/azahar*.AppImage",
+    "~/.local/bin/azahar*.AppImage",
+    "~/bin/azahar*.AppImage",
+    "~/Applications/Azahar-Enhanced*.AppImage",
+    "~/AppImages/Azahar-Enhanced*.AppImage",
+    "~/.local/share/applications/Azahar-Enhanced*.AppImage",
+    "~/.local/bin/Azahar-Enhanced*.AppImage",
+    "~/bin/Azahar-Enhanced*.AppImage",
+    "/var/lib/flatpak/exports/bin/org.azahar_emu.Azahar",
+    "~/.local/share/flatpak/exports/bin/org.azahar_emu.Azahar"
+   ]
+  },
+  "windows": {
+   "systempath": [
+    "azahar.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\azahar\\azahar.exe",
+    "%ESPATH%\\..\\Emulators\\azahar\\azahar.exe"
+   ]
+  },
+  "macos": {
+   "staticpath": [
+    "/Applications/azahar.app/Contents/MacOS/azahar"
+   ]
+  },
+  "android": {
+   "androidpackage": [
+    "org.azahar_emu.azahar/org.citra.citra_emu.activities.EmulationActivity",
+    "io.github.lime3ds.android/org.citra.citra_emu.activities.EmulationActivity"
+   ]
+  }
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "id": "pcsx2x6",
+ "name": "PCSX2x6",
+ "find": {
+  "linux": {
+   "staticpath": [
+    "~/Applications/pcsx2x6-*.AppImage",
+    "~/AppImages/pcsx2x6-*.AppImage",
+    "~/.local/share/applications/pcsx2x6-*.AppImage",
+    "~/.local/bin/pcsx2x6-*.AppImage",
+    "~/bin/pcsx2x6-*.AppImage"
+   ]
+  },
+  "windows": {
+   "systempath": [
+    "pcsx2x6.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\PCSX2x6\\pcsx2x6*.exe",
+    "%ESPATH%\\Emulators\\PCSX2x6\\pcsx2-qt*.exe"
+   ]
+  },
+  "macos": {
+   "staticpath": [
+    "/Applications/PCSX2x6.app/Contents/MacOS/PCSX2"
+   ]
+  }
+ }
+}

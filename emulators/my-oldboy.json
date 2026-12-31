@@ -1,0 +1,11 @@
+{
+ "id": "my-oldboy",
+ "name": "My OldBoy!",
+ "find": {
+  "android": {
+   "androidpackage": [
+    "com.fastemulator.gbc/.EmulatorActivity"
+   ]
+  }
+ }
+}

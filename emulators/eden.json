@@ -1,0 +1,42 @@
+{
+ "id": "eden",
+ "name": "Eden",
+ "find": {
+  "linux": {
+   "systempath": [
+    "eden",
+    "dev.eden_emu.eden"
+   ],
+   "staticpath": [
+    "~/Applications/Eden*.AppImage",
+    "~/AppImages/Eden*.AppImage",
+    "~/.local/share/applications/Eden*.AppImage",
+    "~/.local/bin/Eden*.AppImage",
+    "~/bin/Eden*.AppImage",
+    "/var/lib/flatpak/exports/bin/dev.eden_emu.eden",
+    "~/.local/share/flatpak/exports/bin/dev.eden_emu.eden"
+   ]
+  },
+  "windows": {
+   "systempath": [
+    "eden.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\eden\\eden.exe",
+    "%ESPATH%\\..\\Emulators\\eden\\eden.exe"
+   ]
+  },
+  "macos": {
+   "staticpath": [
+    "/Applications/eden.app/Contents/MacOS/eden"
+   ]
+  },
+  "android": {
+   "androidpackage": [
+    "dev.eden.eden_emulator/org.yuzu.yuzu_emu.activities.EmulationActivity",
+    "dev.legacy.eden_emulator/org.yuzu.yuzu_emu.activities.EmulationActivity",
+    "com.miHoYo.Yuanshen/org.yuzu.yuzu_emu.activities.EmulationActivity"
+   ]
+  }
+ }
+}

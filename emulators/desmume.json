@@ -1,0 +1,21 @@
+{
+ "id": "desmume",
+ "name": "DeSmuME",
+ "find": {
+  "linux": {
+   "systempath": [
+    "desmume",
+    "org.desmume.DeSmuME"
+   ],
+   "staticpath": [
+    "~/Applications/desmume*.AppImage",
+    "~/AppImages/desmume*.AppImage",
+    "~/.local/share/applications/desmume*.AppImage",
+    "~/.local/bin/desmume*.AppImage",
+    "~/bin/desmume*.AppImage",
+    "/var/lib/flatpak/exports/bin/org.desmume.DeSmuME",
+    "~/.local/share/flatpak/exports/bin/org.desmume.DeSmuME"
+   ]
+  }
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "systemId": "videopacplus",
+ "runners": [
+  {
+   "emulator": "retroarch",
+   "label": "o2em",
+   "os": {
+    "linux": {
+     "core": "o2em",
+     "batocera": "libretro/o2em"
+    }
+   },
+   "sources": [
+    "batocera"
+   ]
+  }
+ ]
+}

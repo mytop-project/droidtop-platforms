@@ -1,0 +1,36 @@
+{
+ "systemId": "lowresnx",
+ "runners": [
+  {
+   "emulator": "retroarch",
+   "label": "LowRes NX",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/lowresnx_libretro.so %ROM%",
+     "core": "lowresnx",
+     "default": true,
+     "batocera": "libretro/lowresnx"
+    },
+    "windows": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%\\lowresnx_libretro.dll %ROM%",
+     "core": "lowresnx",
+     "default": true
+    },
+    "macos": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/lowresnx_libretro.dylib %ROM%",
+     "core": "lowresnx",
+     "default": true
+    },
+    "android": {
+     "command": "%EMULATOR_RETROARCH% %EXTRA_CONFIGFILE%=%EXTERNALDATA%/Android/data/%ANDROIDPACKAGE%/files/retroarch.cfg %EXTRA_LIBRETRO%=%INTERNALDATA%/%ANDROIDPACKAGE%/cores/lowresnx_libretro_android.so %EXTRA_ROM%=%ROM%",
+     "core": "lowresnx",
+     "default": true
+    }
+   },
+   "sources": [
+    "es-de",
+    "batocera"
+   ]
+  }
+ ]
+}

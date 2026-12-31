@@ -1,0 +1,31 @@
+{
+ "id": "hypseus-singe",
+ "name": "Hypseus [Daphne]",
+ "find": {
+  "linux": {
+   "systempath": [
+    "hypseus.bin"
+   ],
+   "staticpath": [
+    "~/Applications/hypseus-singe/hypseus.bin",
+    "~/.local/share/applications/hypseus-singe/hypseus.bin",
+    "~/.local/bin/hypseus-singe/hypseus.bin",
+    "~/bin/hypseus-singe/hypseus.bin"
+   ]
+  },
+  "windows": {
+   "systempath": [
+    "hypseus.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\Hypseus Singe\\hypseus.exe",
+    "%ESPATH%\\..\\Emulators\\Hypseus Singe\\hypseus.exe"
+   ]
+  },
+  "macos": {
+   "systempath": [
+    "hypseus.bin"
+   ]
+  }
+ }
+}

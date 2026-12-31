@@ -1,0 +1,11 @@
+{
+ "id": "gamenative",
+ "name": "GameNative",
+ "find": {
+  "android": {
+   "androidpackage": [
+    "app.gamenative/.MainActivity"
+   ]
+  }
+ }
+}

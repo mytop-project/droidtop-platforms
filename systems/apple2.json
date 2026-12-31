@@ -1,0 +1,176 @@
+{
+ "systemId": "apple2",
+ "runners": [
+  {
+   "emulator": "retroarch",
+   "label": "AppleWin",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/applewin_libretro.so %ROM%",
+     "core": "applewin",
+     "default": true,
+     "batocera": "libretro/applewin"
+    },
+    "windows": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%\\applewin_libretro.dll %ROM%",
+     "core": "applewin",
+     "default": true
+    },
+    "macos": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/applewin_libretro.dylib %ROM%",
+     "core": "applewin",
+     "default": true
+    },
+    "android": {
+     "command": "%EMULATOR_RETROARCH% %EXTRA_CONFIGFILE%=%EXTERNALDATA%/Android/data/%ANDROIDPACKAGE%/files/retroarch.cfg %EXTRA_LIBRETRO%=%INTERNALDATA%/%ANDROIDPACKAGE%/cores/applewin_libretro_android.so %EXTRA_ROM%=%ROM%",
+     "core": "applewin",
+     "default": true
+    }
+   },
+   "sources": [
+    "es-de",
+    "batocera"
+   ]
+  },
+  {
+   "emulator": "linapple",
+   "label": "LinApple (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_LINAPPLE% -f -b --d1 %ROM%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "mednafen",
+   "label": "Mednafen (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_MEDNAFEN% -force_module apple2 %ROM%"
+    },
+    "windows": {
+     "command": "%EMULATOR_MEDNAFEN% -force_module apple2 %ROM%"
+    },
+    "macos": {
+     "command": "%EMULATOR_MEDNAFEN% -force_module apple2 %ROM%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "retroarch",
+   "label": "MAME - Current",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/mame_libretro.so \"apple2e -rompath \\\"%GAMEDIRRAW%;%ROMPATH%/apple2\\\" -gameio joy -flop1 \\\"%GAMEDIRRAW%/%FILENAME%\\\"\"",
+     "core": "mame",
+     "batocera": "libretro/mame"
+    },
+    "windows": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%\\mame_libretro.dll \"apple2e -rompath \\\"%GAMEDIRRAW%;%ROMPATH%\\apple2\\\" -gameio joy -flop1 \\\"%GAMEDIRRAW%\\%FILENAME%\\\"\"",
+     "core": "mame"
+    },
+    "macos": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/mame_libretro.dylib \"apple2e -rompath \\\"%GAMEDIRRAW%;%ROMPATH%/apple2\\\" -gameio joy -flop1 \\\"%GAMEDIRRAW%/%FILENAME%\\\"\"",
+     "core": "mame"
+    }
+   },
+   "sources": [
+    "es-de",
+    "batocera"
+   ]
+  },
+  {
+   "emulator": "mame",
+   "label": "MAME (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%STARTDIR%=~/.mame %EMULATOR_MAME% -rompath %GAMEDIR%\\;%ROMPATH%/apple2 apple2e -gameio joy -flop1 %ROM%",
+     "batocera": "mame"
+    },
+    "windows": {
+     "command": "%HIDEWINDOW% %STARTDIR%=%EMUDIR% %EMULATOR_MAME% -rompath %GAMEDIR%\\;%ROMPATH%\\apple2 apple2e -gameio joy -flop1 %ROM%"
+    },
+    "macos": {
+     "command": "%STARTDIR%=~/.mame %EMULATOR_MAME% -rompath %GAMEDIR%\\;%ROMPATH%/apple2 apple2e -gameio joy -flop1 %ROM%"
+    }
+   },
+   "sources": [
+    "es-de",
+    "batocera"
+   ]
+  },
+  {
+   "emulator": "izapple2",
+   "label": "izapple2 (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_IZAPPLE2% %ROM%"
+    },
+    "windows": {
+     "command": "%EMULATOR_IZAPPLE2% %ROM%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "applewin",
+   "label": "AppleWin (Standalone)",
+   "os": {
+    "windows": {
+     "command": "%EMULATOR_APPLEWIN% -f -d1 %ROM%"
+    },
+    "linux": {
+     "batocera": "applewin"
+    }
+   },
+   "sources": [
+    "es-de",
+    "batocera"
+   ]
+  },
+  {
+   "emulator": "mariani",
+   "label": "Mariani (Standalone)",
+   "os": {
+    "macos": {
+     "command": "%EMULATOR_MARIANI% --d1 %ROM%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "mame4droid-current",
+   "label": "MAME4droid Current (Standalone)",
+   "os": {
+    "android": {
+     "command": "%EMULATOR_MAME4DROID-CURRENT% %ACTION%=android.intent.action.VIEW %EXTRA_cli_params%=\"-rompath '%GAMEDIRRAW%;%ROMPATHRAW%/apple2' -gameio joy -flop1 '%ROMRAW%'\" %DATA%=apple2e"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "gsplus",
+   "label": "gsplus",
+   "os": {
+    "linux": {
+     "batocera": "gsplus"
+    }
+   },
+   "sources": [
+    "batocera"
+   ]
+  }
+ ]
+}

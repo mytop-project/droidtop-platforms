@@ -1,0 +1,30 @@
+{
+ "id": "tic-80",
+ "name": "TIC-80",
+ "find": {
+  "linux": {
+   "systempath": [
+    "tic80",
+    "com.tic80.TIC_80"
+   ],
+   "staticpath": [
+    "/var/lib/flatpak/exports/bin/com.tic80.TIC_80",
+    "~/.local/share/flatpak/exports/bin/com.tic80.TIC_80"
+   ]
+  },
+  "windows": {
+   "systempath": [
+    "tic80.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\tic80\\tic80.exe",
+    "%ESPATH%\\..\\Emulators\\tic80\\tic80.exe"
+   ]
+  },
+  "macos": {
+   "staticpath": [
+    "/Applications/tic80.app/Contents/MacOS/tic80"
+   ]
+  }
+ }
+}

@@ -32,6 +32,8 @@ This repository is the separately updatable database that [droidtop](https://git
 | `bios/` | One system's firmware needs | Which files, with MD5 sums |
 | `hardware/` | One device's measured facts | Panels and pad identity, read off the device |
 | `controllers/` | A pad profile | Pads beyond SDL's gamecontrollerdb |
+| `emulators/` | An emulator or runner program | Where to find it on Linux, Windows, macOS and Android |
+| `systems/` | One platform's ways to run its games | Every emulator and libretro core per OS, with ES-DE's launch command |
 
 Hardware entries record what was read off the device itself, never a spec sheet.
 

@@ -1,0 +1,40 @@
+{
+ "id": "supermodel",
+ "name": "Supermodel",
+ "find": {
+  "linux": {
+   "systempath": [
+    "supermodel",
+    "com.supermodel3.Supermodel"
+   ],
+   "staticpath": [
+    "~/Applications/Supermodel*.AppImage",
+    "~/AppImages/Supermodel*.AppImage",
+    "~/.local/share/applications/Supermodel*.AppImage",
+    "~/.local/bin/Supermodel*.AppImage",
+    "~/bin/Supermodel*.AppImage",
+    "~/Applications/Supermodel/supermodel",
+    "~/.local/share/applications/Supermodel/supermodel",
+    "~/.local/bin/Supermodel/supermodel",
+    "~/bin/Supermodel/supermodel",
+    "/var/lib/flatpak/exports/bin/com.supermodel3.Supermodel",
+    "~/.local/share/flatpak/exports/bin/com.supermodel3.Supermodel"
+   ]
+  },
+  "windows": {
+   "systempath": [
+    "Supermodel.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\Supermodel\\Supermodel.exe",
+    "%ESPATH%\\..\\Emulators\\Supermodel\\Supermodel.exe"
+   ]
+  },
+  "macos": {
+   "staticpath": [
+    "/opt/homebrew/bin/supermodel",
+    "/usr/local/bin/supermodel"
+   ]
+  }
+ }
+}

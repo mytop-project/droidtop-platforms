@@ -1,0 +1,29 @@
+{
+ "id": "gopher64",
+ "name": "Gopher64",
+ "find": {
+  "linux": {
+   "systempath": [
+    "gopher64-linux-x86_64",
+    "io.github.gopher64.gopher64"
+   ],
+   "staticpath": [
+    "~/Applications/gopher64/gopher64-linux-x86_64",
+    "~/.local/share/applications/gopher64/gopher64-linux-x86_64",
+    "~/.local/bin/gopher64/gopher64-linux-x86_64",
+    "~/bin/gopher64/gopher64-linux-x86_64",
+    "/var/lib/flatpak/exports/bin/io.github.gopher64.gopher64",
+    "~/.local/share/flatpak/exports/bin/io.github.gopher64.gopher64"
+   ]
+  },
+  "windows": {
+   "systempath": [
+    "gopher64-windows-x86_64.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\gopher64\\gopher64-windows-x86_64.exe",
+    "%ESPATH%\\..\\Emulators\\gopher64\\gopher64-windows-x86_64.exe"
+   ]
+  }
+ }
+}

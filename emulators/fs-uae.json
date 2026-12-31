@@ -1,0 +1,34 @@
+{
+ "id": "fs-uae",
+ "name": "FS-UAE",
+ "find": {
+  "linux": {
+   "systempath": [
+    "fs-uae-launcher",
+    "fsuae.launcher"
+   ],
+   "staticpath": [
+    "~/Applications/FS-UAE-Launcher/Linux/x86-64/fs-uae-launcher",
+    "~/.local/share/applications/FS-UAE-Launcher/Linux/x86-64/fs-uae-launcher",
+    "~/.local/bin/FS-UAE-Launcher/Linux/x86-64/fs-uae-launcher",
+    "~/bin/FS-UAE-Launcher/Linux/x86-64/fs-uae-launcher",
+    "/var/lib/flatpak/exports/bin/net.fsuae.FS-UAE|flatpak run --command=fs-uae-launcher net.fsuae.FS-UAE",
+    "~/.local/share/flatpak/exports/bin/net.fsuae.FS-UAE|flatpak run --command=fs-uae-launcher net.fsuae.FS-UAE"
+   ]
+  },
+  "windows": {
+   "systempath": [
+    "fs-uae-launcher.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\FS-UAE-Launcher\\Windows\\x86-64\\fs-uae-launcher.exe",
+    "%ESPATH%\\..\\Emulators\\FS-UAE-Launcher\\Windows\\x86-64\\fs-uae-launcher.exe"
+   ]
+  },
+  "macos": {
+   "staticpath": [
+    "/Applications/FS-UAE Launcher.app/Contents/MacOS/fs-uae-launcher"
+   ]
+  }
+ }
+}

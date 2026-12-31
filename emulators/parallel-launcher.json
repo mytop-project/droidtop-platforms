@@ -1,0 +1,32 @@
+{
+ "id": "parallel-launcher",
+ "name": "Parallel Launcher",
+ "find": {
+  "linux": {
+   "systempath": [
+    "parallel-launcher",
+    "ca.parallel_launcher.ParallelLauncher"
+   ],
+   "staticpath": [
+    "/var/lib/flatpak/exports/bin/ca.parallel_launcher.ParallelLauncher",
+    "~/.local/share/flatpak/exports/bin/ca.parallel_launcher.ParallelLauncher"
+   ]
+  },
+  "windows": {
+   "systempath": [
+    "parallel-launcher.exe"
+   ],
+   "staticpath": [
+    "C:\\Program Files (x86)\\parallel-launcher\\parallel-launcher.exe",
+    "D:\\Program Files (x86)\\parallel-launcher\\parallel-launcher.exe",
+    "%ESPATH%\\Emulators\\parallel-launcher\\parallel-launcher.exe",
+    "%ESPATH%\\..\\Emulators\\parallel-launcher\\parallel-launcher.exe"
+   ]
+  },
+  "macos": {
+   "staticpath": [
+    "/Applications/parallel-launcher.app/Contents/MacOS/parallel-launcher"
+   ]
+  }
+ }
+}

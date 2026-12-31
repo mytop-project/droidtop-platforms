@@ -1,0 +1,17 @@
+{
+ "systemId": "gametank",
+ "runners": [
+  {
+   "emulator": "gametank-emulator",
+   "label": "gametank-emulator",
+   "os": {
+    "linux": {
+     "batocera": "gametank-emulator"
+    }
+   },
+   "sources": [
+    "batocera"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "systemId": "fpinball",
+ "runners": [
+  {
+   "emulator": "future-pinball",
+   "label": "Future Pinball (Standalone)",
+   "os": {
+    "windows": {
+     "command": "%EMULATOR_FUTURE-PINBALL% /Exit /Play /Open %ROM%",
+     "default": true
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "future-pinball-fploader",
+   "label": "Future Pinball FPLoader (Standalone)",
+   "os": {
+    "windows": {
+     "command": "%RUNINBACKGROUND% %EMULATOR_FUTURE-PINBALL-FPLOADER% /Exit /Play /Open %ROM%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  }
+ ]
+}

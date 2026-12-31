@@ -1,0 +1,31 @@
+{
+ "id": "kegs",
+ "name": "KEGS",
+ "find": {
+  "linux": {
+   "systempath": [
+    "xkegs"
+   ],
+   "staticpath": [
+    "~/Applications/kegs/xkegs",
+    "~/.local/share/applications/kegs/xkegs",
+    "~/.local/bin/kegs/xkegs",
+    "~/bin/kegs/xkegs"
+   ]
+  },
+  "windows": {
+   "systempath": [
+    "kegswin.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\kegs\\kegswin.exe",
+    "%ESPATH%\\..\\Emulators\\kegs\\kegswin.exe"
+   ]
+  },
+  "macos": {
+   "staticpath": [
+    "/Applications/KEGSMAC.app/Contents/MacOS/KEGSMAC"
+   ]
+  }
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "id": "mame",
+ "name": "MAME",
+ "find": {
+  "linux": {
+   "systempath": [
+    "mame",
+    "org.mamedev.MAME"
+   ],
+   "staticpath": [
+    "~/Applications/MAME*.AppImage",
+    "~/AppImages/MAME*.AppImage",
+    "~/.local/share/applications/MAME*.AppImage",
+    "~/.local/bin/MAME*.AppImage",
+    "~/bin/MAME*.AppImage",
+    "/var/lib/flatpak/exports/bin/org.mamedev.MAME",
+    "~/.local/share/flatpak/exports/bin/org.mamedev.MAME"
+   ]
+  },
+  "windows": {
+   "systempath": [
+    "mame.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\mame\\mame.exe",
+    "%ESPATH%\\..\\Emulators\\mame\\mame.exe"
+   ]
+  },
+  "macos": {
+   "staticpath": [
+    "/opt/homebrew/bin/mame",
+    "/usr/local/bin/mame"
+   ]
+  }
+ }
+}

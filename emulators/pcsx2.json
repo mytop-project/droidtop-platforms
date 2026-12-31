@@ -1,0 +1,39 @@
+{
+ "id": "pcsx2",
+ "name": "PCSX2",
+ "find": {
+  "linux": {
+   "systempath": [
+    "pcsx2-qt",
+    "pcsx2",
+    "net.pcsx2.PCSX2"
+   ],
+   "staticpath": [
+    "~/Applications/pcsx2-*.AppImage",
+    "~/AppImages/pcsx2-*.AppImage",
+    "~/.local/share/applications/pcsx2-*.AppImage",
+    "~/.local/bin/pcsx2-*.AppImage",
+    "~/bin/pcsx2-*.AppImage",
+    "/var/lib/flatpak/exports/bin/net.pcsx2.PCSX2",
+    "~/.local/share/flatpak/exports/bin/net.pcsx2.PCSX2"
+   ]
+  },
+  "windows": {
+   "systempath": [
+    "pcsx2-qt.exe",
+    "pcsx2-qtx64.exe",
+    "pcsx2-qtx64-avx2.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\PCSX2-Qt\\pcsx2-qt*.exe",
+    "%ESPATH%\\..\\Emulators\\PCSX2-Qt\\pcsx2-qt*.exe",
+    "%ESPATH%\\Emulators\\PCSX2\\pcsx2-qt*.exe"
+   ]
+  },
+  "macos": {
+   "staticpath": [
+    "/Applications/PCSX2.app/Contents/MacOS/PCSX2"
+   ]
+  }
+ }
+}

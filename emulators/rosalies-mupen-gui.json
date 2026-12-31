@@ -1,0 +1,31 @@
+{
+ "id": "rosalies-mupen-gui",
+ "name": "Rosalie's Mupen GUI",
+ "find": {
+  "linux": {
+   "systempath": [
+    "RMG",
+    "com.github.Rosalie241.RMG"
+   ],
+   "staticpath": [
+    "~/Applications/RMG*.AppImage",
+    "~/AppImages/RMG*.AppImage",
+    "~/.local/share/applications/RMG*.AppImage",
+    "~/.local/bin/RMG*.AppImage",
+    "~/bin/RMG*.AppImage",
+    "/var/lib/flatpak/exports/bin/com.github.Rosalie241.RMG",
+    "~/.local/share/flatpak/exports/bin/com.github.Rosalie241.RMG"
+   ]
+  },
+  "windows": {
+   "systempath": [
+    "RMG.exe"
+   ],
+   "staticpath": [
+    "~\\AppData\\Local\\Programs\\Rosalie's Mupen GUI\\RMG.exe",
+    "%ESPATH%\\Emulators\\RMG\\RMG.exe",
+    "%ESPATH%\\..\\Emulators\\RMG\\RMG.exe"
+   ]
+  }
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "systemId": "mc10",
+ "runners": [
+  {
+   "emulator": "mame",
+   "label": "MAME",
+   "os": {
+    "linux": {
+     "batocera": "mame"
+    }
+   },
+   "sources": [
+    "batocera"
+   ]
+  },
+  {
+   "emulator": "xroar",
+   "label": "XRoar CoCo 2 NTSC",
+   "os": {
+    "linux": {
+     "batocera": "xroar"
+    }
+   },
+   "sources": [
+    "batocera"
+   ]
+  },
+  {
+   "emulator": "retroarch",
+   "label": "mame",
+   "os": {
+    "linux": {
+     "core": "mame",
+     "batocera": "libretro/mame"
+    }
+   },
+   "sources": [
+    "batocera"
+   ]
+  }
+ ]
+}

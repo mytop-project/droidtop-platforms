@@ -1,0 +1,33 @@
+{
+ "id": "vice-xvic",
+ "name": "VICE xvic",
+ "find": {
+  "linux": {
+   "systempath": [
+    "xvic",
+    "vice-jz.xvic"
+   ],
+   "staticpath": [
+    "/var/lib/flatpak/exports/bin/net.sf.VICE|flatpak run --command=xvic net.sf.VICE",
+    "~/.local/share/flatpak/exports/bin/net.sf.VICE|flatpak run --command=xvic net.sf.VICE"
+   ]
+  },
+  "windows": {
+   "systempath": [
+    "xvic.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\VICE\\xvic.exe",
+    "%ESPATH%\\Emulators\\VICE\\bin\\xvic.exe",
+    "%ESPATH%\\..\\Emulators\\VICE\\xvic.exe",
+    "%ESPATH%\\..\\Emulators\\VICE\\bin\\xvic.exe"
+   ]
+  },
+  "macos": {
+   "staticpath": [
+    "/opt/homebrew/bin/xvic",
+    "/usr/local/bin/xvic"
+   ]
+  }
+ }
+}

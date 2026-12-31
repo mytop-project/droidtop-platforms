@@ -1,0 +1,15 @@
+{
+ "id": "proton",
+ "name": "Proton",
+ "find": {
+  "linux": {
+   "staticpath": [
+    "~/Applications/Proton/wine*.AppImage",
+    "~/AppImages/Proton/wine*.AppImage",
+    "~/.local/share/applications/Proton/wine*.AppImage",
+    "~/.local/bin/Proton/wine*.AppImage",
+    "~/bin/Proton/wine*.AppImage"
+   ]
+  }
+ }
+}

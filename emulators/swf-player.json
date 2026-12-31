@@ -1,0 +1,12 @@
+{
+ "id": "swf-player",
+ "name": "SWF Player",
+ "find": {
+  "android": {
+   "androidpackage": [
+    "com.issess.flashplayerpro/com.issess.flashplayer.player.FlashPlayerActivity",
+    "com.issess.flashplayer/.player.FlashPlayerActivity"
+   ]
+  }
+ }
+}

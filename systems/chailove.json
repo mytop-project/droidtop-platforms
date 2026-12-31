@@ -1,0 +1,34 @@
+{
+ "systemId": "chailove",
+ "runners": [
+  {
+   "emulator": "retroarch",
+   "label": "ChaiLove",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/chailove_libretro.so %ROM%",
+     "core": "chailove",
+     "default": true
+    },
+    "windows": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%\\chailove_libretro.dll %ROM%",
+     "core": "chailove",
+     "default": true
+    },
+    "macos": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/chailove_libretro.dylib %ROM%",
+     "core": "chailove",
+     "default": true
+    },
+    "android": {
+     "command": "%EMULATOR_RETROARCH% %EXTRA_CONFIGFILE%=%EXTERNALDATA%/Android/data/%ANDROIDPACKAGE%/files/retroarch.cfg %EXTRA_LIBRETRO%=%INTERNALDATA%/%ANDROIDPACKAGE%/cores/chailove_libretro_android.so %EXTRA_ROM%=%ROM%",
+     "core": "chailove",
+     "default": true
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  }
+ ]
+}

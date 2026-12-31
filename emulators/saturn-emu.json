@@ -1,0 +1,11 @@
+{
+ "id": "saturn-emu",
+ "name": "Saturn.emu",
+ "find": {
+  "android": {
+   "androidpackage": [
+    "com.explusalpha.SaturnEmu/com.imagine.BaseActivity"
+   ]
+  }
+ }
+}

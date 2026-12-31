@@ -1,0 +1,51 @@
+{
+ "id": "ppsspp",
+ "name": "PPSSPP",
+ "find": {
+  "linux": {
+   "systempath": [
+    "ppsspp",
+    "ppsspp-emu.ppsspp-sdl",
+    "PPSSPPSDL",
+    "PPSSPPQt",
+    "org.ppsspp.PPSSPP"
+   ],
+   "staticpath": [
+    "~/Applications/PPSSPP*.AppImage",
+    "~/AppImages/PPSSPP*.AppImage",
+    "~/.local/share/applications/PPSSPP*.AppImage",
+    "~/.local/bin/PPSSPP*.AppImage",
+    "~/bin/PPSSPP*.AppImage",
+    "/var/lib/flatpak/exports/bin/org.ppsspp.PPSSPP",
+    "~/.local/share/flatpak/exports/bin/org.ppsspp.PPSSPP"
+   ]
+  },
+  "windows": {
+   "winregistryvalue": [
+    "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\PPSSPP_is1\\InstallLocation|PPSSPPWindows64.exe"
+   ],
+   "systempath": [
+    "PPSSPPWindows64.exe"
+   ],
+   "staticpath": [
+    "C:\\Program Files\\PPSSPP\\PPSSPPWindows64.exe",
+    "D:\\Program Files\\PPSSPP\\PPSSPPWindows64.exe",
+    "%ESPATH%\\Emulators\\PPSSPP\\PPSSPPWindows64.exe",
+    "%ESPATH%\\..\\Emulators\\PPSSPP\\PPSSPPWindows64.exe"
+   ]
+  },
+  "macos": {
+   "staticpath": [
+    "/Applications/PPSSPPSDL.app/Contents/MacOS/PPSSPPSDL",
+    "/opt/homebrew/bin/ppsspp",
+    "/usr/local/bin/ppsspp"
+   ]
+  },
+  "android": {
+   "androidpackage": [
+    "org.ppsspp.ppssppgold/org.ppsspp.ppsspp.PpssppActivity",
+    "org.ppsspp.ppsspp/.PpssppActivity"
+   ]
+  }
+ }
+}

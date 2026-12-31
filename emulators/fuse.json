@@ -1,0 +1,31 @@
+{
+ "id": "fuse",
+ "name": "Fuse",
+ "find": {
+  "linux": {
+   "systempath": [
+    "fuse",
+    "net.sf.fuse_emulator"
+   ],
+   "staticpath": [
+    "/var/lib/flatpak/exports/bin/net.sf.fuse_emulator",
+    "~/.local/share/flatpak/exports/bin/net.sf.fuse_emulator"
+   ]
+  },
+  "windows": {
+   "systempath": [
+    "fuse.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\Fuse\\fuse.exe",
+    "%ESPATH%\\..\\Emulators\\Fuse\\fuse.exe"
+   ]
+  },
+  "macos": {
+   "staticpath": [
+    "/opt/homebrew/bin/fuse",
+    "/usr/local/bin/fuse"
+   ]
+  }
+ }
+}

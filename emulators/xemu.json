@@ -1,0 +1,35 @@
+{
+ "id": "xemu",
+ "name": "xemu",
+ "find": {
+  "linux": {
+   "systempath": [
+    "xemu",
+    "app.xemu.xemu"
+   ],
+   "staticpath": [
+    "~/Applications/xemu*.AppImage",
+    "~/AppImages/xemu*.AppImage",
+    "~/.local/share/applications/xemu*.AppImage",
+    "~/.local/bin/xemu*.AppImage",
+    "~/bin/xemu*.AppImage",
+    "/var/lib/flatpak/exports/bin/app.xemu.xemu",
+    "~/.local/share/flatpak/exports/bin/app.xemu.xemu"
+   ]
+  },
+  "windows": {
+   "systempath": [
+    "xemu.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\xemu\\xemu.exe",
+    "%ESPATH%\\..\\Emulators\\xemu\\xemu.exe"
+   ]
+  },
+  "macos": {
+   "staticpath": [
+    "/Applications/xemu.app/Contents/MacOS/xemu"
+   ]
+  }
+ }
+}

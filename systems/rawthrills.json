@@ -1,0 +1,17 @@
+{
+ "systemId": "rawthrills",
+ "runners": [
+  {
+   "emulator": "openraven",
+   "label": "openraven",
+   "os": {
+    "linux": {
+     "batocera": "openraven"
+    }
+   },
+   "sources": [
+    "batocera"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "id": "dreamm",
+ "name": "DREAMM",
+ "find": {
+  "linux": {
+   "systempath": [
+    "dreamm"
+   ],
+   "staticpath": [
+    "~/Applications/dreamm/dreamm",
+    "~/.local/share/applications/dreamm/dreamm",
+    "~/.local/bin/dreamm/dreamm",
+    "~/bin/dreamm/dreamm"
+   ]
+  },
+  "windows": {
+   "systempath": [
+    "dreamm.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\dreamm\\dreamm.exe",
+    "%ESPATH%\\..\\Emulators\\dreamm\\dreamm.exe"
+   ]
+  },
+  "macos": {
+   "staticpath": [
+    "/Applications/dreamm.app/Contents/MacOS/dreamm"
+   ]
+  }
+ }
+}

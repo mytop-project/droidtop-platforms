@@ -1,0 +1,50 @@
+{
+ "id": "citra",
+ "name": "Citra",
+ "find": {
+  "linux": {
+   "systempath": [
+    "citra",
+    "citra-emu.citra-nightly",
+    "org.citra_emu.citra"
+   ],
+   "staticpath": [
+    "~/Applications/citra-qt*.AppImage",
+    "~/AppImages/citra-qt*.AppImage",
+    "~/.local/share/applications/citra-qt*.AppImage",
+    "~/.local/bin/citra-qt*.AppImage",
+    "~/bin/citra-qt*.AppImage",
+    "~/.citra/canary/citra-qt.AppImage",
+    "~/.citra/nightly/citra-qt.AppImage",
+    "/var/lib/flatpak/exports/bin/org.citra_emu.citra",
+    "~/.local/share/flatpak/exports/bin/org.citra_emu.citra"
+   ]
+  },
+  "windows": {
+   "systempath": [
+    "citra-qt.exe"
+   ],
+   "staticpath": [
+    "~\\AppData\\Local\\Citra\\nightly-mingw\\citra-qt.exe",
+    "~\\AppData\\Local\\Citra\\canary-mingw\\citra-qt.exe",
+    "%ESPATH%\\Emulators\\Citra\\nightly-mingw\\citra-qt.exe",
+    "%ESPATH%\\Emulators\\Citra\\canary-mingw\\citra-qt.exe",
+    "%ESPATH%\\..\\Emulators\\Citra\\nightly-mingw\\citra-qt.exe",
+    "%ESPATH%\\..\\Emulators\\Citra\\canary-mingw\\citra-qt.exe"
+   ]
+  },
+  "macos": {
+   "staticpath": [
+    "/Applications/citra-qt.app/Contents/MacOS/citra-qt",
+    "/Applications/Citra/nightly/citra-qt.app/Contents/MacOS/citra-qt",
+    "/Applications/Citra/canary/citra-qt.app/Contents/MacOS/citra-qt"
+   ]
+  },
+  "android": {
+   "androidpackage": [
+    "org.citra.citra_emu/.activities.EmulationActivity",
+    "org.citra.citra_emu/.ui.main.MainActivity"
+   ]
+  }
+ }
+}

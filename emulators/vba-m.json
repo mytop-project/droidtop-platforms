@@ -1,0 +1,30 @@
+{
+ "id": "vba-m",
+ "name": "VBA-M",
+ "find": {
+  "linux": {
+   "systempath": [
+    "visualboyadvance-m",
+    "com.vba_m.visualboyadvance-m"
+   ],
+   "staticpath": [
+    "/var/lib/flatpak/exports/bin/com.vba_m.visualboyadvance-m",
+    "~/.local/share/flatpak/exports/bin/com.vba_m.visualboyadvance-m"
+   ]
+  },
+  "windows": {
+   "systempath": [
+    "visualboyadvance-m.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\VBA-M\\visualboyadvance-m.exe",
+    "%ESPATH%\\..\\Emulators\\VBA-M\\visualboyadvance-m.exe"
+   ]
+  },
+  "macos": {
+   "staticpath": [
+    "/Applications/visualboyadvance-m.app/Contents/MacOS/visualboyadvance-m"
+   ]
+  }
+ }
+}

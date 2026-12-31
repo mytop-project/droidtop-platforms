@@ -1,0 +1,44 @@
+{
+ "systemId": "psvita",
+ "runners": [
+  {
+   "emulator": "vita3k",
+   "label": "Vita3K (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_VITA3K% -r %INJECT%=%BASENAME%.psvita",
+     "default": true,
+     "batocera": "vita3k"
+    },
+    "windows": {
+     "command": "%STARTDIR%=%EMUDIR% %EMULATOR_VITA3K% -r %INJECT%=%BASENAME%.psvita",
+     "default": true
+    },
+    "macos": {
+     "command": "%EMULATOR_VITA3K% -r %INJECT%=%BASENAME%.psvita",
+     "default": true
+    },
+    "android": {
+     "command": "%EMULATOR_VITA3K% %EXTRAARRAY_AppStartParameters%=-r,%INJECT%=%BASENAME%.psvita",
+     "default": true
+    }
+   },
+   "sources": [
+    "es-de",
+    "batocera"
+   ]
+  },
+  {
+   "emulator": "emucorev",
+   "label": "EmuCoreV (Standalone)",
+   "os": {
+    "android": {
+     "command": "%EMULATOR_EMUCOREV% %EXTRAARRAY_AppStartParameters%=-r,%INJECT%=%BASENAME%.psvita"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  }
+ ]
+}

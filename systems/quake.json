@@ -1,0 +1,199 @@
+{
+ "systemId": "quake",
+ "runners": [
+  {
+   "emulator": "retroarch",
+   "label": "TyrQuake",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/tyrquake_libretro.so %ROM%",
+     "core": "tyrquake",
+     "default": true,
+     "batocera": "libretro/tyrquake"
+    },
+    "windows": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%\\tyrquake_libretro.dll %ROM%",
+     "core": "tyrquake",
+     "default": true
+    },
+    "macos": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/tyrquake_libretro.dylib %ROM%",
+     "core": "tyrquake",
+     "default": true
+    },
+    "android": {
+     "command": "%EMULATOR_RETROARCH% %EXTRA_CONFIGFILE%=%EXTERNALDATA%/Android/data/%ANDROIDPACKAGE%/files/retroarch.cfg %EXTRA_LIBRETRO%=%INTERNALDATA%/%ANDROIDPACKAGE%/cores/tyrquake_libretro_android.so %EXTRA_ROM%=%ROM%",
+     "core": "tyrquake",
+     "default": true
+    }
+   },
+   "sources": [
+    "es-de",
+    "batocera"
+   ]
+  },
+  {
+   "emulator": "retroarch",
+   "label": "vitaQuake 2",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/vitaquake2_libretro.so %ROM%",
+     "core": "vitaquake2"
+    },
+    "windows": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%\\vitaquake2_libretro.dll %ROM%",
+     "core": "vitaquake2"
+    },
+    "macos": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/vitaquake2_libretro.dylib %ROM%",
+     "core": "vitaquake2"
+    },
+    "android": {
+     "command": "%EMULATOR_RETROARCH% %EXTRA_CONFIGFILE%=%EXTERNALDATA%/Android/data/%ANDROIDPACKAGE%/files/retroarch.cfg %EXTRA_LIBRETRO%=%INTERNALDATA%/%ANDROIDPACKAGE%/cores/vitaquake2_libretro_android.so %EXTRA_ROM%=%ROM%",
+     "core": "vitaquake2"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "retroarch",
+   "label": "vitaQuake 2 [Rogue]",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/vitaquake2-rogue_libretro.so %ROM%",
+     "core": "vitaquake2-rogue"
+    },
+    "windows": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%\\vitaquake2-rogue_libretro.dll %ROM%",
+     "core": "vitaquake2-rogue"
+    },
+    "macos": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/vitaquake2-rogue_libretro.dylib %ROM%",
+     "core": "vitaquake2-rogue"
+    },
+    "android": {
+     "command": "%EMULATOR_RETROARCH% %EXTRA_CONFIGFILE%=%EXTERNALDATA%/Android/data/%ANDROIDPACKAGE%/files/retroarch.cfg %EXTRA_LIBRETRO%=%INTERNALDATA%/%ANDROIDPACKAGE%/cores/vitaquake2-rogue_libretro_android.so %EXTRA_ROM%=%ROM%",
+     "core": "vitaquake2-rogue"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "retroarch",
+   "label": "vitaQuake 2 [Xatrix]",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/vitaquake2-xatrix_libretro.so %ROM%",
+     "core": "vitaquake2-xatrix"
+    },
+    "windows": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%\\vitaquake2-xatrix_libretro.dll %ROM%",
+     "core": "vitaquake2-xatrix"
+    },
+    "macos": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/vitaquake2-xatrix_libretro.dylib %ROM%",
+     "core": "vitaquake2-xatrix"
+    },
+    "android": {
+     "command": "%EMULATOR_RETROARCH% %EXTRA_CONFIGFILE%=%EXTERNALDATA%/Android/data/%ANDROIDPACKAGE%/files/retroarch.cfg %EXTRA_LIBRETRO%=%INTERNALDATA%/%ANDROIDPACKAGE%/cores/vitaquake2-xatrix_libretro_android.so %EXTRA_ROM%=%ROM%",
+     "core": "vitaquake2-xatrix"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "retroarch",
+   "label": "vitaQuake 2 [Zaero]",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/vitaquake2-zaero_libretro.so %ROM%",
+     "core": "vitaquake2-zaero"
+    },
+    "windows": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%\\vitaquake2-zaero_libretro.dll %ROM%",
+     "core": "vitaquake2-zaero"
+    },
+    "macos": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/vitaquake2-zaero_libretro.dylib %ROM%",
+     "core": "vitaquake2-zaero"
+    },
+    "android": {
+     "command": "%EMULATOR_RETROARCH% %EXTRA_CONFIGFILE%=%EXTERNALDATA%/Android/data/%ANDROIDPACKAGE%/files/retroarch.cfg %EXTRA_LIBRETRO%=%INTERNALDATA%/%ANDROIDPACKAGE%/cores/vitaquake2-zaero_libretro_android.so %EXTRA_ROM%=%ROM%",
+     "core": "vitaquake2-zaero"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "retroarch",
+   "label": "vitaQuake 3",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/vitaquake3_libretro.so %ROM%",
+     "core": "vitaquake3"
+    },
+    "windows": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%\\vitaquake3_libretro.dll %ROM%",
+     "core": "vitaquake3"
+    },
+    "macos": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/vitaquake3_libretro.dylib %ROM%",
+     "core": "vitaquake3"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "os-shell",
+   "label": "Shortcut or script",
+   "os": {
+    "linux": {
+     "command": "%ENABLESHORTCUTS% %EMULATOR_OS-SHELL% %ROM%"
+    },
+    "windows": {
+     "command": "%HIDEWINDOW% %ESCAPESPECIALS% %EMULATOR_OS-SHELL% /C %ROM%"
+    },
+    "macos": {
+     "command": "%ENABLESHORTCUTS% %EMULATOR_OS-SHELL% %ROM%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "idtech4a",
+   "label": "idTech4A++ (Standalone)",
+   "os": {
+    "android": {
+     "command": "%EMULATOR_IDTECH4A++% %ACTIVITY_CLEAR_TASK% %EXTRA_game%=%INJECT%=%ROM% %EXTRA_command%=%INJECT%=%BASENAME%.commands"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "vkquake",
+   "label": "vkquake",
+   "os": {
+    "linux": {
+     "batocera": "vkquake"
+    }
+   },
+   "sources": [
+    "batocera"
+   ]
+  }
+ ]
+}

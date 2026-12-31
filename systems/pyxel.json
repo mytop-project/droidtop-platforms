@@ -1,0 +1,17 @@
+{
+ "systemId": "pyxel",
+ "runners": [
+  {
+   "emulator": "pyxel",
+   "label": "pyxel",
+   "os": {
+    "linux": {
+     "batocera": "pyxel"
+    }
+   },
+   "sources": [
+    "batocera"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "systemId": "cassettevision",
+ "runners": [
+  {
+   "emulator": "retroarch",
+   "label": "pd777",
+   "os": {
+    "linux": {
+     "core": "pd777",
+     "batocera": "libretro/pd777"
+    }
+   },
+   "sources": [
+    "batocera"
+   ]
+  }
+ ]
+}

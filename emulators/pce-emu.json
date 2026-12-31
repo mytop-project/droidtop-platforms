@@ -1,0 +1,11 @@
+{
+ "id": "pce-emu",
+ "name": "PCE.emu",
+ "find": {
+  "android": {
+   "androidpackage": [
+    "com.PceEmu/com.imagine.BaseActivity"
+   ]
+  }
+ }
+}

@@ -1,0 +1,142 @@
+{
+ "systemId": "xbox360",
+ "runners": [
+  {
+   "emulator": "xenia",
+   "label": "xenia (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%STARTDIR%=%EMUDIR% %EMULATOR_XENIA% %INJECT%=%BASENAME%.commands %ROM%",
+     "default": true,
+     "batocera": "xenia"
+    },
+    "windows": {
+     "command": "%STARTDIR%=%EMUDIR% %EMULATOR_XENIA% %INJECT%=%BASENAME%.commands %ROM%",
+     "default": true
+    }
+   },
+   "sources": [
+    "es-de",
+    "batocera"
+   ]
+  },
+  {
+   "emulator": "xenia-edge",
+   "label": "Xenia Edge (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_XENIA-EDGE% %INJECT%=%BASENAME%.commands %ROM%",
+     "batocera": "xenia-edge"
+    },
+    "windows": {
+     "command": "%STARTDIR%=%EMUDIR% %EMULATOR_XENIA-EDGE% %INJECT%=%BASENAME%.commands %ROM%"
+    }
+   },
+   "sources": [
+    "es-de",
+    "batocera"
+   ]
+  },
+  {
+   "emulator": "xenia-windows",
+   "label": "xenia (Wine)",
+   "os": {
+    "linux": {
+     "command": "%STARTDIR%=%EMUDIR% %PRECOMMAND_WINE% %EMULATOR_XENIA-WINDOWS% %INJECT%=%BASENAME%.commands %ROM%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "xenia-windows",
+   "label": "xenia (Proton)",
+   "os": {
+    "linux": {
+     "command": "%STARTDIR%=%EMUDIR% %PRECOMMAND_PROTON% %EMULATOR_XENIA-WINDOWS% %INJECT%=%BASENAME%.commands %ROM%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "os-shell",
+   "label": "Shortcut or script",
+   "os": {
+    "linux": {
+     "command": "%ENABLESHORTCUTS% %EMULATOR_OS-SHELL% %ROM%"
+    },
+    "windows": {
+     "command": "%HIDEWINDOW% %ESCAPESPECIALS% %EMULATOR_OS-SHELL% /C %ROM%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "xenios",
+   "label": "XeniOS (Standalone)",
+   "os": {
+    "macos": {
+     "command": "%EMULATOR_XENIOS% %INJECT%=%BASENAME%.commands %ROM%",
+     "default": true
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "ax360e",
+   "label": "aX360e (Standalone)",
+   "os": {
+    "android": {
+     "command": "%EMULATOR_AX360E% %ACTION%=aenu.intent.action.AX360E %EXTRA_game_uri%=%ROMSAF%",
+     "default": true
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "xendroid",
+   "label": "XenDroid (Standalone)",
+   "os": {
+    "android": {
+     "command": "%EMULATOR_XENDROID% %DATA%=%ROMSAF%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "xenra",
+   "label": "Xenra (Standalone)",
+   "os": {
+    "android": {
+     "command": "%EMULATOR_XENRA% %DATA%=%ROMSAF%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "xenia-canary",
+   "label": "xenia-canary",
+   "os": {
+    "linux": {
+     "batocera": "xenia-canary"
+    }
+   },
+   "sources": [
+    "batocera"
+   ]
+  }
+ ]
+}

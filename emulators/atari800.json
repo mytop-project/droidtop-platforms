@@ -1,0 +1,27 @@
+{
+ "id": "atari800",
+ "name": "Atari800",
+ "find": {
+  "linux": {
+   "systempath": [
+    "atari800",
+    "atari800-jz.atari800"
+   ]
+  },
+  "windows": {
+   "systempath": [
+    "atari800.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\atari800\\atari800.exe",
+    "%ESPATH%\\..\\Emulators\\atari800\\atari800.exe"
+   ]
+  },
+  "macos": {
+   "staticpath": [
+    "/opt/homebrew/bin/atari800",
+    "/usr/local/bin/atari800"
+   ]
+  }
+ }
+}

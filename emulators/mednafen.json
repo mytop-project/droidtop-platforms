@@ -1,0 +1,30 @@
+{
+ "id": "mednafen",
+ "name": "Mednafen",
+ "find": {
+  "linux": {
+   "systempath": [
+    "mednafen"
+   ],
+   "staticpath": [
+    "/var/lib/flatpak/exports/bin/com.github.AmatCoder.mednaffe|flatpak run --command=mednafen com.github.AmatCoder.mednaffe",
+    "~/.local/share/flatpak/exports/bin/com.github.AmatCoder.mednaffe|flatpak run --command=mednafen com.github.AmatCoder.mednaffe"
+   ]
+  },
+  "windows": {
+   "systempath": [
+    "mednafen.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\mednafen\\mednafen.exe",
+    "%ESPATH%\\..\\Emulators\\mednafen\\mednafen.exe"
+   ]
+  },
+  "macos": {
+   "staticpath": [
+    "/opt/homebrew/bin/mednafen",
+    "/usr/local/bin/mednafen"
+   ]
+  }
+ }
+}

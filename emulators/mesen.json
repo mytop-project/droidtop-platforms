@@ -1,0 +1,31 @@
+{
+ "id": "mesen",
+ "name": "Mesen",
+ "find": {
+  "linux": {
+   "systempath": [
+    "mesen2"
+   ],
+   "staticpath": [
+    "~/Applications/Mesen*.AppImage",
+    "~/AppImages/Mesen*.AppImage",
+    "~/.local/share/applications/Mesen*.AppImage",
+    "~/.local/bin/Mesen*.AppImage",
+    "~/bin/Mesen*.AppImage",
+    "~/Applications/Mesen/Mesen",
+    "~/.local/share/applications/Mesen/Mesen",
+    "~/.local/bin/Mesen/Mesen",
+    "~/bin/Mesen/Mesen"
+   ]
+  },
+  "windows": {
+   "systempath": [
+    "Mesen.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\Mesen\\Mesen.exe",
+    "%ESPATH%\\..\\Emulators\\Mesen\\Mesen.exe"
+   ]
+  }
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "systemId": "psp",
+ "runners": [
+  {
+   "emulator": "retroarch",
+   "label": "PPSSPP",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/ppsspp_libretro.so %ROM%",
+     "core": "ppsspp",
+     "default": true,
+     "batocera": "libretro/ppsspp"
+    },
+    "windows": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%\\ppsspp_libretro.dll %ROM%",
+     "core": "ppsspp",
+     "default": true
+    },
+    "macos": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/ppsspp_libretro.dylib %ROM%",
+     "core": "ppsspp",
+     "default": true
+    },
+    "android": {
+     "command": "%EMULATOR_RETROARCH% %EXTRA_CONFIGFILE%=%EXTERNALDATA%/Android/data/%ANDROIDPACKAGE%/files/retroarch.cfg %EXTRA_LIBRETRO%=%INTERNALDATA%/%ANDROIDPACKAGE%/cores/ppsspp_libretro_android.so %EXTRA_ROM%=%ROM%",
+     "core": "ppsspp",
+     "default": true
+    }
+   },
+   "sources": [
+    "es-de",
+    "batocera"
+   ]
+  },
+  {
+   "emulator": "ppsspp",
+   "label": "PPSSPP (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_PPSSPP% %ROM%",
+     "batocera": "ppsspp"
+    },
+    "windows": {
+     "command": "%EMULATOR_PPSSPP% %ROM%"
+    },
+    "macos": {
+     "command": "%EMULATOR_PPSSPP% %ROM%"
+    },
+    "android": {
+     "command": "%EMULATOR_PPSSPP% %ACTION%=android.intent.action.VIEW %CATEGORY%=android.intent.category.DEFAULT %DATA%=%ROMSAF%"
+    }
+   },
+   "sources": [
+    "es-de",
+    "batocera"
+   ]
+  }
+ ]
+}

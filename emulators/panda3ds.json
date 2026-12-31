@@ -1,0 +1,36 @@
+{
+ "id": "panda3ds",
+ "name": "Panda3DS",
+ "find": {
+  "linux": {
+   "systempath": [
+    "panda3ds"
+   ],
+   "staticpath": [
+    "~/Applications/Alber-*.AppImage",
+    "~/.local/share/applications/Alber-*.AppImage",
+    "~/.local/bin/Alber-*.AppImage",
+    "~/bin/Alber-*.AppImage"
+   ]
+  },
+  "windows": {
+   "systempath": [
+    "Alber.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\Panda3DS\\Alber.exe",
+    "%ESPATH%\\..\\Emulators\\Panda3DS\\Alber.exe"
+   ]
+  },
+  "macos": {
+   "staticpath": [
+    "/Applications/Alber.app/Contents/MacOS/Alber"
+   ]
+  },
+  "android": {
+   "androidpackage": [
+    "com.panda3ds.pandroid/.app.MainActivity"
+   ]
+  }
+ }
+}

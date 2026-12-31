@@ -1,0 +1,15 @@
+{
+ "id": "demul",
+ "name": "Demul",
+ "find": {
+  "windows": {
+   "systempath": [
+    "demul.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\demul\\demul.exe",
+    "%ESPATH%\\..\\Emulators\\demul\\demul.exe"
+   ]
+  }
+ }
+}

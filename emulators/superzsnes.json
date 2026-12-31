@@ -1,0 +1,31 @@
+{
+ "id": "superzsnes",
+ "name": "SUPER ZSNES",
+ "find": {
+  "linux": {
+   "systempath": [
+    "SUPERZSNES"
+   ],
+   "staticpath": [
+    "~/Applications/SUPERZSNES/SUPERZSNES",
+    "~/.local/share/applications/SUPERZSNES/SUPERZSNES",
+    "~/.local/bin/SUPERZSNES/SUPERZSNES",
+    "~/bin/SUPERZSNES/SUPERZSNES"
+   ]
+  },
+  "windows": {
+   "systempath": [
+    "SUPERZSNES.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\SUPERZSNES\\SUPERZSNES.exe",
+    "%ESPATH%\\..\\Emulators\\SUPERZSNES\\SUPERZSNES.exe"
+   ]
+  },
+  "macos": {
+   "staticpath": [
+    "/Applications/SUPERZSNES.app/Contents/MacOS/SUPERZSNES"
+   ]
+  }
+ }
+}

@@ -1,0 +1,11 @@
+{
+ "id": "mupen64plus-ae",
+ "name": "Mupen64Plus AE",
+ "find": {
+  "android": {
+   "androidpackage": [
+    "org.mupen64plusae.v3.alpha/paulscode.android.mupen64plusae.SplashActivity"
+   ]
+  }
+ }
+}

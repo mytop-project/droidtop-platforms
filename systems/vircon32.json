@@ -1,0 +1,51 @@
+{
+ "systemId": "vircon32",
+ "runners": [
+  {
+   "emulator": "retroarch",
+   "label": "Vircon32",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/vircon32_libretro.so %ROM%",
+     "core": "vircon32",
+     "default": true,
+     "batocera": "libretro/vircon32"
+    },
+    "windows": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%\\vircon32_libretro.dll %ROM%",
+     "core": "vircon32",
+     "default": true
+    },
+    "macos": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/vircon32_libretro.dylib %ROM%",
+     "core": "vircon32",
+     "default": true
+    },
+    "android": {
+     "command": "%EMULATOR_RETROARCH% %EXTRA_CONFIGFILE%=%EXTERNALDATA%/Android/data/%ANDROIDPACKAGE%/files/retroarch.cfg %EXTRA_LIBRETRO%=%INTERNALDATA%/%ANDROIDPACKAGE%/cores/vircon32_libretro_android.so %EXTRA_ROM%=%ROM%",
+     "core": "vircon32",
+     "default": true
+    }
+   },
+   "sources": [
+    "es-de",
+    "batocera"
+   ]
+  },
+  {
+   "emulator": "vircon32",
+   "label": "Vircon32 (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_VIRCON32% %ROM%"
+    },
+    "windows": {
+     "command": "%EMULATOR_VIRCON32% %ROM%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  }
+ ]
+}

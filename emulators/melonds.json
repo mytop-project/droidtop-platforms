@@ -1,0 +1,42 @@
+{
+ "id": "melonds",
+ "name": "melonDS",
+ "find": {
+  "linux": {
+   "systempath": [
+    "melonds",
+    "melonDS",
+    "net.kuribo64.melonDS"
+   ],
+   "staticpath": [
+    "~/Applications/melonDS*.AppImage",
+    "~/AppImages/melonDS*.AppImage",
+    "~/.local/share/applications/melonDS*.AppImage",
+    "~/.local/bin/melonDS*.AppImage",
+    "~/bin/melonDS*.AppImage",
+    "/var/lib/flatpak/exports/bin/net.kuribo64.melonDS",
+    "~/.local/share/flatpak/exports/bin/net.kuribo64.melonDS"
+   ]
+  },
+  "windows": {
+   "systempath": [
+    "melonDS.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\melonDS\\melonDS.exe",
+    "%ESPATH%\\..\\Emulators\\melonDS\\melonDS.exe"
+   ]
+  },
+  "macos": {
+   "staticpath": [
+    "/Applications/melonDS.app/Contents/MacOS/melonDS"
+   ]
+  },
+  "android": {
+   "androidpackage": [
+    "me.magnum.melonds/.ui.emulator.EmulatorActivity",
+    "me.magnum.melondualds/me.magnum.melonds.ui.emulator.EmulatorActivity"
+   ]
+  }
+ }
+}

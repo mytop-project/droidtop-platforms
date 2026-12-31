@@ -1,0 +1,41 @@
+{
+ "id": "scummvm",
+ "name": "ScummVM",
+ "find": {
+  "linux": {
+   "systempath": [
+    "scummvm",
+    "org.scummvm.ScummVM"
+   ],
+   "staticpath": [
+    "/var/lib/flatpak/exports/bin/org.scummvm.ScummVM",
+    "~/.local/share/flatpak/exports/bin/org.scummvm.ScummVM"
+   ]
+  },
+  "windows": {
+   "winregistryvalue": [
+    "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\ScummVM_is1\\InstallLocation|scummvm.exe"
+   ],
+   "systempath": [
+    "scummvm.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\scummvm\\scummvm.exe",
+    "%ESPATH%\\..\\Emulators\\scummvm\\scummvm.exe"
+   ]
+  },
+  "macos": {
+   "staticpath": [
+    "/Applications/ScummVM.app/Contents/MacOS/scummvm",
+    "/opt/homebrew/bin/scummvm",
+    "/usr/local/bin/scummvm"
+   ]
+  },
+  "android": {
+   "androidpackage": [
+    "org.scummvm.scummvm.debug/org.scummvm.scummvm.SplashActivity",
+    "org.scummvm.scummvm/org.scummvm.scummvm.SplashActivity"
+   ]
+  }
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "id": "xm6pro68k",
+ "name": "XM6 Pro-68k",
+ "find": {
+  "windows": {
+   "systempath": [
+    "XM6.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\XM6 Pro-68k\\XM6.exe",
+    "%ESPATH%\\..\\Emulators\\XM6 Pro-68k\\XM6.exe"
+   ]
+  }
+ }
+}

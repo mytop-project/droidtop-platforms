@@ -1,0 +1,25 @@
+{
+ "id": "primehack",
+ "name": "PrimeHack",
+ "find": {
+  "linux": {
+   "systempath": [
+    "primehack",
+    "io.github.shiiion.primehack"
+   ],
+   "staticpath": [
+    "/var/lib/flatpak/exports/bin/io.github.shiiion.primehack",
+    "~/.local/share/flatpak/exports/bin/io.github.shiiion.primehack"
+   ]
+  },
+  "windows": {
+   "systempath": [
+    "PrimeHack.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\PrimeHack\\Dolphin.exe",
+    "%ESPATH%\\..\\Emulators\\PrimeHack\\Dolphin.exe"
+   ]
+  }
+ }
+}

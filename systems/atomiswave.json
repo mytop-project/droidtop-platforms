@@ -1,0 +1,102 @@
+{
+ "systemId": "atomiswave",
+ "runners": [
+  {
+   "emulator": "retroarch",
+   "label": "Flycast",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/flycast_libretro.so %ROM%",
+     "core": "flycast",
+     "default": true,
+     "batocera": "libretro/flycast"
+    },
+    "windows": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%\\flycast_libretro.dll %ROM%",
+     "core": "flycast",
+     "default": true
+    },
+    "macos": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/flycast_libretro.dylib %ROM%",
+     "core": "flycast",
+     "default": true
+    },
+    "android": {
+     "command": "%EMULATOR_RETROARCH% %EXTRA_CONFIGFILE%=%EXTERNALDATA%/Android/data/%ANDROIDPACKAGE%/files/retroarch.cfg %EXTRA_LIBRETRO%=%INTERNALDATA%/%ANDROIDPACKAGE%/cores/flycast_libretro_android.so %EXTRA_ROM%=%ROM%",
+     "core": "flycast",
+     "default": true
+    }
+   },
+   "sources": [
+    "es-de",
+    "batocera"
+   ]
+  },
+  {
+   "emulator": "flycast",
+   "label": "Flycast (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_FLYCAST% %ROM%",
+     "batocera": "flycast"
+    },
+    "windows": {
+     "command": "%EMULATOR_FLYCAST% %ROM%"
+    },
+    "macos": {
+     "command": "%EMULATOR_FLYCAST% %ROM%"
+    },
+    "android": {
+     "command": "%EMULATOR_FLYCAST% %ACTION%=android.intent.action.VIEW %DATA%=%ROMSAF%"
+    }
+   },
+   "sources": [
+    "es-de",
+    "batocera"
+   ]
+  },
+  {
+   "emulator": "flycast-dojo",
+   "label": "Flycast Dojo (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_FLYCAST-DOJO% %ROM%"
+    },
+    "windows": {
+     "command": "%EMULATOR_FLYCAST-DOJO% %ROM%"
+    },
+    "macos": {
+     "command": "%EMULATOR_FLYCAST-DOJO% %ROM%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "demul",
+   "label": "Demul (Standalone)",
+   "os": {
+    "windows": {
+     "command": "%EMULATOR_DEMUL% -run=awave -rom=%BASENAME%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "retroarch",
+   "label": "flycastvl",
+   "os": {
+    "linux": {
+     "core": "flycastvl",
+     "batocera": "libretro/flycastvl"
+    }
+   },
+   "sources": [
+    "batocera"
+   ]
+  }
+ ]
+}

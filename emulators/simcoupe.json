@@ -1,0 +1,34 @@
+{
+ "id": "simcoupe",
+ "name": "SimCoupé",
+ "find": {
+  "linux": {
+   "systempath": [
+    "simcoupe"
+   ],
+   "staticpath": [
+    "~/Applications/simcoupe/simcoupe",
+    "~/.local/share/applications/simcoupe/simcoupe",
+    "~/.local/bin/simcoupe/simcoupe",
+    "~/bin/simcoupe/simcoupe"
+   ]
+  },
+  "windows": {
+   "winregistrypath": [
+    "SimCoupe.exe"
+   ],
+   "systempath": [
+    "SimCoupe.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\SimCoupe\\SimCoupe.exe",
+    "%ESPATH%\\..\\Emulators\\SimCoupe\\SimCoupe.exe"
+   ]
+  },
+  "macos": {
+   "staticpath": [
+    "/Applications/SimCoupe.app/Contents/MacOS/SimCoupe"
+   ]
+  }
+ }
+}

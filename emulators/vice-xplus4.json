@@ -1,0 +1,33 @@
+{
+ "id": "vice-xplus4",
+ "name": "VICE xplus4",
+ "find": {
+  "linux": {
+   "systempath": [
+    "xplus4",
+    "vice-jz.xplus4"
+   ],
+   "staticpath": [
+    "/var/lib/flatpak/exports/bin/net.sf.VICE|flatpak run --command=xplus4 net.sf.VICE",
+    "~/.local/share/flatpak/exports/bin/net.sf.VICE|flatpak run --command=xplus4 net.sf.VICE"
+   ]
+  },
+  "windows": {
+   "systempath": [
+    "xplus4.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\VICE\\xplus4.exe",
+    "%ESPATH%\\Emulators\\VICE\\bin\\xplus4.exe",
+    "%ESPATH%\\..\\Emulators\\VICE\\xplus4.exe",
+    "%ESPATH%\\..\\Emulators\\VICE\\bin\\xplus4.exe"
+   ]
+  },
+  "macos": {
+   "staticpath": [
+    "/opt/homebrew/bin/xplus4",
+    "/usr/local/bin/xplus4"
+   ]
+  }
+ }
+}

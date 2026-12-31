@@ -1,0 +1,18 @@
+{
+ "systemId": "lutris",
+ "runners": [
+  {
+   "emulator": "os-shell",
+   "label": "Lutris (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%ENABLESHORTCUTS% %EMULATOR_OS-SHELL% %ROM%",
+     "default": true
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  }
+ ]
+}

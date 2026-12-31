@@ -1,0 +1,15 @@
+{
+ "id": "future-pinball",
+ "name": "Future Pinball",
+ "find": {
+  "windows": {
+   "systempath": [
+    "Future Pinball.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\Future Pinball\\Future Pinball.exe",
+    "%ESPATH%\\..\\Emulators\\Future Pinball\\Future Pinball.exe"
+   ]
+  }
+ }
+}

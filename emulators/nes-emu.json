@@ -1,0 +1,11 @@
+{
+ "id": "nes-emu",
+ "name": "NES.emu",
+ "find": {
+  "android": {
+   "androidpackage": [
+    "com.explusalpha.NesEmu/com.imagine.BaseActivity"
+   ]
+  }
+ }
+}

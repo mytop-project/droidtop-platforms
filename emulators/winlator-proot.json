@@ -1,0 +1,11 @@
+{
+ "id": "winlator-proot",
+ "name": "Winlator Cmod PRoot",
+ "find": {
+  "android": {
+   "androidpackage": [
+    "com.cmodded.winlator/com.winlator.XServerDisplayActivity"
+   ]
+  }
+ }
+}

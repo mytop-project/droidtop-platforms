@@ -1,0 +1,41 @@
+{
+ "id": "dolphin",
+ "name": "Dolphin",
+ "find": {
+  "linux": {
+   "systempath": [
+    "dolphin-emu",
+    "dolphin-emulator.dolphin-emu",
+    "org.DolphinEmu.dolphin-emu"
+   ],
+   "staticpath": [
+    "~/Applications/Dolphin_Emulator*.AppImage",
+    "~/AppImages/Dolphin_Emulator*.AppImage",
+    "~/.local/share/applications/Dolphin_Emulator*.AppImage",
+    "~/.local/bin/Dolphin_Emulator*.AppImage",
+    "~/bin/Dolphin_Emulator*.AppImage",
+    "/var/lib/flatpak/exports/bin/org.DolphinEmu.dolphin-emu",
+    "~/.local/share/flatpak/exports/bin/org.DolphinEmu.dolphin-emu"
+   ]
+  },
+  "windows": {
+   "systempath": [
+    "Dolphin.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\Dolphin-x64\\Dolphin.exe",
+    "%ESPATH%\\..\\Emulators\\Dolphin-x64\\Dolphin.exe"
+   ]
+  },
+  "macos": {
+   "staticpath": [
+    "/Applications/Dolphin.app/Contents/MacOS/Dolphin"
+   ]
+  },
+  "android": {
+   "androidpackage": [
+    "org.dolphinemu.dolphinemu/.ui.main.TvMainActivity"
+   ]
+  }
+ }
+}

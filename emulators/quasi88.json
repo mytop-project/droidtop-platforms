@@ -1,0 +1,32 @@
+{
+ "id": "quasi88",
+ "name": "QUASI88",
+ "find": {
+  "linux": {
+   "systempath": [
+    "quasi88"
+   ],
+   "staticpath": [
+    "~/Applications/quasi88/quasi88",
+    "~/.local/share/applications/quasi88/quasi88",
+    "~/.local/bin/quasi88/quasi88",
+    "~/bin/quasi88/quasi88"
+   ]
+  },
+  "windows": {
+   "systempath": [
+    "QUASI88.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\quasi88\\QUASI88.exe",
+    "%ESPATH%\\..\\Emulators\\quasi88\\QUASI88.exe"
+   ]
+  },
+  "macos": {
+   "staticpath": [
+    "/opt/homebrew/bin/quasi88",
+    "/usr/local/bin/quasi88"
+   ]
+  }
+ }
+}

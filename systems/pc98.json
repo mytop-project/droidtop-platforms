@@ -1,0 +1,61 @@
+{
+ "systemId": "pc98",
+ "runners": [
+  {
+   "emulator": "retroarch",
+   "label": "Neko Project II Kai",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/np2kai_libretro.so %ROM%",
+     "core": "np2kai",
+     "default": true,
+     "batocera": "libretro/np2kai"
+    },
+    "windows": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%\\np2kai_libretro.dll %ROM%",
+     "core": "np2kai",
+     "default": true
+    },
+    "macos": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/np2kai_libretro.dylib %ROM%",
+     "core": "np2kai",
+     "default": true
+    },
+    "android": {
+     "command": "%EMULATOR_RETROARCH% %EXTRA_CONFIGFILE%=%EXTERNALDATA%/Android/data/%ANDROIDPACKAGE%/files/retroarch.cfg %EXTRA_LIBRETRO%=%INTERNALDATA%/%ANDROIDPACKAGE%/cores/np2kai_libretro_android.so %EXTRA_ROM%=%ROM%",
+     "core": "np2kai",
+     "default": true
+    }
+   },
+   "sources": [
+    "es-de",
+    "batocera"
+   ]
+  },
+  {
+   "emulator": "retroarch",
+   "label": "Neko Project II",
+   "os": {
+    "linux": {
+     "command": "%STARTDIR%=%GAMEDIR% %EMULATOR_RETROARCH% -L %CORE_RETROARCH%/nekop2_libretro.so %ROM%",
+     "core": "nekop2"
+    },
+    "windows": {
+     "command": "%STARTDIR%=%GAMEDIR% %EMULATOR_RETROARCH% -L %CORE_RETROARCH%\\nekop2_libretro.dll %ROM%",
+     "core": "nekop2"
+    },
+    "macos": {
+     "command": "%STARTDIR%=%GAMEDIR% %EMULATOR_RETROARCH% -L %CORE_RETROARCH%/nekop2_libretro.dylib %ROM%",
+     "core": "nekop2"
+    },
+    "android": {
+     "command": "%EMULATOR_RETROARCH% %EXTRA_CONFIGFILE%=%EXTERNALDATA%/Android/data/%ANDROIDPACKAGE%/files/retroarch.cfg %EXTRA_LIBRETRO%=%INTERNALDATA%/%ANDROIDPACKAGE%/cores/nekop2_libretro_android.so %EXTRA_ROM%=%ROM%",
+     "core": "nekop2"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  }
+ ]
+}

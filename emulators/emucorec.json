@@ -1,0 +1,11 @@
+{
+ "id": "emucorec",
+ "name": "EmuCoreC Directory or ISO",
+ "find": {
+  "android": {
+   "androidpackage": [
+    "com.sbro.emucorec/.core.ps3.Emulator"
+   ]
+  }
+ }
+}

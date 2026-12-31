@@ -1,0 +1,15 @@
+{
+ "id": "supermodel-dojo",
+ "name": "Supermodel Dojo",
+ "find": {
+  "windows": {
+   "systempath": [
+    "supermodel.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\Supermodel-Dojo\\supermodel.exe",
+    "%ESPATH%\\..\\Emulators\\Supermodel-Dojo\\supermodel.exe"
+   ]
+  }
+ }
+}

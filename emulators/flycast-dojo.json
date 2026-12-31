@@ -1,0 +1,33 @@
+{
+ "id": "flycast-dojo",
+ "name": "Flycast Dojo",
+ "find": {
+  "linux": {
+   "systempath": [
+    "flycast-dojo"
+   ],
+   "staticpath": [
+    "~/Applications/flycast-dojo*.AppImage",
+    "~/AppImages/flycast-dojo*.AppImage",
+    "~/.local/share/applications/flycast-dojo*.AppImage",
+    "~/.local/bin/flycast-dojo*.AppImage",
+    "~/bin/flycast-dojo*.AppImage"
+   ]
+  },
+  "windows": {
+   "systempath": [
+    "flycast-dojo.exe",
+    "flycast.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\flycast-dojo\\flycast.exe",
+    "%ESPATH%\\..\\Emulators\\flycast-dojo\\flycast.exe"
+   ]
+  },
+  "macos": {
+   "staticpath": [
+    "/Applications/Flycast Dojo.app/Contents/MacOS/Flycast Dojo"
+   ]
+  }
+ }
+}

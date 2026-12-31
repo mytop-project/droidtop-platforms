@@ -1,0 +1,11 @@
+{
+ "id": "pixl8",
+ "name": "Pixl8",
+ "find": {
+  "android": {
+   "androidpackage": [
+    "be.codedreams.pixl8/.MainActivity"
+   ]
+  }
+ }
+}

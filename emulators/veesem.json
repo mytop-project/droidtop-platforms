@@ -1,0 +1,29 @@
+{
+ "id": "veesem",
+ "name": "veesem",
+ "find": {
+  "linux": {
+   "systempath": [
+    "veesem",
+    "com.github.sp1187.veesem"
+   ],
+   "staticpath": [
+    "~/Applications/veesem/veesem",
+    "~/.local/share/applications/veesem/veesem",
+    "~/.local/bin/veesem/veesem",
+    "~/bin/veesem/veesem",
+    "/var/lib/flatpak/exports/bin/com.github.sp1187.veesem",
+    "~/.local/share/flatpak/exports/bin/com.github.sp1187.veesem"
+   ]
+  },
+  "windows": {
+   "systempath": [
+    "veesem.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\veesem\\veesem.exe",
+    "%ESPATH%\\..\\Emulators\\veesem\\veesem.exe"
+   ]
+  }
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "id": "altirra",
+ "name": "Altirra",
+ "find": {
+  "windows": {
+   "systempath": [
+    "Altirra64.exe",
+    "Altirra.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\Altirra\\Altirra64.exe",
+    "%ESPATH%\\Emulators\\Altirra\\Altirra.exe",
+    "%ESPATH%\\..\\Emulators\\Altirra\\Altirra64.exe",
+    "%ESPATH%\\..\\Emulators\\Altirra\\Altirra.exe"
+   ]
+  }
+ }
+}

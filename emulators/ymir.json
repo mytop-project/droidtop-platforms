@@ -1,0 +1,34 @@
+{
+ "id": "ymir",
+ "name": "Ymir",
+ "find": {
+  "linux": {
+   "systempath": [
+    "ymir-sdl3",
+    "io.github.strikerx3.ymir"
+   ],
+   "staticpath": [
+    "~/Applications/ymir/ymir-sdl3",
+    "~/.local/share/applications/ymir/ymir-sdl3",
+    "~/.local/bin/ymir/ymir-sdl3",
+    "~/bin/ymir/ymir-sdl3",
+    "/var/lib/flatpak/exports/bin/io.github.strikerx3.ymir",
+    "~/.local/share/flatpak/exports/bin/io.github.strikerx3.ymir"
+   ]
+  },
+  "windows": {
+   "systempath": [
+    "ymir-sdl3.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\ymir\\ymir-sdl3.exe",
+    "%ESPATH%\\..\\Emulators\\ymir\\ymir-sdl3.exe"
+   ]
+  },
+  "macos": {
+   "staticpath": [
+    "/Applications/ymir-sdl3.app/Contents/MacOS/ymir-sdl3"
+   ]
+  }
+ }
+}

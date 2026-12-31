@@ -1,0 +1,70 @@
+{
+ "systemId": "flash",
+ "runners": [
+  {
+   "emulator": "ruffle",
+   "label": "Ruffle (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RUFFLE% --fullscreen %ROM%",
+     "default": true,
+     "batocera": "ruffle"
+    },
+    "windows": {
+     "command": "%EMULATOR_RUFFLE% --fullscreen %ROM%",
+     "default": true
+    },
+    "macos": {
+     "command": "%EMULATOR_RUFFLE% --fullscreen %ROM%",
+     "default": true
+    },
+    "android": {
+     "command": "%EMULATOR_RUFFLE% %ACTION%=android.intent.action.VIEW %DATA%=%ROMPROVIDER%",
+     "default": true
+    }
+   },
+   "sources": [
+    "es-de",
+    "batocera"
+   ]
+  },
+  {
+   "emulator": "lightspark",
+   "label": "Lightspark (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_LIGHTSPARK% --fullscreen %ROM%",
+     "batocera": "lightspark"
+    }
+   },
+   "sources": [
+    "es-de",
+    "batocera"
+   ]
+  },
+  {
+   "emulator": "arcadeflashweb",
+   "label": "ArcadeFlashWeb (Standalone)",
+   "os": {
+    "windows": {
+     "command": "%EMULATOR_ARCADEFLASHWEB% -fullscreen -source:%ROM%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "swf-player",
+   "label": "SWF Player (Standalone)",
+   "os": {
+    "android": {
+     "command": "%EMULATOR_SWF-PLAYER% %ACTIVITY_CLEAR_TASK% %ACTIVITY_CLEAR_TOP% %ACTION%=android.intent.action.VIEW %DATA%=%ROMPROVIDER%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  }
+ ]
+}

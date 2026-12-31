@@ -1,0 +1,263 @@
+{
+ "systemId": "n3ds",
+ "runners": [
+  {
+   "emulator": "retroarch",
+   "label": "Azahar",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/azahar_libretro.so %ROM%",
+     "core": "azahar",
+     "default": true,
+     "batocera": "libretro/azahar"
+    },
+    "windows": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%\\azahar_libretro.dll %ROM%",
+     "core": "azahar",
+     "default": true
+    },
+    "macos": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/azahar_libretro.dylib %ROM%",
+     "core": "azahar",
+     "default": true
+    },
+    "android": {
+     "command": "%EMULATOR_RETROARCH% %EXTRA_CONFIGFILE%=%EXTERNALDATA%/Android/data/%ANDROIDPACKAGE%/files/retroarch.cfg %EXTRA_LIBRETRO%=%INTERNALDATA%/%ANDROIDPACKAGE%/cores/azahar_libretro.so %EXTRA_ROM%=%ROM%",
+     "core": "azahar",
+     "default": true
+    }
+   },
+   "sources": [
+    "es-de",
+    "batocera"
+   ]
+  },
+  {
+   "emulator": "azahar",
+   "label": "Azahar (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_AZAHAR% %ROM%",
+     "batocera": "azahar"
+    },
+    "windows": {
+     "command": "%EMULATOR_AZAHAR% %ROM%"
+    },
+    "macos": {
+     "command": "%EMULATOR_AZAHAR% %ROM%"
+    },
+    "android": {
+     "command": "%EMULATOR_AZAHAR% %ACTIVITY_CLEAR_TASK% %ACTIVITY_CLEAR_TOP% %DATA%=%ROMSAF%"
+    }
+   },
+   "sources": [
+    "es-de",
+    "batocera"
+   ]
+  },
+  {
+   "emulator": "os-shell",
+   "label": "Azahar Shortcut (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%ENABLESHORTCUTS% %EMULATOR_OS-SHELL% %ROM%"
+    },
+    "windows": {
+     "command": "%HIDEWINDOW% %ESCAPESPECIALS% %EMULATOR_OS-SHELL% /C %ROM%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "azaharplus",
+   "label": "AzaharPlus (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_AZAHARPLUS% %ROM%"
+    },
+    "windows": {
+     "command": "%EMULATOR_AZAHARPLUS% %ROM%"
+    },
+    "android": {
+     "command": "%EMULATOR_AZAHARPLUS% %ACTIVITY_CLEAR_TASK% %ACTIVITY_CLEAR_TOP% %DATA%=%ROMSAF%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "retroarch",
+   "label": "Citra",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/citra_libretro.so %ROM%",
+     "core": "citra"
+    },
+    "windows": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%\\citra_libretro.dll %ROM%",
+     "core": "citra"
+    },
+    "macos": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/citra_libretro.dylib %ROM%",
+     "core": "citra"
+    },
+    "android": {
+     "command": "%EMULATOR_RETROARCH% %EXTRA_CONFIGFILE%=%EXTERNALDATA%/Android/data/%ANDROIDPACKAGE%/files/retroarch.cfg %EXTRA_LIBRETRO%=%INTERNALDATA%/%ANDROIDPACKAGE%/cores/citra_libretro_android.so %EXTRA_ROM%=%ROM%",
+     "core": "citra"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "retroarch",
+   "label": "Citra 2018",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/citra2018_libretro.so %ROM%",
+     "core": "citra2018"
+    },
+    "windows": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%\\citra2018_libretro.dll %ROM%",
+     "core": "citra2018"
+    },
+    "macos": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/citra2018_libretro.dylib %ROM%",
+     "core": "citra2018"
+    },
+    "android": {
+     "command": "%EMULATOR_RETROARCH% %EXTRA_CONFIGFILE%=%EXTERNALDATA%/Android/data/%ANDROIDPACKAGE%/files/retroarch.cfg %EXTRA_LIBRETRO%=%INTERNALDATA%/%ANDROIDPACKAGE%/cores/citra2018_libretro_android.so %EXTRA_ROM%=%ROM%",
+     "core": "citra2018"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "citra",
+   "label": "Citra (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_CITRA% %ROM%"
+    },
+    "windows": {
+     "command": "%EMULATOR_CITRA% %ROM%"
+    },
+    "macos": {
+     "command": "%EMULATOR_CITRA% %ROM%"
+    },
+    "android": {
+     "command": "%EMULATOR_CITRA% %ACTIVITY_CLEAR_TASK% %ACTIVITY_CLEAR_TOP% %DATA%=%ROMSAF%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "mandarine",
+   "label": "Mandarine (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_MANDARINE% %ROM%"
+    },
+    "windows": {
+     "command": "%EMULATOR_MANDARINE% %ROM%"
+    },
+    "macos": {
+     "command": "%EMULATOR_MANDARINE% %ROM%"
+    },
+    "android": {
+     "command": "%EMULATOR_MANDARINE% %ACTIVITY_CLEAR_TASK% %ACTIVITY_CLEAR_TOP% %DATA%=%ROMSAF%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "lime3ds",
+   "label": "Lime3DS (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_LIME3DS% %ROM%"
+    },
+    "windows": {
+     "command": "%EMULATOR_LIME3DS% %ROM%"
+    },
+    "macos": {
+     "command": "%EMULATOR_LIME3DS% %ROM%"
+    },
+    "android": {
+     "command": "%EMULATOR_LIME3DS% %ACTIVITY_CLEAR_TASK% %ACTIVITY_CLEAR_TOP% %DATA%=%ROMSAF%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "panda3ds",
+   "label": "Panda3DS (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_PANDA3DS% %ROM%"
+    },
+    "windows": {
+     "command": "%EMULATOR_PANDA3DS% %ROM%"
+    },
+    "macos": {
+     "command": "%EMULATOR_PANDA3DS% %ROM%"
+    },
+    "android": {
+     "command": "%EMULATOR_PANDA3DS% %DATA%=%ROMPROVIDER%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "citra-canary",
+   "label": "Citra Canary (Standalone)",
+   "os": {
+    "android": {
+     "command": "%EMULATOR_CITRA-CANARY% %ACTIVITY_CLEAR_TASK% %ACTIVITY_CLEAR_TOP% %DATA%=%ROMSAF%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "citra-mmj",
+   "label": "Citra MMJ (Standalone)",
+   "os": {
+    "android": {
+     "command": "%EMULATOR_CITRA-MMJ% %EXTRA_GamePath%=%ROM%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "retroarch",
+   "label": "peel3ds",
+   "os": {
+    "linux": {
+     "core": "peel3ds",
+     "batocera": "libretro/peel3ds"
+    }
+   },
+   "sources": [
+    "batocera"
+   ]
+  }
+ ]
+}

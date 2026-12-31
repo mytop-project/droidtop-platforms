@@ -1,0 +1,31 @@
+{
+ "id": "linux-loader",
+ "name": "Linux Loader",
+ "find": {
+  "linux": {
+   "systempath": [
+    "linuxloader"
+   ],
+   "staticpath": [
+    "~/Applications/linuxloader*.AppImage",
+    "~/AppImages/linuxloader*.AppImage",
+    "~/.local/share/applications/linuxloader*.AppImage",
+    "~/.local/bin/linuxloader*.AppImage",
+    "~/bin/linuxloader*.AppImage",
+    "~/Applications/linuxloader/linuxloader",
+    "~/.local/share/applications/linuxloader/linuxloader",
+    "~/.local/bin/linuxloader/linuxloader",
+    "~/bin/linuxloader/linuxloader"
+   ]
+  },
+  "windows": {
+   "systempath": [
+    "linuxloader.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\linuxloader\\linuxloader.exe",
+    "%ESPATH%\\..\\Emulators\\linuxloader\\linuxloader.exe"
+   ]
+  }
+ }
+}

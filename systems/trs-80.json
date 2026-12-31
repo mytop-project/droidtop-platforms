@@ -1,0 +1,77 @@
+{
+ "systemId": "trs-80",
+ "runners": [
+  {
+   "emulator": "sdl2trs",
+   "label": "sdl2trs DOS Diskette (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%STARTDIR%=%GAMEDIR% %EMULATOR_SDL2TRS% -rom %ROMPATH%/trs-80/level2.rom -disk0 %ROMPATH%/trs-80/boot.dsk -disk1 %ROM%",
+     "default": true
+    },
+    "windows": {
+     "command": "%STARTDIR%=%EMUDIR% %EMULATOR_SDL2TRS% -rom %ROMPATH%\\trs-80\\level2.rom -disk0 %ROMPATH%\\trs-80\\boot.dsk -disk1 %ROM%",
+     "default": true
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "sdl2trs",
+   "label": "sdl2trs Bootable Diskette (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%STARTDIR%=%GAMEDIR% %EMULATOR_SDL2TRS% -rom %ROMPATH%/trs-80/level2.rom -disk0 %ROM%"
+    },
+    "windows": {
+     "command": "%STARTDIR%=%EMUDIR% %EMULATOR_SDL2TRS% -rom %ROMPATH%\\trs-80\\level2.rom -disk0 %ROM%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "sdl2trs",
+   "label": "sdl2trs CMD File (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%STARTDIR%=%GAMEDIR% %EMULATOR_SDL2TRS% -rom %ROMPATH%/trs-80/level2.rom %ROM%"
+    },
+    "windows": {
+     "command": "%STARTDIR%=%EMUDIR% %EMULATOR_SDL2TRS% -rom %ROMPATH%\\trs-80\\level2.rom %ROM%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "mame",
+   "label": "MAME",
+   "os": {
+    "linux": {
+     "batocera": "mame"
+    }
+   },
+   "sources": [
+    "batocera"
+   ]
+  },
+  {
+   "emulator": "retroarch",
+   "label": "mame",
+   "os": {
+    "linux": {
+     "core": "mame",
+     "batocera": "libretro/mame"
+    }
+   },
+   "sources": [
+    "batocera"
+   ]
+  }
+ ]
+}

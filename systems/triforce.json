@@ -1,0 +1,70 @@
+{
+ "systemId": "triforce",
+ "runners": [
+  {
+   "emulator": "retroarch",
+   "label": "Dolphin",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/dolphin_libretro.so %ROM%",
+     "core": "dolphin",
+     "default": true
+    },
+    "windows": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%\\dolphin_libretro.dll %ROM%",
+     "core": "dolphin",
+     "default": true
+    },
+    "macos": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/dolphin_libretro.dylib %ROM%",
+     "core": "dolphin",
+     "default": true
+    },
+    "android": {
+     "command": "%EMULATOR_RETROARCH% %EXTRA_CONFIGFILE%=%EXTERNALDATA%/Android/data/%ANDROIDPACKAGE%/files/retroarch.cfg %EXTRA_LIBRETRO%=%INTERNALDATA%/%ANDROIDPACKAGE%/cores/dolphin_libretro_android.so %EXTRA_ROM%=%ROM%",
+     "core": "dolphin",
+     "default": true
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "dolphin",
+   "label": "Dolphin (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%INJECT%=%BASENAME%.esprefix %EMULATOR_DOLPHIN% -b -e %ROM%"
+    },
+    "windows": {
+     "command": "%EMULATOR_DOLPHIN% -b -e %ROM%"
+    },
+    "macos": {
+     "command": "%EMULATOR_DOLPHIN% -b -e %ROM%"
+    },
+    "android": {
+     "command": "%EMULATOR_DOLPHIN% %ACTION%=android.intent.action.MAIN %CATEGORY%=android.intent.category.LEANBACK_LAUNCHER %EXTRA_AutoStartFile%=%ROMSAF%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "triforce",
+   "label": "Triforce (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%INJECT%=%BASENAME%.esprefix %EMULATOR_TRIFORCE% -b -e %ROM%"
+    },
+    "windows": {
+     "command": "%EMULATOR_TRIFORCE% -b -e %ROM%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  }
+ ]
+}

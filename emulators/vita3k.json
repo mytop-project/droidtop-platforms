@@ -1,0 +1,43 @@
+{
+ "id": "vita3k",
+ "name": "Vita3K",
+ "find": {
+  "linux": {
+   "systempath": [
+    "vita3k",
+    "Vita3K"
+   ],
+   "staticpath": [
+    "~/Applications/Vita3K*.AppImage",
+    "~/AppImages/Vita3K*.AppImage",
+    "~/.local/share/applications/Vita3K*.AppImage",
+    "~/.local/bin/Vita3K*.AppImage",
+    "~/bin/Vita3K*.AppImage",
+    "~/Applications/Vita3K/Vita3K",
+    "~/.local/share/applications/Vita3K/Vita3K",
+    "~/.local/bin/Vita3K/Vita3K",
+    "~/bin/Vita3K/Vita3K"
+   ]
+  },
+  "windows": {
+   "systempath": [
+    "Vita3K.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\Vita3K\\Vita3K.exe",
+    "%ESPATH%\\..\\Emulators\\Vita3K\\Vita3K.exe"
+   ]
+  },
+  "macos": {
+   "staticpath": [
+    "/Applications/Vita3K.app/Contents/MacOS/Vita3K"
+   ]
+  },
+  "android": {
+   "androidpackage": [
+    "org.vita3k.emulator/.Emulator",
+    "org.vita3k.emulator.ikhoeyZX/org.vita3k.emulator.Emulator"
+   ]
+  }
+ }
+}

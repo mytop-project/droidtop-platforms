@@ -1,0 +1,11 @@
+{
+ "id": "drastic",
+ "name": "DraStic",
+ "find": {
+  "android": {
+   "androidpackage": [
+    "com.dsemu.drastic/.DraSticActivity"
+   ]
+  }
+ }
+}

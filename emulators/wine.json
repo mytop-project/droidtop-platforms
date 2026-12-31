@@ -1,0 +1,15 @@
+{
+ "id": "wine",
+ "name": "Wine",
+ "find": {
+  "linux": {
+   "staticpath": [
+    "~/Applications/Wine/wine*.AppImage",
+    "~/AppImages/Wine/wine*.AppImage",
+    "~/.local/share/applications/Wine/wine*.AppImage",
+    "~/.local/bin/Wine/wine*.AppImage",
+    "~/bin/Wine/wine*.AppImage"
+   ]
+  }
+ }
+}

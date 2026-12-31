@@ -1,0 +1,52 @@
+{
+ "systemId": "zmachine",
+ "runners": [
+  {
+   "emulator": "retroarch",
+   "label": "MojoZork",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/mojozork_libretro.so %ROM%",
+     "core": "mojozork",
+     "default": true
+    },
+    "windows": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%\\mojozork_libretro.dll %ROM%",
+     "core": "mojozork",
+     "default": true
+    },
+    "macos": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/mojozork_libretro.dylib %ROM%",
+     "core": "mojozork",
+     "default": true
+    },
+    "android": {
+     "command": "%EMULATOR_RETROARCH% %EXTRA_CONFIGFILE%=%EXTERNALDATA%/Android/data/%ANDROIDPACKAGE%/files/retroarch.cfg %EXTRA_LIBRETRO%=%INTERNALDATA%/%ANDROIDPACKAGE%/cores/mojozork_libretro_android.so %EXTRA_ROM%=%ROM%",
+     "core": "mojozork",
+     "default": true
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "gargoyle",
+   "label": "Gargoyle (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_GARGOYLE% %ROM%"
+    },
+    "windows": {
+     "command": "%STARTDIR%=%EMUDIR% %EMULATOR_GARGOYLE% %ROM%"
+    },
+    "macos": {
+     "command": "%EMULATOR_GARGOYLE% %ROM%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  }
+ ]
+}

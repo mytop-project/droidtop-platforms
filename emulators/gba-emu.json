@@ -1,0 +1,11 @@
+{
+ "id": "gba-emu",
+ "name": "GBA.emu",
+ "find": {
+  "android": {
+   "androidpackage": [
+    "com.explusalpha.GbaEmu/com.imagine.BaseActivity"
+   ]
+  }
+ }
+}

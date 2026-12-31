@@ -1,0 +1,36 @@
+{
+ "id": "snes9x",
+ "name": "Snes9x",
+ "find": {
+  "linux": {
+   "systempath": [
+    "snes9x",
+    "snes9x-gtk",
+    "com.snes9x.Snes9x"
+   ],
+   "staticpath": [
+    "~/Applications/Snes9x*.AppImage",
+    "~/AppImages/Snes9x*.AppImage",
+    "~/.local/share/applications/Snes9x*.AppImage",
+    "~/.local/bin/Snes9x*.AppImage",
+    "~/bin/Snes9x*.AppImage",
+    "/var/lib/flatpak/exports/bin/com.snes9x.Snes9x",
+    "~/.local/share/flatpak/exports/bin/com.snes9x.Snes9x"
+   ]
+  },
+  "windows": {
+   "systempath": [
+    "snes9x-x64.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\snes9x\\snes9x-x64.exe",
+    "%ESPATH%\\..\\Emulators\\snes9x\\snes9x-x64.exe"
+   ]
+  },
+  "macos": {
+   "staticpath": [
+    "/Applications/Snes9x.app/Contents/MacOS/Snes9x"
+   ]
+  }
+ }
+}

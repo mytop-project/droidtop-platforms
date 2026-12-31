@@ -1,0 +1,15 @@
+{
+ "id": "project64",
+ "name": "Project64",
+ "find": {
+  "windows": {
+   "systempath": [
+    "Project64.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\Project64\\Project64.exe",
+    "%ESPATH%\\..\\Emulators\\Project64\\Project64.exe"
+   ]
+  }
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "id": "m2emulator",
+ "name": "Model 2 Emulator",
+ "find": {
+  "windows": {
+   "systempath": [
+    "EMULATOR.EXE"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\m2emulator\\EMULATOR.EXE",
+    "%ESPATH%\\..\\Emulators\\m2emulator\\EMULATOR.EXE"
+   ]
+  }
+ }
+}

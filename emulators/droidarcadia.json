@@ -1,0 +1,11 @@
+{
+ "id": "droidarcadia",
+ "name": "DroidArcadia",
+ "find": {
+  "android": {
+   "androidpackage": [
+    "com.amigan.droidarcadia/.MainActivity"
+   ]
+  }
+ }
+}

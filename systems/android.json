@@ -1,0 +1,18 @@
+{
+ "systemId": "android",
+ "runners": [
+  {
+   "emulator": "os-shell",
+   "label": "BlueStacks (Standalone)",
+   "os": {
+    "windows": {
+     "command": "%HIDEWINDOW% %ESCAPESPECIALS% %STARTDIR%=%EMUDIR% %EMULATOR_OS-SHELL% /C %ROM%",
+     "default": true
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  }
+ ]
+}

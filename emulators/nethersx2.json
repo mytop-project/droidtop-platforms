@@ -1,0 +1,11 @@
+{
+ "id": "nethersx2",
+ "name": "NetherSX2",
+ "find": {
+  "android": {
+   "androidpackage": [
+    "xyz.aethersx2.android/.EmulationActivity"
+   ]
+  }
+ }
+}

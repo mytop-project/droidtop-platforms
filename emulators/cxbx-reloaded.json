@@ -1,0 +1,15 @@
+{
+ "id": "cxbx-reloaded",
+ "name": "Cxbx-Reloaded",
+ "find": {
+  "windows": {
+   "systempath": [
+    "cxbx.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\Cxbx-Reloaded\\cxbx.exe",
+    "%ESPATH%\\..\\Emulators\\Cxbx-Reloaded\\cxbx.exe"
+   ]
+  }
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "id": "mfme",
+ "name": "MFME",
+ "find": {
+  "windows": {
+   "systempath": [
+    "MFME.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\MFME\\MFME.exe",
+    "%ESPATH%\\..\\Emulators\\MFME\\MFME.exe"
+   ]
+  }
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "id": "simple64",
+ "name": "simple64",
+ "find": {
+  "linux": {
+   "systempath": [
+    "simple64-gui",
+    "io.github.simple64.simple64"
+   ],
+   "staticpath": [
+    "/var/lib/flatpak/exports/bin/io.github.simple64.simple64",
+    "~/.local/share/flatpak/exports/bin/io.github.simple64.simple64"
+   ]
+  },
+  "windows": {
+   "systempath": [
+    "simple64-gui.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\simple64\\simple64-gui.exe",
+    "%ESPATH%\\..\\Emulators\\simple64\\simple64-gui.exe"
+   ]
+  }
+ }
+}

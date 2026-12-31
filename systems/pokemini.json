@@ -1,0 +1,36 @@
+{
+ "systemId": "pokemini",
+ "runners": [
+  {
+   "emulator": "retroarch",
+   "label": "PokeMini",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/pokemini_libretro.so %ROM%",
+     "core": "pokemini",
+     "default": true,
+     "batocera": "libretro/pokemini"
+    },
+    "windows": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%\\pokemini_libretro.dll %ROM%",
+     "core": "pokemini",
+     "default": true
+    },
+    "macos": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/pokemini_libretro.dylib %ROM%",
+     "core": "pokemini",
+     "default": true
+    },
+    "android": {
+     "command": "%EMULATOR_RETROARCH% %EXTRA_CONFIGFILE%=%EXTERNALDATA%/Android/data/%ANDROIDPACKAGE%/files/retroarch.cfg %EXTRA_LIBRETRO%=%INTERNALDATA%/%ANDROIDPACKAGE%/cores/pokemini_libretro_android.so %EXTRA_ROM%=%ROM%",
+     "core": "pokemini",
+     "default": true
+    }
+   },
+   "sources": [
+    "es-de",
+    "batocera"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "id": "cspect",
+ "name": "#CSpect",
+ "find": {
+  "linux": {
+   "staticpath": [
+    "~/Applications/CSpect/CSpect.exe",
+    "~/.local/share/applications/CSpect/CSpect.exe",
+    "~/.local/bin/CSpect/CSpect.exe",
+    "~/bin/CSpect/CSpect.exe"
+   ]
+  },
+  "windows": {
+   "systempath": [
+    "CSpect.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\CSpect\\CSpect.exe",
+    "%ESPATH%\\..\\Emulators\\CSpect\\CSpect.exe"
+   ]
+  }
+ }
+}

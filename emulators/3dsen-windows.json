@@ -1,0 +1,14 @@
+{
+ "id": "3dsen-windows",
+ "name": "3dSen (Wine)",
+ "find": {
+  "linux": {
+   "staticpath": [
+    "~/Applications/3dSen/3dSen.exe",
+    "~/.local/share/applications/3dSen/3dSen.exe",
+    "~/.local/bin/3dSen/3dSen.exe",
+    "~/bin/3dSen/3dSen.exe"
+   ]
+  }
+ }
+}

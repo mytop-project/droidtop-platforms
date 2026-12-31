@@ -1,0 +1,56 @@
+{
+ "systemId": "plus4",
+ "runners": [
+  {
+   "emulator": "retroarch",
+   "label": "VICE xplus4",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/vice_xplus4_libretro.so %ROM%",
+     "core": "vice_xplus4",
+     "default": true,
+     "batocera": "libretro/vice_xplus4"
+    },
+    "windows": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%\\vice_xplus4_libretro.dll %ROM%",
+     "core": "vice_xplus4",
+     "default": true
+    },
+    "macos": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/vice_xplus4_libretro.dylib %ROM%",
+     "core": "vice_xplus4",
+     "default": true
+    },
+    "android": {
+     "command": "%EMULATOR_RETROARCH% %EXTRA_CONFIGFILE%=%EXTERNALDATA%/Android/data/%ANDROIDPACKAGE%/files/retroarch.cfg %EXTRA_LIBRETRO%=%INTERNALDATA%/%ANDROIDPACKAGE%/cores/vice_xplus4_libretro_android.so %EXTRA_ROM%=%ROM%",
+     "core": "vice_xplus4",
+     "default": true
+    }
+   },
+   "sources": [
+    "es-de",
+    "batocera"
+   ]
+  },
+  {
+   "emulator": "vice-xplus4",
+   "label": "VICE xplus4 (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_VICE-XPLUS4% %ROM%",
+     "batocera": "vice"
+    },
+    "windows": {
+     "command": "%EMULATOR_VICE-XPLUS4% %ROM%"
+    },
+    "macos": {
+     "command": "%EMULATOR_VICE-XPLUS4% %ROM%"
+    }
+   },
+   "sources": [
+    "es-de",
+    "batocera"
+   ]
+  }
+ ]
+}

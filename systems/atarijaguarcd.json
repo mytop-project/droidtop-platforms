@@ -1,0 +1,86 @@
+{
+ "systemId": "atarijaguarcd",
+ "runners": [
+  {
+   "emulator": "retroarch",
+   "label": "Virtual Jaguar",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/virtualjaguar_libretro.so %ROM%",
+     "core": "virtualjaguar",
+     "default": true,
+     "batocera": "libretro/virtualjaguar"
+    },
+    "windows": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%\\virtualjaguar_libretro.dll %ROM%",
+     "core": "virtualjaguar",
+     "default": true
+    },
+    "macos": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/virtualjaguar_libretro.dylib %ROM%",
+     "core": "virtualjaguar",
+     "default": true
+    },
+    "android": {
+     "command": "%EMULATOR_RETROARCH% %EXTRA_CONFIGFILE%=%EXTERNALDATA%/Android/data/%ANDROIDPACKAGE%/files/retroarch.cfg %EXTRA_LIBRETRO%=%INTERNALDATA%/%ANDROIDPACKAGE%/cores/virtualjaguar_libretro_android.so %EXTRA_ROM%=%ROM%",
+     "core": "virtualjaguar",
+     "default": true
+    }
+   },
+   "sources": [
+    "es-de",
+    "batocera"
+   ]
+  },
+  {
+   "emulator": "bigpemu",
+   "label": "BigPEmu",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_BIGPEMU% %ROM%",
+     "batocera": "bigpemu"
+    }
+   },
+   "sources": [
+    "es-de",
+    "batocera"
+   ]
+  },
+  {
+   "emulator": "bigpemu-windows",
+   "label": "BigPEmu (Wine)",
+   "os": {
+    "linux": {
+     "command": "%STARTDIR%=%EMUDIR% %PRECOMMAND_WINE% %EMULATOR_BIGPEMU-WINDOWS% %ROM%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "bigpemu-windows",
+   "label": "BigPEmu (Proton)",
+   "os": {
+    "linux": {
+     "command": "%STARTDIR%=%EMUDIR% %PRECOMMAND_PROTON% %EMULATOR_BIGPEMU-WINDOWS% %ROM%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "bigpemu",
+   "label": "BigPEmu (Standalone)",
+   "os": {
+    "windows": {
+     "command": "%STARTDIR%=%EMUDIR% %EMULATOR_BIGPEMU% %ROM%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  }
+ ]
+}

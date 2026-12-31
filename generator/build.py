@@ -87,6 +87,20 @@ COLLECTIONS = {
         "idField": "id",
         "legacy": None,
     },
+    # The cross-platform map (mytop-project/tracker#1027): which programs run a platform on Linux, Windows, macOS
+    # and Android, and how a launcher finds them. Tree and index only.
+    "emulators": {
+        "key": "emulators",
+        "form": "object",
+        "idField": "id",
+        "legacy": None,
+    },
+    "systems": {
+        "key": "systems",
+        "form": "object",
+        "idField": "systemId",
+        "legacy": None,
+    },
 }
 
 
@@ -493,6 +507,14 @@ def validate(collections, unresolved=None):
         problems.extend(path + ": " + p for p in references.hardware_problems(device))
     for controller_id, path, _, _ in collections["controllers"][1]:
         problems.extend(path + ": " + p for p in references.controller_problems(controller_id))
+    for _, path, _, emulator in collections["emulators"][1]:
+        problems.extend(path + ": " + p for p in references.emulator_problems(emulator))
+    emulator_ids = {i for i, _, _, _ in collections["emulators"][1]}
+    platform_ids = {i for i, _, _, _ in collections["platforms"][1]}
+    for system_id, path, _, system in collections["systems"][1]:
+        problems.extend(path + ": " + p for p in references.system_runner_problems(system, emulator_ids))
+        if system_id not in platform_ids:
+            problems.append(path + ": systemId " + system_id + " is no platform's id")
     problems.extend(references.package_problems(collections["players"][1]))
     problems.extend(references.reference_problems(collections, unresolved))
     if problems:

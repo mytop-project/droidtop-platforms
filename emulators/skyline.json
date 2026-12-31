@@ -1,0 +1,11 @@
+{
+ "id": "skyline",
+ "name": "Skyline",
+ "find": {
+  "android": {
+   "androidpackage": [
+    "skyline.emu/emu.skyline.EmulationActivity"
+   ]
+  }
+ }
+}

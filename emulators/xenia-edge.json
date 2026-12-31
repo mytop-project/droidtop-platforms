@@ -1,0 +1,27 @@
+{
+ "id": "xenia-edge",
+ "name": "Xenia Edge",
+ "find": {
+  "linux": {
+   "systempath": [
+    "xenia_edge"
+   ],
+   "staticpath": [
+    "~/Applications/xenia_edge*.AppImage",
+    "~/AppImages/xenia_edge*.AppImage",
+    "~/.local/share/applications/xenia_edge*.AppImage",
+    "~/.local/bin/xenia_edge*.AppImage",
+    "~/bin/xenia_edge*.AppImage"
+   ]
+  },
+  "windows": {
+   "systempath": [
+    "xenia_edge.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\xenia_edge\\xenia_edge.exe",
+    "%ESPATH%\\..\\Emulators\\xenia_edge\\xenia_edge.exe"
+   ]
+  }
+ }
+}

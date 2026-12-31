@@ -1,0 +1,11 @@
+{
+ "id": "swan-emu",
+ "name": "Swan.emu",
+ "find": {
+  "android": {
+   "androidpackage": [
+    "com.explusalpha.SwanEmu/com.imagine.BaseActivity"
+   ]
+  }
+ }
+}

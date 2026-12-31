@@ -1,0 +1,14 @@
+{
+ "id": "xm6pro68k-windows",
+ "name": "XM6 Pro-68k (Wine)",
+ "find": {
+  "linux": {
+   "staticpath": [
+    "~/Applications/XM6 Pro-68k/XM6.exe",
+    "~/.local/share/applications/XM6 Pro-68k/XM6.exe",
+    "~/.local/bin/XM6 Pro-68k/XM6.exe",
+    "~/bin/XM6 Pro-68k/XM6.exe"
+   ]
+  }
+ }
+}

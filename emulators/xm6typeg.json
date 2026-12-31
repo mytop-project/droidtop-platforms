@@ -1,0 +1,15 @@
+{
+ "id": "xm6typeg",
+ "name": "XM6 TypeG",
+ "find": {
+  "windows": {
+   "systempath": [
+    "xm6g.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\xm6_typeg\\xm6g.exe",
+    "%ESPATH%\\..\\Emulators\\xm6_typeg\\xm6g.exe"
+   ]
+  }
+ }
+}

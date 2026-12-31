@@ -1,0 +1,26 @@
+{
+ "id": "kronos",
+ "name": "Kronos",
+ "find": {
+  "linux": {
+   "systempath": [
+    "kronos"
+   ],
+   "staticpath": [
+    "~/Applications/kronos/kronos",
+    "~/.local/share/applications/kronos/kronos",
+    "~/.local/bin/kronos/kronos",
+    "~/bin/kronos/kronos"
+   ]
+  },
+  "windows": {
+   "systempath": [
+    "kronos.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\kronos\\kronos.exe",
+    "%ESPATH%\\..\\Emulators\\kronos\\kronos.exe"
+   ]
+  }
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "id": "citra-mmj",
+ "name": "Citra MMJ",
+ "find": {
+  "android": {
+   "androidpackage": [
+    "org.citra.emu/.ui.EmulationActivity",
+    "com.antutu.ABenchMark/org.citra.emu.ui.EmulationActivity"
+   ]
+  }
+ }
+}

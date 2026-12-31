@@ -1,0 +1,91 @@
+{
+ "systemId": "atari5200",
+ "runners": [
+  {
+   "emulator": "retroarch",
+   "label": "a5200",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/a5200_libretro.so %ROM%",
+     "core": "a5200",
+     "default": true
+    },
+    "windows": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%\\a5200_libretro.dll %ROM%",
+     "core": "a5200",
+     "default": true
+    },
+    "macos": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/a5200_libretro.dylib %ROM%",
+     "core": "a5200",
+     "default": true
+    },
+    "android": {
+     "command": "%EMULATOR_RETROARCH% %EXTRA_CONFIGFILE%=%EXTERNALDATA%/Android/data/%ANDROIDPACKAGE%/files/retroarch.cfg %EXTRA_LIBRETRO%=%INTERNALDATA%/%ANDROIDPACKAGE%/cores/a5200_libretro_android.so %EXTRA_ROM%=%ROM%",
+     "core": "a5200",
+     "default": true
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "retroarch",
+   "label": "Atari800",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/atari800_libretro.so %ROM%",
+     "core": "atari800",
+     "batocera": "libretro/atari800"
+    },
+    "windows": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%\\atari800_libretro.dll %ROM%",
+     "core": "atari800"
+    },
+    "macos": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/atari800_libretro.dylib %ROM%",
+     "core": "atari800"
+    },
+    "android": {
+     "command": "%EMULATOR_RETROARCH% %EXTRA_CONFIGFILE%=%EXTERNALDATA%/Android/data/%ANDROIDPACKAGE%/files/retroarch.cfg %EXTRA_LIBRETRO%=%INTERNALDATA%/%ANDROIDPACKAGE%/cores/atari800_libretro_android.so %EXTRA_ROM%=%ROM%",
+     "core": "atari800"
+    }
+   },
+   "sources": [
+    "es-de",
+    "batocera"
+   ]
+  },
+  {
+   "emulator": "atari800",
+   "label": "Atari800 (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_ATARI800% %ROM%"
+    },
+    "windows": {
+     "command": "%STARTDIR%=%EMUDIR% %EMULATOR_ATARI800% %ROM%"
+    },
+    "macos": {
+     "command": "%EMULATOR_ATARI800% %ROM%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "altirra",
+   "label": "Altirra (Standalone)",
+   "os": {
+    "windows": {
+     "command": "%EMULATOR_ALTIRRA% %INJECT%=%BASENAME%.commands %ROM%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  }
+ ]
+}

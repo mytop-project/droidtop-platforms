@@ -1,0 +1,61 @@
+{
+ "systemId": "arduboy",
+ "runners": [
+  {
+   "emulator": "retroarch",
+   "label": "Arduous",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/arduous_libretro.so %ROM%",
+     "core": "arduous",
+     "default": true,
+     "batocera": "libretro/arduous"
+    },
+    "windows": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%\\arduous_libretro.dll %ROM%",
+     "core": "arduous",
+     "default": true
+    },
+    "macos": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/arduous_libretro.dylib %ROM%",
+     "core": "arduous",
+     "default": true
+    },
+    "android": {
+     "command": "%EMULATOR_RETROARCH% %EXTRA_CONFIGFILE%=%EXTERNALDATA%/Android/data/%ANDROIDPACKAGE%/files/retroarch.cfg %EXTRA_LIBRETRO%=%INTERNALDATA%/%ANDROIDPACKAGE%/cores/arduous_libretro_android.so %EXTRA_ROM%=%ROM%",
+     "core": "arduous",
+     "default": true
+    }
+   },
+   "sources": [
+    "es-de",
+    "batocera"
+   ]
+  },
+  {
+   "emulator": "retroarch",
+   "label": "Ardens",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/ardens_libretro.so %ROM%",
+     "core": "ardens"
+    },
+    "windows": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%\\ardens_libretro.dll %ROM%",
+     "core": "ardens"
+    },
+    "macos": {
+     "command": "%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/ardens_libretro.dylib %ROM%",
+     "core": "ardens"
+    },
+    "android": {
+     "command": "%EMULATOR_RETROARCH% %EXTRA_CONFIGFILE%=%EXTERNALDATA%/Android/data/%ANDROIDPACKAGE%/files/retroarch.cfg %EXTRA_LIBRETRO%=%INTERNALDATA%/%ANDROIDPACKAGE%/cores/ardens_libretro_android.so %EXTRA_ROM%=%ROM%",
+     "core": "ardens"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": "gearboy",
+ "name": "Gearboy",
+ "find": {
+  "linux": {
+   "systempath": [
+    "gearboy"
+   ],
+   "staticpath": [
+    "~/Applications/gearboy/gearboy",
+    "~/.local/share/applications/gearboy/gearboy",
+    "~/.local/bin/gearboy/gearboy",
+    "~/bin/gearboy/gearboy"
+   ]
+  },
+  "windows": {
+   "systempath": [
+    "Gearboy.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\Gearboy\\Gearboy.exe",
+    "%ESPATH%\\..\\Emulators\\Gearboy\\Gearboy.exe"
+   ]
+  }
+ }
+}

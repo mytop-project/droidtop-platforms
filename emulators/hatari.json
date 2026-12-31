@@ -1,0 +1,32 @@
+{
+ "id": "hatari",
+ "name": "Hatari",
+ "find": {
+  "linux": {
+   "systempath": [
+    "hatari",
+    "org.tuxfamily.hatari"
+   ],
+   "staticpath": [
+    "/var/lib/flatpak/exports/bin/org.tuxfamily.hatari",
+    "~/.local/share/flatpak/exports/bin/org.tuxfamily.hatari"
+   ]
+  },
+  "windows": {
+   "systempath": [
+    "hatari.exe"
+   ],
+   "staticpath": [
+    "%ESPATH%\\Emulators\\hatari\\hatari.exe",
+    "%ESPATH%\\..\\Emulators\\hatari\\hatari.exe"
+   ]
+  },
+  "macos": {
+   "staticpath": [
+    "/Applications/Hatari.app/Contents/MacOS/hatari",
+    "/opt/homebrew/bin/hatari",
+    "/usr/local/bin/hatari"
+   ]
+  }
+ }
+}

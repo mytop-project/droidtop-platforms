@@ -1,0 +1,18 @@
+{
+ "systemId": "bennugd",
+ "runners": [
+  {
+   "emulator": "retroarch",
+   "label": "bennugd",
+   "os": {
+    "linux": {
+     "core": "bennugd",
+     "batocera": "libretro/bennugd"
+    }
+   },
+   "sources": [
+    "batocera"
+   ]
+  }
+ ]
+}

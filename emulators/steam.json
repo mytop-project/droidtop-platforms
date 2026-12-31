@@ -1,0 +1,28 @@
+{
+ "id": "steam",
+ "name": "steam",
+ "find": {
+  "linux": {
+   "systempath": [
+    "steam"
+   ]
+  },
+  "windows": {
+   "winregistryvalue": [
+    "SOFTWARE\\Valve\\Steam\\SteamExe"
+   ],
+   "systempath": [
+    "steam.exe"
+   ],
+   "staticpath": [
+    "C:\\Program Files (x86)\\Steam\\steam.exe",
+    "D:\\Program Files (x86)\\Steam\\steam.exe"
+   ]
+  },
+  "macos": {
+   "staticpath": [
+    "/Applications/Steam.app/Contents/MacOS/steam_osx"
+   ]
+  }
+ }
+}

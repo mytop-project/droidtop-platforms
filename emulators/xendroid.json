@@ -1,0 +1,11 @@
+{
+ "id": "xendroid",
+ "name": "XenDroid",
+ "find": {
+  "android": {
+   "androidpackage": [
+    "xendroid.compose/.EmulatorHostActivity"
+   ]
+  }
+ }
+}

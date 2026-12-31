@@ -1,0 +1,12 @@
+{
+ "id": "fmsx",
+ "name": "fMSX",
+ "find": {
+  "android": {
+   "androidpackage": [
+    "com.fms.fmsx.deluxe/com.fms.emulib.TVActivity",
+    "com.fms.fmsx/com.fms.emulib.TVActivity"
+   ]
+  }
+ }
+}

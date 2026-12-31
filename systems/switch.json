@@ -1,0 +1,96 @@
+{
+ "systemId": "switch",
+ "runners": [
+  {
+   "emulator": "eden",
+   "label": "Eden (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_EDEN% -f -g %ROM%",
+     "default": true
+    },
+    "windows": {
+     "command": "%EMULATOR_EDEN% -f -g %ROM%",
+     "default": true
+    },
+    "macos": {
+     "command": "%EMULATOR_EDEN% -f -g %ROM%",
+     "default": true
+    },
+    "android": {
+     "command": "%EMULATOR_EDEN% %ACTION%=android.nfc.action.TECH_DISCOVERED %DATA%=%ROMPROVIDER%",
+     "default": true
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "ryujinx",
+   "label": "Ryujinx (Standalone)",
+   "os": {
+    "linux": {
+     "command": "%EMULATOR_RYUJINX% %ROM%"
+    },
+    "windows": {
+     "command": "%EMULATOR_RYUJINX% %ROM%"
+    },
+    "macos": {
+     "command": "%EMULATOR_RYUJINX% %ROM%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "os-shell",
+   "label": "Shortcut",
+   "os": {
+    "windows": {
+     "command": "%HIDEWINDOW% %ESCAPESPECIALS% %EMULATOR_OS-SHELL% /C %ROM%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "eden-nightly",
+   "label": "Eden Nightly (Standalone)",
+   "os": {
+    "android": {
+     "command": "%EMULATOR_EDEN-NIGHTLY% %ACTION%=android.nfc.action.TECH_DISCOVERED %DATA%=%ROMPROVIDER%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "kenji-nx",
+   "label": "Kenji-NX (Standalone)",
+   "os": {
+    "android": {
+     "command": "%EMULATOR_KENJI-NX% %ACTION%=org.kenjinx.android.LAUNCH_GAME %EXTRA_bootPath%=%ROMSAF%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  },
+  {
+   "emulator": "skyline",
+   "label": "Skyline (Standalone)",
+   "os": {
+    "android": {
+     "command": "%EMULATOR_SKYLINE% %ACTION%=android.intent.action.VIEW %DATA%=%ROMPROVIDER%"
+    }
+   },
+   "sources": [
+    "es-de"
+   ]
+  }
+ ]
+}
