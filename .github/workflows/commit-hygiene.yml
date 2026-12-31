@@ -15,7 +15,9 @@ name: Commit hygiene
 # This repository's history carries no references to AI models or AI coding
 # tools: none in commit messages (co-author trailers, "Generated with" lines,
 # session links, tool or model names) and none in author or committer
-# identities. A push or pull request adding such a commit fails here. It reads
+# identities. While the owner allows Claude-authored commits (December 2026;
+# he squashes them himself later), such commits are listed in the step summary
+# instead of failing the push; strict: true fails them again. It reads
 # commit metadata only and needs no build.
 on:
   workflow_call:
@@ -27,6 +29,13 @@ on:
           other history in, not the history those merges carry. For repositories
           that merge an upstream project (the engine and fork plugin repositories),
           whose own authors and messages are not ours to police.
+        type: boolean
+        default: false
+      strict:
+        description: >-
+          Fail on such commits instead of listing them. Off while the owner allows
+          Claude-authored commits (December 2026): he squashes them himself later,
+          and the list in the step summary shows which ones.
         type: boolean
         default: false
 
@@ -47,6 +56,7 @@ jobs:
           BASE: ${{ github.event.pull_request.base.sha }}
           HEAD: ${{ github.event.pull_request.head.sha || github.sha }}
           FIRST_PARENT: ${{ inputs.first-parent }}
+          STRICT: ${{ inputs.strict }}
         run: |
           if [ -n "$BASE" ]; then range="$BASE..$HEAD"
           elif [ -n "$BEFORE" ] && [ "$BEFORE" != "0000000000000000000000000000000000000000" ] && git cat-file -e "$BEFORE" 2>/dev/null; then range="$BEFORE..$HEAD"
@@ -60,9 +70,16 @@ jobs:
           bad=$(git log $walk --format='%H%x09%an <%ae>%x09%s' "$range" | while IFS=$'\t' read -r sha who subj; do
             if git log -1 --format='%an <%ae>%n%cn <%ce>%n%B' "$sha" | grep -Eiq "$pattern"; then echo "$sha $who: $subj"; fi
           done)
-          if [ -n "$bad" ]; then
+          if [ -n "$bad" ] && [ "$STRICT" = true ]; then
             echo "These commits reference an AI model or tool, which this repository does not accept:"
             echo "$bad"
             exit 1
+          fi
+          if [ -n "$bad" ]; then
+            # Allowed for now (the owner, December 2026: Claude-authored commits are fine; he squashes them later).
+            # Listed so the squash can find them.
+            echo "::warning::$(printf '%s\n' "$bad" | wc -l) commit(s) reference an AI model or tool; allowed for now, listed in the summary for the later squash."
+            { echo "### Commits to squash later (AI model or tool references)"; echo; printf '%s\n' "$bad" | sed 's/^/- /'; } >> "$GITHUB_STEP_SUMMARY"
+            exit 0
           fi
           echo "No AI model or tool references in $range."
