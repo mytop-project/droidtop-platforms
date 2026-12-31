@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-30T06:30:37Z",
+ "generatedAt": "2026-12-31T15:02:06Z",
  "collections": {
   "engines": {
    "key": "engines",
@@ -1406,7 +1406,7 @@
   {
    "path": "players/atomiswave-io-recompiled-redream-io-recompiled-redream.json",
    "collection": "players",
-   "sha256": "d942e20615f858c168ced7925047f63cf832a998c41e59c36f520567ec3100b7"
+   "sha256": "f76f7e99f24ec9cc86ef8eebb1ec708136a66552dede6c84560bc51429a218f8"
   },
   {
    "path": "players/atomiswave-com-reicast-emulator-com-reicast-emulator.json",
@@ -1586,7 +1586,7 @@
   {
    "path": "players/gc-org-dolphinemu-dolphinemu-org-dolphinemu-dolphinemu.json",
    "collection": "players",
-   "sha256": "06f46b957eff131321c8dd1d7f06406c479daee3497408b28754f5349603bbdd"
+   "sha256": "de3042b932e83b1f12ae581c5116a2faa57c4a9b4e0f302d41a5d5fe317667e7"
   },
   {
    "path": "players/gc-org-dolphinemu-mmjr3-dolphin-mmjr3.json",
@@ -1916,7 +1916,7 @@
   {
    "path": "players/triforce-org-dolphinemu-dolphinemu-dolphin.json",
    "collection": "players",
-   "sha256": "ed44fbd09108e38ca6003eb2a4bfebfc25dd18c84161ad67a81d6955ea9e5a24"
+   "sha256": "a1d1d8a6fb263cf731b1dec19838471df2ceb9d3dba2ff8c78864693f002525d"
   },
   {
    "path": "players/virtualboy-com-simongellis-vvb-vvs.json",
@@ -1941,7 +1941,7 @@
   {
    "path": "players/wii-org-dolphinemu-dolphinemu-org-dolphinemu-dolphinemu.json",
    "collection": "players",
-   "sha256": "f90cbff393086b5e67f364bb3b8016b649da2e69f513f1d2e908da5c978d6520"
+   "sha256": "83c800c2853efae476001aa8462e00a897487537687adb0eab59c2442e705371"
   },
   {
    "path": "players/wii-org-dolphinemu-mmjr3-dolphin-mmjr3.json",
@@ -3056,7 +3056,7 @@
   {
    "path": "players/daijishou-wiiware-org-dolphinemu-dolphinemu.json",
    "collection": "players",
-   "sha256": "a7ecf9174a31330271ccbc544e2a710c290f2a0224e74181b836150e16b2ed5b"
+   "sha256": "0617e2bd80ed49fd004c63877d7283422e8479ffe35e1f2f78c9fdb2749b16ef"
   },
   {
    "path": "players/daijishou-wiiware-org-dolphinemu-dolphinemu-debug.json",
@@ -3141,7 +3141,7 @@
   {
    "path": "players/daijishou-pspminis-org-ppsspp-ppsspp.json",
    "collection": "players",
-   "sha256": "a264ed4f405df40502f3c214d2e5a864d459c320c7d803228df8fe1e63dae690"
+   "sha256": "d3af7f5fb2ef517eda7f938d239683970b0654ebcdff82a748ffe325ec461237"
   },
   {
    "path": "players/daijishou-pspminis-org-ppsspp-ppssppgold.json",
@@ -3306,7 +3306,7 @@
   {
    "path": "players/esde-consolearcade-dolphin.json",
    "collection": "players",
-   "sha256": "5fa0879ecd2d660d24c9f0c9f11c285aa0dbd94115339d51aef6d14341d7cd11"
+   "sha256": "59d7dcbeb44d4d7bbb9aeec1f81076b514dc5b88178535b2a710abc492a55d35"
   },
   {
    "path": "players/esde-cps-mame4droid-current.json",
@@ -3576,7 +3576,7 @@
   {
    "path": "players/esde-triforce-dolphin.json",
    "collection": "players",
-   "sha256": "20d0db37d0b4bef67c17919e3c62d673ccb422a2b9503934e0993c8a334259bb"
+   "sha256": "573a6f0a860b54df04f264ec26bb420d081b9416ab14584ad74065750f91fc2c"
   },
   {
    "path": "players/esde-type-x-winnative.json",

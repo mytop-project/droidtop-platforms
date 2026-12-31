@@ -9,12 +9,30 @@
   "v": 1,
   "sources": [
    {
+    "kind": "play",
+    "id": "org.ppsspp.ppsspp",
+    "official": true,
+    "channel": "stable"
+   },
+   {
+    "kind": "page",
+    "url": "https://www.ppsspp.org/download/",
+    "official": true,
+    "channel": "stable"
+   },
+   {
+    "kind": "fdroid",
+    "id": "org.ppsspp.ppsspp",
+    "official": false,
+    "channel": "stable"
+   },
+   {
     "kind": "page",
     "url": "https://www.ppsspp.org/devbuilds",
     "official": true,
     "channel": "nightly"
    }
   ],
-  "source": "hrydgard/ppsspp README.md: 'To download fresh development builds for Android, Windows and Mac, go to the /devbuilds page'"
+  "source": "https://www.ppsspp.org/download/ links to the free Play, APK and F-Droid builds; F-Droid signs its own build."
  }
 }

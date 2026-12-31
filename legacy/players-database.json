@@ -37,10 +37,11 @@
     "sources": [
      {
       "kind": "play",
-      "id": "io.recompiled.redream"
+      "id": "io.recompiled.redream",
+      "official": true
      }
     ],
-    "source": "https://play.google.com/store/apps/details?id=io.recompiled.redream. The listing loads for this exact package id (developer: Recompiled LLC); the project's own statement of where it is distributed was not read, so `official` is not set."
+    "source": "https://redream.io/ Get for Android links the developer's exact Google Play package io.recompiled.redream (Recompiled LLC)."
    }
   },
   {
@@ -759,6 +760,12 @@
     "v": 1,
     "sources": [
      {
+      "kind": "page",
+      "url": "https://dolphin-emu.org/download/",
+      "official": true,
+      "channel": "stable"
+     },
+     {
       "kind": "play",
       "id": "org.dolphinemu.dolphinemu"
      },
@@ -767,7 +774,7 @@
       "id": "org.dolphinemu.dolphinemu"
      }
     ],
-    "source": "https://play.google.com/store/apps/details?id=org.dolphinemu.dolphinemu; https://f-droid.org/en/packages/org.dolphinemu.dolphinemu/; https://github.com/dolphin-emu/dolphin. The Play listing links dolphin-emu.org; the F-Droid listing's source is github.com/dolphin-emu/dolphin (versionName 2603a). dolphin-emu.org/download is behind a browser check, so which source the project calls official is NOT confirmed; `official` is not set. No GitHub releases."
+    "source": "https://play.google.com/store/apps/details?id=org.dolphinemu.dolphinemu; https://f-droid.org/en/packages/org.dolphinemu.dolphinemu/; https://github.com/dolphin-emu/dolphin. The Play listing links dolphin-emu.org; the F-Droid listing's source is github.com/dolphin-emu/dolphin (versionName 2603a). dolphin-emu.org/download is behind a browser check, so which source the project calls official is NOT confirmed; `official` is not set. No GitHub releases.; https://dolphin-emu.org/download/ publishes Android stable releases."
    }
   },
   {
@@ -2228,6 +2235,12 @@
     "v": 1,
     "sources": [
      {
+      "kind": "page",
+      "url": "https://dolphin-emu.org/download/",
+      "official": true,
+      "channel": "stable"
+     },
+     {
       "kind": "play",
       "id": "org.dolphinemu.dolphinemu"
      },
@@ -2236,7 +2249,7 @@
       "id": "org.dolphinemu.dolphinemu"
      }
     ],
-    "source": "https://play.google.com/store/apps/details?id=org.dolphinemu.dolphinemu; https://f-droid.org/en/packages/org.dolphinemu.dolphinemu/; https://github.com/dolphin-emu/dolphin. The Play listing links dolphin-emu.org; the F-Droid listing's source is github.com/dolphin-emu/dolphin (versionName 2603a). dolphin-emu.org/download is behind a browser check, so which source the project calls official is NOT confirmed; `official` is not set. No GitHub releases."
+    "source": "https://play.google.com/store/apps/details?id=org.dolphinemu.dolphinemu; https://f-droid.org/en/packages/org.dolphinemu.dolphinemu/; https://github.com/dolphin-emu/dolphin. The Play listing links dolphin-emu.org; the F-Droid listing's source is github.com/dolphin-emu/dolphin (versionName 2603a). dolphin-emu.org/download is behind a browser check, so which source the project calls official is NOT confirmed; `official` is not set. No GitHub releases.; https://dolphin-emu.org/download/ publishes Android stable releases."
    }
   },
   {
@@ -2346,6 +2359,12 @@
     "v": 1,
     "sources": [
      {
+      "kind": "page",
+      "url": "https://dolphin-emu.org/download/",
+      "official": true,
+      "channel": "stable"
+     },
+     {
       "kind": "play",
       "id": "org.dolphinemu.dolphinemu"
      },
@@ -2354,7 +2373,7 @@
       "id": "org.dolphinemu.dolphinemu"
      }
     ],
-    "source": "https://play.google.com/store/apps/details?id=org.dolphinemu.dolphinemu; https://f-droid.org/en/packages/org.dolphinemu.dolphinemu/; https://github.com/dolphin-emu/dolphin. The Play listing links dolphin-emu.org; the F-Droid listing's source is github.com/dolphin-emu/dolphin (versionName 2603a). dolphin-emu.org/download is behind a browser check, so which source the project calls official is NOT confirmed; `official` is not set. No GitHub releases."
+    "source": "https://play.google.com/store/apps/details?id=org.dolphinemu.dolphinemu; https://f-droid.org/en/packages/org.dolphinemu.dolphinemu/; https://github.com/dolphin-emu/dolphin. The Play listing links dolphin-emu.org; the F-Droid listing's source is github.com/dolphin-emu/dolphin (versionName 2603a). dolphin-emu.org/download is behind a browser check, so which source the project calls official is NOT confirmed; `official` is not set. No GitHub releases.; https://dolphin-emu.org/download/ publishes Android stable releases."
    }
   },
   {
@@ -6486,6 +6505,12 @@
     "v": 1,
     "sources": [
      {
+      "kind": "page",
+      "url": "https://dolphin-emu.org/download/",
+      "official": true,
+      "channel": "stable"
+     },
+     {
       "kind": "play",
       "id": "org.dolphinemu.dolphinemu"
      },
@@ -6494,7 +6519,7 @@
       "id": "org.dolphinemu.dolphinemu"
      }
     ],
-    "source": "https://play.google.com/store/apps/details?id=org.dolphinemu.dolphinemu; https://f-droid.org/en/packages/org.dolphinemu.dolphinemu/; https://github.com/dolphin-emu/dolphin. The Play listing links dolphin-emu.org; the F-Droid listing's source is github.com/dolphin-emu/dolphin (versionName 2603a). dolphin-emu.org/download is behind a browser check, so which source the project calls official is NOT confirmed; `official` is not set. No GitHub releases."
+    "source": "https://play.google.com/store/apps/details?id=org.dolphinemu.dolphinemu; https://f-droid.org/en/packages/org.dolphinemu.dolphinemu/; https://github.com/dolphin-emu/dolphin. The Play listing links dolphin-emu.org; the F-Droid listing's source is github.com/dolphin-emu/dolphin (versionName 2603a). dolphin-emu.org/download is behind a browser check, so which source the project calls official is NOT confirmed; `official` is not set. No GitHub releases.; https://dolphin-emu.org/download/ publishes Android stable releases."
    }
   },
   {
@@ -6739,13 +6764,31 @@
     "v": 1,
     "sources": [
      {
+      "kind": "play",
+      "id": "org.ppsspp.ppsspp",
+      "official": true,
+      "channel": "stable"
+     },
+     {
+      "kind": "page",
+      "url": "https://www.ppsspp.org/download/",
+      "official": true,
+      "channel": "stable"
+     },
+     {
+      "kind": "fdroid",
+      "id": "org.ppsspp.ppsspp",
+      "official": false,
+      "channel": "stable"
+     },
+     {
       "kind": "page",
       "url": "https://www.ppsspp.org/devbuilds",
       "official": true,
       "channel": "nightly"
      }
     ],
-    "source": "hrydgard/ppsspp README.md: 'To download fresh development builds for Android, Windows and Mac, go to the /devbuilds page'"
+    "source": "https://www.ppsspp.org/download/ links to the free Play, APK and F-Droid builds; F-Droid signs its own build."
    }
   },
   {
@@ -7607,6 +7650,12 @@
     "v": 1,
     "sources": [
      {
+      "kind": "page",
+      "url": "https://dolphin-emu.org/download/",
+      "official": true,
+      "channel": "stable"
+     },
+     {
       "kind": "play",
       "id": "org.dolphinemu.dolphinemu"
      },
@@ -7615,7 +7664,7 @@
       "id": "org.dolphinemu.dolphinemu"
      }
     ],
-    "source": "https://play.google.com/store/apps/details?id=org.dolphinemu.dolphinemu; https://f-droid.org/en/packages/org.dolphinemu.dolphinemu/; https://github.com/dolphin-emu/dolphin. The Play listing links dolphin-emu.org; the F-Droid listing's source is github.com/dolphin-emu/dolphin (versionName 2603a). dolphin-emu.org/download is behind a browser check, so which source the project calls official is NOT confirmed; `official` is not set. No GitHub releases."
+    "source": "https://play.google.com/store/apps/details?id=org.dolphinemu.dolphinemu; https://f-droid.org/en/packages/org.dolphinemu.dolphinemu/; https://github.com/dolphin-emu/dolphin. The Play listing links dolphin-emu.org; the F-Droid listing's source is github.com/dolphin-emu/dolphin (versionName 2603a). dolphin-emu.org/download is behind a browser check, so which source the project calls official is NOT confirmed; `official` is not set. No GitHub releases.; https://dolphin-emu.org/download/ publishes Android stable releases."
    }
   },
   {
@@ -9099,6 +9148,12 @@
     "v": 1,
     "sources": [
      {
+      "kind": "page",
+      "url": "https://dolphin-emu.org/download/",
+      "official": true,
+      "channel": "stable"
+     },
+     {
       "kind": "play",
       "id": "org.dolphinemu.dolphinemu"
      },
@@ -9107,7 +9162,7 @@
       "id": "org.dolphinemu.dolphinemu"
      }
     ],
-    "source": "https://play.google.com/store/apps/details?id=org.dolphinemu.dolphinemu; https://f-droid.org/en/packages/org.dolphinemu.dolphinemu/; https://github.com/dolphin-emu/dolphin. The Play listing links dolphin-emu.org; the F-Droid listing's source is github.com/dolphin-emu/dolphin (versionName 2603a). dolphin-emu.org/download is behind a browser check, so which source the project calls official is NOT confirmed; `official` is not set. No GitHub releases."
+    "source": "https://play.google.com/store/apps/details?id=org.dolphinemu.dolphinemu; https://f-droid.org/en/packages/org.dolphinemu.dolphinemu/; https://github.com/dolphin-emu/dolphin. The Play listing links dolphin-emu.org; the F-Droid listing's source is github.com/dolphin-emu/dolphin (versionName 2603a). dolphin-emu.org/download is behind a browser check, so which source the project calls official is NOT confirmed; `official` is not set. No GitHub releases.; https://dolphin-emu.org/download/ publishes Android stable releases."
    }
   },
   {
