@@ -8,6 +8,8 @@ under Unreleased.
 ## [Unreleased]
 
 ### Fixed
+- Emulators and BIOS sets now reach the system they belong to: droidtop offers a player or a BIOS set only for its exact system id, and 37 player rows and 48 BIOS sets used another frontend's id. Ten Batocera BIOS sets (GameCube, Lynx, Amiga, CDTV, BBC Micro, CD-i, Astrocade, Dragon, Oric, TRS-80) and 19 Daijishō player rows (3DS, WonderSwan, WonderSwan Color, Master System, TurboGrafx-CD, Jaguar, Jaguar CD, Lynx) moved to the platform id; 17 Daijishō rows that repeated an existing DS, PSP, SNES or Wii row were removed. What still has no platform is listed, with the reason, in tracker #1027.
+- The Xbox 360 platform no longer lists an empty file extension, which made every extensionless file an Xbox 360 game; the generator now refuses an empty extension.
 - The stable Flycast rows (Dreamcast, NAOMI, NAOMI 2, Atomiswave) are labelled "Flycast (Standalone)" and carry the documented minimum Android API 21 (Android 5.0+) from the pinned v2.7 source (`build.gradle.kts` lines 21-22); the pinned README lists Dreamcast, Naomi, Naomi 2 and Atomiswave as supported. NAOMI 2 gains a recommendation. This is a minimum for the release, not a title or device guarantee.
 - The droidtop plugin index lists every release with its manifest's `contractVersion` (1 when it declares none), an
   old one included: droidtop says on the row when it cannot run it (Droidtop/tracker#932, owner 2026-11-12).
