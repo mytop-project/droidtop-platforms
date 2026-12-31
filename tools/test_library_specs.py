@@ -577,3 +577,58 @@ class CompatRulesTests(unittest.TestCase):
     def test_invalid_compat_fails(self):
         self.repo.put({"compat.toml": "[protocols.windowcast\n"}, "work-1")
         self.assertEqual(ls.rules(self.lib, "", "")[0], 1)
+
+
+C_HEADER = """#ifndef ONII_X_H
+#define ONII_X_H
+#include <stdint.h>
+// Success.
+#define ONII_X_OK 0
+typedef struct OniiXThing OniiXThing;
+typedef struct {
+  uint8_t peer[32];
+  uint8_t mode;
+} OniiXHello;
+#ifdef __cplusplus
+extern "C" {
+#endif
+// Frees it.
+void onii_x_free(OniiXThing *thing);
+int32_t onii_x_sign(const OniiXThing *thing,
+                    const uint8_t *message,
+                    size_t len);
+#ifdef __cplusplus
+}  // extern "C"
+#endif
+#endif  /* ONII_X_H */
+"""
+
+
+class CInterfaceTests(unittest.TestCase):
+    def test_header_declarations(self):
+        d = ls.parse_c_header(C_HEADER)
+        self.assertEqual(set(d), {"ONII_X_OK", "OniiXThing", "OniiXHello", "onii_x_free", "onii_x_sign"})
+        self.assertEqual(d["onii_x_sign"], "int32_t onii_x_sign(const OniiXThing *thing, const uint8_t *message, size_t len);")
+
+    def test_changes(self):
+        grown = C_HEADER.replace("#ifdef __cplusplus\n}", "int32_t onii_x_new(void);\n#ifdef __cplusplus\n}")
+        changes = ls.diff_c("abi/x.h", C_HEADER, grown)
+        self.assertEqual([(c.type_name, c.breaking) for c in changes], [("onii_x_new", False)])
+        changed = C_HEADER.replace("size_t len);", "uint32_t len);")
+        self.assertEqual([(c.type_name, c.breaking) for c in ls.diff_c("abi/x.h", C_HEADER, changed)],
+                         [("onii_x_sign", True)])
+        moved = C_HEADER.replace("  uint8_t mode;\n", "  uint16_t mode;\n")
+        self.assertTrue(all(c.breaking for c in ls.diff_c("abi/x.h", C_HEADER, moved)))
+        self.assertEqual([(c.type_name, c.breaking) for c in ls.diff_c("abi/x.symbols", "a\nb\n", "a\nc\n")],
+                         [("b", True), ("c", False)])
+
+    def test_rules_need_a_breaking_version_for_a_removed_function(self):
+        with tempfile.TemporaryDirectory() as d:
+            repo = Repo(d)
+            repo.put({"Cargo.toml": '[workspace.package]\nversion = "0.41.0"\n', "abi/x.h": C_HEADER,
+                      "abi/x.symbols": "onii_x_free\nonii_x_sign\n"}, "v0.41.0")
+            repo.put({"abi/x.symbols": "onii_x_free\n"}, "work-1")
+            self.assertEqual(ls.rules(d, "", "")[0], 1)
+            repo.put({"Cargo.toml": '[workspace.package]\nversion = "0.42.0"\n'}, "work-2")
+            self.assertEqual(ls.rules(d, "", "")[0], 0)
+            self.assertEqual(ls.format_of("abi/x.h"), "C interface")

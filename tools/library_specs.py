@@ -46,6 +46,11 @@ SOURCE_SUFFIXES = (".kt", ".kts", ".java", ".aidl", ".rs")
 RUST_SUFFIX = ".public-api.txt"
 
 
+def is_c_spec(n):
+    """A shared library's C interface (mytop-project/tracker#1035, 7.2): abi/<lib>.h and abi/<lib>.symbols."""
+    return "/abi/" in f"/{n}" and (n.endswith(".h") or n.endswith(".symbols"))
+
+
 def git(library, *args):
     return subprocess.run(["git", "-C", library, *args], check=True, capture_output=True, text=True).stdout
 
@@ -53,7 +58,7 @@ def git(library, *args):
 def spec_files(library, rev):
     names = git(library, "ls-tree", "-r", "--name-only", rev).splitlines()
     return [n for n in names if (n.endswith(".api") and "/api/" in f"/{n}") or n.endswith(".aidl")
-            or (n.endswith(RUST_SUFFIX) and "/api/" in f"/{n}")]
+            or (n.endswith(RUST_SUFFIX) and "/api/" in f"/{n}") or is_c_spec(n)]
 
 
 def read(library, rev, path):
@@ -320,6 +325,48 @@ def diff_rust(path, old_text, new_text):
     return changes
 
 
+# --- C interfaces (shared libraries, mytop-project/tracker#1035) ------------------------------------------------
+
+def parse_c_header(text):
+    """A cbindgen header's declarations: function prototypes, typedef'd structs and #define constants, each
+    normalised to one line. -> {name: declaration}"""
+    text = re.sub(r"/\*.*?\*/", " ", text, flags=re.S)
+    text = re.sub(r"//[^\n]*", " ", text)
+    decls = {}
+    for m in re.finditer(r"^#define\s+(\w+)\s+(.+)$", text, re.M):
+        if not m.group(1).endswith("_H"):
+            decls[m.group(1)] = f"#define {m.group(1)} {m.group(2).strip()}"
+    body = re.sub(r"^#.*$", " ", text, flags=re.M)
+    body = re.sub(r'extern\s+"C"\s*\{|^\s*\}\s*$', " ", body, flags=re.M)
+    for m in re.finditer(r"typedef\s+struct\s*(\w*)\s*(\{.*?\})?\s*(\w+)\s*;", body, re.S):
+        decls[m.group(3)] = " ".join(f"typedef struct {m.group(1)} {m.group(2) or ''} {m.group(3)};".split())
+    body = re.sub(r"typedef\s+struct\s*\w*\s*(\{.*?\})?\s*\w+\s*;", " ", body, flags=re.S)
+    for stmt in body.split(";"):
+        m = re.search(r"(\w+)\s*\(", stmt)
+        if m:
+            decls[m.group(1)] = " ".join(stmt.split()) + ";"
+    return decls
+
+
+def diff_c(path, old_text, new_text):
+    if path.endswith(".symbols"):
+        old = {line.strip(): line.strip() for line in old_text.splitlines() if line.strip()}
+        new = {line.strip(): line.strip() for line in new_text.splitlines() if line.strip()}
+        what = "exported symbol"
+    else:
+        old, new = parse_c_header(old_text), parse_c_header(new_text)
+        what = "C declaration"
+    changes = []
+    for name in sorted(old):
+        if name not in new:
+            changes.append(Change(name, True, f"{what} removed: {name}", spec=path))
+        elif old[name] != new[name]:
+            changes.append(Change(name, True, f"{what} changed: {old[name]} -> {new[name]}", spec=path))
+    for name in sorted(new.keys() - old.keys()):
+        changes.append(Change(name, False, f"{what} added: {name}", spec=path))
+    return changes
+
+
 def diff(library, from_rev, to_rev):
     old_files, new_files = set(spec_files(library, from_rev)), set(spec_files(library, to_rev))
     changes = []
@@ -328,7 +375,8 @@ def diff(library, from_rev, to_rev):
         new_text = read(library, to_rev, path) if path in new_files else ""
         if old_text == new_text:
             continue
-        kind = diff_aidl if path.endswith(".aidl") else diff_rust if path.endswith(RUST_SUFFIX) else diff_api
+        kind = (diff_c if is_c_spec(path) else diff_aidl if path.endswith(".aidl")
+                else diff_rust if path.endswith(RUST_SUFFIX) else diff_api)
         changes += kind(path, old_text, new_text)
     return changes
 
@@ -478,8 +526,8 @@ def judge(changes, files):
 
 # --- What a revision publishes, and the version rule -------------------------------------------------------------
 
-FORMATS = {"Kotlin API dump": lambda n: n.endswith(".api"), "AIDL": lambda n: n.endswith(".aidl"),
-           "Rust API listing": lambda n: n.endswith(RUST_SUFFIX)}
+FORMATS = {"C interface": is_c_spec, "Kotlin API dump": lambda n: n.endswith(".api"),
+           "AIDL": lambda n: n.endswith(".aidl"), "Rust API listing": lambda n: n.endswith(RUST_SUFFIX)}
 
 
 def format_of(path):
