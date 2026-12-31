@@ -40,6 +40,11 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 LEGACY_DIR = ROOT / "legacy"
 INDEX_PATH = ROOT / "index.json"
 SCHEMA_VERSION = 1
+INDEX_V2 = "index/v2.json"
+INDEX_V2_DIR = "index/v2"
+BUNDLE_DIR = "bundles"
+# Files build.py owns in full: anything else in these folders is stale.
+OWNED_DIRS = (INDEX_V2_DIR, BUNDLE_DIR)
 
 # name -> how the collection composes back into a monolithic document.
 #   key      the document's array/object field
@@ -94,12 +99,16 @@ COLLECTIONS = {
         "form": "object",
         "idField": "id",
         "legacy": None,
+        # Not in the schema 1 index.json, which old app builds download whole (index/v2.json has it).
+        "indexV1": False,
     },
     "systems": {
         "key": "systems",
         "form": "object",
         "idField": "systemId",
         "legacy": None,
+        # Not in the schema 1 index.json, which old app builds download whole (index/v2.json has it).
+        "indexV1": False,
     },
 }
 
@@ -515,10 +524,36 @@ def validate(collections, unresolved=None):
         problems.extend(path + ": " + p for p in references.system_runner_problems(system, emulator_ids))
         if system_id not in platform_ids:
             problems.append(path + ": systemId " + system_id + " is no platform's id")
+    for name, (_, items) in collections.items():
+        for _, path, text, document in items:
+            if text != dump(document):
+                # The schema 2 bundle carries documents, and a client hashes dump(document) to compare it with the
+                # manifest, so a file must be exactly that text.
+                problems.append(path + ": not in the repository's JSON style; run generator/build.py's dump on it")
     problems.extend(references.package_problems(collections["players"][1]))
     problems.extend(references.reference_problems(collections, unresolved))
     if problems:
         raise SystemExit("\n".join(problems))
+
+
+def index_v2_entry(name, entry, items):
+    """Schema 2 (docs/FORMAT.md "The index"): one collection's root entry, and its manifest and bundle by path, so
+    an app fetches only the collections it reads and, within one, only the files that changed."""
+    manifest = dump({"collection": name, "version": entry["version"], "meta": entry["meta"],
+                     "files": [[item_id, sha256(text)] for item_id, _, text, _ in items]})
+    bundle = dump({"collection": name, "version": entry["version"], "meta": entry["meta"],
+                   "items": [document for _, _, _, document in items]})
+    manifest_path = INDEX_V2_DIR + "/" + name + ".json"
+    bundle_path = BUNDLE_DIR + "/" + name + ".json"
+    # The root stays small: meta is in the manifest and the bundle, which the digest and sha256 cover.
+    root = {k: v for k, v in entry.items() if k not in ("legacy", "meta")}
+    root.update({
+        "count": len(items),
+        "digest": sha256(manifest),
+        "manifest": manifest_path,
+        "bundle": {"path": bundle_path, "sha256": sha256(bundle), "bytes": len(bundle.encode("utf-8"))},
+    })
+    return root, {manifest_path: manifest, bundle_path: bundle}
 
 
 def generate():
@@ -528,6 +563,7 @@ def generate():
     files = []
     outputs = {}
     index_collections = {}
+    v2_collections = {}
     for name, spec in COLLECTIONS.items():
         meta, items = collections[name]
         entry = {
@@ -540,28 +576,35 @@ def generate():
             entry["idField"] = spec["idField"]
         if spec["legacy"]:
             entry["legacy"] = spec["legacy"]
-        index_collections[name] = entry
-        for _, path, text, _ in items:
-            files.append({"path": path, "collection": name, "sha256": sha256(text)})
+        if spec.get("indexV1", True):
+            index_collections[name] = entry
+            for _, path, text, _ in items:
+                files.append({"path": path, "collection": name, "sha256": sha256(text)})
         if spec["legacy"]:
             composed = dump(compose(name, meta, items))
             outputs["legacy/" + spec["legacy"]] = composed
             if spec.get("rootCopy", True):
                 outputs[spec["legacy"]] = composed
 
+        v2, v2_outputs = index_v2_entry(name, entry, items)
+        outputs.update(v2_outputs)
+        v2_collections[name] = v2
+
+    generated_at = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     outputs["index.json"] = dump(
         {
             "schemaVersion": SCHEMA_VERSION,
-            "generatedAt": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+            "generatedAt": generated_at,
             "collections": index_collections,
             "files": files,
         }
     )
+    outputs[INDEX_V2] = dump({"schemaVersion": 2, "generatedAt": generated_at, "collections": v2_collections})
     return outputs
 
 
 def normalized(text):
-    """index.json's timestamp is the only part that legitimately changes every run."""
+    """The indexes' timestamp is the only part that legitimately changes every run."""
     document = json.loads(text)
     if isinstance(document, dict):
         document.pop("generatedAt", None)
@@ -582,7 +625,7 @@ def main():
         current = path.read_text(encoding="utf-8") if path.is_file() else None
         same = current == text or (
             current is not None
-            and relative == "index.json"
+            and relative in ("index.json", INDEX_V2)
             and normalized(current) == normalized(text)
         )
         if same:
@@ -592,6 +635,15 @@ def main():
         else:
             path.parent.mkdir(parents=True, exist_ok=True)
             path.write_text(text, encoding="utf-8")
+
+    for directory in OWNED_DIRS:
+        for path in sorted((ROOT / directory).glob("*.json")) if (ROOT / directory).is_dir() else []:
+            relative = path.relative_to(ROOT).as_posix()
+            if relative not in outputs:
+                if args.check:
+                    stale.append(relative + " (no longer generated)")
+                else:
+                    path.unlink()
 
     if args.check and stale:
         print("Generated files are stale; run generator/build.py:", file=sys.stderr)

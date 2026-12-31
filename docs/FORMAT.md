@@ -279,3 +279,47 @@ The generator refuses a runner whose emulator `emulators/` lacks, an OS outside 
 command, a core nor a Batocera provider, a command without `es-de` or a provider without `batocera` in `sources`, and
 a `systemId` that is no platform's id. On Android, droidtop still launches from `players/`; `systems/` is the map other
 apps read.
+
+## The index
+
+`index/v2.json` is what an app fetches first (mytop-project/tracker#1032). It is a few KB and names every
+collection:
+
+```json
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-31T16:17:00Z",
+  "collections": {
+    "platforms": {
+      "key": "platforms", "form": "array", "version": 1, "count": 274,
+      "digest": "<sha256 of index/v2/platforms.json>",
+      "manifest": "index/v2/platforms.json",
+      "bundle": {"path": "bundles/platforms.json", "sha256": "<sha256>", "bytes": 59371}
+    }
+  }
+}
+```
+
+- `index/v2/<collection>.json`, the manifest: `{collection, version, meta, files: [[id, sha256], ...]}` in the
+  collection's order. A row's file is `<collection>/<id>.json`, and its SHA-256 is of that file's bytes.
+- `bundles/<collection>.json`: `{collection, version, meta, items: [...]}`, every row in order, for a first download
+  in one request. Every tree file is exactly `json.dumps(row, indent=1, ensure_ascii=False) + "\n"` (build.py refuses
+  anything else), so a client that takes a row from a bundle can hash that text and compare it with the manifest.
+- `form`, `idField`, `key`, `version` and `meta` mean what they mean in schema 1; `meta` is in the manifest and the
+  bundle, not the root.
+
+How an app updates, for the collections it reads and no others:
+
+1. Fetch `index/v2.json`.
+2. A collection whose `digest` is the one it stored needs nothing more.
+3. With no stored copy, fetch the bundle and check its `sha256`.
+4. Otherwise fetch the manifest (its SHA-256 must be `digest`), fetch the new or changed rows (each checked against
+   the manifest), and drop removed ids. When more than half changed, fetch the bundle instead.
+5. Validate the rebuilt collection with the app's own parser, then replace the stored copy whole. Any mismatch or
+   failure keeps the stored copy.
+
+A collection the app does not know is ignored; a `version` it does not parse is skipped and its stored copy kept.
+`tools/platform_index.py` implements this and is tested against this repository's generated files.
+
+`index.json` (schema 1) stays for app builds that already read it: it lists the files of engines, platforms,
+players, bios, hardware and controllers only, and no later collection is added to it.

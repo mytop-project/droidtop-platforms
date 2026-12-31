@@ -1,0 +1,5310 @@
+{
+ "collection": "emulators",
+ "version": 1,
+ "meta": {
+  "source": "ES-DE es_find_rules.xml, linux/windows/macos/android (MIT) at 6cfa6f8d830fe913e30112e9041d62bb185d4741; Batocera emulator names (GPL) at 96f4540bf5769d64351af38d08671fc1d46ca210 -- regenerate with generator/from_runners.py"
+ },
+ "items": [
+  {
+   "id": "2600-emu",
+   "name": "2600.emu",
+   "find": {
+    "android": {
+     "androidpackage": [
+      "com.explusalpha.A2600Emu/com.imagine.BaseActivity"
+     ]
+    }
+   }
+  },
+  {
+   "id": "3dsen",
+   "name": "3dSen",
+   "find": {
+    "linux": {
+     "staticpath": [
+      "~/Applications/3dSen/3dSen.exe",
+      "~/.local/share/applications/3dSen/3dSen.exe",
+      "~/.local/bin/3dSen/3dSen.exe",
+      "~/bin/3dSen/3dSen.exe"
+     ]
+    },
+    "windows": {
+     "systempath": [
+      "3dSen.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\3dSen\\3dSen.exe",
+      "%ESPATH%\\..\\Emulators\\3dSen\\3dSen.exe"
+     ]
+    },
+    "macos": {
+     "staticpath": [
+      "/Applications/3dSen.app/Contents/MacOS/3dSen"
+     ]
+    }
+   }
+  },
+  {
+   "id": "3dsen-windows",
+   "name": "3dSen (Wine)",
+   "find": {
+    "linux": {
+     "staticpath": [
+      "~/Applications/3dSen/3dSen.exe",
+      "~/.local/share/applications/3dSen/3dSen.exe",
+      "~/.local/bin/3dSen/3dSen.exe",
+      "~/bin/3dSen/3dSen.exe"
+     ]
+    }
+   }
+  },
+  {
+   "id": "a7800",
+   "name": "A7800",
+   "find": {
+    "linux": {
+     "staticpath": [
+      "~/Applications/a7800-linux/a7800",
+      "~/.local/share/applications/a7800-linux/a7800",
+      "~/.local/bin/a7800-linux/a7800",
+      "~/bin/a7800-linux/a7800"
+     ]
+    },
+    "windows": {
+     "systempath": [
+      "a7800.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\a7800\\a7800.exe",
+      "%ESPATH%\\..\\Emulators\\a7800\\a7800.exe"
+     ]
+    }
+   }
+  },
+  {
+   "id": "ace-dl",
+   "name": "ACE-DL",
+   "find": {
+    "linux": {
+     "systempath": [
+      "AceDL"
+     ],
+     "staticpath": [
+      "~/Applications/AceDL/AceDL",
+      "~/.local/share/applications/AceDL/AceDL",
+      "~/.local/bin/AceDL/AceDL",
+      "~/bin/AceDL/AceDL"
+     ]
+    },
+    "windows": {
+     "systempath": [
+      "AceDL.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\AceDL\\AceDL.exe",
+      "%ESPATH%\\..\\Emulators\\AceDL\\AceDL.exe"
+     ]
+    },
+    "macos": {
+     "staticpath": [
+      "/Applications/AceDL.app/Contents/MacOS/AceDL"
+     ]
+    }
+   }
+  },
+  {
+   "id": "advancemame",
+   "name": "AdvanceMAME",
+   "find": {
+    "linux": {
+     "systempath": [
+      "advmame"
+     ],
+     "staticpath": [
+      "~/Applications/advancemame/advmame",
+      "~/.local/share/applications/advancemame/advmame",
+      "~/.local/bin/advancemame/advmame",
+      "~/bin/advancemame/advmame"
+     ]
+    },
+    "windows": {
+     "systempath": [
+      "advmame.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\AdvanceMAME\\advmame.exe",
+      "%ESPATH%\\..\\Emulators\\AdvanceMAME\\advmame.exe"
+     ]
+    }
+   }
+  },
+  {
+   "id": "aethersx2",
+   "name": "AetherSX2",
+   "find": {
+    "macos": {
+     "staticpath": [
+      "/Applications/AetherSX2.app/Contents/MacOS/AetherSX2"
+     ]
+    }
+   }
+  },
+  {
+   "id": "altirra",
+   "name": "Altirra",
+   "find": {
+    "windows": {
+     "systempath": [
+      "Altirra64.exe",
+      "Altirra.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\Altirra\\Altirra64.exe",
+      "%ESPATH%\\Emulators\\Altirra\\Altirra.exe",
+      "%ESPATH%\\..\\Emulators\\Altirra\\Altirra64.exe",
+      "%ESPATH%\\..\\Emulators\\Altirra\\Altirra.exe"
+     ]
+    }
+   }
+  },
+  {
+   "id": "amiberry",
+   "name": "Amiberry",
+   "find": {
+    "linux": {
+     "systempath": [
+      "amiberry",
+      "com.blitterstudio.amiberry"
+     ],
+     "staticpath": [
+      "~/Applications/amiberry/amiberry",
+      "~/.local/share/applications/amiberry/amiberry",
+      "~/.local/bin/amiberry/amiberry",
+      "~/bin/amiberry/amiberry",
+      "/var/lib/flatpak/exports/bin/com.blitterstudio.amiberry",
+      "~/.local/share/flatpak/exports/bin/com.blitterstudio.amiberry"
+     ]
+    },
+    "windows": {
+     "winregistryvalue": [
+      "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\amiberry_is1\\InstallLocation|Amiberry.exe"
+     ],
+     "systempath": [
+      "Amiberry.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\amiberry\\Amiberry.exe",
+      "%ESPATH%\\..\\Emulators\\amiberry\\Amiberry.exe"
+     ]
+    },
+    "macos": {
+     "staticpath": [
+      "/Applications/Amiberry.app/Contents/MacOS/Amiberry"
+     ]
+    }
+   }
+  },
+  {
+   "id": "applewin",
+   "name": "AppleWin",
+   "find": {
+    "windows": {
+     "systempath": [
+      "AppleWin.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\AppleWin\\AppleWin.exe",
+      "%ESPATH%\\..\\Emulators\\AppleWin\\AppleWin.exe"
+     ]
+    }
+   }
+  },
+  {
+   "id": "aps3e",
+   "name": "aPS3e Game Serial",
+   "find": {
+    "android": {
+     "androidpackage": [
+      "aenu.aps3e.premium/aenu.aps3e.EmulatorActivity",
+      "aenu.aps3e/aenu.aps3e.EmulatorActivity"
+     ]
+    }
+   }
+  },
+  {
+   "id": "arcadeduck",
+   "name": "ArcadeDuck",
+   "find": {
+    "windows": {
+     "systempath": [
+      "ArcadeDuck.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\ArcadeDuck\\ArcadeDuck.exe",
+      "%ESPATH%\\..\\Emulators\\ArcadeDuck\\ArcadeDuck.exe"
+     ]
+    }
+   }
+  },
+  {
+   "id": "arcadeflashweb",
+   "name": "ArcadeFlashWeb",
+   "find": {
+    "windows": {
+     "systempath": [
+      "ArcadeFlashWeb.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\ArcadeFlashWeb\\ArcadeFlashWeb.exe",
+      "%ESPATH%\\..\\Emulators\\ArcadeFlashWeb\\ArcadeFlashWeb.exe"
+     ]
+    }
+   }
+  },
+  {
+   "id": "ares",
+   "name": "ares",
+   "find": {
+    "linux": {
+     "systempath": [
+      "ares",
+      "dev.ares.ares"
+     ],
+     "staticpath": [
+      "~/Applications/ares*.AppImage",
+      "~/AppImages/ares*.AppImage",
+      "~/.local/share/applications/ares*.AppImage",
+      "~/.local/bin/ares*.AppImage",
+      "~/bin/ares*.AppImage",
+      "/var/lib/flatpak/exports/bin/dev.ares.ares",
+      "~/.local/share/flatpak/exports/bin/dev.ares.ares"
+     ]
+    },
+    "windows": {
+     "systempath": [
+      "ares.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\ares\\ares.exe",
+      "%ESPATH%\\..\\Emulators\\ares\\ares.exe"
+     ]
+    },
+    "macos": {
+     "staticpath": [
+      "/Applications/ares.app/Contents/MacOS/ares"
+     ]
+    }
+   }
+  },
+  {
+   "id": "armsx1",
+   "name": "ARMSX1",
+   "find": {
+    "android": {
+     "androidpackage": [
+      "com.nanodata.armsx/com.armsx2.Main"
+     ]
+    }
+   }
+  },
+  {
+   "id": "armsx2",
+   "name": "ARMSX2",
+   "find": {
+    "macos": {
+     "staticpath": [
+      "/Applications/ARMSX2.app/Contents/MacOS/ARMSX2"
+     ]
+    },
+    "android": {
+     "androidpackage": [
+      "come.nanodata.armsx2/com.armsx2.MainActivity",
+      "com.armsx2/.MainActivity",
+      "com.armsx2.nightly/com.armsx2.MainActivity",
+      "come.nanodata.armsx2/kr.co.iefriends.pcsx2.MainActivity",
+      "come.nanodata.armsx2.debug/kr.co.iefriends.pcsx2.MainActivity"
+     ]
+    }
+   }
+  },
+  {
+   "id": "armsx3",
+   "name": "ARMSX3 Game Serial",
+   "find": {
+    "android": {
+     "androidpackage": [
+      "com.armsx3/com.armsx2.Main"
+     ]
+    }
+   }
+  },
+  {
+   "id": "atari800",
+   "name": "Atari800",
+   "find": {
+    "linux": {
+     "systempath": [
+      "atari800",
+      "atari800-jz.atari800"
+     ]
+    },
+    "windows": {
+     "systempath": [
+      "atari800.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\atari800\\atari800.exe",
+      "%ESPATH%\\..\\Emulators\\atari800\\atari800.exe"
+     ]
+    },
+    "macos": {
+     "staticpath": [
+      "/opt/homebrew/bin/atari800",
+      "/usr/local/bin/atari800"
+     ]
+    }
+   }
+  },
+  {
+   "id": "ax360e",
+   "name": "aX360e",
+   "find": {
+    "android": {
+     "androidpackage": [
+      "aenu.ax360e/aenu.ax360e.EmulatorActivity",
+      "aenu.ax360e.free/aenu.ax360e.EmulatorActivity"
+     ]
+    }
+   }
+  },
+  {
+   "id": "azahar",
+   "name": "Azahar",
+   "find": {
+    "linux": {
+     "systempath": [
+      "azahar",
+      "org.azahar_emu.Azahar"
+     ],
+     "staticpath": [
+      "~/Applications/azahar*.AppImage",
+      "~/AppImages/azahar*.AppImage",
+      "~/.local/share/applications/azahar*.AppImage",
+      "~/.local/bin/azahar*.AppImage",
+      "~/bin/azahar*.AppImage",
+      "~/Applications/Azahar-Enhanced*.AppImage",
+      "~/AppImages/Azahar-Enhanced*.AppImage",
+      "~/.local/share/applications/Azahar-Enhanced*.AppImage",
+      "~/.local/bin/Azahar-Enhanced*.AppImage",
+      "~/bin/Azahar-Enhanced*.AppImage",
+      "/var/lib/flatpak/exports/bin/org.azahar_emu.Azahar",
+      "~/.local/share/flatpak/exports/bin/org.azahar_emu.Azahar"
+     ]
+    },
+    "windows": {
+     "systempath": [
+      "azahar.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\azahar\\azahar.exe",
+      "%ESPATH%\\..\\Emulators\\azahar\\azahar.exe"
+     ]
+    },
+    "macos": {
+     "staticpath": [
+      "/Applications/azahar.app/Contents/MacOS/azahar"
+     ]
+    },
+    "android": {
+     "androidpackage": [
+      "org.azahar_emu.azahar/org.citra.citra_emu.activities.EmulationActivity",
+      "io.github.lime3ds.android/org.citra.citra_emu.activities.EmulationActivity"
+     ]
+    }
+   }
+  },
+  {
+   "id": "azaharplus",
+   "name": "AzaharPlus",
+   "find": {
+    "linux": {
+     "staticpath": [
+      "~/Applications/azaharplus*.AppImage",
+      "~/AppImages/azaharplus*.AppImage",
+      "~/.local/share/applications/azaharplus*.AppImage",
+      "~/.local/bin/azaharplus*.AppImage",
+      "~/bin/azaharplus*.AppImage"
+     ]
+    },
+    "windows": {
+     "systempath": [
+      "azaharplus.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\azaharplus\\azaharplus.exe",
+      "%ESPATH%\\..\\Emulators\\azaharplus\\azaharplus.exe"
+     ]
+    },
+    "android": {
+     "androidpackage": [
+      "io.github.azaharplus.android/org.citra.citra_emu.activities.EmulationActivity"
+     ]
+    }
+   }
+  },
+  {
+   "id": "bachatas4",
+   "name": "BachataS4",
+   "find": {
+    "android": {
+     "androidpackage": [
+      "com.bachatas4.android/.DirectLaunchActivity",
+      "com.bachatas4.android.github/com.bachatas4.android.DirectLaunchActivity"
+     ]
+    }
+   }
+  },
+  {
+   "id": "basiliskii",
+   "name": "Basilisk II",
+   "find": {
+    "linux": {
+     "systempath": [
+      "BasiliskII",
+      "net.cebix.basilisk"
+     ],
+     "staticpath": [
+      "~/Applications/BasiliskII*.AppImage",
+      "~/AppImages/BasiliskII*.AppImage",
+      "~/.local/share/applications/BasiliskII*.AppImage",
+      "~/.local/bin/BasiliskII*.AppImage",
+      "~/bin/BasiliskII*.AppImage",
+      "/var/lib/flatpak/exports/bin/net.cebix.basilisk",
+      "~/.local/share/flatpak/exports/bin/net.cebix.basilisk"
+     ]
+    },
+    "windows": {
+     "systempath": [
+      "BasiliskII.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\BasiliskII\\BasiliskII.exe",
+      "%ESPATH%\\..\\Emulators\\BasiliskII\\BasiliskII.exe"
+     ]
+    },
+    "macos": {
+     "staticpath": [
+      "/Applications/BasiliskII.app/Contents/MacOS/BasiliskII"
+     ]
+    }
+   }
+  },
+  {
+   "id": "beebem",
+   "name": "BeebEm",
+   "find": {
+    "windows": {
+     "systempath": [
+      "BeebEm.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\BeebEm\\BeebEm.exe",
+      "%ESPATH%\\..\\Emulators\\BeebEm\\BeebEm.exe"
+     ]
+    }
+   }
+  },
+  {
+   "id": "bigpemu",
+   "name": "BigPEmu",
+   "find": {
+    "linux": {
+     "systempath": [
+      "bigpemu",
+      "com.richwhitehouse.BigPEmu"
+     ],
+     "staticpath": [
+      "~/Applications/bigpemu/bigpemu",
+      "~/.local/share/applications/bigpemu/bigpemu",
+      "~/.local/bin/bigpemu/bigpemu",
+      "~/bin/bigpemu/bigpemu",
+      "/var/lib/flatpak/exports/bin/com.richwhitehouse.BigPEmu",
+      "~/.local/share/flatpak/exports/bin/com.richwhitehouse.BigPEmu"
+     ]
+    },
+    "windows": {
+     "systempath": [
+      "BigPEmu.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\BigPEmu\\BigPEmu.exe",
+      "%ESPATH%\\..\\Emulators\\BigPEmu\\BigPEmu.exe"
+     ]
+    }
+   }
+  },
+  {
+   "id": "bigpemu-windows",
+   "name": "BigPEmu (Wine)",
+   "find": {
+    "linux": {
+     "staticpath": [
+      "~/Applications/BigPEmu/BigPEmu.exe",
+      "~/.local/share/applications/BigPEmu/BigPEmu.exe",
+      "~/.local/bin/BigPEmu/BigPEmu.exe",
+      "~/bin/BigPEmu/BigPEmu.exe"
+     ]
+    }
+   }
+  },
+  {
+   "id": "blastem",
+   "name": "BlastEm",
+   "find": {
+    "linux": {
+     "systempath": [
+      "blastem",
+      "com.retrodev.blastem"
+     ],
+     "staticpath": [
+      "~/Applications/blastem/blastem",
+      "~/.local/share/applications/blastem/blastem",
+      "~/.local/bin/blastem/blastem",
+      "~/bin/blastem/blastem",
+      "/var/lib/flatpak/exports/bin/com.retrodev.blastem",
+      "~/.local/share/flatpak/exports/bin/com.retrodev.blastem"
+     ]
+    },
+    "windows": {
+     "systempath": [
+      "blastem.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\blastem\\blastem.exe",
+      "%ESPATH%\\..\\Emulators\\blastem\\blastem.exe"
+     ]
+    },
+    "macos": {
+     "staticpath": [
+      "/opt/homebrew/bin/blastem",
+      "/usr/local/bin/blastem"
+     ]
+    }
+   }
+  },
+  {
+   "id": "bsnes",
+   "name": "bsnes",
+   "find": {
+    "linux": {
+     "systempath": [
+      "bsnes",
+      "dev.bsnes.bsnes"
+     ],
+     "staticpath": [
+      "/var/lib/flatpak/exports/bin/dev.bsnes.bsnes",
+      "~/.local/share/flatpak/exports/bin/dev.bsnes.bsnes"
+     ]
+    },
+    "windows": {
+     "systempath": [
+      "bsnes.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\bsnes\\bsnes.exe",
+      "%ESPATH%\\..\\Emulators\\bsnes\\bsnes.exe"
+     ]
+    }
+   }
+  },
+  {
+   "id": "c64-emu",
+   "name": "C64.emu",
+   "find": {
+    "android": {
+     "androidpackage": [
+      "com.explusalpha.C64Emu/com.imagine.BaseActivity"
+     ]
+    }
+   }
+  },
+  {
+   "id": "cemu",
+   "name": "Cemu",
+   "find": {
+    "linux": {
+     "systempath": [
+      "cemu",
+      "Cemu",
+      "info.cemu.Cemu"
+     ],
+     "staticpath": [
+      "~/Applications/Cemu*.AppImage",
+      "~/AppImages/Cemu*.AppImage",
+      "~/.local/share/applications/Cemu*.AppImage",
+      "~/.local/bin/Cemu*.AppImage",
+      "~/bin/Cemu*.AppImage",
+      "~/Applications/Cemu/Cemu",
+      "~/.local/share/applications/Cemu/Cemu",
+      "~/.local/bin/Cemu/Cemu",
+      "~/bin/Cemu/Cemu",
+      "/var/lib/flatpak/exports/bin/info.cemu.Cemu",
+      "~/.local/share/flatpak/exports/bin/info.cemu.Cemu"
+     ]
+    },
+    "windows": {
+     "systempath": [
+      "Cemu.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\cemu\\Cemu.exe",
+      "%ESPATH%\\..\\Emulators\\cemu\\Cemu.exe"
+     ]
+    },
+    "macos": {
+     "staticpath": [
+      "/Applications/Cemu.app/Contents/MacOS/Cemu"
+     ]
+    },
+    "android": {
+     "androidpackage": [
+      "info.cemu.cemu/info.cemu.cemu.emulation.EmulationActivity",
+      "info.cemu.Cemu/info.cemu.Cemu.emulation.EmulationActivity"
+     ]
+    }
+   }
+  },
+  {
+   "id": "citra",
+   "name": "Citra",
+   "find": {
+    "linux": {
+     "systempath": [
+      "citra",
+      "citra-emu.citra-nightly",
+      "org.citra_emu.citra"
+     ],
+     "staticpath": [
+      "~/Applications/citra-qt*.AppImage",
+      "~/AppImages/citra-qt*.AppImage",
+      "~/.local/share/applications/citra-qt*.AppImage",
+      "~/.local/bin/citra-qt*.AppImage",
+      "~/bin/citra-qt*.AppImage",
+      "~/.citra/canary/citra-qt.AppImage",
+      "~/.citra/nightly/citra-qt.AppImage",
+      "/var/lib/flatpak/exports/bin/org.citra_emu.citra",
+      "~/.local/share/flatpak/exports/bin/org.citra_emu.citra"
+     ]
+    },
+    "windows": {
+     "systempath": [
+      "citra-qt.exe"
+     ],
+     "staticpath": [
+      "~\\AppData\\Local\\Citra\\nightly-mingw\\citra-qt.exe",
+      "~\\AppData\\Local\\Citra\\canary-mingw\\citra-qt.exe",
+      "%ESPATH%\\Emulators\\Citra\\nightly-mingw\\citra-qt.exe",
+      "%ESPATH%\\Emulators\\Citra\\canary-mingw\\citra-qt.exe",
+      "%ESPATH%\\..\\Emulators\\Citra\\nightly-mingw\\citra-qt.exe",
+      "%ESPATH%\\..\\Emulators\\Citra\\canary-mingw\\citra-qt.exe"
+     ]
+    },
+    "macos": {
+     "staticpath": [
+      "/Applications/citra-qt.app/Contents/MacOS/citra-qt",
+      "/Applications/Citra/nightly/citra-qt.app/Contents/MacOS/citra-qt",
+      "/Applications/Citra/canary/citra-qt.app/Contents/MacOS/citra-qt"
+     ]
+    },
+    "android": {
+     "androidpackage": [
+      "org.citra.citra_emu/.activities.EmulationActivity",
+      "org.citra.citra_emu/.ui.main.MainActivity"
+     ]
+    }
+   }
+  },
+  {
+   "id": "citra-canary",
+   "name": "Citra Canary",
+   "find": {
+    "android": {
+     "androidpackage": [
+      "org.citra.citra_emu.canary/org.citra.citra_emu.activities.EmulationActivity"
+     ]
+    }
+   }
+  },
+  {
+   "id": "citra-mmj",
+   "name": "Citra MMJ",
+   "find": {
+    "android": {
+     "androidpackage": [
+      "org.citra.emu/.ui.EmulationActivity",
+      "com.antutu.ABenchMark/org.citra.emu.ui.EmulationActivity"
+     ]
+    }
+   }
+  },
+  {
+   "id": "clk",
+   "name": "clk",
+   "find": {}
+  },
+  {
+   "id": "colem",
+   "name": "ColEm",
+   "find": {
+    "linux": {
+     "systempath": [
+      "colem"
+     ],
+     "staticpath": [
+      "~/Applications/colem/colem",
+      "~/.local/share/applications/colem/colem",
+      "~/.local/bin/colem/colem",
+      "~/bin/colem/colem"
+     ]
+    },
+    "windows": {
+     "systempath": [
+      "ColEm.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\ColEm\\ColEm.exe",
+      "%ESPATH%\\..\\Emulators\\ColEm\\ColEm.exe"
+     ]
+    },
+    "android": {
+     "androidpackage": [
+      "com.fms.colem.deluxe/com.fms.emulib.TVActivity",
+      "com.fms.colem/com.fms.emulib.TVActivity"
+     ]
+    }
+   }
+  },
+  {
+   "id": "cpcemu",
+   "name": "CPCemu",
+   "find": {
+    "linux": {
+     "systempath": [
+      "cpcemu"
+     ],
+     "staticpath": [
+      "~/Applications/cpcemu/cpcemu",
+      "~/.local/share/applications/cpcemu/cpcemu",
+      "~/.local/bin/cpcemu/cpcemu",
+      "~/bin/cpcemu/cpcemu"
+     ]
+    },
+    "windows": {
+     "winregistryvalue": [
+      "SOFTWARE\\WOW6432Node\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\CPCEMU_is1\\InstallLocation|cpcemu.exe"
+     ],
+     "systempath": [
+      "cpcemu.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\cpcemu\\cpcemu.exe",
+      "%ESPATH%\\..\\Emulators\\cpcemu\\cpcemu.exe"
+     ]
+    },
+    "macos": {
+     "staticpath": [
+      "/Applications/CPCemuMacOS.app/Contents/MacOS/CPCemuMacOS"
+     ]
+    }
+   }
+  },
+  {
+   "id": "cspect",
+   "name": "#CSpect",
+   "find": {
+    "linux": {
+     "staticpath": [
+      "~/Applications/CSpect/CSpect.exe",
+      "~/.local/share/applications/CSpect/CSpect.exe",
+      "~/.local/bin/CSpect/CSpect.exe",
+      "~/bin/CSpect/CSpect.exe"
+     ]
+    },
+    "windows": {
+     "systempath": [
+      "CSpect.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\CSpect\\CSpect.exe",
+      "%ESPATH%\\..\\Emulators\\CSpect\\CSpect.exe"
+     ]
+    }
+   }
+  },
+  {
+   "id": "cxbx-reloaded",
+   "name": "Cxbx-Reloaded",
+   "find": {
+    "windows": {
+     "systempath": [
+      "cxbx.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\Cxbx-Reloaded\\cxbx.exe",
+      "%ESPATH%\\..\\Emulators\\Cxbx-Reloaded\\cxbx.exe"
+     ]
+    }
+   }
+  },
+  {
+   "id": "demul",
+   "name": "Demul",
+   "find": {
+    "windows": {
+     "systempath": [
+      "demul.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\demul\\demul.exe",
+      "%ESPATH%\\..\\Emulators\\demul\\demul.exe"
+     ]
+    }
+   }
+  },
+  {
+   "id": "desmume",
+   "name": "DeSmuME",
+   "find": {
+    "linux": {
+     "systempath": [
+      "desmume",
+      "org.desmume.DeSmuME"
+     ],
+     "staticpath": [
+      "~/Applications/desmume*.AppImage",
+      "~/AppImages/desmume*.AppImage",
+      "~/.local/share/applications/desmume*.AppImage",
+      "~/.local/bin/desmume*.AppImage",
+      "~/bin/desmume*.AppImage",
+      "/var/lib/flatpak/exports/bin/org.desmume.DeSmuME",
+      "~/.local/share/flatpak/exports/bin/org.desmume.DeSmuME"
+     ]
+    }
+   }
+  },
+  {
+   "id": "dolphin",
+   "name": "Dolphin",
+   "find": {
+    "linux": {
+     "systempath": [
+      "dolphin-emu",
+      "dolphin-emulator.dolphin-emu",
+      "org.DolphinEmu.dolphin-emu"
+     ],
+     "staticpath": [
+      "~/Applications/Dolphin_Emulator*.AppImage",
+      "~/AppImages/Dolphin_Emulator*.AppImage",
+      "~/.local/share/applications/Dolphin_Emulator*.AppImage",
+      "~/.local/bin/Dolphin_Emulator*.AppImage",
+      "~/bin/Dolphin_Emulator*.AppImage",
+      "/var/lib/flatpak/exports/bin/org.DolphinEmu.dolphin-emu",
+      "~/.local/share/flatpak/exports/bin/org.DolphinEmu.dolphin-emu"
+     ]
+    },
+    "windows": {
+     "systempath": [
+      "Dolphin.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\Dolphin-x64\\Dolphin.exe",
+      "%ESPATH%\\..\\Emulators\\Dolphin-x64\\Dolphin.exe"
+     ]
+    },
+    "macos": {
+     "staticpath": [
+      "/Applications/Dolphin.app/Contents/MacOS/Dolphin"
+     ]
+    },
+    "android": {
+     "androidpackage": [
+      "org.dolphinemu.dolphinemu/.ui.main.TvMainActivity"
+     ]
+    }
+   }
+  },
+  {
+   "id": "dolphin-mmjr",
+   "name": "Dolphin MMJR",
+   "find": {
+    "android": {
+     "androidpackage": [
+      "org.mm.jr/org.dolphinemu.dolphinemu.ui.main.MainActivity"
+     ]
+    }
+   }
+  },
+  {
+   "id": "dolphin-mmjr2",
+   "name": "Dolphin MMJR2",
+   "find": {
+    "android": {
+     "androidpackage": [
+      "org.dolphinemu.mmjr/org.dolphinemu.dolphinemu.ui.main.MainActivity"
+     ]
+    }
+   }
+  },
+  {
+   "id": "dosbox",
+   "name": "dosbox",
+   "find": {}
+  },
+  {
+   "id": "dosbox-pure-unleashed",
+   "name": "DOSBox Pure Unleashed",
+   "find": {
+    "linux": {
+     "systempath": [
+      "DOSBoxPure"
+     ],
+     "staticpath": [
+      "~/Applications/DOSBoxPure/DOSBoxPure",
+      "~/.local/share/applications/DOSBoxPure/DOSBoxPure",
+      "~/.local/bin/DOSBoxPure/DOSBoxPure",
+      "~/bin/DOSBoxPure/DOSBoxPure"
+     ]
+    },
+    "windows": {
+     "systempath": [
+      "DOSBoxPure.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\DOSBoxPure\\DOSBoxPure.exe",
+      "%ESPATH%\\..\\Emulators\\DOSBoxPure\\DOSBoxPure.exe"
+     ]
+    },
+    "macos": {
+     "staticpath": [
+      "/Applications/DOSBoxPure.app/Contents/MacOS/DOSBoxPure"
+     ]
+    }
+   }
+  },
+  {
+   "id": "dosbox-staging",
+   "name": "DOSBox Staging",
+   "find": {
+    "linux": {
+     "systempath": [
+      "dosbox-staging",
+      "io.github.dosbox-staging"
+     ],
+     "staticpath": [
+      "/var/lib/flatpak/exports/bin/io.github.dosbox-staging",
+      "~/.local/share/flatpak/exports/bin/io.github.dosbox-staging"
+     ]
+    },
+    "windows": {
+     "systempath": [
+      "dosbox.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\dosbox-staging\\dosbox.exe",
+      "%ESPATH%\\..\\Emulators\\dosbox-staging\\dosbox.exe"
+     ]
+    },
+    "macos": {
+     "staticpath": [
+      "/Applications/dosbox-staging.app/Contents/MacOS/dosbox",
+      "/opt/homebrew/bin/dosbox-staging",
+      "/usr/local/bin/dosbox-staging"
+     ]
+    }
+   }
+  },
+  {
+   "id": "dosbox-x",
+   "name": "DOSBox-X",
+   "find": {
+    "linux": {
+     "systempath": [
+      "dosbox-x",
+      "com.dosbox_x.DOSBox-X"
+     ],
+     "staticpath": [
+      "/var/lib/flatpak/exports/bin/com.dosbox_x.DOSBox-X",
+      "~/.local/share/flatpak/exports/bin/com.dosbox_x.DOSBox-X"
+     ]
+    },
+    "windows": {
+     "winregistryvalue": [
+      "SOFTWARE\\DOSBox-X\\Path|\\dosbox-x.exe"
+     ],
+     "systempath": [
+      "dosbox-x.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\DOSBox-X\\dosbox-x.exe",
+      "%ESPATH%\\..\\Emulators\\DOSBox-X\\dosbox-x.exe"
+     ]
+    },
+    "macos": {
+     "staticpath": [
+      "/Applications/dosbox-x.app/Contents/MacOS/dosbox-x",
+      "/Applications/dosbox-x.app/Contents/MacOS/DosBox",
+      "/opt/homebrew/bin/dosbox-x",
+      "/usr/local/bin/dosbox-x"
+     ]
+    }
+   }
+  },
+  {
+   "id": "drastic",
+   "name": "DraStic",
+   "find": {
+    "android": {
+     "androidpackage": [
+      "com.dsemu.drastic/.DraSticActivity"
+     ]
+    }
+   }
+  },
+  {
+   "id": "dreamm",
+   "name": "DREAMM",
+   "find": {
+    "linux": {
+     "systempath": [
+      "dreamm"
+     ],
+     "staticpath": [
+      "~/Applications/dreamm/dreamm",
+      "~/.local/share/applications/dreamm/dreamm",
+      "~/.local/bin/dreamm/dreamm",
+      "~/bin/dreamm/dreamm"
+     ]
+    },
+    "windows": {
+     "systempath": [
+      "dreamm.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\dreamm\\dreamm.exe",
+      "%ESPATH%\\..\\Emulators\\dreamm\\dreamm.exe"
+     ]
+    },
+    "macos": {
+     "staticpath": [
+      "/Applications/dreamm.app/Contents/MacOS/dreamm"
+     ]
+    }
+   }
+  },
+  {
+   "id": "droidarcadia",
+   "name": "DroidArcadia",
+   "find": {
+    "android": {
+     "androidpackage": [
+      "com.amigan.droidarcadia/.MainActivity"
+     ]
+    }
+   }
+  },
+  {
+   "id": "dsmile",
+   "name": "D.Smile",
+   "find": {
+    "android": {
+     "androidpackage": [
+      "com.dsmile.emulator/.ui.EmuActivity"
+     ]
+    }
+   }
+  },
+  {
+   "id": "duckstation",
+   "name": "DuckStation",
+   "find": {
+    "linux": {
+     "systempath": [
+      "duckstation-nogui",
+      "duckstation-qt",
+      "duckstation",
+      "org.duckstation.DuckStation"
+     ],
+     "staticpath": [
+      "~/Applications/DuckStation*.AppImage",
+      "~/AppImages/DuckStation*.AppImage",
+      "~/.local/share/applications/DuckStation*.AppImage",
+      "~/.local/bin/DuckStation*.AppImage",
+      "~/bin/DuckStation*.AppImage",
+      "~/Applications/duckstation-nogui*.AppImage",
+      "~/AppImages/duckstation-nogui*.AppImage",
+      "~/.local/share/applications/duckstation-nogui*.AppImage",
+      "~/.local/bin/duckstation-nogui*.AppImage",
+      "~/bin/duckstation-nogui*.AppImage",
+      "~/Applications/duckstation-qt*.AppImage",
+      "~/AppImages/duckstation-qt*.AppImage",
+      "~/.local/share/applications/duckstation-qt*.AppImage",
+      "~/.local/bin/duckstation-qt*.AppImage",
+      "~/bin/duckstation-qt*.AppImage",
+      "/var/lib/flatpak/exports/bin/org.duckstation.DuckStation",
+      "~/.local/share/flatpak/exports/bin/org.duckstation.DuckStation"
+     ]
+    },
+    "windows": {
+     "systempath": [
+      "duckstation-qt-x64-ReleaseLTCG.exe",
+      "duckstation-qt-x64-ReleaseLTCG-SSE2.exe",
+      "duckstation-nogui-x64-ReleaseLTCG.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\duckstation\\duckstation-qt-x64-ReleaseLTCG.exe",
+      "%ESPATH%\\Emulators\\duckstation\\duckstation-qt-x64-ReleaseLTCG-SSE2.exe",
+      "%ESPATH%\\Emulators\\duckstation\\duckstation-nogui-x64-ReleaseLTCG.exe",
+      "%ESPATH%\\..\\Emulators\\duckstation\\duckstation-qt-x64-ReleaseLTCG.exe",
+      "%ESPATH%\\..\\Emulators\\duckstation\\duckstation-qt-x64-ReleaseLTCG-SSE2.exe",
+      "%ESPATH%\\..\\Emulators\\duckstation\\duckstation-nogui-x64-ReleaseLTCG.exe"
+     ]
+    },
+    "macos": {
+     "staticpath": [
+      "/Applications/DuckStation.app/Contents/MacOS/DuckStation"
+     ]
+    },
+    "android": {
+     "androidpackage": [
+      "com.github.stenzek.duckstation/.EmulationActivity"
+     ]
+    }
+   }
+  },
+  {
+   "id": "easyrpg",
+   "name": "EasyRPG Player",
+   "find": {
+    "linux": {
+     "systempath": [
+      "easyrpg-player",
+      "org.easyrpg.player"
+     ],
+     "staticpath": [
+      "~/Applications/easyrpg/easyrpg-player",
+      "~/.local/share/applications/easyrpg/easyrpg-player",
+      "~/.local/bin/easyrpg/easyrpg-player",
+      "~/bin/easyrpg/easyrpg-player",
+      "/var/lib/flatpak/exports/bin/org.easyrpg.player",
+      "~/.local/share/flatpak/exports/bin/org.easyrpg.player"
+     ]
+    },
+    "windows": {
+     "systempath": [
+      "Player.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\EasyRPG\\Player.exe",
+      "%ESPATH%\\..\\Emulators\\EasyRPG\\Player.exe"
+     ]
+    },
+    "macos": {
+     "staticpath": [
+      "/Applications/EasyRPG Player.app/Contents/MacOS/EasyRPG Player",
+      "/opt/homebrew/bin/easyrpg-player",
+      "/usr/local/bin/easyrpg-player"
+     ]
+    }
+   }
+  },
+  {
+   "id": "eden",
+   "name": "Eden",
+   "find": {
+    "linux": {
+     "systempath": [
+      "eden",
+      "dev.eden_emu.eden"
+     ],
+     "staticpath": [
+      "~/Applications/Eden*.AppImage",
+      "~/AppImages/Eden*.AppImage",
+      "~/.local/share/applications/Eden*.AppImage",
+      "~/.local/bin/Eden*.AppImage",
+      "~/bin/Eden*.AppImage",
+      "/var/lib/flatpak/exports/bin/dev.eden_emu.eden",
+      "~/.local/share/flatpak/exports/bin/dev.eden_emu.eden"
+     ]
+    },
+    "windows": {
+     "systempath": [
+      "eden.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\eden\\eden.exe",
+      "%ESPATH%\\..\\Emulators\\eden\\eden.exe"
+     ]
+    },
+    "macos": {
+     "staticpath": [
+      "/Applications/eden.app/Contents/MacOS/eden"
+     ]
+    },
+    "android": {
+     "androidpackage": [
+      "dev.eden.eden_emulator/org.yuzu.yuzu_emu.activities.EmulationActivity",
+      "dev.legacy.eden_emulator/org.yuzu.yuzu_emu.activities.EmulationActivity",
+      "com.miHoYo.Yuanshen/org.yuzu.yuzu_emu.activities.EmulationActivity"
+     ]
+    }
+   }
+  },
+  {
+   "id": "eden-nightly",
+   "name": "Eden Nightly",
+   "find": {
+    "android": {
+     "androidpackage": [
+      "dev.eden.eden_emulator.nightly/org.yuzu.yuzu_emu.activities.EmulationActivity",
+      "dev.legacy.eden_emulator.nightly/org.yuzu.yuzu_emu.activities.EmulationActivity",
+      "com.miHoYo.Yuanshen.nightly/org.yuzu.yuzu_emu.activities.EmulationActivity"
+     ]
+    }
+   }
+  },
+  {
+   "id": "eka2l1",
+   "name": "EKA2L1 [Mounted]",
+   "find": {
+    "linux": {
+     "systempath": [
+      "eka2l1_qt"
+     ],
+     "staticpath": [
+      "~/Applications/EKA2L1*.AppImage",
+      "~/AppImages/EKA2L1*.AppImage",
+      "~/.local/share/applications/EKA2L1*.AppImage",
+      "~/.local/bin/EKA2L1*.AppImage",
+      "~/bin/EKA2L1*.AppImage"
+     ]
+    },
+    "windows": {
+     "systempath": [
+      "eka2l1_qt.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\EKA2L1\\eka2l1_qt.exe",
+      "%ESPATH%\\..\\Emulators\\EKA2L1\\eka2l1_qt.exe"
+     ]
+    },
+    "macos": {
+     "staticpath": [
+      "/Applications/EKA2L1.app/Contents/MacOS/EKA2L1"
+     ]
+    },
+    "android": {
+     "androidpackage": [
+      "com.github.eka2l1/.emu.EmulatorActivity"
+     ]
+    }
+   }
+  },
+  {
+   "id": "eka2l1-windows",
+   "name": "EKA2L1 [Mounted] (Wine)",
+   "find": {
+    "linux": {
+     "staticpath": [
+      "~/Applications/EKA2L1/eka2l1_qt.exe",
+      "~/.local/share/applications/EKA2L1/eka2l1_qt.exe",
+      "~/.local/bin/EKA2L1/eka2l1_qt.exe",
+      "~/bin/EKA2L1/eka2l1_qt.exe"
+     ]
+    }
+   }
+  },
+  {
+   "id": "emucorec",
+   "name": "EmuCoreC Directory or ISO",
+   "find": {
+    "android": {
+     "androidpackage": [
+      "com.sbro.emucorec/.core.ps3.Emulator"
+     ]
+    }
+   }
+  },
+  {
+   "id": "emucorev",
+   "name": "EmuCoreV",
+   "find": {
+    "android": {
+     "androidpackage": [
+      "com.sbro.emucorev/.core.vita.Emulator"
+     ]
+    }
+   }
+  },
+  {
+   "id": "emucorex",
+   "name": "EmuCoreX",
+   "find": {
+    "android": {
+     "androidpackage": [
+      "com.sbro.emucorex/.MainActivity"
+     ]
+    }
+   }
+  },
+  {
+   "id": "emulicious",
+   "name": "Emulicious",
+   "find": {
+    "linux": {
+     "systempath": [
+      "net.emulicious.Emulicious"
+     ],
+     "staticpath": [
+      "/var/lib/flatpak/exports/bin/net.emulicious.Emulicious",
+      "~/.local/share/flatpak/exports/bin/net.emulicious.Emulicious"
+     ]
+    },
+    "windows": {
+     "systempath": [
+      "Emulicious.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\Emulicious\\Emulicious.exe",
+      "%ESPATH%\\..\\Emulators\\Emulicious\\Emulicious.exe"
+     ]
+    }
+   }
+  },
+  {
+   "id": "epsxe",
+   "name": "ePSXe",
+   "find": {
+    "android": {
+     "androidpackage": [
+      "com.epsxe.ePSXe/.ePSXe"
+     ]
+    }
+   }
+  },
+  {
+   "id": "finalburn-neo",
+   "name": "FinalBurn Neo",
+   "find": {
+    "linux": {
+     "systempath": [
+      "fbneo"
+     ],
+     "staticpath": [
+      "~/Applications/fbneo/fbneo",
+      "~/.local/share/applications/fbneo/fbneo",
+      "~/.local/bin/fbneo/fbneo",
+      "~/bin/fbneo/fbneo"
+     ]
+    },
+    "windows": {
+     "systempath": [
+      "fbneo64.exe",
+      "fbneo.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\fbneo\\fbneo64.exe",
+      "%ESPATH%\\Emulators\\fbneo\\fbneo.exe",
+      "%ESPATH%\\..\\Emulators\\fbneo\\fbneo64.exe",
+      "%ESPATH%\\..\\Emulators\\fbneo\\fbneo.exe"
+     ]
+    }
+   }
+  },
+  {
+   "id": "flycast",
+   "name": "Flycast",
+   "find": {
+    "linux": {
+     "systempath": [
+      "flycast",
+      "org.flycast.Flycast"
+     ],
+     "staticpath": [
+      "~/Applications/flycast-x86*.AppImage",
+      "~/AppImages/flycast-x86*.AppImage",
+      "~/.local/share/applications/flycast-x86*.AppImage",
+      "~/.local/bin/flycast-x86*.AppImage",
+      "~/bin/flycast-x86*.AppImage",
+      "/var/lib/flatpak/exports/bin/org.flycast.Flycast",
+      "~/.local/share/flatpak/exports/bin/org.flycast.Flycast"
+     ]
+    },
+    "windows": {
+     "systempath": [
+      "flycast.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\flycast\\flycast.exe",
+      "%ESPATH%\\..\\Emulators\\flycast\\flycast.exe"
+     ]
+    },
+    "macos": {
+     "staticpath": [
+      "/Applications/Flycast.app/Contents/MacOS/Flycast"
+     ]
+    },
+    "android": {
+     "androidpackage": [
+      "com.flycast.emulator/com.flycast.emulator.MainActivity",
+      "com.flycast.emulator/com.reicast.emulator.MainActivity"
+     ]
+    }
+   }
+  },
+  {
+   "id": "flycast-dojo",
+   "name": "Flycast Dojo",
+   "find": {
+    "linux": {
+     "systempath": [
+      "flycast-dojo"
+     ],
+     "staticpath": [
+      "~/Applications/flycast-dojo*.AppImage",
+      "~/AppImages/flycast-dojo*.AppImage",
+      "~/.local/share/applications/flycast-dojo*.AppImage",
+      "~/.local/bin/flycast-dojo*.AppImage",
+      "~/bin/flycast-dojo*.AppImage"
+     ]
+    },
+    "windows": {
+     "systempath": [
+      "flycast-dojo.exe",
+      "flycast.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\flycast-dojo\\flycast.exe",
+      "%ESPATH%\\..\\Emulators\\flycast-dojo\\flycast.exe"
+     ]
+    },
+    "macos": {
+     "staticpath": [
+      "/Applications/Flycast Dojo.app/Contents/MacOS/Flycast Dojo"
+     ]
+    }
+   }
+  },
+  {
+   "id": "fmsx",
+   "name": "fMSX",
+   "find": {
+    "android": {
+     "androidpackage": [
+      "com.fms.fmsx.deluxe/com.fms.emulib.TVActivity",
+      "com.fms.fmsx/com.fms.emulib.TVActivity"
+     ]
+    }
+   }
+  },
+  {
+   "id": "fpse",
+   "name": "FPse",
+   "find": {
+    "android": {
+     "androidpackage": [
+      "com.emulator.fpse/.Main"
+     ]
+    }
+   }
+  },
+  {
+   "id": "fpse-ng",
+   "name": "FPseNG",
+   "find": {
+    "android": {
+     "androidpackage": [
+      "com.emulator.fpse64/.Main"
+     ]
+    }
+   }
+  },
+  {
+   "id": "fs-uae",
+   "name": "FS-UAE",
+   "find": {
+    "linux": {
+     "systempath": [
+      "fs-uae-launcher",
+      "fsuae.launcher"
+     ],
+     "staticpath": [
+      "~/Applications/FS-UAE-Launcher/Linux/x86-64/fs-uae-launcher",
+      "~/.local/share/applications/FS-UAE-Launcher/Linux/x86-64/fs-uae-launcher",
+      "~/.local/bin/FS-UAE-Launcher/Linux/x86-64/fs-uae-launcher",
+      "~/bin/FS-UAE-Launcher/Linux/x86-64/fs-uae-launcher",
+      "/var/lib/flatpak/exports/bin/net.fsuae.FS-UAE|flatpak run --command=fs-uae-launcher net.fsuae.FS-UAE",
+      "~/.local/share/flatpak/exports/bin/net.fsuae.FS-UAE|flatpak run --command=fs-uae-launcher net.fsuae.FS-UAE"
+     ]
+    },
+    "windows": {
+     "systempath": [
+      "fs-uae-launcher.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\FS-UAE-Launcher\\Windows\\x86-64\\fs-uae-launcher.exe",
+      "%ESPATH%\\..\\Emulators\\FS-UAE-Launcher\\Windows\\x86-64\\fs-uae-launcher.exe"
+     ]
+    },
+    "macos": {
+     "staticpath": [
+      "/Applications/FS-UAE Launcher.app/Contents/MacOS/fs-uae-launcher"
+     ]
+    }
+   }
+  },
+  {
+   "id": "fuse",
+   "name": "Fuse",
+   "find": {
+    "linux": {
+     "systempath": [
+      "fuse",
+      "net.sf.fuse_emulator"
+     ],
+     "staticpath": [
+      "/var/lib/flatpak/exports/bin/net.sf.fuse_emulator",
+      "~/.local/share/flatpak/exports/bin/net.sf.fuse_emulator"
+     ]
+    },
+    "windows": {
+     "systempath": [
+      "fuse.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\Fuse\\fuse.exe",
+      "%ESPATH%\\..\\Emulators\\Fuse\\fuse.exe"
+     ]
+    },
+    "macos": {
+     "staticpath": [
+      "/opt/homebrew/bin/fuse",
+      "/usr/local/bin/fuse"
+     ]
+    }
+   }
+  },
+  {
+   "id": "future-pinball",
+   "name": "Future Pinball",
+   "find": {
+    "windows": {
+     "systempath": [
+      "Future Pinball.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\Future Pinball\\Future Pinball.exe",
+      "%ESPATH%\\..\\Emulators\\Future Pinball\\Future Pinball.exe"
+     ]
+    }
+   }
+  },
+  {
+   "id": "future-pinball-fploader",
+   "name": "Future Pinball FPLoader",
+   "find": {
+    "windows": {
+     "systempath": [
+      "FPLoader.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\Future Pinball\\BAM\\FPLoader.exe",
+      "%ESPATH%\\..\\Emulators\\Future Pinball\\BAM\\FPLoader.exe",
+      "%ESPATH%\\Emulators\\Future Pinball\\BAM-OpenVR\\FPLoader.exe",
+      "%ESPATH%\\..\\Emulators\\Future Pinball\\BAM-OpenVR\\FPLoader.exe",
+      "%ESPATH%\\Emulators\\Future Pinball\\BAM-OpenVR-OC\\FPLoader.exe",
+      "%ESPATH%\\..\\Emulators\\Future Pinball\\BAM-OpenVR-OC\\FPLoader.exe"
+     ]
+    }
+   }
+  },
+  {
+   "id": "gaelco-loader",
+   "name": "gaelco-loader",
+   "find": {}
+  },
+  {
+   "id": "gamehub-lite",
+   "name": "GameHub Lite",
+   "find": {
+    "android": {
+     "androidpackage": [
+      "emuready.gamehub.lite/com.xj.landscape.launcher.ui.gamedetail.GameDetailActivity",
+      "gamehub.lite/com.xj.landscape.launcher.ui.gamedetail.GameDetailActivity",
+      "com.antutu.ABenchMark/com.xj.landscape.launcher.ui.gamedetail.GameDetailActivity",
+      "com.tencent.ig/com.xj.landscape.launcher.ui.gamedetail.GameDetailActivity",
+      "com.ludashi.aibench/com.xj.landscape.launcher.ui.gamedetail.GameDetailActivity",
+      "com.antutu.benchmark.full/com.xj.landscape.launcher.ui.gamedetail.GameDetailActivity"
+     ]
+    }
+   }
+  },
+  {
+   "id": "gamenative",
+   "name": "GameNative",
+   "find": {
+    "android": {
+     "androidpackage": [
+      "app.gamenative/.MainActivity"
+     ]
+    }
+   }
+  },
+  {
+   "id": "gametank-emulator",
+   "name": "gametank-emulator",
+   "find": {}
+  },
+  {
+   "id": "gargoyle",
+   "name": "Gargoyle",
+   "find": {
+    "linux": {
+     "systempath": [
+      "gargoyle",
+      "io.github.garglk.Gargoyle"
+     ],
+     "staticpath": [
+      "~/Applications/Gargoyle*.AppImage",
+      "~/AppImages/Gargoyle*.AppImage",
+      "~/.local/share/applications/Gargoyle*.AppImage",
+      "~/.local/bin/Gargoyle*.AppImage",
+      "~/bin/Gargoyle*.AppImage",
+      "/var/lib/flatpak/exports/bin/io.github.garglk.Gargoyle",
+      "~/.local/share/flatpak/exports/bin/io.github.garglk.Gargoyle"
+     ]
+    },
+    "windows": {
+     "systempath": [
+      "gargoyle.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\gargoyle\\gargoyle.exe",
+      "%ESPATH%\\..\\Emulators\\gargoyle\\gargoyle.exe"
+     ]
+    },
+    "macos": {
+     "staticpath": [
+      "/Applications/Gargoyle.app/Contents/MacOS/Gargoyle"
+     ]
+    }
+   }
+  },
+  {
+   "id": "gba-emu",
+   "name": "GBA.emu",
+   "find": {
+    "android": {
+     "androidpackage": [
+      "com.explusalpha.GbaEmu/com.imagine.BaseActivity"
+     ]
+    }
+   }
+  },
+  {
+   "id": "gbc-emu",
+   "name": "GBC.emu",
+   "find": {
+    "android": {
+     "androidpackage": [
+      "com.explusalpha.GbcEmu/com.imagine.BaseActivity"
+     ]
+    }
+   }
+  },
+  {
+   "id": "gearboy",
+   "name": "Gearboy",
+   "find": {
+    "linux": {
+     "systempath": [
+      "gearboy"
+     ],
+     "staticpath": [
+      "~/Applications/gearboy/gearboy",
+      "~/.local/share/applications/gearboy/gearboy",
+      "~/.local/bin/gearboy/gearboy",
+      "~/bin/gearboy/gearboy"
+     ]
+    },
+    "windows": {
+     "systempath": [
+      "Gearboy.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\Gearboy\\Gearboy.exe",
+      "%ESPATH%\\..\\Emulators\\Gearboy\\Gearboy.exe"
+     ]
+    }
+   }
+  },
+  {
+   "id": "geargrafx",
+   "name": "Geargrafx",
+   "find": {
+    "linux": {
+     "systempath": [
+      "geargrafx"
+     ],
+     "staticpath": [
+      "~/Applications/geargrafx/geargrafx",
+      "~/.local/share/applications/geargrafx/geargrafx",
+      "~/.local/bin/geargrafx/geargrafx",
+      "~/bin/geargrafx/geargrafx"
+     ]
+    },
+    "windows": {
+     "systempath": [
+      "Geargrafx.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\Geargrafx\\Geargrafx.exe",
+      "%ESPATH%\\..\\Emulators\\Geargrafx\\Geargrafx.exe"
+     ]
+    },
+    "macos": {
+     "staticpath": [
+      "/Applications/Geargrafx.app/Contents/MacOS/geargrafx"
+     ]
+    }
+   }
+  },
+  {
+   "id": "gopher2600",
+   "name": "Gopher2600",
+   "find": {
+    "linux": {
+     "staticpath": [
+      "~/Applications/gopher2600/gopher2600_linux_amd64",
+      "~/.local/share/applications/gopher2600/gopher2600_linux_amd64",
+      "~/.local/bin/gopher2600/gopher2600_linux_amd64",
+      "~/bin/gopher2600/gopher2600_linux_amd64"
+     ]
+    },
+    "windows": {
+     "systempath": [
+      "gopher2600_windows_amd64.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\gopher2600\\gopher2600_windows_amd64.exe",
+      "%ESPATH%\\..\\Emulators\\gopher2600\\gopher2600_windows_amd64.exe"
+     ]
+    }
+   }
+  },
+  {
+   "id": "gopher64",
+   "name": "Gopher64",
+   "find": {
+    "linux": {
+     "systempath": [
+      "gopher64-linux-x86_64",
+      "io.github.gopher64.gopher64"
+     ],
+     "staticpath": [
+      "~/Applications/gopher64/gopher64-linux-x86_64",
+      "~/.local/share/applications/gopher64/gopher64-linux-x86_64",
+      "~/.local/bin/gopher64/gopher64-linux-x86_64",
+      "~/bin/gopher64/gopher64-linux-x86_64",
+      "/var/lib/flatpak/exports/bin/io.github.gopher64.gopher64",
+      "~/.local/share/flatpak/exports/bin/io.github.gopher64.gopher64"
+     ]
+    },
+    "windows": {
+     "systempath": [
+      "gopher64-windows-x86_64.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\gopher64\\gopher64-windows-x86_64.exe",
+      "%ESPATH%\\..\\Emulators\\gopher64\\gopher64-windows-x86_64.exe"
+     ]
+    }
+   }
+  },
+  {
+   "id": "groovymame",
+   "name": "GroovyMAME",
+   "find": {
+    "linux": {
+     "systempath": [
+      "groovymame"
+     ],
+     "staticpath": [
+      "~/Applications/groovymame/groovymame",
+      "~/.local/share/applications/groovymame/groovymame",
+      "~/.local/bin/groovymame/groovymame",
+      "~/bin/groovymame/groovymame"
+     ]
+    },
+    "windows": {
+     "systempath": [
+      "groovymame.exe",
+      "mame.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\groovymame\\mame.exe",
+      "%ESPATH%\\..\\Emulators\\groovymame\\mame.exe"
+     ]
+    }
+   }
+  },
+  {
+   "id": "gsplus",
+   "name": "gsplus",
+   "find": {}
+  },
+  {
+   "id": "hakux",
+   "name": "hakuX",
+   "find": {
+    "android": {
+     "androidpackage": [
+      "com.rfandango.haku_x/.LauncherActivity"
+     ]
+    }
+   }
+  },
+  {
+   "id": "hatari",
+   "name": "Hatari",
+   "find": {
+    "linux": {
+     "systempath": [
+      "hatari",
+      "org.tuxfamily.hatari"
+     ],
+     "staticpath": [
+      "/var/lib/flatpak/exports/bin/org.tuxfamily.hatari",
+      "~/.local/share/flatpak/exports/bin/org.tuxfamily.hatari"
+     ]
+    },
+    "windows": {
+     "systempath": [
+      "hatari.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\hatari\\hatari.exe",
+      "%ESPATH%\\..\\Emulators\\hatari\\hatari.exe"
+     ]
+    },
+    "macos": {
+     "staticpath": [
+      "/Applications/Hatari.app/Contents/MacOS/hatari",
+      "/opt/homebrew/bin/hatari",
+      "/usr/local/bin/hatari"
+     ]
+    }
+   }
+  },
+  {
+   "id": "hypseus-singe",
+   "name": "Hypseus [Daphne]",
+   "find": {
+    "linux": {
+     "systempath": [
+      "hypseus.bin"
+     ],
+     "staticpath": [
+      "~/Applications/hypseus-singe/hypseus.bin",
+      "~/.local/share/applications/hypseus-singe/hypseus.bin",
+      "~/.local/bin/hypseus-singe/hypseus.bin",
+      "~/bin/hypseus-singe/hypseus.bin"
+     ]
+    },
+    "windows": {
+     "systempath": [
+      "hypseus.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\Hypseus Singe\\hypseus.exe",
+      "%ESPATH%\\..\\Emulators\\Hypseus Singe\\hypseus.exe"
+     ]
+    },
+    "macos": {
+     "systempath": [
+      "hypseus.bin"
+     ]
+    }
+   }
+  },
+  {
+   "id": "idtech4a",
+   "name": "idTech4A++",
+   "find": {
+    "android": {
+     "androidpackage": [
+      "com.karin.idTech4Amm/com.n0n3m4.q3e.Q3EMain"
+     ]
+    }
+   }
+  },
+  {
+   "id": "ines",
+   "name": "iNES",
+   "find": {
+    "android": {
+     "androidpackage": [
+      "com.fms.ines.free/com.fms.emulib.TVActivity"
+     ]
+    }
+   }
+  },
+  {
+   "id": "infinity",
+   "name": "Infinity",
+   "find": {
+    "android": {
+     "androidpackage": [
+      "me.dt2dev.infinity/.SchemeActivity"
+     ]
+    }
+   }
+  },
+  {
+   "id": "iratajaguar",
+   "name": "IrataJaguar",
+   "find": {
+    "android": {
+     "androidpackage": [
+      "ru.vastness.altmer.iratajaguar/.EmulatorActivity"
+     ]
+    }
+   }
+  },
+  {
+   "id": "izapple2",
+   "name": "izapple2",
+   "find": {
+    "linux": {
+     "staticpath": [
+      "~/Applications/izapple2/izapple2sdl_linux_amd64",
+      "~/.local/share/applications/izapple2/izapple2sdl_linux_amd64",
+      "~/.local/bin/izapple2/izapple2sdl_linux_amd64",
+      "~/bin/izapple2/izapple2sdl_linux_amd64"
+     ]
+    },
+    "windows": {
+     "systempath": [
+      "izapple2sdl_windows_amd64.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\izapple2\\izapple2sdl_windows_amd64.exe",
+      "%ESPATH%\\..\\Emulators\\izapple2\\izapple2sdl_windows_amd64.exe"
+     ]
+    }
+   }
+  },
+  {
+   "id": "j2me-loader",
+   "name": "J2ME Loader",
+   "find": {
+    "android": {
+     "androidpackage": [
+      "ru.playsoftware.j2meloader/.MainActivity"
+     ]
+    }
+   }
+  },
+  {
+   "id": "jgenesis",
+   "name": "jgenesis",
+   "find": {
+    "linux": {
+     "staticpath": [
+      "~/Applications/jgenesis-cli*.AppImage",
+      "~/AppImages/jgenesis-cli*.AppImage",
+      "~/.local/share/applications/jgenesis-cli*.AppImage",
+      "~/.local/bin/jgenesis-cli*.AppImage",
+      "~/bin/jgenesis-cli*.AppImage"
+     ]
+    },
+    "windows": {
+     "systempath": [
+      "jgenesis-cli.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\jgenesis\\jgenesis-cli.exe",
+      "%ESPATH%\\..\\Emulators\\jgenesis\\jgenesis-cli.exe"
+     ]
+    }
+   }
+  },
+  {
+   "id": "jl-mod",
+   "name": "JL-Mod",
+   "find": {
+    "android": {
+     "androidpackage": [
+      "ru.woesss.j2meloader/ru.playsoftware.j2meloader.MainActivity"
+     ]
+    }
+   }
+  },
+  {
+   "id": "kegs",
+   "name": "KEGS",
+   "find": {
+    "linux": {
+     "systempath": [
+      "xkegs"
+     ],
+     "staticpath": [
+      "~/Applications/kegs/xkegs",
+      "~/.local/share/applications/kegs/xkegs",
+      "~/.local/bin/kegs/xkegs",
+      "~/bin/kegs/xkegs"
+     ]
+    },
+    "windows": {
+     "systempath": [
+      "kegswin.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\kegs\\kegswin.exe",
+      "%ESPATH%\\..\\Emulators\\kegs\\kegswin.exe"
+     ]
+    },
+    "macos": {
+     "staticpath": [
+      "/Applications/KEGSMAC.app/Contents/MacOS/KEGSMAC"
+     ]
+    }
+   }
+  },
+  {
+   "id": "keisho",
+   "name": "keisho",
+   "find": {}
+  },
+  {
+   "id": "kemulator",
+   "name": "KEmulator",
+   "find": {
+    "windows": {
+     "systempath": [
+      "KEmulator.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\KEmulator\\KEmulator.exe",
+      "%ESPATH%\\..\\Emulators\\KEmulator\\KEmulator.exe"
+     ]
+    }
+   }
+  },
+  {
+   "id": "kenji-nx",
+   "name": "Kenji-NX",
+   "find": {
+    "android": {
+     "androidpackage": [
+      "org.kenjinx.android/.MainActivity"
+     ]
+    }
+   }
+  },
+  {
+   "id": "kronos",
+   "name": "Kronos",
+   "find": {
+    "linux": {
+     "systempath": [
+      "kronos"
+     ],
+     "staticpath": [
+      "~/Applications/kronos/kronos",
+      "~/.local/share/applications/kronos/kronos",
+      "~/.local/bin/kronos/kronos",
+      "~/bin/kronos/kronos"
+     ]
+    },
+    "windows": {
+     "systempath": [
+      "kronos.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\kronos\\kronos.exe",
+      "%ESPATH%\\..\\Emulators\\kronos\\kronos.exe"
+     ]
+    }
+   }
+  },
+  {
+   "id": "lightspark",
+   "name": "Lightspark",
+   "find": {
+    "linux": {
+     "systempath": [
+      "lightspark"
+     ],
+     "staticpath": [
+      "~/Applications/lightspark/lightspark",
+      "~/.local/share/applications/lightspark/lightspark",
+      "~/.local/bin/lightspark/lightspark",
+      "~/bin/lightspark/lightspark"
+     ]
+    }
+   }
+  },
+  {
+   "id": "lime3ds",
+   "name": "Lime3DS",
+   "find": {
+    "linux": {
+     "systempath": [
+      "lime3ds",
+      "lime3ds-gui",
+      "lime-qt",
+      "io.github.lime3ds.Lime3DS"
+     ],
+     "staticpath": [
+      "~/Applications/lime3ds.AppImage",
+      "~/AppImages/lime3ds.AppImage",
+      "~/.local/share/applications/lime3ds.AppImage",
+      "~/.local/bin/lime3ds.AppImage",
+      "~/bin/lime3ds.AppImage",
+      "~/Applications/lime3ds-gui*.AppImage",
+      "~/AppImages/lime3ds-gui*.AppImage",
+      "~/.local/share/applications/lime3ds-gui*.AppImage",
+      "~/.local/bin/lime3ds-gui*.AppImage",
+      "~/bin/lime3ds-gui*.AppImage",
+      "~/Applications/lime-qt*.AppImage",
+      "~/AppImages/lime-qt*.AppImage",
+      "~/.local/share/applications/lime-qt*.AppImage",
+      "~/.local/bin/lime-qt*.AppImage",
+      "~/bin/lime-qt*.AppImage",
+      "~/Applications/lime3ds*.AppImage",
+      "~/AppImages/lime3ds*.AppImage",
+      "~/.local/share/applications/lime3ds*.AppImage",
+      "~/.local/bin/lime3ds*.AppImage",
+      "~/bin/lime3ds*.AppImage",
+      "/var/lib/flatpak/exports/bin/io.github.lime3ds.Lime3DS",
+      "~/.local/share/flatpak/exports/bin/io.github.lime3ds.Lime3DS"
+     ]
+    },
+    "windows": {
+     "systempath": [
+      "lime3ds.exe",
+      "lime3ds-gui.exe",
+      "lime-qt.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\lime3ds\\lime3ds.exe",
+      "%ESPATH%\\..\\Emulators\\lime3ds\\lime3ds.exe",
+      "%ESPATH%\\Emulators\\lime3ds\\lime3ds-gui.exe",
+      "%ESPATH%\\..\\Emulators\\lime3ds\\lime3ds-gui.exe",
+      "%ESPATH%\\Emulators\\lime-qt\\lime-qt.exe",
+      "%ESPATH%\\..\\Emulators\\lime-qt\\lime-qt.exe"
+     ]
+    },
+    "macos": {
+     "staticpath": [
+      "/Applications/lime3ds.app/Contents/MacOS/lime3ds",
+      "/Applications/lime3ds-gui.app/Contents/MacOS/lime3ds-gui",
+      "/Applications/lime-qt.app/Contents/MacOS/lime-qt"
+     ]
+    },
+    "android": {
+     "androidpackage": [
+      "io.github.lime3ds.android/.activities.EmulationActivity"
+     ]
+    }
+   }
+  },
+  {
+   "id": "linapple",
+   "name": "LinApple",
+   "find": {
+    "linux": {
+     "systempath": [
+      "linapple"
+     ],
+     "staticpath": [
+      "~/Applications/linapple/linapple",
+      "~/.local/share/applications/linapple/linapple",
+      "~/.local/bin/linapple/linapple",
+      "~/bin/linapple/linapple"
+     ]
+    }
+   }
+  },
+  {
+   "id": "lindbergh-loader",
+   "name": "Lindbergh Loader",
+   "find": {
+    "linux": {
+     "systempath": [
+      "lindbergh",
+      "com.github.lindberghloader"
+     ],
+     "staticpath": [
+      "~/Applications/lindbergh-loader*.AppImage",
+      "~/AppImages/lindbergh-loader*.AppImage",
+      "~/.local/share/applications/lindbergh-loader*.AppImage",
+      "~/.local/bin/lindbergh-loader*.AppImage",
+      "~/bin/lindbergh-loader*.AppImage",
+      "~/Applications/lindbergh/lindbergh",
+      "~/.local/share/applications/lindbergh/lindbergh",
+      "~/.local/bin/lindbergh/lindbergh",
+      "~/bin/lindbergh/lindbergh",
+      "/var/lib/flatpak/exports/bin/com.github.lindberghloader",
+      "~/.local/share/flatpak/exports/bin/com.github.lindberghloader"
+     ]
+    }
+   }
+  },
+  {
+   "id": "linkboy",
+   "name": "Linkboy",
+   "find": {
+    "android": {
+     "androidpackage": [
+      "com.pixelrespawn.linkboy/.EmulatorActivity"
+     ]
+    }
+   }
+  },
+  {
+   "id": "linux-loader",
+   "name": "Linux Loader",
+   "find": {
+    "linux": {
+     "systempath": [
+      "linuxloader"
+     ],
+     "staticpath": [
+      "~/Applications/linuxloader*.AppImage",
+      "~/AppImages/linuxloader*.AppImage",
+      "~/.local/share/applications/linuxloader*.AppImage",
+      "~/.local/bin/linuxloader*.AppImage",
+      "~/bin/linuxloader*.AppImage",
+      "~/Applications/linuxloader/linuxloader",
+      "~/.local/share/applications/linuxloader/linuxloader",
+      "~/.local/bin/linuxloader/linuxloader",
+      "~/bin/linuxloader/linuxloader"
+     ]
+    },
+    "windows": {
+     "systempath": [
+      "linuxloader.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\linuxloader\\linuxloader.exe",
+      "%ESPATH%\\..\\Emulators\\linuxloader\\linuxloader.exe"
+     ]
+    }
+   }
+  },
+  {
+   "id": "linuxloader",
+   "name": "linuxloader",
+   "find": {}
+  },
+  {
+   "id": "lynx-emu",
+   "name": "Lynx.emu",
+   "find": {
+    "android": {
+     "androidpackage": [
+      "com.explusalpha.LynxEmu/com.imagine.BaseActivity"
+     ]
+    }
+   }
+  },
+  {
+   "id": "m2emulator",
+   "name": "Model 2 Emulator",
+   "find": {
+    "windows": {
+     "systempath": [
+      "EMULATOR.EXE"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\m2emulator\\EMULATOR.EXE",
+      "%ESPATH%\\..\\Emulators\\m2emulator\\EMULATOR.EXE"
+     ]
+    }
+   }
+  },
+  {
+   "id": "m2emulator-windows",
+   "name": "Model 2 Emulator (Wine)",
+   "find": {
+    "linux": {
+     "staticpath": [
+      "~/Applications/m2emulator/EMULATOR.EXE",
+      "~/.local/share/applications/m2emulator/EMULATOR.EXE",
+      "~/.local/bin/m2emulator/EMULATOR.EXE",
+      "~/bin/m2emulator/EMULATOR.EXE"
+     ]
+    }
+   }
+  },
+  {
+   "id": "m64plus-fz",
+   "name": "M64Plus FZ",
+   "find": {
+    "android": {
+     "androidpackage": [
+      "org.mupen64plusae.v3.fzurita.amazon/paulscode.android.mupen64plusae.SplashActivity",
+      "org.mupen64plusae.v3.fzurita.pro/paulscode.android.mupen64plusae.SplashActivity",
+      "org.mupen64plusae.v3.fzurita/paulscode.android.mupen64plusae.SplashActivity"
+     ]
+    }
+   }
+  },
+  {
+   "id": "mame",
+   "name": "MAME",
+   "find": {
+    "linux": {
+     "systempath": [
+      "mame",
+      "org.mamedev.MAME"
+     ],
+     "staticpath": [
+      "~/Applications/MAME*.AppImage",
+      "~/AppImages/MAME*.AppImage",
+      "~/.local/share/applications/MAME*.AppImage",
+      "~/.local/bin/MAME*.AppImage",
+      "~/bin/MAME*.AppImage",
+      "/var/lib/flatpak/exports/bin/org.mamedev.MAME",
+      "~/.local/share/flatpak/exports/bin/org.mamedev.MAME"
+     ]
+    },
+    "windows": {
+     "systempath": [
+      "mame.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\mame\\mame.exe",
+      "%ESPATH%\\..\\Emulators\\mame\\mame.exe"
+     ]
+    },
+    "macos": {
+     "staticpath": [
+      "/opt/homebrew/bin/mame",
+      "/usr/local/bin/mame"
+     ]
+    }
+   }
+  },
+  {
+   "id": "mame4droid",
+   "name": "MAME4droid",
+   "find": {
+    "android": {
+     "androidpackage": [
+      "com.seleuco.mame4droid/.MAME4droid"
+     ]
+    }
+   }
+  },
+  {
+   "id": "mame4droid-current",
+   "name": "MAME4droid Current",
+   "find": {
+    "android": {
+     "androidpackage": [
+      "com.seleuco.mame4d2024/com.seleuco.mame4droid.MAME4droid"
+     ]
+    }
+   }
+  },
+  {
+   "id": "mandarine",
+   "name": "Mandarine",
+   "find": {
+    "linux": {
+     "systempath": [
+      "mandarine-qt"
+     ],
+     "staticpath": [
+      "~/Applications/mandarine-qt*.AppImage",
+      "~/AppImages/mandarine-qt*.AppImage",
+      "~/.local/share/applications/mandarine-qt*.AppImage",
+      "~/.local/bin/mandarine-qt*.AppImage",
+      "~/bin/mandarine-qt*.AppImage"
+     ]
+    },
+    "windows": {
+     "systempath": [
+      "mandarine-qt.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\mandarine\\mandarine-qt.exe",
+      "%ESPATH%\\..\\Emulators\\mandarine\\mandarine-qt.exe"
+     ]
+    },
+    "macos": {
+     "staticpath": [
+      "/Applications/mandarine-qt.app/Contents/MacOS/mandarine-qt"
+     ]
+    },
+    "android": {
+     "androidpackage": [
+      "io.github.mandarine3ds.mandarine/.activities.EmulationActivity"
+     ]
+    }
+   }
+  },
+  {
+   "id": "mariani",
+   "name": "Mariani",
+   "find": {
+    "macos": {
+     "staticpath": [
+      "/Applications/Mariani.app/Contents/MacOS/Mariani"
+     ]
+    }
+   }
+  },
+  {
+   "id": "mastergear",
+   "name": "MasterGear",
+   "find": {
+    "android": {
+     "androidpackage": [
+      "com.fms.mg/com.fms.emulib.TVActivity"
+     ]
+    }
+   }
+  },
+  {
+   "id": "md-emu",
+   "name": "MD.emu",
+   "find": {
+    "android": {
+     "androidpackage": [
+      "com.explusalpha.MdEmu/com.imagine.BaseActivity"
+     ]
+    }
+   }
+  },
+  {
+   "id": "mednafen",
+   "name": "Mednafen",
+   "find": {
+    "linux": {
+     "systempath": [
+      "mednafen"
+     ],
+     "staticpath": [
+      "/var/lib/flatpak/exports/bin/com.github.AmatCoder.mednaffe|flatpak run --command=mednafen com.github.AmatCoder.mednaffe",
+      "~/.local/share/flatpak/exports/bin/com.github.AmatCoder.mednaffe|flatpak run --command=mednafen com.github.AmatCoder.mednaffe"
+     ]
+    },
+    "windows": {
+     "systempath": [
+      "mednafen.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\mednafen\\mednafen.exe",
+      "%ESPATH%\\..\\Emulators\\mednafen\\mednafen.exe"
+     ]
+    },
+    "macos": {
+     "staticpath": [
+      "/opt/homebrew/bin/mednafen",
+      "/usr/local/bin/mednafen"
+     ]
+    }
+   }
+  },
+  {
+   "id": "melonds",
+   "name": "melonDS",
+   "find": {
+    "linux": {
+     "systempath": [
+      "melonds",
+      "melonDS",
+      "net.kuribo64.melonDS"
+     ],
+     "staticpath": [
+      "~/Applications/melonDS*.AppImage",
+      "~/AppImages/melonDS*.AppImage",
+      "~/.local/share/applications/melonDS*.AppImage",
+      "~/.local/bin/melonDS*.AppImage",
+      "~/bin/melonDS*.AppImage",
+      "/var/lib/flatpak/exports/bin/net.kuribo64.melonDS",
+      "~/.local/share/flatpak/exports/bin/net.kuribo64.melonDS"
+     ]
+    },
+    "windows": {
+     "systempath": [
+      "melonDS.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\melonDS\\melonDS.exe",
+      "%ESPATH%\\..\\Emulators\\melonDS\\melonDS.exe"
+     ]
+    },
+    "macos": {
+     "staticpath": [
+      "/Applications/melonDS.app/Contents/MacOS/melonDS"
+     ]
+    },
+    "android": {
+     "androidpackage": [
+      "me.magnum.melonds/.ui.emulator.EmulatorActivity",
+      "me.magnum.melondualds/me.magnum.melonds.ui.emulator.EmulatorActivity"
+     ]
+    }
+   }
+  },
+  {
+   "id": "melonds-nightly",
+   "name": "melonDS Nightly",
+   "find": {
+    "android": {
+     "androidpackage": [
+      "me.magnum.melonds.nightly/me.magnum.melonds.ui.emulator.EmulatorActivity"
+     ]
+    }
+   }
+  },
+  {
+   "id": "mesen",
+   "name": "Mesen",
+   "find": {
+    "linux": {
+     "systempath": [
+      "mesen2"
+     ],
+     "staticpath": [
+      "~/Applications/Mesen*.AppImage",
+      "~/AppImages/Mesen*.AppImage",
+      "~/.local/share/applications/Mesen*.AppImage",
+      "~/.local/bin/Mesen*.AppImage",
+      "~/bin/Mesen*.AppImage",
+      "~/Applications/Mesen/Mesen",
+      "~/.local/share/applications/Mesen/Mesen",
+      "~/.local/bin/Mesen/Mesen",
+      "~/bin/Mesen/Mesen"
+     ]
+    },
+    "windows": {
+     "systempath": [
+      "Mesen.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\Mesen\\Mesen.exe",
+      "%ESPATH%\\..\\Emulators\\Mesen\\Mesen.exe"
+     ]
+    }
+   }
+  },
+  {
+   "id": "mfme",
+   "name": "MFME",
+   "find": {
+    "windows": {
+     "systempath": [
+      "MFME.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\MFME\\MFME.exe",
+      "%ESPATH%\\..\\Emulators\\MFME\\MFME.exe"
+     ]
+    }
+   }
+  },
+  {
+   "id": "mfme-windows",
+   "name": "MFME (Wine)",
+   "find": {
+    "linux": {
+     "staticpath": [
+      "~/Applications/MFME/MFME.exe",
+      "~/.local/share/applications/MFME/MFME.exe",
+      "~/.local/bin/MFME/MFME.exe",
+      "~/bin/MFME/MFME.exe"
+     ]
+    }
+   }
+  },
+  {
+   "id": "mgba",
+   "name": "mGBA",
+   "find": {
+    "linux": {
+     "systempath": [
+      "mgba",
+      "mgba-qt",
+      "io.mgba.mGBA"
+     ],
+     "staticpath": [
+      "~/Applications/mGBA*.AppImage",
+      "~/AppImages/mGBA*.AppImage",
+      "~/.local/share/applications/mGBA*.AppImage",
+      "~/.local/bin/mGBA*.AppImage",
+      "~/bin/mGBA*.AppImage",
+      "/var/lib/flatpak/exports/bin/io.mgba.mGBA",
+      "~/.local/share/flatpak/exports/bin/io.mgba.mGBA"
+     ]
+    },
+    "windows": {
+     "winregistryvalue": [
+      "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\mGBA_is1\\InstallLocation|mGBA.exe"
+     ],
+     "systempath": [
+      "mGBA.exe"
+     ],
+     "staticpath": [
+      "C:\\Program Files\\mGBA\\mGBA.exe",
+      "D:\\Program Files\\mGBA\\mGBA.exe",
+      "%ESPATH%\\Emulators\\mGBA\\mGBA.exe",
+      "%ESPATH%\\..\\Emulators\\mGBA\\mGBA.exe"
+     ]
+    },
+    "macos": {
+     "staticpath": [
+      "/Applications/mGBA.app/Contents/MacOS/mGBA",
+      "/opt/homebrew/bin/mGBA",
+      "/usr/local/bin/mGBA"
+     ]
+    }
+   }
+  },
+  {
+   "id": "missingno",
+   "name": "Missingno",
+   "find": {
+    "linux": {
+     "systempath": [
+      "net.andyofniall.missingno"
+     ],
+     "staticpath": [
+      "/var/lib/flatpak/exports/bin/net.andyofniall.missingno",
+      "~/.local/share/flatpak/exports/bin/net.andyofniall.missingno"
+     ]
+    }
+   }
+  },
+  {
+   "id": "msx-emu",
+   "name": "MSX.emu",
+   "find": {
+    "android": {
+     "androidpackage": [
+      "com.explusalpha.MsxEmu/com.imagine.BaseActivity"
+     ]
+    }
+   }
+  },
+  {
+   "id": "mugen",
+   "name": "mugen",
+   "find": {}
+  },
+  {
+   "id": "mupen64plus",
+   "name": "Mupen64Plus",
+   "find": {
+    "linux": {
+     "systempath": [
+      "m64p",
+      "io.github.m64p.m64p"
+     ],
+     "staticpath": [
+      "/var/lib/flatpak/exports/bin/io.github.m64p.m64p",
+      "~/.local/share/flatpak/exports/bin/io.github.m64p.m64p"
+     ]
+    },
+    "windows": {
+     "systempath": [
+      "mupen64plus-ui-console.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\mupen64plus\\mupen64plus-ui-console.exe",
+      "%ESPATH%\\..\\Emulators\\mupen64plus\\mupen64plus-ui-console.exe"
+     ]
+    },
+    "macos": {
+     "staticpath": [
+      "/Applications/mupen64plus.app/Contents/MacOS/mupen64plus",
+      "/usr/local/bin/mupen64plus"
+     ]
+    }
+   }
+  },
+  {
+   "id": "mupen64plus-ae",
+   "name": "Mupen64Plus AE",
+   "find": {
+    "android": {
+     "androidpackage": [
+      "org.mupen64plusae.v3.alpha/paulscode.android.mupen64plusae.SplashActivity"
+     ]
+    }
+   }
+  },
+  {
+   "id": "my-boy",
+   "name": "My Boy!",
+   "find": {
+    "android": {
+     "androidpackage": [
+      "com.fastemulator.gba/.EmulatorActivity"
+     ]
+    }
+   }
+  },
+  {
+   "id": "my-oldboy",
+   "name": "My OldBoy!",
+   "find": {
+    "android": {
+     "androidpackage": [
+      "com.fastemulator.gbc/.EmulatorActivity"
+     ]
+    }
+   }
+  },
+  {
+   "id": "nanoboyadvance",
+   "name": "nanoboyadvance",
+   "find": {}
+  },
+  {
+   "id": "neo-emu",
+   "name": "NEO.emu",
+   "find": {
+    "android": {
+     "androidpackage": [
+      "com.explusalpha.NeoEmu/com.imagine.BaseActivity"
+     ]
+    }
+   }
+  },
+  {
+   "id": "nes-emu",
+   "name": "NES.emu",
+   "find": {
+    "android": {
+     "androidpackage": [
+      "com.explusalpha.NesEmu/com.imagine.BaseActivity"
+     ]
+    }
+   }
+  },
+  {
+   "id": "nesoid",
+   "name": "Nesoid",
+   "find": {
+    "android": {
+     "androidpackage": [
+      "com.androidemu.nes/.EmulatorActivity"
+     ]
+    }
+   }
+  },
+  {
+   "id": "nestopia-ue",
+   "name": "Nestopia UE",
+   "find": {
+    "linux": {
+     "systempath": [
+      "nestopia",
+      "ca._0ldsk00l.Nestopia"
+     ],
+     "staticpath": [
+      "/var/lib/flatpak/exports/bin/ca._0ldsk00l.Nestopia",
+      "~/.local/share/flatpak/exports/bin/ca._0ldsk00l.Nestopia"
+     ]
+    }
+   }
+  },
+  {
+   "id": "nethersx2",
+   "name": "NetherSX2",
+   "find": {
+    "android": {
+     "androidpackage": [
+      "xyz.aethersx2.android/.EmulationActivity"
+     ]
+    }
+   }
+  },
+  {
+   "id": "nethersx2-turnip",
+   "name": "NetherSX2-Turnip",
+   "find": {
+    "android": {
+     "androidpackage": [
+      "xyz.aethersx2.tturnip/xyz.aethersx2.android.EmulationActivity"
+     ]
+    }
+   }
+  },
+  {
+   "id": "nethersx2-turnip-classic",
+   "name": "NetherSX2-Turnip Classic",
+   "find": {
+    "android": {
+     "androidpackage": [
+      "xyz.aethersx2.cturnip/xyz.aethersx2.android.EmulationActivity"
+     ]
+    }
+   }
+  },
+  {
+   "id": "ngp-emu",
+   "name": "NGP.emu",
+   "find": {
+    "android": {
+     "androidpackage": [
+      "com.explusalpha.NgpEmu/com.imagine.BaseActivity"
+     ]
+    }
+   }
+  },
+  {
+   "id": "noods",
+   "name": "NooDS",
+   "find": {
+    "linux": {
+     "systempath": [
+      "noods"
+     ]
+    },
+    "windows": {
+     "systempath": [
+      "noods.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\noods\\noods.exe",
+      "%ESPATH%\\..\\Emulators\\noods\\noods.exe"
+     ]
+    },
+    "android": {
+     "androidpackage": [
+      "com.hydra.noods/.FileBrowser"
+     ]
+    }
+   }
+  },
+  {
+   "id": "odin",
+   "name": "odin",
+   "find": {}
+  },
+  {
+   "id": "openbor",
+   "name": "OpenBOR",
+   "find": {
+    "macos": {
+     "staticpath": [
+      "/Applications/OpenBOR Frontend Launcher.app/Contents/MacOS/OpenBORFrontend"
+     ]
+    },
+    "android": {
+     "androidpackage": [
+      "org.openbor.engine/.GameActivity"
+     ]
+    }
+   }
+  },
+  {
+   "id": "opencdi",
+   "name": "opencdi",
+   "find": {}
+  },
+  {
+   "id": "openmsx",
+   "name": "openMSX",
+   "find": {
+    "linux": {
+     "systempath": [
+      "openmsx",
+      "org.openmsx.openMSX"
+     ],
+     "staticpath": [
+      "/var/lib/flatpak/exports/bin/org.openmsx.openMSX",
+      "~/.local/share/flatpak/exports/bin/org.openmsx.openMSX"
+     ]
+    },
+    "windows": {
+     "systempath": [
+      "openmsx.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\openMSX\\openmsx.exe",
+      "%ESPATH%\\..\\Emulators\\openMSX\\openmsx.exe"
+     ]
+    },
+    "macos": {
+     "staticpath": [
+      "/Applications/openMSX.app/Contents/MacOS/openmsx",
+      "/opt/homebrew/bin/openmsx",
+      "/usr/local/bin/openmsx"
+     ]
+    }
+   }
+  },
+  {
+   "id": "openraven",
+   "name": "openraven",
+   "find": {}
+  },
+  {
+   "id": "oricutron",
+   "name": "Oricutron",
+   "find": {
+    "linux": {
+     "systempath": [
+      "Oricutron"
+     ],
+     "staticpath": [
+      "~/Applications/oricutron/Oricutron",
+      "~/.local/share/applications/oricutron/Oricutron",
+      "~/.local/bin/oricutron/Oricutron",
+      "~/bin/oricutron/Oricutron"
+     ]
+    },
+    "windows": {
+     "systempath": [
+      "oricutron.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\Oricutron\\oricutron.exe",
+      "%ESPATH%\\..\\Emulators\\Oricutron\\oricutron.exe"
+     ]
+    },
+    "macos": {
+     "staticpath": [
+      "/Applications/Oricutron.app/Contents/MacOS/Oricutron"
+     ]
+    }
+   }
+  },
+  {
+   "id": "os-shell",
+   "name": "Shortcut or script",
+   "find": {
+    "linux": {
+     "systempath": [
+      "bash",
+      "sh"
+     ]
+    },
+    "windows": {
+     "systempath": [
+      "cmd.exe"
+     ]
+    },
+    "macos": {
+     "systempath": [
+      "zsh",
+      "bash"
+     ]
+    }
+   }
+  },
+  {
+   "id": "panda3ds",
+   "name": "Panda3DS",
+   "find": {
+    "linux": {
+     "systempath": [
+      "panda3ds"
+     ],
+     "staticpath": [
+      "~/Applications/Alber-*.AppImage",
+      "~/.local/share/applications/Alber-*.AppImage",
+      "~/.local/bin/Alber-*.AppImage",
+      "~/bin/Alber-*.AppImage"
+     ]
+    },
+    "windows": {
+     "systempath": [
+      "Alber.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\Panda3DS\\Alber.exe",
+      "%ESPATH%\\..\\Emulators\\Panda3DS\\Alber.exe"
+     ]
+    },
+    "macos": {
+     "staticpath": [
+      "/Applications/Alber.app/Contents/MacOS/Alber"
+     ]
+    },
+    "android": {
+     "androidpackage": [
+      "com.panda3ds.pandroid/.app.MainActivity"
+     ]
+    }
+   }
+  },
+  {
+   "id": "parallel-launcher",
+   "name": "Parallel Launcher",
+   "find": {
+    "linux": {
+     "systempath": [
+      "parallel-launcher",
+      "ca.parallel_launcher.ParallelLauncher"
+     ],
+     "staticpath": [
+      "/var/lib/flatpak/exports/bin/ca.parallel_launcher.ParallelLauncher",
+      "~/.local/share/flatpak/exports/bin/ca.parallel_launcher.ParallelLauncher"
+     ]
+    },
+    "windows": {
+     "systempath": [
+      "parallel-launcher.exe"
+     ],
+     "staticpath": [
+      "C:\\Program Files (x86)\\parallel-launcher\\parallel-launcher.exe",
+      "D:\\Program Files (x86)\\parallel-launcher\\parallel-launcher.exe",
+      "%ESPATH%\\Emulators\\parallel-launcher\\parallel-launcher.exe",
+      "%ESPATH%\\..\\Emulators\\parallel-launcher\\parallel-launcher.exe"
+     ]
+    },
+    "macos": {
+     "staticpath": [
+      "/Applications/parallel-launcher.app/Contents/MacOS/parallel-launcher"
+     ]
+    }
+   }
+  },
+  {
+   "id": "pce-emu",
+   "name": "PCE.emu",
+   "find": {
+    "android": {
+     "androidpackage": [
+      "com.PceEmu/com.imagine.BaseActivity"
+     ]
+    }
+   }
+  },
+  {
+   "id": "pcsx2",
+   "name": "PCSX2",
+   "find": {
+    "linux": {
+     "systempath": [
+      "pcsx2-qt",
+      "pcsx2",
+      "net.pcsx2.PCSX2"
+     ],
+     "staticpath": [
+      "~/Applications/pcsx2-*.AppImage",
+      "~/AppImages/pcsx2-*.AppImage",
+      "~/.local/share/applications/pcsx2-*.AppImage",
+      "~/.local/bin/pcsx2-*.AppImage",
+      "~/bin/pcsx2-*.AppImage",
+      "/var/lib/flatpak/exports/bin/net.pcsx2.PCSX2",
+      "~/.local/share/flatpak/exports/bin/net.pcsx2.PCSX2"
+     ]
+    },
+    "windows": {
+     "systempath": [
+      "pcsx2-qt.exe",
+      "pcsx2-qtx64.exe",
+      "pcsx2-qtx64-avx2.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\PCSX2-Qt\\pcsx2-qt*.exe",
+      "%ESPATH%\\..\\Emulators\\PCSX2-Qt\\pcsx2-qt*.exe",
+      "%ESPATH%\\Emulators\\PCSX2\\pcsx2-qt*.exe"
+     ]
+    },
+    "macos": {
+     "staticpath": [
+      "/Applications/PCSX2.app/Contents/MacOS/PCSX2"
+     ]
+    }
+   }
+  },
+  {
+   "id": "pcsx2-legacy",
+   "name": "PCSX2 Legacy",
+   "find": {
+    "linux": {
+     "systempath": [
+      "PCSX2",
+      "pcsx2",
+      "net.pcsx2.PCSX2"
+     ],
+     "staticpath": [
+      "/var/lib/flatpak/exports/bin/net.pcsx2.PCSX2",
+      "~/.local/share/flatpak/exports/bin/net.pcsx2.PCSX2"
+     ]
+    },
+    "windows": {
+     "winregistryvalue": [
+      "SOFTWARE\\PCSX2\\Install_Dir|\\pcsx2.exe"
+     ],
+     "systempath": [
+      "pcsx2.exe"
+     ],
+     "staticpath": [
+      "C:\\Program Files (x86)\\PCSX2\\pcsx2.exe",
+      "D:\\Program Files (x86)\\PCSX2\\pcsx2.exe",
+      "%ESPATH%\\Emulators\\PCSX2\\pcsx2.exe",
+      "%ESPATH%\\..\\Emulators\\PCSX2\\pcsx2.exe"
+     ]
+    }
+   }
+  },
+  {
+   "id": "pcsx2x6",
+   "name": "PCSX2x6",
+   "find": {
+    "linux": {
+     "staticpath": [
+      "~/Applications/pcsx2x6-*.AppImage",
+      "~/AppImages/pcsx2x6-*.AppImage",
+      "~/.local/share/applications/pcsx2x6-*.AppImage",
+      "~/.local/bin/pcsx2x6-*.AppImage",
+      "~/bin/pcsx2x6-*.AppImage"
+     ]
+    },
+    "windows": {
+     "systempath": [
+      "pcsx2x6.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\PCSX2x6\\pcsx2x6*.exe",
+      "%ESPATH%\\Emulators\\PCSX2x6\\pcsx2-qt*.exe"
+     ]
+    },
+    "macos": {
+     "staticpath": [
+      "/Applications/PCSX2x6.app/Contents/MacOS/PCSX2"
+     ]
+    }
+   }
+  },
+  {
+   "id": "pico-8",
+   "name": "PICO-8",
+   "find": {
+    "linux": {
+     "systempath": [
+      "pico8"
+     ],
+     "staticpath": [
+      "~/Applications/pico-8/pico8",
+      "~/.local/share/applications/pico-8/pico8",
+      "~/.local/bin/pico-8/pico8",
+      "~/bin/pico-8/pico8"
+     ]
+    },
+    "windows": {
+     "systempath": [
+      "pico8.exe"
+     ],
+     "staticpath": [
+      "C:\\Program Files (x86)\\PICO-8\\pico8.exe",
+      "D:\\Program Files (x86)\\PICO-8\\pico8.exe",
+      "%ESPATH%\\Emulators\\PICO-8\\pico8.exe",
+      "%ESPATH%\\..\\Emulators\\PICO-8\\pico8.exe"
+     ]
+    },
+    "macos": {
+     "staticpath": [
+      "/Applications/PICO-8.app/Contents/MacOS/pico8"
+     ]
+    },
+    "android": {
+     "androidpackage": [
+      "io.wip.pico8/com.godot.game.GodotAppLauncher"
+     ]
+    }
+   }
+  },
+  {
+   "id": "pixl8",
+   "name": "Pixl8",
+   "find": {
+    "android": {
+     "androidpackage": [
+      "be.codedreams.pixl8/.MainActivity"
+     ]
+    }
+   }
+  },
+  {
+   "id": "pizza-boy-gba",
+   "name": "Pizza Boy GBA",
+   "find": {
+    "android": {
+     "androidpackage": [
+      "it.dbtecno.pizzaboygbapro/it.dbtecno.pizzaboygbapro.MainActivity",
+      "it.dbtecno.pizzaboygba/it.dbtecno.pizzaboygba.MainActivity"
+     ]
+    }
+   }
+  },
+  {
+   "id": "pizza-boy-gbc",
+   "name": "Pizza Boy GBC",
+   "find": {
+    "android": {
+     "androidpackage": [
+      "it.dbtecno.pizzaboypro/it.dbtecno.pizzaboypro.MainActivity",
+      "it.dbtecno.pizzaboy/it.dbtecno.pizzaboy.MainActivity"
+     ]
+    }
+   }
+  },
+  {
+   "id": "pizza-boy-sc",
+   "name": "Pizza Boy SC",
+   "find": {
+    "android": {
+     "androidpackage": [
+      "it.dbtecno.pizzaboyscpro/.MainActivity",
+      "it.dbtecno.pizzaboyscbasic/.MainActivity"
+     ]
+    }
+   }
+  },
+  {
+   "id": "plastic",
+   "name": "Plastic",
+   "find": {
+    "linux": {
+     "systempath": [
+      "plastic"
+     ]
+    }
+   }
+  },
+  {
+   "id": "play",
+   "name": "Play! Arcade",
+   "find": {
+    "linux": {
+     "systempath": [
+      "org.purei.Play"
+     ],
+     "staticpath": [
+      "~/Applications/Play!*.AppImage",
+      "~/AppImages/Play!*.AppImage",
+      "~/.local/share/applications/Play!*.AppImage",
+      "~/.local/bin/Play!*.AppImage",
+      "~/bin/Play!*.AppImage",
+      "/var/lib/flatpak/exports/bin/org.purei.Play",
+      "~/.local/share/flatpak/exports/bin/org.purei.Play"
+     ]
+    },
+    "windows": {
+     "systempath": [
+      "Play.exe"
+     ],
+     "staticpath": [
+      "C:\\Program Files\\Play\\Play.exe",
+      "D:\\Program Files\\Play\\Play.exe",
+      "%ESPATH%\\Emulators\\Play\\Play.exe",
+      "%ESPATH%\\..\\Emulators\\Play\\Play.exe"
+     ]
+    },
+    "macos": {
+     "staticpath": [
+      "/Applications/Play.app/Contents/MacOS/Play"
+     ]
+    },
+    "android": {
+     "androidpackage": [
+      "com.virtualapplications.play/.MainActivity"
+     ]
+    }
+   }
+  },
+  {
+   "id": "ppsspp",
+   "name": "PPSSPP",
+   "find": {
+    "linux": {
+     "systempath": [
+      "ppsspp",
+      "ppsspp-emu.ppsspp-sdl",
+      "PPSSPPSDL",
+      "PPSSPPQt",
+      "org.ppsspp.PPSSPP"
+     ],
+     "staticpath": [
+      "~/Applications/PPSSPP*.AppImage",
+      "~/AppImages/PPSSPP*.AppImage",
+      "~/.local/share/applications/PPSSPP*.AppImage",
+      "~/.local/bin/PPSSPP*.AppImage",
+      "~/bin/PPSSPP*.AppImage",
+      "/var/lib/flatpak/exports/bin/org.ppsspp.PPSSPP",
+      "~/.local/share/flatpak/exports/bin/org.ppsspp.PPSSPP"
+     ]
+    },
+    "windows": {
+     "winregistryvalue": [
+      "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\PPSSPP_is1\\InstallLocation|PPSSPPWindows64.exe"
+     ],
+     "systempath": [
+      "PPSSPPWindows64.exe"
+     ],
+     "staticpath": [
+      "C:\\Program Files\\PPSSPP\\PPSSPPWindows64.exe",
+      "D:\\Program Files\\PPSSPP\\PPSSPPWindows64.exe",
+      "%ESPATH%\\Emulators\\PPSSPP\\PPSSPPWindows64.exe",
+      "%ESPATH%\\..\\Emulators\\PPSSPP\\PPSSPPWindows64.exe"
+     ]
+    },
+    "macos": {
+     "staticpath": [
+      "/Applications/PPSSPPSDL.app/Contents/MacOS/PPSSPPSDL",
+      "/opt/homebrew/bin/ppsspp",
+      "/usr/local/bin/ppsspp"
+     ]
+    },
+    "android": {
+     "androidpackage": [
+      "org.ppsspp.ppssppgold/org.ppsspp.ppsspp.PpssppActivity",
+      "org.ppsspp.ppsspp/.PpssppActivity"
+     ]
+    }
+   }
+  },
+  {
+   "id": "prboom-plus",
+   "name": "PrBoom+",
+   "find": {
+    "linux": {
+     "systempath": [
+      "prboom-plus"
+     ]
+    },
+    "windows": {
+     "systempath": [
+      "prboom-plus.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\prboom-plus\\prboom-plus.exe",
+      "%ESPATH%\\..\\Emulators\\prboom-plus\\prboom-plus.exe"
+     ]
+    },
+    "macos": {
+     "staticpath": [
+      "/Applications/PrBoom-Plus.app/Contents/MacOS/PrBoom-Plus"
+     ]
+    }
+   }
+  },
+  {
+   "id": "primehack",
+   "name": "PrimeHack",
+   "find": {
+    "linux": {
+     "systempath": [
+      "primehack",
+      "io.github.shiiion.primehack"
+     ],
+     "staticpath": [
+      "/var/lib/flatpak/exports/bin/io.github.shiiion.primehack",
+      "~/.local/share/flatpak/exports/bin/io.github.shiiion.primehack"
+     ]
+    },
+    "windows": {
+     "systempath": [
+      "PrimeHack.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\PrimeHack\\Dolphin.exe",
+      "%ESPATH%\\..\\Emulators\\PrimeHack\\Dolphin.exe"
+     ]
+    }
+   }
+  },
+  {
+   "id": "project64",
+   "name": "Project64",
+   "find": {
+    "windows": {
+     "systempath": [
+      "Project64.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\Project64\\Project64.exe",
+      "%ESPATH%\\..\\Emulators\\Project64\\Project64.exe"
+     ]
+    }
+   }
+  },
+  {
+   "id": "proton",
+   "name": "Proton",
+   "find": {
+    "linux": {
+     "staticpath": [
+      "~/Applications/Proton/wine*.AppImage",
+      "~/AppImages/Proton/wine*.AppImage",
+      "~/.local/share/applications/Proton/wine*.AppImage",
+      "~/.local/bin/Proton/wine*.AppImage",
+      "~/bin/Proton/wine*.AppImage"
+     ]
+    }
+   }
+  },
+  {
+   "id": "punes",
+   "name": "puNES",
+   "find": {
+    "linux": {
+     "systempath": [
+      "punes",
+      "io.github.punesemu.puNES"
+     ],
+     "staticpath": [
+      "~/Applications/punes/punes",
+      "~/.local/share/applications/punes/punes",
+      "~/.local/bin/punes/punes",
+      "~/bin/punes/punes",
+      "/var/lib/flatpak/exports/bin/io.github.punesemu.puNES",
+      "~/.local/share/flatpak/exports/bin/io.github.punesemu.puNES"
+     ]
+    },
+    "windows": {
+     "systempath": [
+      "punes64.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\punes\\punes64.exe",
+      "%ESPATH%\\..\\Emulators\\punes\\punes64.exe"
+     ]
+    }
+   }
+  },
+  {
+   "id": "pyxel",
+   "name": "pyxel",
+   "find": {}
+  },
+  {
+   "id": "quasi88",
+   "name": "QUASI88",
+   "find": {
+    "linux": {
+     "systempath": [
+      "quasi88"
+     ],
+     "staticpath": [
+      "~/Applications/quasi88/quasi88",
+      "~/.local/share/applications/quasi88/quasi88",
+      "~/.local/bin/quasi88/quasi88",
+      "~/bin/quasi88/quasi88"
+     ]
+    },
+    "windows": {
+     "systempath": [
+      "QUASI88.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\quasi88\\QUASI88.exe",
+      "%ESPATH%\\..\\Emulators\\quasi88\\QUASI88.exe"
+     ]
+    },
+    "macos": {
+     "staticpath": [
+      "/opt/homebrew/bin/quasi88",
+      "/usr/local/bin/quasi88"
+     ]
+    }
+   }
+  },
+  {
+   "id": "real3doplayer",
+   "name": "Real3DOPlayer",
+   "find": {
+    "android": {
+     "androidpackage": [
+      "ru.vastness.altmer.real3doplayer/.EmulatorActivity"
+     ]
+    }
+   }
+  },
+  {
+   "id": "redream",
+   "name": "Redream",
+   "find": {
+    "linux": {
+     "systempath": [
+      "redream"
+     ],
+     "staticpath": [
+      "~/Applications/redream/redream",
+      "~/.local/share/applications/redream/redream",
+      "~/.local/bin/redream/redream",
+      "~/bin/redream/redream"
+     ]
+    },
+    "windows": {
+     "systempath": [
+      "redream.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\redream\\redream.exe",
+      "%ESPATH%\\..\\Emulators\\redream\\redream.exe"
+     ]
+    },
+    "macos": {
+     "staticpath": [
+      "/Applications/redream.app/Contents/MacOS/redream"
+     ]
+    },
+    "android": {
+     "androidpackage": [
+      "io.recompiled.redream/.MainActivity"
+     ]
+    }
+   }
+  },
+  {
+   "id": "retroarch",
+   "name": "RetroArch",
+   "find": {
+    "linux": {
+     "systempath": [
+      "retroarch",
+      "org.libretro.RetroArch"
+     ],
+     "staticpath": [
+      "~/Applications/RetroArch-Linux*.AppImage",
+      "~/AppImages/RetroArch-Linux*.AppImage",
+      "~/.local/share/applications/RetroArch-Linux*.AppImage",
+      "~/.local/bin/RetroArch-Linux*.AppImage",
+      "~/bin/RetroArch-Linux*.AppImage",
+      "/var/lib/flatpak/exports/bin/org.libretro.RetroArch",
+      "~/.local/share/flatpak/exports/bin/org.libretro.RetroArch"
+     ]
+    },
+    "windows": {
+     "winregistrypath": [
+      "retroarch.exe"
+     ],
+     "systempath": [
+      "retroarch.exe"
+     ],
+     "staticpath": [
+      "C:\\RetroArch-Win64\\retroarch.exe",
+      "C:\\RetroArch\\retroarch.exe",
+      "~\\AppData\\Roaming\\RetroArch\\retroarch.exe",
+      "C:\\Program Files\\RetroArch-Win64\\retroarch.exe",
+      "C:\\Program Files\\RetroArch\\retroarch.exe",
+      "C:\\Program Files (x86)\\RetroArch-Win64\\retroarch.exe",
+      "C:\\Program Files (x86)\\RetroArch\\retroarch.exe",
+      "C:\\Program Files (x86)\\Steam\\steamapps\\common\\RetroArch\\retroarch.exe",
+      "D:\\Program Files (x86)\\Steam\\steamapps\\common\\RetroArch\\retroarch.exe",
+      "C:\\Program Files\\Steam\\steamapps\\common\\RetroArch\\retroarch.exe",
+      "D:\\Program Files\\Steam\\steamapps\\common\\RetroArch\\retroarch.exe",
+      "%ESPATH%\\Emulators\\RetroArch-Win64\\retroarch.exe",
+      "%ESPATH%\\Emulators\\RetroArch\\retroarch.exe",
+      "%ESPATH%\\..\\Emulators\\RetroArch-Win64\\retroarch.exe",
+      "%ESPATH%\\..\\Emulators\\RetroArch\\retroarch.exe"
+     ]
+    },
+    "macos": {
+     "staticpath": [
+      "/Applications/RetroArch.app/Contents/MacOS/RetroArch"
+     ]
+    },
+    "android": {
+     "androidpackage": [
+      "com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture",
+      "com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture",
+      "com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture"
+     ]
+    }
+   }
+  },
+  {
+   "id": "rosalies-mupen-gui",
+   "name": "Rosalie's Mupen GUI",
+   "find": {
+    "linux": {
+     "systempath": [
+      "RMG",
+      "com.github.Rosalie241.RMG"
+     ],
+     "staticpath": [
+      "~/Applications/RMG*.AppImage",
+      "~/AppImages/RMG*.AppImage",
+      "~/.local/share/applications/RMG*.AppImage",
+      "~/.local/bin/RMG*.AppImage",
+      "~/bin/RMG*.AppImage",
+      "/var/lib/flatpak/exports/bin/com.github.Rosalie241.RMG",
+      "~/.local/share/flatpak/exports/bin/com.github.Rosalie241.RMG"
+     ]
+    },
+    "windows": {
+     "systempath": [
+      "RMG.exe"
+     ],
+     "staticpath": [
+      "~\\AppData\\Local\\Programs\\Rosalie's Mupen GUI\\RMG.exe",
+      "%ESPATH%\\Emulators\\RMG\\RMG.exe",
+      "%ESPATH%\\..\\Emulators\\RMG\\RMG.exe"
+     ]
+    }
+   }
+  },
+  {
+   "id": "rpcs3",
+   "name": "RPCS3 Game Serial",
+   "find": {
+    "linux": {
+     "systempath": [
+      "rpcs3",
+      "rpcs3-emu.rpcs3",
+      "net.rpcs3.RPCS3"
+     ],
+     "staticpath": [
+      "~/Applications/rpcs3*.AppImage",
+      "~/AppImages/rpcs3*.AppImage",
+      "~/.local/share/applications/rpcs3*.AppImage",
+      "~/.local/bin/rpcs3*.AppImage",
+      "~/bin/rpcs3*.AppImage",
+      "/var/lib/flatpak/exports/bin/net.rpcs3.RPCS3",
+      "~/.local/share/flatpak/exports/bin/net.rpcs3.RPCS3"
+     ]
+    },
+    "windows": {
+     "systempath": [
+      "rpcs3.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\RPCS3\\rpcs3.exe",
+      "%ESPATH%\\..\\Emulators\\RPCS3\\rpcs3.exe"
+     ]
+    },
+    "macos": {
+     "staticpath": [
+      "/Applications/RPCS3.app/Contents/MacOS/rpcs3"
+     ]
+    }
+   }
+  },
+  {
+   "id": "ruffle",
+   "name": "Ruffle",
+   "find": {
+    "linux": {
+     "systempath": [
+      "ruffle",
+      "rs.ruffle.Ruffle"
+     ],
+     "staticpath": [
+      "~/Applications/ruffle/ruffle",
+      "~/.local/share/applications/ruffle/ruffle",
+      "~/.local/bin/ruffle/ruffle",
+      "~/bin/ruffle/ruffle",
+      "/var/lib/flatpak/exports/bin/rs.ruffle.Ruffle",
+      "~/.local/share/flatpak/exports/bin/rs.ruffle.Ruffle"
+     ]
+    },
+    "windows": {
+     "systempath": [
+      "ruffle.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\ruffle\\ruffle.exe",
+      "%ESPATH%\\..\\Emulators\\ruffle\\ruffle.exe"
+     ]
+    },
+    "macos": {
+     "staticpath": [
+      "/Applications/Ruffle.app/Contents/MacOS/ruffle"
+     ]
+    },
+    "android": {
+     "androidpackage": [
+      "rs.ruffle/.PlayerActivity"
+     ]
+    }
+   }
+  },
+  {
+   "id": "ryujinx",
+   "name": "Ryujinx",
+   "find": {
+    "linux": {
+     "systempath": [
+      "Ryujinx",
+      "Ryujinx.Ava",
+      "ryujinx",
+      "io.github.ryubing.Ryujinx",
+      "org.ryujinx.Ryujinx"
+     ],
+     "staticpath": [
+      "~/Applications/*yujinx*.AppImage",
+      "~/AppImages/*yujinx*.AppImage",
+      "~/.local/share/applications/*yujinx*.AppImage",
+      "~/.local/bin/*yujinx*.AppImage",
+      "~/bin/*yujinx*.AppImage",
+      "/var/lib/flatpak/exports/bin/io.github.ryubing.Ryujinx",
+      "~/.local/share/flatpak/exports/bin/io.github.ryubing.Ryujinx",
+      "/var/lib/flatpak/exports/bin/org.ryujinx.Ryujinx",
+      "~/.local/share/flatpak/exports/bin/org.ryujinx.Ryujinx",
+      "~/Applications/publish/Ryujinx",
+      "~/.local/share/applications/publish/Ryujinx",
+      "~/.local/bin/publish/Ryujinx",
+      "~/bin/publish/Ryujinx",
+      "~/Applications/publish/Ryujinx.Ava",
+      "~/.local/share/applications/publish/Ryujinx.Ava",
+      "~/.local/bin/publish/Ryujinx.Ava",
+      "~/bin/publish/Ryujinx.Ava"
+     ]
+    },
+    "windows": {
+     "systempath": [
+      "Ryujinx.exe",
+      "Ryujinx.Ava.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\ryujinx\\Ryujinx.exe",
+      "%ESPATH%\\Emulators\\ryujinx\\Ryujinx.Ava.exe",
+      "%ESPATH%\\..\\Emulators\\ryujinx\\Ryujinx.exe",
+      "%ESPATH%\\..\\Emulators\\ryujinx\\Ryujinx.Ava.exe"
+     ]
+    },
+    "macos": {
+     "staticpath": [
+      "/Applications/Ryujinx.app/Contents/MacOS/Ryujinx"
+     ]
+    }
+   }
+  },
+  {
+   "id": "samcoupe",
+   "name": "samcoupe",
+   "find": {}
+  },
+  {
+   "id": "sameboy",
+   "name": "SameBoy",
+   "find": {
+    "linux": {
+     "systempath": [
+      "sameboy",
+      "io.github.sameboy.SameBoy"
+     ],
+     "staticpath": [
+      "/var/lib/flatpak/exports/bin/io.github.sameboy.SameBoy",
+      "~/.local/share/flatpak/exports/bin/io.github.sameboy.SameBoy"
+     ]
+    },
+    "windows": {
+     "systempath": [
+      "sameboy.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\sameboy\\sameboy.exe",
+      "%ESPATH%\\..\\Emulators\\sameboy\\sameboy.exe"
+     ]
+    },
+    "macos": {
+     "staticpath": [
+      "/Applications/SameBoy.app/Contents/MacOS/SameBoy"
+     ]
+    }
+   }
+  },
+  {
+   "id": "saturn-emu",
+   "name": "Saturn.emu",
+   "find": {
+    "android": {
+     "androidpackage": [
+      "com.explusalpha.SaturnEmu/com.imagine.BaseActivity"
+     ]
+    }
+   }
+  },
+  {
+   "id": "scummvm",
+   "name": "ScummVM",
+   "find": {
+    "linux": {
+     "systempath": [
+      "scummvm",
+      "org.scummvm.ScummVM"
+     ],
+     "staticpath": [
+      "/var/lib/flatpak/exports/bin/org.scummvm.ScummVM",
+      "~/.local/share/flatpak/exports/bin/org.scummvm.ScummVM"
+     ]
+    },
+    "windows": {
+     "winregistryvalue": [
+      "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\ScummVM_is1\\InstallLocation|scummvm.exe"
+     ],
+     "systempath": [
+      "scummvm.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\scummvm\\scummvm.exe",
+      "%ESPATH%\\..\\Emulators\\scummvm\\scummvm.exe"
+     ]
+    },
+    "macos": {
+     "staticpath": [
+      "/Applications/ScummVM.app/Contents/MacOS/scummvm",
+      "/opt/homebrew/bin/scummvm",
+      "/usr/local/bin/scummvm"
+     ]
+    },
+    "android": {
+     "androidpackage": [
+      "org.scummvm.scummvm.debug/org.scummvm.scummvm.SplashActivity",
+      "org.scummvm.scummvm/org.scummvm.scummvm.SplashActivity"
+     ]
+    }
+   }
+  },
+  {
+   "id": "sdl2trs",
+   "name": "sdl2trs DOS Diskette",
+   "find": {
+    "linux": {
+     "systempath": [
+      "sdl2trs"
+     ],
+     "staticpath": [
+      "~/Applications/sdl2trs/sdl2trs",
+      "~/.local/share/applications/sdl2trs/sdl2trs",
+      "~/.local/bin/sdl2trs/sdl2trs",
+      "~/bin/sdl2trs/sdl2trs"
+     ]
+    },
+    "windows": {
+     "systempath": [
+      "sdl2trs64.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\sdl2trs\\sdl2trs64.exe",
+      "%ESPATH%\\..\\Emulators\\sdl2trs\\sdl2trs64.exe"
+     ]
+    }
+   }
+  },
+  {
+   "id": "seedlessds",
+   "name": "SeedlessDS",
+   "find": {
+    "android": {
+     "androidpackage": [
+      "com.seedlessds.app/.LaunchGame"
+     ]
+    }
+   }
+  },
+  {
+   "id": "sh",
+   "name": "sh",
+   "find": {}
+  },
+  {
+   "id": "shadps4",
+   "name": "shadPS4 Game Serial",
+   "find": {
+    "linux": {
+     "systempath": [
+      "shadps4"
+     ],
+     "staticpath": [
+      "~/Applications/Shadps4-qt*.AppImage",
+      "~/AppImages/Shadps4-qt*.AppImage",
+      "~/.local/share/applications/Shadps4-qt*.AppImage",
+      "~/.local/bin/Shadps4-qt*.AppImage",
+      "~/bin/Shadps4-qt*.AppImage",
+      "~/Applications/Shadps4-sdl*.AppImage",
+      "~/AppImages/Shadps4-sdl*.AppImage",
+      "~/.local/share/applications/Shadps4-sdl*.AppImage",
+      "~/.local/bin/Shadps4-sdl*.AppImage",
+      "~/bin/Shadps4-sdl*.AppImage",
+      "~/Applications/shadps4/shadps4",
+      "~/.local/share/applications/shadps4/shadps4",
+      "~/.local/bin/shadps4/shadps4",
+      "~/bin/shadps4/shadps4"
+     ]
+    },
+    "windows": {
+     "systempath": [
+      "shadPS4.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\shadPS4\\shadPS4.exe",
+      "%ESPATH%\\..\\Emulators\\shadPS4\\shadPS4.exe"
+     ]
+    },
+    "macos": {
+     "staticpath": [
+      "/Applications/shadps4.app/Contents/MacOS/shadps4"
+     ]
+    }
+   }
+  },
+  {
+   "id": "shadps4-gui",
+   "name": "shadPS4 [GUI] Game Serial",
+   "find": {
+    "linux": {
+     "staticpath": [
+      "~/Applications/shadPS4QtLauncher*.AppImage",
+      "~/AppImages/shadPS4QtLauncher*.AppImage",
+      "~/.local/share/applications/shadPS4QtLauncher*.AppImage",
+      "~/.local/bin/shadPS4QtLauncher*.AppImage",
+      "~/bin/shadPS4QtLauncher*.AppImage"
+     ]
+    },
+    "windows": {
+     "systempath": [
+      "shadPS4QtLauncher.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\shadPS4QtLauncher\\shadPS4QtLauncher.exe",
+      "%ESPATH%\\..\\Emulators\\shadPS4QtLauncher\\shadPS4QtLauncher.exe"
+     ]
+    },
+    "macos": {
+     "staticpath": [
+      "/Applications/shadPS4QtLauncher.app/Contents/MacOS/shadPS4QtLauncher"
+     ]
+    }
+   }
+  },
+  {
+   "id": "sheepshaver",
+   "name": "SheepShaver",
+   "find": {
+    "linux": {
+     "systempath": [
+      "SheepShaver"
+     ],
+     "staticpath": [
+      "~/Applications/SheepShaver*.AppImage",
+      "~/AppImages/SheepShaver*.AppImage",
+      "~/.local/share/applications/SheepShaver*.AppImage",
+      "~/.local/bin/SheepShaver*.AppImage",
+      "~/bin/SheepShaver*.AppImage"
+     ]
+    },
+    "windows": {
+     "systempath": [
+      "SheepShaver.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\SheepShaver\\SheepShaver.exe",
+      "%ESPATH%\\..\\Emulators\\SheepShaver\\SheepShaver.exe"
+     ]
+    },
+    "macos": {
+     "staticpath": [
+      "/Applications/SheepShaver.app/Contents/MacOS/SheepShaver"
+     ]
+    }
+   }
+  },
+  {
+   "id": "simcoupe",
+   "name": "SimCoupé",
+   "find": {
+    "linux": {
+     "systempath": [
+      "simcoupe"
+     ],
+     "staticpath": [
+      "~/Applications/simcoupe/simcoupe",
+      "~/.local/share/applications/simcoupe/simcoupe",
+      "~/.local/bin/simcoupe/simcoupe",
+      "~/bin/simcoupe/simcoupe"
+     ]
+    },
+    "windows": {
+     "winregistrypath": [
+      "SimCoupe.exe"
+     ],
+     "systempath": [
+      "SimCoupe.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\SimCoupe\\SimCoupe.exe",
+      "%ESPATH%\\..\\Emulators\\SimCoupe\\SimCoupe.exe"
+     ]
+    },
+    "macos": {
+     "staticpath": [
+      "/Applications/SimCoupe.app/Contents/MacOS/SimCoupe"
+     ]
+    }
+   }
+  },
+  {
+   "id": "simple64",
+   "name": "simple64",
+   "find": {
+    "linux": {
+     "systempath": [
+      "simple64-gui",
+      "io.github.simple64.simple64"
+     ],
+     "staticpath": [
+      "/var/lib/flatpak/exports/bin/io.github.simple64.simple64",
+      "~/.local/share/flatpak/exports/bin/io.github.simple64.simple64"
+     ]
+    },
+    "windows": {
+     "systempath": [
+      "simple64-gui.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\simple64\\simple64-gui.exe",
+      "%ESPATH%\\..\\Emulators\\simple64\\simple64-gui.exe"
+     ]
+    }
+   }
+  },
+  {
+   "id": "sixtyforce",
+   "name": "sixtyforce",
+   "find": {
+    "macos": {
+     "staticpath": [
+      "/Applications/sixtyforce.app/Contents/MacOS/sixtyforce"
+     ]
+    }
+   }
+  },
+  {
+   "id": "skyemu",
+   "name": "SkyEmu",
+   "find": {
+    "linux": {
+     "systempath": [
+      "SkyEmu"
+     ],
+     "staticpath": [
+      "~/Applications/SkyEmu/SkyEmu",
+      "~/.local/share/applications/SkyEmu/SkyEmu",
+      "~/.local/bin/SkyEmu/SkyEmu",
+      "~/bin/SkyEmu/SkyEmu"
+     ]
+    },
+    "windows": {
+     "systempath": [
+      "SkyEmu.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\SkyEmu\\SkyEmu.exe",
+      "%ESPATH%\\..\\Emulators\\SkyEmu\\SkyEmu.exe"
+     ]
+    },
+    "macos": {
+     "staticpath": [
+      "/Applications/SkyEmu.app/Contents/MacOS/SkyEmu"
+     ]
+    },
+    "android": {
+     "androidpackage": [
+      "com.sky.SkyEmu/.EnhancedNativeActivity"
+     ]
+    }
+   }
+  },
+  {
+   "id": "skyline",
+   "name": "Skyline",
+   "find": {
+    "android": {
+     "androidpackage": [
+      "skyline.emu/emu.skyline.EmulationActivity"
+     ]
+    }
+   }
+  },
+  {
+   "id": "sm2-emu",
+   "name": "sm2-emu",
+   "find": {
+    "linux": {
+     "systempath": [
+      "sm2-emu"
+     ],
+     "staticpath": [
+      "~/Applications/sm2-emu-x86_64*.AppImage",
+      "~/AppImages/sm2-emu-x86_64*.AppImage",
+      "~/.local/share/applications/sm2-emu-x86_64*.AppImage",
+      "~/.local/bin/sm2-emu-x86_64*.AppImage",
+      "~/bin/sm2-emu-x86_64*.AppImage",
+      "~/Applications/sm2-emu/bin/sm2-emu",
+      "~/.local/share/applications/sm2-emu/bin/sm2-emu",
+      "~/.local/bin/sm2-emu/bin/sm2-emu",
+      "~/bin/sm2-emu/bin/sm2-emu"
+     ]
+    }
+   }
+  },
+  {
+   "id": "snes9x",
+   "name": "Snes9x",
+   "find": {
+    "linux": {
+     "systempath": [
+      "snes9x",
+      "snes9x-gtk",
+      "com.snes9x.Snes9x"
+     ],
+     "staticpath": [
+      "~/Applications/Snes9x*.AppImage",
+      "~/AppImages/Snes9x*.AppImage",
+      "~/.local/share/applications/Snes9x*.AppImage",
+      "~/.local/bin/Snes9x*.AppImage",
+      "~/bin/Snes9x*.AppImage",
+      "/var/lib/flatpak/exports/bin/com.snes9x.Snes9x",
+      "~/.local/share/flatpak/exports/bin/com.snes9x.Snes9x"
+     ]
+    },
+    "windows": {
+     "systempath": [
+      "snes9x-x64.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\snes9x\\snes9x-x64.exe",
+      "%ESPATH%\\..\\Emulators\\snes9x\\snes9x-x64.exe"
+     ]
+    },
+    "macos": {
+     "staticpath": [
+      "/Applications/Snes9x.app/Contents/MacOS/Snes9x"
+     ]
+    }
+   }
+  },
+  {
+   "id": "snes9x-explus",
+   "name": "Snes9x EX+",
+   "find": {
+    "android": {
+     "androidpackage": [
+      "com.explusalpha.Snes9xPlus/com.imagine.BaseActivity"
+     ]
+    }
+   }
+  },
+  {
+   "id": "solarus",
+   "name": "Solarus",
+   "find": {
+    "linux": {
+     "systempath": [
+      "solarus-run",
+      "solarus.run"
+     ],
+     "staticpath": [
+      "/var/lib/flatpak/exports/bin/org.solarus_games.solarus.Launcher|flatpak run --command=solarus-run org.solarus_games.solarus.Launcher",
+      "~/.local/share/flatpak/exports/bin/org.solarus_games.solarus.Launcher|flatpak run --command=solarus-run org.solarus_games.solarus.Launcher"
+     ]
+    },
+    "windows": {
+     "systempath": [
+      "solarus-run.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\solarus\\solarus-run.exe",
+      "%ESPATH%\\..\\Emulators\\solarus\\solarus-run.exe"
+     ]
+    },
+    "macos": {
+     "staticpath": [
+      "/opt/homebrew/bin/solarus-run",
+      "/usr/local/bin/solarus-run"
+     ]
+    }
+   }
+  },
+  {
+   "id": "speccy",
+   "name": "Speccy",
+   "find": {
+    "android": {
+     "androidpackage": [
+      "com.fms.speccy.deluxe/com.fms.emulib.TVActivity",
+      "com.fms.speccy/com.fms.emulib.TVActivity"
+     ]
+    }
+   }
+  },
+  {
+   "id": "ssf",
+   "name": "SSF",
+   "find": {
+    "windows": {
+     "systempath": [
+      "SSF.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\SSF\\SSF.exe",
+      "%ESPATH%\\..\\Emulators\\SSF\\SSF.exe"
+     ]
+    }
+   }
+  },
+  {
+   "id": "starboard",
+   "name": "Starboard",
+   "find": {
+    "android": {
+     "androidpackage": [
+      "org.force9.starboard/.ui.game.GameActivity"
+     ]
+    }
+   }
+  },
+  {
+   "id": "steam",
+   "name": "steam",
+   "find": {
+    "linux": {
+     "systempath": [
+      "steam"
+     ]
+    },
+    "windows": {
+     "winregistryvalue": [
+      "SOFTWARE\\Valve\\Steam\\SteamExe"
+     ],
+     "systempath": [
+      "steam.exe"
+     ],
+     "staticpath": [
+      "C:\\Program Files (x86)\\Steam\\steam.exe",
+      "D:\\Program Files (x86)\\Steam\\steam.exe"
+     ]
+    },
+    "macos": {
+     "staticpath": [
+      "/Applications/Steam.app/Contents/MacOS/steam_osx"
+     ]
+    }
+   }
+  },
+  {
+   "id": "stella",
+   "name": "Stella",
+   "find": {
+    "linux": {
+     "systempath": [
+      "stella",
+      "io.github.stella_emu.Stella"
+     ],
+     "staticpath": [
+      "/var/lib/flatpak/exports/bin/io.github.stella_emu.Stella",
+      "~/.local/share/flatpak/exports/bin/io.github.stella_emu.Stella"
+     ]
+    },
+    "windows": {
+     "systempath": [
+      "Stella.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\Stella\\64-bit\\Stella.exe",
+      "%ESPATH%\\..\\Emulators\\Stella\\64-bit\\Stella.exe"
+     ]
+    },
+    "macos": {
+     "staticpath": [
+      "/Applications/Stella.app/Contents/MacOS/Stella",
+      "/opt/homebrew/bin/Stella",
+      "/usr/local/bin/Stella"
+     ]
+    }
+   }
+  },
+  {
+   "id": "super3",
+   "name": "SUPER3",
+   "find": {
+    "android": {
+     "androidpackage": [
+      "com.izzy2lost.super3/com.izzy2lost.super3.MainActivity"
+     ]
+    }
+   }
+  },
+  {
+   "id": "supermodel",
+   "name": "Supermodel",
+   "find": {
+    "linux": {
+     "systempath": [
+      "supermodel",
+      "com.supermodel3.Supermodel"
+     ],
+     "staticpath": [
+      "~/Applications/Supermodel*.AppImage",
+      "~/AppImages/Supermodel*.AppImage",
+      "~/.local/share/applications/Supermodel*.AppImage",
+      "~/.local/bin/Supermodel*.AppImage",
+      "~/bin/Supermodel*.AppImage",
+      "~/Applications/Supermodel/supermodel",
+      "~/.local/share/applications/Supermodel/supermodel",
+      "~/.local/bin/Supermodel/supermodel",
+      "~/bin/Supermodel/supermodel",
+      "/var/lib/flatpak/exports/bin/com.supermodel3.Supermodel",
+      "~/.local/share/flatpak/exports/bin/com.supermodel3.Supermodel"
+     ]
+    },
+    "windows": {
+     "systempath": [
+      "Supermodel.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\Supermodel\\Supermodel.exe",
+      "%ESPATH%\\..\\Emulators\\Supermodel\\Supermodel.exe"
+     ]
+    },
+    "macos": {
+     "staticpath": [
+      "/opt/homebrew/bin/supermodel",
+      "/usr/local/bin/supermodel"
+     ]
+    }
+   }
+  },
+  {
+   "id": "supermodel-dojo",
+   "name": "Supermodel Dojo",
+   "find": {
+    "windows": {
+     "systempath": [
+      "supermodel.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\Supermodel-Dojo\\supermodel.exe",
+      "%ESPATH%\\..\\Emulators\\Supermodel-Dojo\\supermodel.exe"
+     ]
+    }
+   }
+  },
+  {
+   "id": "superzsnes",
+   "name": "SUPER ZSNES",
+   "find": {
+    "linux": {
+     "systempath": [
+      "SUPERZSNES"
+     ],
+     "staticpath": [
+      "~/Applications/SUPERZSNES/SUPERZSNES",
+      "~/.local/share/applications/SUPERZSNES/SUPERZSNES",
+      "~/.local/bin/SUPERZSNES/SUPERZSNES",
+      "~/bin/SUPERZSNES/SUPERZSNES"
+     ]
+    },
+    "windows": {
+     "systempath": [
+      "SUPERZSNES.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\SUPERZSNES\\SUPERZSNES.exe",
+      "%ESPATH%\\..\\Emulators\\SUPERZSNES\\SUPERZSNES.exe"
+     ]
+    },
+    "macos": {
+     "staticpath": [
+      "/Applications/SUPERZSNES.app/Contents/MacOS/SUPERZSNES"
+     ]
+    }
+   }
+  },
+  {
+   "id": "swan-emu",
+   "name": "Swan.emu",
+   "find": {
+    "android": {
+     "androidpackage": [
+      "com.explusalpha.SwanEmu/com.imagine.BaseActivity"
+     ]
+    }
+   }
+  },
+  {
+   "id": "swf-player",
+   "name": "SWF Player",
+   "find": {
+    "android": {
+     "androidpackage": [
+      "com.issess.flashplayerpro/com.issess.flashplayer.player.FlashPlayerActivity",
+      "com.issess.flashplayer/.player.FlashPlayerActivity"
+     ]
+    }
+   }
+  },
+  {
+   "id": "tic-80",
+   "name": "TIC-80",
+   "find": {
+    "linux": {
+     "systempath": [
+      "tic80",
+      "com.tic80.TIC_80"
+     ],
+     "staticpath": [
+      "/var/lib/flatpak/exports/bin/com.tic80.TIC_80",
+      "~/.local/share/flatpak/exports/bin/com.tic80.TIC_80"
+     ]
+    },
+    "windows": {
+     "systempath": [
+      "tic80.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\tic80\\tic80.exe",
+      "%ESPATH%\\..\\Emulators\\tic80\\tic80.exe"
+     ]
+    },
+    "macos": {
+     "staticpath": [
+      "/Applications/tic80.app/Contents/MacOS/tic80"
+     ]
+    }
+   }
+  },
+  {
+   "id": "triforce",
+   "name": "Triforce",
+   "find": {
+    "linux": {
+     "systempath": [
+      "dolphin-emu-triforce"
+     ],
+     "staticpath": [
+      "~/Applications/dolphin-emu-triforce*.AppImage",
+      "~/AppImages/dolphin-emu-triforce*.AppImage",
+      "~/.local/share/applications/dolphin-emu-triforce*.AppImage",
+      "~/.local/bin/dolphin-emu-triforce*.AppImage",
+      "~/bin/dolphin-emu-triforce*.AppImage"
+     ]
+    },
+    "windows": {
+     "systempath": [
+      "Triforce.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\Triforce\\DolphinWX.exe",
+      "%ESPATH%\\..\\Emulators\\Triforce\\DolphinWX.exe"
+     ]
+    }
+   }
+  },
+  {
+   "id": "tsugaru",
+   "name": "Tsugaru",
+   "find": {
+    "linux": {
+     "staticpath": [
+      "~/Applications/tsugaru/Tsugaru_CUI",
+      "~/.local/share/applications/tsugaru/Tsugaru_CUI",
+      "~/.local/bin/tsugaru/Tsugaru_CUI",
+      "~/bin/tsugaru/Tsugaru_CUI"
+     ]
+    },
+    "windows": {
+     "systempath": [
+      "Tsugaru_CUI.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\tsugaru\\Tsugaru_CUI.exe",
+      "%ESPATH%\\..\\Emulators\\tsugaru\\Tsugaru_CUI.exe"
+     ]
+    }
+   }
+  },
+  {
+   "id": "umu",
+   "name": "UMU",
+   "find": {
+    "linux": {
+     "systempath": [
+      "umu-run"
+     ],
+     "staticpath": [
+      "~/Applications/umu/umu-run",
+      "~/.local/share/applications/umu/umu-run",
+      "~/.local/bin/umu/umu-run",
+      "~/bin/umu/umu-run",
+      "~/.var/app/io.github.Faugus.faugus-launcher/data/faugus-launcher/umu-run"
+     ]
+    }
+   }
+  },
+  {
+   "id": "vba-m",
+   "name": "VBA-M",
+   "find": {
+    "linux": {
+     "systempath": [
+      "visualboyadvance-m",
+      "com.vba_m.visualboyadvance-m"
+     ],
+     "staticpath": [
+      "/var/lib/flatpak/exports/bin/com.vba_m.visualboyadvance-m",
+      "~/.local/share/flatpak/exports/bin/com.vba_m.visualboyadvance-m"
+     ]
+    },
+    "windows": {
+     "systempath": [
+      "visualboyadvance-m.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\VBA-M\\visualboyadvance-m.exe",
+      "%ESPATH%\\..\\Emulators\\VBA-M\\visualboyadvance-m.exe"
+     ]
+    },
+    "macos": {
+     "staticpath": [
+      "/Applications/visualboyadvance-m.app/Contents/MacOS/visualboyadvance-m"
+     ]
+    }
+   }
+  },
+  {
+   "id": "veesem",
+   "name": "veesem",
+   "find": {
+    "linux": {
+     "systempath": [
+      "veesem",
+      "com.github.sp1187.veesem"
+     ],
+     "staticpath": [
+      "~/Applications/veesem/veesem",
+      "~/.local/share/applications/veesem/veesem",
+      "~/.local/bin/veesem/veesem",
+      "~/bin/veesem/veesem",
+      "/var/lib/flatpak/exports/bin/com.github.sp1187.veesem",
+      "~/.local/share/flatpak/exports/bin/com.github.sp1187.veesem"
+     ]
+    },
+    "windows": {
+     "systempath": [
+      "veesem.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\veesem\\veesem.exe",
+      "%ESPATH%\\..\\Emulators\\veesem\\veesem.exe"
+     ]
+    }
+   }
+  },
+  {
+   "id": "vice",
+   "name": "vice",
+   "find": {}
+  },
+  {
+   "id": "vice-x64sc",
+   "name": "VICE x64sc Accurate",
+   "find": {
+    "linux": {
+     "systempath": [
+      "x64sc",
+      "vice-jz.x64sc",
+      "net.sf.VICE"
+     ],
+     "staticpath": [
+      "/var/lib/flatpak/exports/bin/net.sf.VICE",
+      "~/.local/share/flatpak/exports/bin/net.sf.VICE"
+     ]
+    },
+    "windows": {
+     "systempath": [
+      "x64sc.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\VICE\\x64sc.exe",
+      "%ESPATH%\\Emulators\\VICE\\bin\\x64sc.exe",
+      "%ESPATH%\\..\\Emulators\\VICE\\x64sc.exe",
+      "%ESPATH%\\..\\Emulators\\VICE\\bin\\x64sc.exe"
+     ]
+    },
+    "macos": {
+     "staticpath": [
+      "/opt/homebrew/bin/x64sc",
+      "/usr/local/bin/x64sc"
+     ]
+    }
+   }
+  },
+  {
+   "id": "vice-xplus4",
+   "name": "VICE xplus4",
+   "find": {
+    "linux": {
+     "systempath": [
+      "xplus4",
+      "vice-jz.xplus4"
+     ],
+     "staticpath": [
+      "/var/lib/flatpak/exports/bin/net.sf.VICE|flatpak run --command=xplus4 net.sf.VICE",
+      "~/.local/share/flatpak/exports/bin/net.sf.VICE|flatpak run --command=xplus4 net.sf.VICE"
+     ]
+    },
+    "windows": {
+     "systempath": [
+      "xplus4.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\VICE\\xplus4.exe",
+      "%ESPATH%\\Emulators\\VICE\\bin\\xplus4.exe",
+      "%ESPATH%\\..\\Emulators\\VICE\\xplus4.exe",
+      "%ESPATH%\\..\\Emulators\\VICE\\bin\\xplus4.exe"
+     ]
+    },
+    "macos": {
+     "staticpath": [
+      "/opt/homebrew/bin/xplus4",
+      "/usr/local/bin/xplus4"
+     ]
+    }
+   }
+  },
+  {
+   "id": "vice-xvic",
+   "name": "VICE xvic",
+   "find": {
+    "linux": {
+     "systempath": [
+      "xvic",
+      "vice-jz.xvic"
+     ],
+     "staticpath": [
+      "/var/lib/flatpak/exports/bin/net.sf.VICE|flatpak run --command=xvic net.sf.VICE",
+      "~/.local/share/flatpak/exports/bin/net.sf.VICE|flatpak run --command=xvic net.sf.VICE"
+     ]
+    },
+    "windows": {
+     "systempath": [
+      "xvic.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\VICE\\xvic.exe",
+      "%ESPATH%\\Emulators\\VICE\\bin\\xvic.exe",
+      "%ESPATH%\\..\\Emulators\\VICE\\xvic.exe",
+      "%ESPATH%\\..\\Emulators\\VICE\\bin\\xvic.exe"
+     ]
+    },
+    "macos": {
+     "staticpath": [
+      "/opt/homebrew/bin/xvic",
+      "/usr/local/bin/xvic"
+     ]
+    }
+   }
+  },
+  {
+   "id": "vircon32",
+   "name": "Vircon32",
+   "find": {
+    "linux": {
+     "systempath": [
+      "Vircon32"
+     ]
+    },
+    "windows": {
+     "systempath": [
+      "Vircon32.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\Vircon32\\Emulator\\Vircon32.exe",
+      "%ESPATH%\\..\\Emulators\\Vircon32\\Emulator\\Vircon32.exe"
+     ]
+    }
+   }
+  },
+  {
+   "id": "virtual-virtual-boy",
+   "name": "Virtual Virtual Boy",
+   "find": {
+    "android": {
+     "androidpackage": [
+      "com.simongellis.vvb/.MainActivity"
+     ]
+    }
+   }
+  },
+  {
+   "id": "visual-pinball",
+   "name": "Visual Pinball",
+   "find": {
+    "linux": {
+     "systempath": [
+      "VPinballX_BGFX",
+      "VPinballX_GL"
+     ],
+     "staticpath": [
+      "~/Applications/VPinballX/VPinballX_BGFX",
+      "~/.local/share/applications/VPinballX/VPinballX_BGFX",
+      "~/.local/bin/VPinballX/VPinballX_BGFX",
+      "~/bin/VPinballX/VPinballX_BGFX",
+      "~/Applications/VPinballX/VPinballX_GL",
+      "~/.local/share/applications/VPinballX/VPinballX_GL",
+      "~/.local/bin/VPinballX/VPinballX_GL",
+      "~/bin/VPinballX/VPinballX_GL"
+     ]
+    },
+    "windows": {
+     "systempath": [
+      "VPinballX_BGFX64.exe",
+      "VPinballX_GL64.exe",
+      "VPinballX64.exe",
+      "VPinballX.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\VPinballX\\VPinballX_BGFX64.exe",
+      "%ESPATH%\\..\\Emulators\\VPinballX\\VPinballX_BGFX64.exe",
+      "%ESPATH%\\Emulators\\VPinballX\\VPinballX_GL64.exe",
+      "%ESPATH%\\..\\Emulators\\VPinballX\\VPinballX_GL64.exe",
+      "%ESPATH%\\Emulators\\VPinballX\\VPinballX64.exe",
+      "%ESPATH%\\..\\Emulators\\VPinballX\\VPinballX64.exe",
+      "%ESPATH%\\Emulators\\Visual Pinball\\VPinballX.exe",
+      "%ESPATH%\\..\\Emulators\\Visual Pinball\\VPinballX.exe"
+     ]
+    },
+    "macos": {
+     "staticpath": [
+      "/Applications/VPinballX_BGFX.app/Contents/MacOS/VPinballX_BGFX",
+      "/Applications/VPinballX_GL.app/Contents/MacOS/VPinballX_GL"
+     ]
+    },
+    "android": {
+     "androidpackage": [
+      "org.vpinball.vpinball_bgfx/org.vpinball.app.VPinballActivity",
+      "org.vpinball.app/.VpxLauncherActivity",
+      "org.vpinball.app.gl/org.vpinball.app.VPinballActivity"
+     ]
+    }
+   }
+  },
+  {
+   "id": "vita3k",
+   "name": "Vita3K",
+   "find": {
+    "linux": {
+     "systempath": [
+      "vita3k",
+      "Vita3K"
+     ],
+     "staticpath": [
+      "~/Applications/Vita3K*.AppImage",
+      "~/AppImages/Vita3K*.AppImage",
+      "~/.local/share/applications/Vita3K*.AppImage",
+      "~/.local/bin/Vita3K*.AppImage",
+      "~/bin/Vita3K*.AppImage",
+      "~/Applications/Vita3K/Vita3K",
+      "~/.local/share/applications/Vita3K/Vita3K",
+      "~/.local/bin/Vita3K/Vita3K",
+      "~/bin/Vita3K/Vita3K"
+     ]
+    },
+    "windows": {
+     "systempath": [
+      "Vita3K.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\Vita3K\\Vita3K.exe",
+      "%ESPATH%\\..\\Emulators\\Vita3K\\Vita3K.exe"
+     ]
+    },
+    "macos": {
+     "staticpath": [
+      "/Applications/Vita3K.app/Contents/MacOS/Vita3K"
+     ]
+    },
+    "android": {
+     "androidpackage": [
+      "org.vita3k.emulator/.Emulator",
+      "org.vita3k.emulator.ikhoeyZX/org.vita3k.emulator.Emulator"
+     ]
+    }
+   }
+  },
+  {
+   "id": "vkquake",
+   "name": "vkquake",
+   "find": {}
+  },
+  {
+   "id": "watermelonds",
+   "name": "WatermelonDS",
+   "find": {
+    "android": {
+     "androidpackage": [
+      "me.magnum.melondualds/me.magnum.melonds.ui.emulator.EmulatorActivity"
+     ]
+    }
+   }
+  },
+  {
+   "id": "winarcadia",
+   "name": "WinArcadia",
+   "find": {
+    "windows": {
+     "systempath": [
+      "WinArcadia.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\WinArcadia\\WinArcadia.exe",
+      "%ESPATH%\\..\\Emulators\\WinArcadia\\WinArcadia.exe"
+     ]
+    }
+   }
+  },
+  {
+   "id": "wine",
+   "name": "Wine",
+   "find": {
+    "linux": {
+     "staticpath": [
+      "~/Applications/Wine/wine*.AppImage",
+      "~/AppImages/Wine/wine*.AppImage",
+      "~/.local/share/applications/Wine/wine*.AppImage",
+      "~/.local/bin/Wine/wine*.AppImage",
+      "~/bin/Wine/wine*.AppImage"
+     ]
+    }
+   }
+  },
+  {
+   "id": "winlator-cmod",
+   "name": "Winlator Cmod",
+   "find": {
+    "android": {
+     "androidpackage": [
+      "com.winlator.cmod/.XServerDisplayActivity",
+      "com.winlator.vanilla/com.winlator.cmod.XServerDisplayActivity",
+      "com.ludashi.benchmark/com.winlator.cmod.XServerDisplayActivity",
+      "com.tencent.ig/com.winlator.cmod.XServerDisplayActivity"
+     ]
+    }
+   }
+  },
+  {
+   "id": "winlator-glibc",
+   "name": "Winlator Cmod Glibc",
+   "find": {
+    "android": {
+     "androidpackage": [
+      "com.winlator/.XServerDisplayActivity"
+     ]
+    }
+   }
+  },
+  {
+   "id": "winlator-proot",
+   "name": "Winlator Cmod PRoot",
+   "find": {
+    "android": {
+     "androidpackage": [
+      "com.cmodded.winlator/com.winlator.XServerDisplayActivity"
+     ]
+    }
+   }
+  },
+  {
+   "id": "winnative",
+   "name": "WinNative",
+   "find": {
+    "android": {
+     "androidpackage": [
+      "com.winnative.cmod/com.winlator.cmod.runtime.display.XServerDisplayActivity",
+      "com.antutu.ABenchMark/com.winlator.cmod.runtime.display.XServerDisplayActivity",
+      "com.ludashi.benchmark/com.winlator.cmod.runtime.display.XServerDisplayActivity",
+      "com.tencent.ig/com.winlator.cmod.runtime.display.XServerDisplayActivity"
+     ]
+    }
+   }
+  },
+  {
+   "id": "x1-box",
+   "name": "X1 BOX",
+   "find": {
+    "android": {
+     "androidpackage": [
+      "com.izzy2lost.x1box/.LauncherActivity"
+     ]
+    }
+   }
+  },
+  {
+   "id": "x16emu",
+   "name": "x16emu",
+   "find": {}
+  },
+  {
+   "id": "xbased",
+   "name": "xbased",
+   "find": {}
+  },
+  {
+   "id": "xemu",
+   "name": "xemu",
+   "find": {
+    "linux": {
+     "systempath": [
+      "xemu",
+      "app.xemu.xemu"
+     ],
+     "staticpath": [
+      "~/Applications/xemu*.AppImage",
+      "~/AppImages/xemu*.AppImage",
+      "~/.local/share/applications/xemu*.AppImage",
+      "~/.local/bin/xemu*.AppImage",
+      "~/bin/xemu*.AppImage",
+      "/var/lib/flatpak/exports/bin/app.xemu.xemu",
+      "~/.local/share/flatpak/exports/bin/app.xemu.xemu"
+     ]
+    },
+    "windows": {
+     "systempath": [
+      "xemu.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\xemu\\xemu.exe",
+      "%ESPATH%\\..\\Emulators\\xemu\\xemu.exe"
+     ]
+    },
+    "macos": {
+     "staticpath": [
+      "/Applications/xemu.app/Contents/MacOS/xemu"
+     ]
+    }
+   }
+  },
+  {
+   "id": "xemu-chihiro",
+   "name": "xemu-chihiro",
+   "find": {}
+  },
+  {
+   "id": "xendroid",
+   "name": "XenDroid",
+   "find": {
+    "android": {
+     "androidpackage": [
+      "xendroid.compose/.EmulatorHostActivity"
+     ]
+    }
+   }
+  },
+  {
+   "id": "xenia",
+   "name": "xenia",
+   "find": {
+    "linux": {
+     "systempath": [
+      "xenia",
+      "xenia_canary"
+     ],
+     "staticpath": [
+      "~/Applications/xenia_canary*.AppImage",
+      "~/AppImages/xenia_canary*.AppImage",
+      "~/.local/share/applications/xenia_canary*.AppImage",
+      "~/.local/bin/xenia_canary*.AppImage",
+      "~/bin/xenia_canary*.AppImage",
+      "~/Applications/Xenia_Canary*.AppImage",
+      "~/AppImages/Xenia_Canary*.AppImage",
+      "~/.local/share/applications/Xenia_Canary*.AppImage",
+      "~/.local/bin/Xenia_Canary*.AppImage",
+      "~/bin/Xenia_Canary*.AppImage",
+      "~/Applications/xenia-canary*.AppImage",
+      "~/AppImages/xenia-canary*.AppImage",
+      "~/.local/share/applications/xenia-canary*.AppImage",
+      "~/.local/bin/xenia-canary*.AppImage",
+      "~/bin/xenia-canary*.AppImage",
+      "~/Applications/xenia/xenia",
+      "~/.local/share/applications/xenia/xenia",
+      "~/.local/bin/xenia/xenia",
+      "~/bin/xenia/xenia",
+      "~/Applications/xenia/xenia_canary",
+      "~/.local/share/applications/xenia/xenia_canary",
+      "~/.local/bin/xenia/xenia_canary",
+      "~/bin/xenia/xenia_canary"
+     ]
+    },
+    "windows": {
+     "systempath": [
+      "xenia.exe",
+      "xenia_canary.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\xenia\\xenia.exe",
+      "%ESPATH%\\..\\Emulators\\xenia\\xenia.exe",
+      "%ESPATH%\\Emulators\\xenia_canary\\xenia_canary.exe",
+      "%ESPATH%\\..\\Emulators\\xenia_canary\\xenia_canary.exe",
+      "%ESPATH%\\Emulators\\XeniaManager\\Emulators\\Xenia Canary\\xenia_canary.exe",
+      "%ESPATH%\\..\\Emulators\\XeniaManager\\Emulators\\Xenia Canary\\xenia_canary.exe"
+     ]
+    }
+   }
+  },
+  {
+   "id": "xenia-canary",
+   "name": "xenia-canary",
+   "find": {}
+  },
+  {
+   "id": "xenia-edge",
+   "name": "Xenia Edge",
+   "find": {
+    "linux": {
+     "systempath": [
+      "xenia_edge"
+     ],
+     "staticpath": [
+      "~/Applications/xenia_edge*.AppImage",
+      "~/AppImages/xenia_edge*.AppImage",
+      "~/.local/share/applications/xenia_edge*.AppImage",
+      "~/.local/bin/xenia_edge*.AppImage",
+      "~/bin/xenia_edge*.AppImage"
+     ]
+    },
+    "windows": {
+     "systempath": [
+      "xenia_edge.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\xenia_edge\\xenia_edge.exe",
+      "%ESPATH%\\..\\Emulators\\xenia_edge\\xenia_edge.exe"
+     ]
+    }
+   }
+  },
+  {
+   "id": "xenia-windows",
+   "name": "xenia (Wine)",
+   "find": {
+    "linux": {
+     "staticpath": [
+      "~/Applications/xenia/xenia.exe",
+      "~/.local/share/applications/xenia/xenia.exe",
+      "~/.local/bin/xenia/xenia.exe",
+      "~/bin/xenia/xenia.exe",
+      "~/Applications/xenia/xenia_canary.exe",
+      "~/.local/share/applications/xenia/xenia_canary.exe",
+      "~/.local/bin/xenia/xenia_canary.exe",
+      "~/bin/xenia/xenia_canary.exe"
+     ]
+    }
+   }
+  },
+  {
+   "id": "xenios",
+   "name": "XeniOS",
+   "find": {
+    "macos": {
+     "staticpath": [
+      "/Applications/XeniOS.app/Contents/MacOS/xenios"
+     ]
+    }
+   }
+  },
+  {
+   "id": "xenra",
+   "name": "Xenra",
+   "find": {
+    "android": {
+     "androidpackage": [
+      "Ali.Xanite.green/Ali.Xanite.LauncherActivity",
+      "Ali.Xanite/Ali.Xanite.LauncherActivity"
+     ]
+    }
+   }
+  },
+  {
+   "id": "xm6pro68k",
+   "name": "XM6 Pro-68k",
+   "find": {
+    "windows": {
+     "systempath": [
+      "XM6.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\XM6 Pro-68k\\XM6.exe",
+      "%ESPATH%\\..\\Emulators\\XM6 Pro-68k\\XM6.exe"
+     ]
+    }
+   }
+  },
+  {
+   "id": "xm6pro68k-windows",
+   "name": "XM6 Pro-68k (Wine)",
+   "find": {
+    "linux": {
+     "staticpath": [
+      "~/Applications/XM6 Pro-68k/XM6.exe",
+      "~/.local/share/applications/XM6 Pro-68k/XM6.exe",
+      "~/.local/bin/XM6 Pro-68k/XM6.exe",
+      "~/bin/XM6 Pro-68k/XM6.exe"
+     ]
+    }
+   }
+  },
+  {
+   "id": "xm6typeg",
+   "name": "XM6 TypeG",
+   "find": {
+    "windows": {
+     "systempath": [
+      "xm6g.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\xm6_typeg\\xm6g.exe",
+      "%ESPATH%\\..\\Emulators\\xm6_typeg\\xm6g.exe"
+     ]
+    }
+   }
+  },
+  {
+   "id": "xm6typeg-windows",
+   "name": "XM6 TypeG (Wine)",
+   "find": {
+    "linux": {
+     "staticpath": [
+      "~/Applications/xm6_typeg/xm6g.exe",
+      "~/.local/share/applications/xm6_typeg/xm6g.exe",
+      "~/.local/bin/xm6_typeg/xm6g.exe",
+      "~/bin/xm6_typeg/xm6g.exe"
+     ]
+    }
+   }
+  },
+  {
+   "id": "xroar",
+   "name": "XRoar CoCo 2 NTSC",
+   "find": {
+    "linux": {
+     "systempath": [
+      "xroar"
+     ],
+     "staticpath": [
+      "~/Applications/xroar/xroar",
+      "~/.local/share/applications/xroar/xroar",
+      "~/.local/bin/xroar/xroar",
+      "~/bin/xroar/xroar"
+     ]
+    },
+    "windows": {
+     "systempath": [
+      "xroar.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\xroar\\xroar.exe",
+      "%ESPATH%\\..\\Emulators\\xroar\\xroar.exe"
+     ]
+    },
+    "macos": {
+     "staticpath": [
+      "/Applications/XRoar.app/Contents/MacOS/xroar"
+     ]
+    }
+   }
+  },
+  {
+   "id": "yabasanshiro-2",
+   "name": "Yaba Sanshiro 2",
+   "find": {
+    "windows": {
+     "systempath": [
+      "yabasanshiro.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\yabasanshiro\\yabasanshiro.exe",
+      "%ESPATH%\\..\\Emulators\\yabasanshiro\\yabasanshiro.exe"
+     ]
+    },
+    "android": {
+     "androidpackage": [
+      "org.devmiyax.yabasanshioro2.pro/org.uoyabause.android.Yabause",
+      "org.devmiyax.yabasanshioro2/org.uoyabause.android.Yabause"
+     ]
+    }
+   }
+  },
+  {
+   "id": "ymir",
+   "name": "Ymir",
+   "find": {
+    "linux": {
+     "systempath": [
+      "ymir-sdl3",
+      "io.github.strikerx3.ymir"
+     ],
+     "staticpath": [
+      "~/Applications/ymir/ymir-sdl3",
+      "~/.local/share/applications/ymir/ymir-sdl3",
+      "~/.local/bin/ymir/ymir-sdl3",
+      "~/bin/ymir/ymir-sdl3",
+      "/var/lib/flatpak/exports/bin/io.github.strikerx3.ymir",
+      "~/.local/share/flatpak/exports/bin/io.github.strikerx3.ymir"
+     ]
+    },
+    "windows": {
+     "systempath": [
+      "ymir-sdl3.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\ymir\\ymir-sdl3.exe",
+      "%ESPATH%\\..\\Emulators\\ymir\\ymir-sdl3.exe"
+     ]
+    },
+    "macos": {
+     "staticpath": [
+      "/Applications/ymir-sdl3.app/Contents/MacOS/ymir-sdl3"
+     ]
+    }
+   }
+  },
+  {
+   "id": "zesarux",
+   "name": "ZEsarUX",
+   "find": {
+    "linux": {
+     "systempath": [
+      "zesarux"
+     ],
+     "staticpath": [
+      "~/Applications/ZEsarUX/zesarux",
+      "~/.local/share/applications/ZEsarUX/zesarux",
+      "~/.local/bin/ZEsarUX/zesarux",
+      "~/bin/ZEsarUX/zesarux"
+     ]
+    },
+    "windows": {
+     "systempath": [
+      "zesarux.exe"
+     ],
+     "staticpath": [
+      "%ESPATH%\\Emulators\\ZEsarUX\\zesarux.exe",
+      "%ESPATH%\\..\\Emulators\\ZEsarUX\\zesarux.exe"
+     ]
+    },
+    "macos": {
+     "staticpath": [
+      "/Applications/ZEsarUX.app/Contents/MacOS/zesarux"
+     ]
+    }
+   }
+  }
+ ]
+}

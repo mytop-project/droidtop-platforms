@@ -1,0 +1,169 @@
+{
+ "collection": "hardware",
+ "version": 1,
+ "meta": {
+  "comment": "Per-device facts droidtop cannot ask Android for: the pad's USB identity, how many panels the device really has, and quirks worth naming. Every field here is read off the device; nothing is inferred from a spec sheet. Fields droidtop's controller detection reads (docs/SPEC.md 7b): match.model (ro.product.model, case-insensitive; match.manufacturer optional), gamepad.name/vendorId/productId (the built-in pad's identity), gamepad.glyphFamily (xbox, playstation or nintendo: what is PRINTED on the face buttons, which no toggle changes), layoutToggle {property, values{<value>: {keysSwapped, confirmOn: bottom|right, keycodes{bottom, right, top, left: the Android key code each button reports, BUTTON_A/B/X/Y}}}} for a system setting that changes the layout at any time (keycodes, when present, is what droidtop reads; keysSwapped says the same for older readers: true when the right button reports BUTTON_A), and displays[] {role: internal|addon, width, height, position: top|bottom}: every built-in panel (a device may have several) and the device's own add-on display, with the panel's native mode and where it physically sits; droidtop names the matching screens \"Top screen\" / \"Bottom screen\", matching a built-in panel by its size in either orientation and an add-on by its exact size (an add-on without a size only when it is the one external screen connected). A value not listed is unknown, never guessed."
+ },
+ "items": [
+  {
+   "id": "retroid-pocket-5",
+   "name": "Retroid Pocket 5",
+   "match": {
+    "model": "Retroid Pocket 5"
+   },
+   "androidVersion": 13,
+   "displays": [
+    {
+     "role": "internal",
+     "width": 1080,
+     "height": 1920,
+     "position": "bottom"
+    },
+    {
+     "role": "addon",
+     "width": 1080,
+     "height": 1920,
+     "position": "top"
+    }
+   ],
+   "gamepad": {
+    "name": "Retroid Pocket Controller",
+    "bus": "usb",
+    "vendorId": "0x2022",
+    "productId": "0x3001",
+    "glyphFamily": "nintendo",
+    "glyphSource": "Printed on the face buttons: A right, B bottom, X top, Y left, whatever the layout toggle is set to (owner, read on the console 2026-10-08).",
+    "version": "0x0000",
+    "keys": [
+     "BTN_GAMEPAD",
+     "BTN_EAST",
+     "BTN_C",
+     "BTN_NORTH",
+     "BTN_WEST",
+     "BTN_Z",
+     "BTN_TL",
+     "BTN_TR",
+     "BTN_TL2",
+     "BTN_TR2",
+     "BTN_SELECT",
+     "BTN_START",
+     "BTN_MODE",
+     "BTN_THUMBL",
+     "BTN_THUMBR",
+     "BTN_DPAD_UP",
+     "BTN_DPAD_DOWN",
+     "BTN_DPAD_LEFT",
+     "BTN_DPAD_RIGHT",
+     "KEY_HOME",
+     "KEY_BACK",
+     "KEY_VOLUMEUP",
+     "KEY_VOLUMEDOWN",
+     "KEY_APPSELECT"
+    ],
+    "axes": [
+     {
+      "axis": "ABS_X",
+      "min": -32767,
+      "max": 32767,
+      "flat": 15
+     },
+     {
+      "axis": "ABS_Y",
+      "min": -32767,
+      "max": 32767,
+      "flat": 15
+     },
+     {
+      "axis": "ABS_Z",
+      "min": -32767,
+      "max": 32767,
+      "flat": 15
+     },
+     {
+      "axis": "ABS_RZ",
+      "min": -32767,
+      "max": 32767,
+      "flat": 15
+     },
+     {
+      "axis": "ABS_GAS",
+      "min": 0,
+      "max": 32767
+     },
+     {
+      "axis": "ABS_BRAKE",
+      "min": 0,
+      "max": 32767
+     },
+     {
+      "axis": "ABS_HAT0X",
+      "min": -1,
+      "max": 1
+     },
+     {
+      "axis": "ABS_HAT0Y",
+      "min": -1,
+      "max": 1
+     }
+    ],
+    "notes": "The d-pad reports BOTH the hat axes and the BTN_DPAD_* keys, so a reader that consumes both sees every press twice."
+   },
+   "source": "Read from the console itself on 2026-09-10: /proc/bus/input/devices and `getevent -pl` for the pad, the running display mode for the panel.",
+   "layoutToggle": {
+    "property": "persist.sys.gamepad.type",
+    "values": {
+     "0": {
+      "keysSwapped": true,
+      "confirmOn": "right",
+      "keycodes": {
+       "bottom": "BUTTON_B",
+       "right": "BUTTON_A",
+       "top": "BUTTON_X",
+       "left": "BUTTON_Y"
+      },
+      "verified": true,
+      "note": "The system button-layout toggle set to \"Retro\", the Nintendo layout (owner, read on the console 2026-10-02): each button reports the key code of what is printed on it, so the right button (printed A) reports BUTTON_A, and confirm is on the right button. Against Android's positional key codes (A bottom, B right, X left, Y top) A/B and X/Y are swapped. The toggle has a third setting, \"Disabled\", whose value has not been observed and is not listed."
+     },
+     "1": {
+      "keysSwapped": false,
+      "confirmOn": "bottom",
+      "keycodes": {
+       "bottom": "BUTTON_A",
+       "right": "BUTTON_B",
+       "top": "BUTTON_Y",
+       "left": "BUTTON_X"
+      },
+      "verified": true,
+      "note": "The system button-layout toggle set to \"xbox\" (owner, read on the console 2026-10-02): key codes by position, Xbox-style, so the bottom button (printed B) reports BUTTON_A, and confirm is on the bottom button. In this position the pad reports itself as \"Xbox Wireless Controller\" instead of the gamepad name above (NetherSX2's input log on the console, 2026-10-02)."
+     }
+    },
+    "source": "Property name read on the console itself on 2026-10-02 (ro.product.model=Retroid Pocket 5); value 1 is the toggle's \"xbox\" position and value 0 its \"Retro\" (Nintendo) position (owner, 2026-10-02, corrected from the first reading, which had 0 and 1 the other way round)."
+   },
+   "displaysSource": "The internal panel's mode was read from the console on 2026-09-10. The add-on display sits physically above the built-in one (owner, 2026-10-02). The add-on's native mode, 1080x1920 portrait, is from its own DRM mode list read on the console (droidtop DisplayModes, where it was seen falling back to 480x640); droidtop matches it by that exact size, so a landscape monitor on the same DisplayPort is not taken for the add-on."
+  },
+  {
+   "id": "ayn-thor",
+   "name": "AYN Thor",
+   "match": {
+    "manufacturer": "AYN",
+    "model": "Thor"
+   },
+   "displays": [
+    {
+     "role": "internal",
+     "width": 1920,
+     "height": 1080,
+     "position": "top"
+    },
+    {
+     "role": "internal",
+     "width": 1240,
+     "height": 1080,
+     "position": "bottom"
+    }
+   ],
+   "source": "NOT read off a device. match: PRODUCT_MANUFACTURER AYN and PRODUCT_MODEL Thor from LineageOS's device tree for it (github.com/LineageOS/android_device_ayn_odin2thor, lineage_odin2thor.mk), whose overrides follow the stock build; confirm with `getprop ro.product.model` on a Thor.",
+   "displaysSource": "NOT read off a device: two built-in AMOLED panels, the 6-inch 1920x1080 one in the lid above and the 3.92-inch 1240x1080 one below (published specifications, retrocatalog.com/retro-handhelds/thor). Added on the owner's instruction (2026-10-09, mytop-project/tracker#162) so the Thor's screens are named Top and Bottom; replace with the modes Android reports on a Thor."
+  }
+ ]
+}

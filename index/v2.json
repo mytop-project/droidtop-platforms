@@ -1,0 +1,115 @@
+{
+ "schemaVersion": 2,
+ "generatedAt": "2026-12-31T16:17:30Z",
+ "collections": {
+  "engines": {
+   "key": "engines",
+   "form": "array",
+   "version": 5,
+   "count": 71,
+   "digest": "da07bcd65b558bf8b419d76427016277fe518cd10f717299d5e2ab4a0da0d29c",
+   "manifest": "index/v2/engines.json",
+   "bundle": {
+    "path": "bundles/engines.json",
+    "sha256": "d2f34d3f93fd75057e5d3e05a1f61a3cf9a9616271d468d2bb13144b0e914838",
+    "bytes": 83516
+   }
+  },
+  "platforms": {
+   "key": "platforms",
+   "form": "array",
+   "version": 1,
+   "count": 274,
+   "digest": "92e3da424c1d3e92780ab268e96aa20fce8b1eac54455955cf515f3eea0fe02e",
+   "manifest": "index/v2/platforms.json",
+   "bundle": {
+    "path": "bundles/platforms.json",
+    "sha256": "def080d4d944ca80844493251f3c9c3235cb980f187d99325adcdcd3075398d9",
+    "bytes": 59371
+   }
+  },
+  "players": {
+   "key": "players",
+   "form": "array",
+   "version": 2,
+   "count": 446,
+   "digest": "d2658accdd78372b032e66611f1c9b79f97bcdceefd64abe8cfd92e3dc4da097",
+   "manifest": "index/v2/players.json",
+   "bundle": {
+    "path": "bundles/players.json",
+    "sha256": "db50f4d3583c5bda5cf5df2138d35892f42f46cb691f8b3c7c09c5c43ba88bb4",
+    "bytes": 442491
+   }
+  },
+  "bios": {
+   "key": "systems",
+   "form": "object",
+   "version": 1,
+   "idField": "systemId",
+   "count": 109,
+   "digest": "67b785cbdf4a978fa3cb9702aa35e069f070634d530581079c1c5843e1c276ad",
+   "manifest": "index/v2/bios.json",
+   "bundle": {
+    "path": "bundles/bios.json",
+    "sha256": "9446e922c5c316a4409cc8801a0ce8d5dd171f45c8180a802bcdec314550c34d",
+    "bytes": 59809
+   }
+  },
+  "hardware": {
+   "key": "devices",
+   "form": "object",
+   "version": 1,
+   "idField": "id",
+   "count": 2,
+   "digest": "9a4235bcd0eee485dd49afb7075b5697311a7e8582fb5354d4d49b8a95254d90",
+   "manifest": "index/v2/hardware.json",
+   "bundle": {
+    "path": "bundles/hardware.json",
+    "sha256": "4679d6dce2fd9be649f98c6e70aac82aabe5d563d42b353806622840c9279ea5",
+    "bytes": 6889
+   }
+  },
+  "controllers": {
+   "key": "controllers",
+   "form": "object",
+   "version": 1,
+   "idField": "id",
+   "count": 0,
+   "digest": "927ca8b219f4afd209bc7aab868b0299307dd2b6988f1566e0fc0f0b81645868",
+   "manifest": "index/v2/controllers.json",
+   "bundle": {
+    "path": "bundles/controllers.json",
+    "sha256": "20ca9e8eb37a0c5e62ccc06f92581ed388acf91635c55ad33ba636f1da8ff7b8",
+    "bytes": 432
+   }
+  },
+  "emulators": {
+   "key": "emulators",
+   "form": "object",
+   "version": 1,
+   "idField": "id",
+   "count": 250,
+   "digest": "899fddcd91f2671447bab07a6a0a205d1cbf97d69682628b13d103693ef4168a",
+   "manifest": "index/v2/emulators.json",
+   "bundle": {
+    "path": "bundles/emulators.json",
+    "sha256": "23a98438dd1a15f5f34c6a8cf2d81dbb187c23a89b6a4ec2e473a89d4606d546",
+    "bytes": 120200
+   }
+  },
+  "systems": {
+   "key": "systems",
+   "form": "object",
+   "version": 1,
+   "idField": "systemId",
+   "count": 271,
+   "digest": "f7311f36442b8be3029abaa7440c1474c1a2f9df3e2581ede2f2f6af54184d68",
+   "manifest": "index/v2/systems.json",
+   "bundle": {
+    "path": "bundles/systems.json",
+    "sha256": "a435548dc5baeb0786c7efffdcbb56236b5814c907c65cf2ddb84052ec40dd7d",
+    "bytes": 802234
+   }
+  }
+ }
+}
