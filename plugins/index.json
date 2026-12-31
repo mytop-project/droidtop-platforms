@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-30T19:42:10Z",
+ "generatedAt": "2026-12-31T22:04:39Z",
  "origins": [
   {
    "repo": "Droidtop/enginehost-renpy-plugin",
@@ -8724,6 +8724,70 @@
    ],
    "releases": [
     {
+     "tag": "rpgmaker-rgss-v1-unstable-run.53027214912",
+     "stream": "unstable",
+     "prerelease": true,
+     "published_at": "2026-12-31T19:56:18Z",
+     "assets": [
+      {
+       "name": "dev.enginehost.rpgmaker.rgss.v1.enginehost.tar.xz",
+       "url": "https://github.com/Enginehost-project/enginehost-rpgmaker-mkxp-z-plugin/releases/download/rpgmaker-rgss-v1-unstable-run.53027214912/dev.enginehost.rpgmaker.rgss.v1.enginehost.tar.xz",
+       "size": 66017436,
+       "sha256": "e1e23529b6390bc20b96189b34b7e5dad71b8feaeeaee30386d9a2875c06cf37"
+      },
+      {
+       "name": "enginehost-public-key.json",
+       "url": "https://github.com/Enginehost-project/enginehost-rpgmaker-mkxp-z-plugin/releases/download/rpgmaker-rgss-v1-unstable-run.53027214912/enginehost-public-key.json",
+       "size": 658,
+       "sha256": "0de450319f879ab4d615065274cf64641aa7b00d1284695b1eb81101e4cb976f"
+      },
+      {
+       "name": "enginehost-release.json",
+       "url": "https://github.com/Enginehost-project/enginehost-rpgmaker-mkxp-z-plugin/releases/download/rpgmaker-rgss-v1-unstable-run.53027214912/enginehost-release.json",
+       "size": 413406,
+       "sha256": "7d08177fb4037b442a66a5f66b961c6ab531c19b9f59d38adf4cf02e40c03ebc"
+      },
+      {
+       "name": "enginehost-signing-certificate.pem",
+       "url": "https://github.com/Enginehost-project/enginehost-rpgmaker-mkxp-z-plugin/releases/download/rpgmaker-rgss-v1-unstable-run.53027214912/enginehost-signing-certificate.pem",
+       "size": 810,
+       "sha256": "6d7355afb3fb57c37356c7777f072d5c5b61c241f5938cefaea61e86d80bf265"
+      }
+     ]
+    },
+    {
+     "tag": "rpgmaker-rgss-v1-testing-run.53033862164",
+     "stream": "testing",
+     "prerelease": true,
+     "published_at": "2026-12-31T20:49:48Z",
+     "assets": [
+      {
+       "name": "dev.enginehost.rpgmaker.rgss.v1.enginehost.tar.xz",
+       "url": "https://github.com/Enginehost-project/enginehost-rpgmaker-mkxp-z-plugin/releases/download/rpgmaker-rgss-v1-testing-run.53033862164/dev.enginehost.rpgmaker.rgss.v1.enginehost.tar.xz",
+       "size": 66011004,
+       "sha256": "0ab83d4f386953b205597e5ac5b91d86bdf204069593596ac9aa9c9ec4038027"
+      },
+      {
+       "name": "enginehost-public-key.json",
+       "url": "https://github.com/Enginehost-project/enginehost-rpgmaker-mkxp-z-plugin/releases/download/rpgmaker-rgss-v1-testing-run.53033862164/enginehost-public-key.json",
+       "size": 658,
+       "sha256": "0de450319f879ab4d615065274cf64641aa7b00d1284695b1eb81101e4cb976f"
+      },
+      {
+       "name": "enginehost-release.json",
+       "url": "https://github.com/Enginehost-project/enginehost-rpgmaker-mkxp-z-plugin/releases/download/rpgmaker-rgss-v1-testing-run.53033862164/enginehost-release.json",
+       "size": 413405,
+       "sha256": "74e24e647486b3c074b69e3fabf445b742444a4efa71e4ef9173b3eb0c0e545c"
+      },
+      {
+       "name": "enginehost-signing-certificate.pem",
+       "url": "https://github.com/Enginehost-project/enginehost-rpgmaker-mkxp-z-plugin/releases/download/rpgmaker-rgss-v1-testing-run.53033862164/enginehost-signing-certificate.pem",
+       "size": 810,
+       "sha256": "6d7355afb3fb57c37356c7777f072d5c5b61c241f5938cefaea61e86d80bf265"
+      }
+     ]
+    },
+    {
      "tag": "rpgmaker-rgss-v1-testing",
      "stream": "testing",
      "prerelease": true,
@@ -9180,8 +9244,8 @@
    ],
    "envelopePack": {
     "path": "envelopes/droidtop__enginehost-rpgmaker-mkxp-z-plugin.json",
-    "sha256": "f73ebaa9564ff022991c70f9f4b0b4a8817090097328e62d66c2e49001543d2b",
-    "size": 7005712
+    "sha256": "223a6a4bf7bc24d22e49165976fddfe2f6f523986013d7abe0d85e5036b4f23f",
+    "size": 7832715
    }
   },
   {
@@ -9205,6 +9269,70 @@
     "MIICKjCCAdCgAwIBAgIURRsP8rgRRUoeWcJHAEt9RGrAZ+cwCgYIKoZIzj0EAwIwIjEgMB4GA1UEAwwXRW5naW5laG9zdCBTaWduaW5nIFJvb3QwHhcNMjYxMTAzMjM1MzE3WhcNMjkxMTAzMjM1MzE3WjA2MTQwMgYDVQQDDCtkcm9pZHRvcC9lbmdpbmVob3N0LXJwZ21ha2VyLWVhc3lycGctcGx1Z2luMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEa55usw7H64ph5i2kV2ktxVtu82G5sHKBX8JAzQ1e8JcxlnCUiOTZyMoOKWTJXMAMMxNNDBIZ0jpJ27cTfYxKlKOBzzCBzDAMBgNVHRMBAf8EAjAAMA4GA1UdDwEB/wQEAwIHgDAgBgNVHSUEGTAXBhVpgtq4n9iA1KK6177U4uDl4ob0cgEwSgYDVR0RBEMwQYY/dXJuOmRyb2lkdG9wOm9yaWdpbjpkcm9pZHRvcC9lbmdpbmVob3N0LXJwZ21ha2VyLWVhc3lycGctcGx1Z2luMB0GA1UdDgQWBBQdbn6H5JnT/LSGHO1cMenJZcmbUDAfBgNVHSMEGDAWgBQw+otwQDXanKVtlzC+KgKDFIOkiTAKBggqhkjOPQQDAgNIADBFAiEA7MoJNwoB5MmWaTu+RnolAYRowccIfk+X13LDb/4gxOkCIFOS4z0iOBcQh1MaK/t5u6RJeE/T+ZZOifrzCPTdFZit"
    ],
    "releases": [
+    {
+     "tag": "rpgmaker-easyrpg-v1-unstable-run.53027196155",
+     "stream": "unstable",
+     "prerelease": true,
+     "published_at": "2026-12-31T20:01:46Z",
+     "assets": [
+      {
+       "name": "dev.enginehost.rpgmaker.easyrpg.v1.enginehost.tar.xz",
+       "url": "https://github.com/Enginehost-project/enginehost-rpgmaker-easyrpg-plugin/releases/download/rpgmaker-easyrpg-v1-unstable-run.53027196155/dev.enginehost.rpgmaker.easyrpg.v1.enginehost.tar.xz",
+       "size": 45551720,
+       "sha256": "f6a10b923ef9322726dcae0b3a15bd79eaee8ffc911e5de20798e7dd36d54076"
+      },
+      {
+       "name": "enginehost-public-key.json",
+       "url": "https://github.com/Enginehost-project/enginehost-rpgmaker-easyrpg-plugin/releases/download/rpgmaker-easyrpg-v1-unstable-run.53027196155/enginehost-public-key.json",
+       "size": 659,
+       "sha256": "6819e8eaa30888452a6364f38e82a5cd9f5359ef33fa00675f1093e40794978d"
+      },
+      {
+       "name": "enginehost-release.json",
+       "url": "https://github.com/Enginehost-project/enginehost-rpgmaker-easyrpg-plugin/releases/download/rpgmaker-easyrpg-v1-unstable-run.53027196155/enginehost-release.json",
+       "size": 11566,
+       "sha256": "bcbf4b6ea1b5cb7e9c18435b015414de3d3c7ea9fad3d00b19430838ef978bb3"
+      },
+      {
+       "name": "enginehost-signing-certificate.pem",
+       "url": "https://github.com/Enginehost-project/enginehost-rpgmaker-easyrpg-plugin/releases/download/rpgmaker-easyrpg-v1-unstable-run.53027196155/enginehost-signing-certificate.pem",
+       "size": 810,
+       "sha256": "b9bcbb54b712db3fb648c6fcab319969d9253a338117c58a4749bdfb808b37df"
+      }
+     ]
+    },
+    {
+     "tag": "rpgmaker-easyrpg-v1-testing-run.53033906489",
+     "stream": "testing",
+     "prerelease": true,
+     "published_at": "2026-12-31T20:51:47Z",
+     "assets": [
+      {
+       "name": "dev.enginehost.rpgmaker.easyrpg.v1.enginehost.tar.xz",
+       "url": "https://github.com/Enginehost-project/enginehost-rpgmaker-easyrpg-plugin/releases/download/rpgmaker-easyrpg-v1-testing-run.53033906489/dev.enginehost.rpgmaker.easyrpg.v1.enginehost.tar.xz",
+       "size": 45544800,
+       "sha256": "a2ccb7e8749e58f891c155685d587896e8d3abf48366434f937efc05af369768"
+      },
+      {
+       "name": "enginehost-public-key.json",
+       "url": "https://github.com/Enginehost-project/enginehost-rpgmaker-easyrpg-plugin/releases/download/rpgmaker-easyrpg-v1-testing-run.53033906489/enginehost-public-key.json",
+       "size": 659,
+       "sha256": "6819e8eaa30888452a6364f38e82a5cd9f5359ef33fa00675f1093e40794978d"
+      },
+      {
+       "name": "enginehost-release.json",
+       "url": "https://github.com/Enginehost-project/enginehost-rpgmaker-easyrpg-plugin/releases/download/rpgmaker-easyrpg-v1-testing-run.53033906489/enginehost-release.json",
+       "size": 11565,
+       "sha256": "ba6072a5306ae844ff9504629c0ae965f2dc0aac0144a609561476973d65d2eb"
+      },
+      {
+       "name": "enginehost-signing-certificate.pem",
+       "url": "https://github.com/Enginehost-project/enginehost-rpgmaker-easyrpg-plugin/releases/download/rpgmaker-easyrpg-v1-testing-run.53033906489/enginehost-signing-certificate.pem",
+       "size": 810,
+       "sha256": "b9bcbb54b712db3fb648c6fcab319969d9253a338117c58a4749bdfb808b37df"
+      }
+     ]
+    },
     {
      "tag": "rpgmaker-easyrpg-v1-testing",
      "stream": "testing",
@@ -9662,8 +9790,8 @@
    ],
    "envelopePack": {
     "path": "envelopes/droidtop__enginehost-rpgmaker-easyrpg-plugin.json",
-    "sha256": "dd330757493b68f8869ed7e5a22802c0755d92a08a3da2a113d4e074f203ad13",
-    "size": 198862
+    "sha256": "cb74f2d09d0ad6dd82e5176c47976e534778e22ec85212a008e5631c47c5d1c5",
+    "size": 222185
    }
   },
   {
@@ -9687,6 +9815,70 @@
     "MIICJjCCAcygAwIBAgIUKI7GXwaL39pssDx1fMQ7HBsgGF4wCgYIKoZIzj0EAwIwIjEgMB4GA1UEAwwXRW5naW5laG9zdCBTaWduaW5nIFJvb3QwHhcNMjYxMTAzMjM1MzE5WhcNMjkxMTAzMjM1MzE5WjA0MTIwMAYDVQQDDClkcm9pZHRvcC9lbmdpbmVob3N0LXJwZ21ha2VyLW12LW16LXBsdWdpbjBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABDFDpib+rROogKBvNnQvoicC5m6s6ipKR9eUCCWdEs5OjwYqb9DGyRmn0gmducQ+5U8aZExuOIIpPVgN2AbUm6ujgc0wgcowDAYDVR0TAQH/BAIwADAOBgNVHQ8BAf8EBAMCB4AwIAYDVR0lBBkwFwYVaYLauJ/YgNSiute+1OLg5eKG9HIBMEgGA1UdEQRBMD+GPXVybjpkcm9pZHRvcDpvcmlnaW46ZHJvaWR0b3AvZW5naW5laG9zdC1ycGdtYWtlci1tdi1tei1wbHVnaW4wHQYDVR0OBBYEFFpo88d41BxsSSHvrFAhoLshgeClMB8GA1UdIwQYMBaAFDD6i3BANdqcpW2XML4qAoMUg6SJMAoGCCqGSM49BAMCA0gAMEUCIAfOLp1BNcNYphy7c2iiDRgd4IbuL3TLUI+111cSJFvBAiEAjZ/51upvYN9EEQmFi1kmT9FX7nuMGO4CAUHSnZ0ROc4="
    ],
    "releases": [
+    {
+     "tag": "rpgmaker-mv-mz-v1-unstable-run.53026005137",
+     "stream": "unstable",
+     "prerelease": true,
+     "published_at": "2026-12-31T19:35:05Z",
+     "assets": [
+      {
+       "name": "dev.enginehost.rpgmaker.mv-mz.v1.enginehost.tar.xz",
+       "url": "https://github.com/Enginehost-project/enginehost-rpgmaker-mv-mz-plugin/releases/download/rpgmaker-mv-mz-v1-unstable-run.53026005137/dev.enginehost.rpgmaker.mv-mz.v1.enginehost.tar.xz",
+       "size": 24836,
+       "sha256": "a0ba4d28ccea217dce9c96e098fd65186c9e9edc4319132cb9c0d01493b0ac93"
+      },
+      {
+       "name": "enginehost-public-key.json",
+       "url": "https://github.com/Enginehost-project/enginehost-rpgmaker-mv-mz-plugin/releases/download/rpgmaker-mv-mz-v1-unstable-run.53026005137/enginehost-public-key.json",
+       "size": 657,
+       "sha256": "97e4d2e1faee0a5662a11e95f30bbcf0b0602cbdcc7fd6f717fcaa899f4f794a"
+      },
+      {
+       "name": "enginehost-release.json",
+       "url": "https://github.com/Enginehost-project/enginehost-rpgmaker-mv-mz-plugin/releases/download/rpgmaker-mv-mz-v1-unstable-run.53026005137/enginehost-release.json",
+       "size": 4265,
+       "sha256": "11fbe8956fa1247dcb9dfd006b06783d89fd0e867b94863ac99622f447a81ec6"
+      },
+      {
+       "name": "enginehost-signing-certificate.pem",
+       "url": "https://github.com/Enginehost-project/enginehost-rpgmaker-mv-mz-plugin/releases/download/rpgmaker-mv-mz-v1-unstable-run.53026005137/enginehost-signing-certificate.pem",
+       "size": 806,
+       "sha256": "cbb35ea50fbba470e56a42511a7a93ddf5f4f6a5dd7110dfc49becf686a7e681"
+      }
+     ]
+    },
+    {
+     "tag": "rpgmaker-mv-mz-v1-testing-run.53026404659",
+     "stream": "testing",
+     "prerelease": true,
+     "published_at": "2026-12-31T19:37:56Z",
+     "assets": [
+      {
+       "name": "dev.enginehost.rpgmaker.mv-mz.v1.enginehost.tar.xz",
+       "url": "https://github.com/Enginehost-project/enginehost-rpgmaker-mv-mz-plugin/releases/download/rpgmaker-mv-mz-v1-testing-run.53026404659/dev.enginehost.rpgmaker.mv-mz.v1.enginehost.tar.xz",
+       "size": 24844,
+       "sha256": "e592884021b6799d18dfd1270fcb9d97acfc478c27dff51f69028deea0b8a5d0"
+      },
+      {
+       "name": "enginehost-public-key.json",
+       "url": "https://github.com/Enginehost-project/enginehost-rpgmaker-mv-mz-plugin/releases/download/rpgmaker-mv-mz-v1-testing-run.53026404659/enginehost-public-key.json",
+       "size": 657,
+       "sha256": "97e4d2e1faee0a5662a11e95f30bbcf0b0602cbdcc7fd6f717fcaa899f4f794a"
+      },
+      {
+       "name": "enginehost-release.json",
+       "url": "https://github.com/Enginehost-project/enginehost-rpgmaker-mv-mz-plugin/releases/download/rpgmaker-mv-mz-v1-testing-run.53026404659/enginehost-release.json",
+       "size": 4264,
+       "sha256": "a4fbcf0332adffd60d223cfb294720582352ded6af622e2d5c3823f1fec0fe48"
+      },
+      {
+       "name": "enginehost-signing-certificate.pem",
+       "url": "https://github.com/Enginehost-project/enginehost-rpgmaker-mv-mz-plugin/releases/download/rpgmaker-mv-mz-v1-testing-run.53026404659/enginehost-signing-certificate.pem",
+       "size": 806,
+       "sha256": "cbb35ea50fbba470e56a42511a7a93ddf5f4f6a5dd7110dfc49becf686a7e681"
+      }
+     ]
+    },
     {
      "tag": "rpgmaker-mv-mz-v1-testing",
      "stream": "testing",
@@ -10222,8 +10414,8 @@
    ],
    "envelopePack": {
     "path": "envelopes/droidtop__enginehost-rpgmaker-mv-mz-plugin.json",
-    "sha256": "1aa9e5c58b6686759f13f4a3ab0a64052f6f669144f62c7c6c7bd14833d21fbe",
-    "size": 84750
+    "sha256": "51197d27656c95387fb9a17906b6381ce68b81366663fd0c2d2ce1f299b402a0",
+    "size": 93471
    }
   },
   {
@@ -10247,6 +10439,70 @@
     "MIICGzCCAcCgAwIBAgIUUSNLqE5su6/+AuM5G09L+fkDU40wCgYIKoZIzj0EAwIwIjEgMB4GA1UEAwwXRW5naW5laG9zdCBTaWduaW5nIFJvb3QwHhcNMjYxMTAzMjM1MzEzWhcNMjkxMTAzMjM1MzEzWjAuMSwwKgYDVQQDDCNkcm9pZHRvcC9lbmdpbmVob3N0LWtpcmlraXJpLXBsdWdpbjBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABF4//5Xu9R1K1R34gjkCPfjRiG/sUn42x2uAMfYTPzwlGiMJkMc1jqZR460kagtFMMQu/JCvq9nbiZ3NA9C7/kOjgccwgcQwDAYDVR0TAQH/BAIwADAOBgNVHQ8BAf8EBAMCB4AwIAYDVR0lBBkwFwYVaYLauJ/YgNSiute+1OLg5eKG9HIBMEIGA1UdEQQ7MDmGN3Vybjpkcm9pZHRvcDpvcmlnaW46ZHJvaWR0b3AvZW5naW5laG9zdC1raXJpa2lyaS1wbHVnaW4wHQYDVR0OBBYEFKashYprwaOiQxPgzNPYQhvNa+LIMB8GA1UdIwQYMBaAFDD6i3BANdqcpW2XML4qAoMUg6SJMAoGCCqGSM49BAMCA0kAMEYCIQDBqeAaGfdeJ3oVKmwbpY/fRndWdR7FRMu3gfeytQn56AIhAO9PT2cZXufP17IiCymQbdmF3gdVu+iMfPQ81+iDriY9"
    ],
    "releases": [
+    {
+     "tag": "kirikiri-v1-unstable-run.53027116130",
+     "stream": "unstable",
+     "prerelease": true,
+     "published_at": "2026-12-31T19:57:02Z",
+     "assets": [
+      {
+       "name": "dev.enginehost.kirikiri.v1.enginehost.tar.xz",
+       "url": "https://github.com/Enginehost-project/enginehost-kirikiri-plugin/releases/download/kirikiri-v1-unstable-run.53027116130/dev.enginehost.kirikiri.v1.enginehost.tar.xz",
+       "size": 79257376,
+       "sha256": "133ad8aa95cb520a31cc7e61522766083ac83651614b643f9a4c1293e566fd59"
+      },
+      {
+       "name": "enginehost-public-key.json",
+       "url": "https://github.com/Enginehost-project/enginehost-kirikiri-plugin/releases/download/kirikiri-v1-unstable-run.53027116130/enginehost-public-key.json",
+       "size": 651,
+       "sha256": "53b744540f566b0b827482a30d57ea0f210cf394f2636fa4fef5042e7bd1b9f7"
+      },
+      {
+       "name": "enginehost-release.json",
+       "url": "https://github.com/Enginehost-project/enginehost-kirikiri-plugin/releases/download/kirikiri-v1-unstable-run.53027116130/enginehost-release.json",
+       "size": 6492,
+       "sha256": "d530ea71a62500b23bc9733af5fde632e324c0d209b30f447329dbccf52df0da"
+      },
+      {
+       "name": "enginehost-signing-certificate.pem",
+       "url": "https://github.com/Enginehost-project/enginehost-kirikiri-plugin/releases/download/kirikiri-v1-unstable-run.53027116130/enginehost-signing-certificate.pem",
+       "size": 790,
+       "sha256": "40591f933e3c1b4ee3f551cc1dfddbc6293181d7c7489897930018e69d4e12e4"
+      }
+     ]
+    },
+    {
+     "tag": "kirikiri-v1-testing-run.53033808987",
+     "stream": "testing",
+     "prerelease": true,
+     "published_at": "2026-12-31T20:51:03Z",
+     "assets": [
+      {
+       "name": "dev.enginehost.kirikiri.v1.enginehost.tar.xz",
+       "url": "https://github.com/Enginehost-project/enginehost-kirikiri-plugin/releases/download/kirikiri-v1-testing-run.53033808987/dev.enginehost.kirikiri.v1.enginehost.tar.xz",
+       "size": 79246080,
+       "sha256": "8c6e55287de08510ad678502e300569558c1287ce823e7117ea2beeee0eca897"
+      },
+      {
+       "name": "enginehost-public-key.json",
+       "url": "https://github.com/Enginehost-project/enginehost-kirikiri-plugin/releases/download/kirikiri-v1-testing-run.53033808987/enginehost-public-key.json",
+       "size": 651,
+       "sha256": "53b744540f566b0b827482a30d57ea0f210cf394f2636fa4fef5042e7bd1b9f7"
+      },
+      {
+       "name": "enginehost-release.json",
+       "url": "https://github.com/Enginehost-project/enginehost-kirikiri-plugin/releases/download/kirikiri-v1-testing-run.53033808987/enginehost-release.json",
+       "size": 6491,
+       "sha256": "8deeea01a93b3ad7b665bf0e4e583b174615f41e1e3de292fe4a727d815dcd40"
+      },
+      {
+       "name": "enginehost-signing-certificate.pem",
+       "url": "https://github.com/Enginehost-project/enginehost-kirikiri-plugin/releases/download/kirikiri-v1-testing-run.53033808987/enginehost-signing-certificate.pem",
+       "size": 790,
+       "sha256": "40591f933e3c1b4ee3f551cc1dfddbc6293181d7c7489897930018e69d4e12e4"
+      }
+     ]
+    },
     {
      "tag": "kirikiri-v1-testing",
      "stream": "testing",
@@ -10756,8 +11012,8 @@
    ],
    "envelopePack": {
     "path": "envelopes/droidtop__enginehost-kirikiri-plugin.json",
-    "sha256": "f151007c1a79450c2fb18fc09faeffa9e8449d14e1084eb01f12ee820754c67b",
-    "size": 120160
+    "sha256": "145b2a40e75dca8fe4815dcf0fd688bbdd9a9ed06d05271b747f4d84a082509e",
+    "size": 133335
    }
   },
   {
@@ -10781,6 +11037,70 @@
     "MIICFjCCAbygAwIBAgIUSJdQNSnBIwrbJIfjNnSJ/jkCRzcwCgYIKoZIzj0EAwIwIjEgMB4GA1UEAwwXRW5naW5laG9zdCBTaWduaW5nIFJvb3QwHhcNMjYxMTAzMjM1MzA2WhcNMjkxMTAzMjM1MzA2WjAsMSowKAYDVQQDDCFkcm9pZHRvcC9lbmdpbmVob3N0LWJ1cmlrby1wbHVnaW4wWTATBgcqhkjOPQIBBggqhkjOPQMBBwNCAAQk3/xW1L6tBft1Ah3vMC1gwMmz6WHrGsKclPQocnn9u8tSJ5wDoCMN74/I7umzR2x6FuDiG0Ab/7B+3rk4T3fLo4HFMIHCMAwGA1UdEwEB/wQCMAAwDgYDVR0PAQH/BAQDAgeAMCAGA1UdJQQZMBcGFWmC2rif2IDUorrXvtTi4OXihvRyATBABgNVHREEOTA3hjV1cm46ZHJvaWR0b3A6b3JpZ2luOmRyb2lkdG9wL2VuZ2luZWhvc3QtYnVyaWtvLXBsdWdpbjAdBgNVHQ4EFgQUWhMezvnMuPADYLe0+huRdHjQ6FMwHwYDVR0jBBgwFoAUMPqLcEA12pylbZcwvioCgxSDpIkwCgYIKoZIzj0EAwIDSAAwRQIhAMapKQcR4EvgUPUyBEqRYDpd9CZSuraDZd4K0QC1CgFYAiBWsl7OaMHJoHz71yxzkSwP6la89Wk3DjZ/AyDt6WacyQ=="
    ],
    "releases": [
+    {
+     "tag": "buriko-openbgi-v1-unstable-run.53027097682",
+     "stream": "unstable",
+     "prerelease": true,
+     "published_at": "2026-12-31T19:44:27Z",
+     "assets": [
+      {
+       "name": "dev.enginehost.buriko.openbgi.v1.enginehost.tar.xz",
+       "url": "https://github.com/Enginehost-project/enginehost-buriko-plugin/releases/download/buriko-openbgi-v1-unstable-run.53027097682/dev.enginehost.buriko.openbgi.v1.enginehost.tar.xz",
+       "size": 1197316,
+       "sha256": "a403b796cf8459179f11c4a39fb93e85b8e9198ea9358d9c0addf7d8b47268ff"
+      },
+      {
+       "name": "enginehost-public-key.json",
+       "url": "https://github.com/Enginehost-project/enginehost-buriko-plugin/releases/download/buriko-openbgi-v1-unstable-run.53027097682/enginehost-public-key.json",
+       "size": 649,
+       "sha256": "26167bdbbd03757e501b240921620ee728ab0b2e138ab91d6706837d9bea49b0"
+      },
+      {
+       "name": "enginehost-release.json",
+       "url": "https://github.com/Enginehost-project/enginehost-buriko-plugin/releases/download/buriko-openbgi-v1-unstable-run.53027097682/enginehost-release.json",
+       "size": 3662,
+       "sha256": "fd5f7bfdc1fb5f34833973af8f702569ed0094074afad279c7a294c56ffbed33"
+      },
+      {
+       "name": "enginehost-signing-certificate.pem",
+       "url": "https://github.com/Enginehost-project/enginehost-buriko-plugin/releases/download/buriko-openbgi-v1-unstable-run.53027097682/enginehost-signing-certificate.pem",
+       "size": 786,
+       "sha256": "a877af45f2727dcb66d6d6ca425af69ff3a1d9d558a93d02a307107bd2bb1879"
+      }
+     ]
+    },
+    {
+     "tag": "buriko-openbgi-v1-testing-run.53027967838",
+     "stream": "testing",
+     "prerelease": true,
+     "published_at": "2026-12-31T19:56:56Z",
+     "assets": [
+      {
+       "name": "dev.enginehost.buriko.openbgi.v1.enginehost.tar.xz",
+       "url": "https://github.com/Enginehost-project/enginehost-buriko-plugin/releases/download/buriko-openbgi-v1-testing-run.53027967838/dev.enginehost.buriko.openbgi.v1.enginehost.tar.xz",
+       "size": 1195676,
+       "sha256": "66cd3ec7a1e08e50345482fa6f90d4c0c6f6bd9c5fc67a14791078d6877df25f"
+      },
+      {
+       "name": "enginehost-public-key.json",
+       "url": "https://github.com/Enginehost-project/enginehost-buriko-plugin/releases/download/buriko-openbgi-v1-testing-run.53027967838/enginehost-public-key.json",
+       "size": 649,
+       "sha256": "26167bdbbd03757e501b240921620ee728ab0b2e138ab91d6706837d9bea49b0"
+      },
+      {
+       "name": "enginehost-release.json",
+       "url": "https://github.com/Enginehost-project/enginehost-buriko-plugin/releases/download/buriko-openbgi-v1-testing-run.53027967838/enginehost-release.json",
+       "size": 3661,
+       "sha256": "9f0beb80745b37b1ff447529c92ebdad87cf71747532dcd0767532467024f112"
+      },
+      {
+       "name": "enginehost-signing-certificate.pem",
+       "url": "https://github.com/Enginehost-project/enginehost-buriko-plugin/releases/download/buriko-openbgi-v1-testing-run.53027967838/enginehost-signing-certificate.pem",
+       "size": 786,
+       "sha256": "a877af45f2727dcb66d6d6ca425af69ff3a1d9d558a93d02a307107bd2bb1879"
+      }
+     ]
+    },
     {
      "tag": "buriko-openbgi-v1-unstable",
      "stream": "unstable",
@@ -11226,8 +11546,8 @@
    ],
    "envelopePack": {
     "path": "envelopes/droidtop__enginehost-buriko-plugin.json",
-    "sha256": "1398c9870f206fd84e552f677df6e2e8e7493dffa33d12c12b1954df8f1776ac",
-    "size": 68611
+    "sha256": "e080e84c3085eb4fbc5dd8ab45e12fec34e3044c4fd131c7b77689e3d3384374",
+    "size": 76126
    }
   },
   {
@@ -11251,6 +11571,70 @@
     "MIICHjCCAcSgAwIBAgIUVQDu5sSarbY+mrnlYnqf6uvt6bEwCgYIKoZIzj0EAwIwIjEgMB4GA1UEAwwXRW5naW5laG9zdCBTaWduaW5nIFJvb3QwHhcNMjYxMTAzMjM1MzA3WhcNMjkxMTAzMjM1MzA3WjAwMS4wLAYDVQQDDCVkcm9pZHRvcC9lbmdpbmVob3N0LWNhdHN5c3RlbTItcGx1Z2luMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAENWt3Pl6quu3cK3EtXEhudy1OvQx5Q3JlPRyeMTn7KoQXrjlr++re8E0QJf8Ktifcgo3hPmM5wQr93KZPuaWr9qOByTCBxjAMBgNVHRMBAf8EAjAAMA4GA1UdDwEB/wQEAwIHgDAgBgNVHSUEGTAXBhVpgtq4n9iA1KK6177U4uDl4ob0cgEwRAYDVR0RBD0wO4Y5dXJuOmRyb2lkdG9wOm9yaWdpbjpkcm9pZHRvcC9lbmdpbmVob3N0LWNhdHN5c3RlbTItcGx1Z2luMB0GA1UdDgQWBBQJVt29ObwzJ0BybRo4VV2apjY4UTAfBgNVHSMEGDAWgBQw+otwQDXanKVtlzC+KgKDFIOkiTAKBggqhkjOPQQDAgNIADBFAiEA+/CaGjTWUa6wA0PuNOJgZPdWRp+2WLkS5wyHzO3+56ICIE0tilsKLZfuq0+gulF38jyIZb6rnY1geGJOvQ76I7zf"
    ],
    "releases": [
+    {
+     "tag": "catsystem2-cst-v1-unstable-run.53027096625",
+     "stream": "unstable",
+     "prerelease": true,
+     "published_at": "2026-12-31T19:43:52Z",
+     "assets": [
+      {
+       "name": "dev.enginehost.catsystem2.cst.v1.enginehost.tar.xz",
+       "url": "https://github.com/Enginehost-project/enginehost-catsystem2-plugin/releases/download/catsystem2-cst-v1-unstable-run.53027096625/dev.enginehost.catsystem2.cst.v1.enginehost.tar.xz",
+       "size": 258024,
+       "sha256": "8a245aa6a8c36546c0fd47298cfb757dd98ae143da88f95dc49a2f075ad1bc08"
+      },
+      {
+       "name": "enginehost-public-key.json",
+       "url": "https://github.com/Enginehost-project/enginehost-catsystem2-plugin/releases/download/catsystem2-cst-v1-unstable-run.53027096625/enginehost-public-key.json",
+       "size": 653,
+       "sha256": "174d7a7af852440d1874ad658c68350b4f06f4e2652452a38a7a04ddc4a13fff"
+      },
+      {
+       "name": "enginehost-release.json",
+       "url": "https://github.com/Enginehost-project/enginehost-catsystem2-plugin/releases/download/catsystem2-cst-v1-unstable-run.53027096625/enginehost-release.json",
+       "size": 3261,
+       "sha256": "00a6ed0315421e3ea1d04254c32db913b5cd87a4edd763e91afdfb3a83804622"
+      },
+      {
+       "name": "enginehost-signing-certificate.pem",
+       "url": "https://github.com/Enginehost-project/enginehost-catsystem2-plugin/releases/download/catsystem2-cst-v1-unstable-run.53027096625/enginehost-signing-certificate.pem",
+       "size": 794,
+       "sha256": "60b34ca466d5af393674559f6155ff40a2dbb20d65e946cce5dc6998530f720f"
+      }
+     ]
+    },
+    {
+     "tag": "catsystem2-cst-v1-testing-run.53027966911",
+     "stream": "testing",
+     "prerelease": true,
+     "published_at": "2026-12-31T19:52:07Z",
+     "assets": [
+      {
+       "name": "dev.enginehost.catsystem2.cst.v1.enginehost.tar.xz",
+       "url": "https://github.com/Enginehost-project/enginehost-catsystem2-plugin/releases/download/catsystem2-cst-v1-testing-run.53027966911/dev.enginehost.catsystem2.cst.v1.enginehost.tar.xz",
+       "size": 257832,
+       "sha256": "77eb5f1db42f600f4c94db954dc963f704b253a1eec05a18e6f2f2c283359a25"
+      },
+      {
+       "name": "enginehost-public-key.json",
+       "url": "https://github.com/Enginehost-project/enginehost-catsystem2-plugin/releases/download/catsystem2-cst-v1-testing-run.53027966911/enginehost-public-key.json",
+       "size": 653,
+       "sha256": "174d7a7af852440d1874ad658c68350b4f06f4e2652452a38a7a04ddc4a13fff"
+      },
+      {
+       "name": "enginehost-release.json",
+       "url": "https://github.com/Enginehost-project/enginehost-catsystem2-plugin/releases/download/catsystem2-cst-v1-testing-run.53027966911/enginehost-release.json",
+       "size": 3260,
+       "sha256": "aa5927e66b78b00f8ebea101d4fcdf982698418b03751764fd86c9efd01e9440"
+      },
+      {
+       "name": "enginehost-signing-certificate.pem",
+       "url": "https://github.com/Enginehost-project/enginehost-catsystem2-plugin/releases/download/catsystem2-cst-v1-testing-run.53027966911/enginehost-signing-certificate.pem",
+       "size": 794,
+       "sha256": "60b34ca466d5af393674559f6155ff40a2dbb20d65e946cce5dc6998530f720f"
+      }
+     ]
+    },
     {
      "tag": "catsystem2-cst-v1-testing",
      "stream": "testing",
@@ -11760,8 +12144,8 @@
    ],
    "envelopePack": {
     "path": "envelopes/droidtop__enginehost-catsystem2-plugin.json",
-    "sha256": "29603bddf92be687f52ec53653e88882f823a4d0b405cd94a68acba9003ce2fe",
-    "size": 62649
+    "sha256": "8a5c8fb46b30ff02fdb32e5cac1748cb040de541102cdd2301a79f51afa574f9",
+    "size": 69362
    }
   },
   {
@@ -11785,6 +12169,70 @@
     "MIICEjCCAbigAwIBAgIUA2n53CbJswt1tb+MCX59vT16Am4wCgYIKoZIzj0EAwIwIjEgMB4GA1UEAwwXRW5naW5laG9zdCBTaWduaW5nIFJvb3QwHhcNMjYxMTAzMjM1MzA4WhcNMjkxMTAzMjM1MzA4WjAqMSgwJgYDVQQDDB9kcm9pZHRvcC9lbmdpbmVob3N0LWNtdnMtcGx1Z2luMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEN3ytLhB0RP+W4J41FdILJ/zF8+/12IR6ib78t5+hMOv0UvRtpJcMghGQND9Szs7FOxeaHPKldkluVqZfMkEN6aOBwzCBwDAMBgNVHRMBAf8EAjAAMA4GA1UdDwEB/wQEAwIHgDAgBgNVHSUEGTAXBhVpgtq4n9iA1KK6177U4uDl4ob0cgEwPgYDVR0RBDcwNYYzdXJuOmRyb2lkdG9wOm9yaWdpbjpkcm9pZHRvcC9lbmdpbmVob3N0LWNtdnMtcGx1Z2luMB0GA1UdDgQWBBQAgN4ebGYTAPD7a3f5blZzL8BMlDAfBgNVHSMEGDAWgBQw+otwQDXanKVtlzC+KgKDFIOkiTAKBggqhkjOPQQDAgNIADBFAiBmYoAWnympS4ozUugF3vS76zAiuIMt6a2Y0fLkh8BfkQIhAOnnPm1MlaNeK0tC4ieD0vykkzjgk3h9mRVdiyaSPNcb"
    ],
    "releases": [
+    {
+     "tag": "cmvs-ps2-ps3-v1-unstable-run.53027114138",
+     "stream": "unstable",
+     "prerelease": true,
+     "published_at": "2026-12-31T19:43:28Z",
+     "assets": [
+      {
+       "name": "dev.enginehost.cmvs.ps2-ps3.v1.enginehost.tar.xz",
+       "url": "https://github.com/Enginehost-project/enginehost-cmvs-plugin/releases/download/cmvs-ps2-ps3-v1-unstable-run.53027114138/dev.enginehost.cmvs.ps2-ps3.v1.enginehost.tar.xz",
+       "size": 256752,
+       "sha256": "57c938702e2a5322095ccdb4944e10b9a0a23b4ab4a78ac4c6121375cfa6dc43"
+      },
+      {
+       "name": "enginehost-public-key.json",
+       "url": "https://github.com/Enginehost-project/enginehost-cmvs-plugin/releases/download/cmvs-ps2-ps3-v1-unstable-run.53027114138/enginehost-public-key.json",
+       "size": 647,
+       "sha256": "fb1bc2a903abda920995edafa71657b24e2b68fbcce780339cde824acc41f60c"
+      },
+      {
+       "name": "enginehost-release.json",
+       "url": "https://github.com/Enginehost-project/enginehost-cmvs-plugin/releases/download/cmvs-ps2-ps3-v1-unstable-run.53027114138/enginehost-release.json",
+       "size": 3604,
+       "sha256": "8aad0c9dfa0a5a77b2cc76ae93a1239e01342e2fead39d6af4c3a8a94d3648b0"
+      },
+      {
+       "name": "enginehost-signing-certificate.pem",
+       "url": "https://github.com/Enginehost-project/enginehost-cmvs-plugin/releases/download/cmvs-ps2-ps3-v1-unstable-run.53027114138/enginehost-signing-certificate.pem",
+       "size": 778,
+       "sha256": "42284c251504f048d45a3c1387e08c207fc6ced95e31714057dcd3578df78d47"
+      }
+     ]
+    },
+    {
+     "tag": "cmvs-ps2-ps3-v1-testing-run.53027524204",
+     "stream": "testing",
+     "prerelease": true,
+     "published_at": "2026-12-31T19:47:19Z",
+     "assets": [
+      {
+       "name": "dev.enginehost.cmvs.ps2-ps3.v1.enginehost.tar.xz",
+       "url": "https://github.com/Enginehost-project/enginehost-cmvs-plugin/releases/download/cmvs-ps2-ps3-v1-testing-run.53027524204/dev.enginehost.cmvs.ps2-ps3.v1.enginehost.tar.xz",
+       "size": 256824,
+       "sha256": "a60526b44027d9686d5a95aefe91e7a06359d589464b5ea197d62fb93dbfea18"
+      },
+      {
+       "name": "enginehost-public-key.json",
+       "url": "https://github.com/Enginehost-project/enginehost-cmvs-plugin/releases/download/cmvs-ps2-ps3-v1-testing-run.53027524204/enginehost-public-key.json",
+       "size": 647,
+       "sha256": "fb1bc2a903abda920995edafa71657b24e2b68fbcce780339cde824acc41f60c"
+      },
+      {
+       "name": "enginehost-release.json",
+       "url": "https://github.com/Enginehost-project/enginehost-cmvs-plugin/releases/download/cmvs-ps2-ps3-v1-testing-run.53027524204/enginehost-release.json",
+       "size": 3603,
+       "sha256": "e58d3d29b483990247b167326c946605924dd9e94221a61b792f0fc5fd383555"
+      },
+      {
+       "name": "enginehost-signing-certificate.pem",
+       "url": "https://github.com/Enginehost-project/enginehost-cmvs-plugin/releases/download/cmvs-ps2-ps3-v1-testing-run.53027524204/enginehost-signing-certificate.pem",
+       "size": 778,
+       "sha256": "42284c251504f048d45a3c1387e08c207fc6ced95e31714057dcd3578df78d47"
+      }
+     ]
+    },
     {
      "tag": "cmvs-ps2-ps3-v1-testing",
      "stream": "testing",
@@ -12346,8 +12794,8 @@
    ],
    "envelopePack": {
     "path": "envelopes/droidtop__enginehost-cmvs-plugin.json",
-    "sha256": "053a181675988d286614e12c8e7c8377ed82671fa3be8f6347292524d5bbda53",
-    "size": 76089
+    "sha256": "d1d817835168386b6e2b3bf0c0473abc6ce250ca00cb1ef11bef4c348ddfba26",
+    "size": 83488
    }
   },
   {
@@ -18230,6 +18678,70 @@
    ],
    "releases": [
     {
+     "tag": "nscripter-onsyuri-v1-unstable-run.53027116299",
+     "stream": "unstable",
+     "prerelease": true,
+     "published_at": "2026-12-31T19:44:52Z",
+     "assets": [
+      {
+       "name": "dev.enginehost.nscripter.onsyuri.v1.enginehost.tar.xz",
+       "url": "https://github.com/Enginehost-project/enginehost-nscripter-plugin/releases/download/nscripter-onsyuri-v1-unstable-run.53027116299/dev.enginehost.nscripter.onsyuri.v1.enginehost.tar.xz",
+       "size": 6949060,
+       "sha256": "1a4e42382f57785b973b709ff9d8e335591d92b7c040817f9f51cd482e1765fe"
+      },
+      {
+       "name": "enginehost-public-key.json",
+       "url": "https://github.com/Enginehost-project/enginehost-nscripter-plugin/releases/download/nscripter-onsyuri-v1-unstable-run.53027116299/enginehost-public-key.json",
+       "size": 652,
+       "sha256": "98f98397b75eafc01266cbaaf3d722532d9458207013d4e3e5b311731ebf6f08"
+      },
+      {
+       "name": "enginehost-release.json",
+       "url": "https://github.com/Enginehost-project/enginehost-nscripter-plugin/releases/download/nscripter-onsyuri-v1-unstable-run.53027116299/enginehost-release.json",
+       "size": 9092,
+       "sha256": "83f9a2df5bd34c6daa574021c2a15f2d83ecd7cd7117acb74d0079fe8230faf8"
+      },
+      {
+       "name": "enginehost-signing-certificate.pem",
+       "url": "https://github.com/Enginehost-project/enginehost-nscripter-plugin/releases/download/nscripter-onsyuri-v1-unstable-run.53027116299/enginehost-signing-certificate.pem",
+       "size": 790,
+       "sha256": "e4439fa1b1312da4ae91cd354039d7ea324b26b27295dbdf8d9e224639e0eff6"
+      }
+     ]
+    },
+    {
+     "tag": "nscripter-onsyuri-v1-testing-run.53028006742",
+     "stream": "testing",
+     "prerelease": true,
+     "published_at": "2026-12-31T19:51:32Z",
+     "assets": [
+      {
+       "name": "dev.enginehost.nscripter.onsyuri.v1.enginehost.tar.xz",
+       "url": "https://github.com/Enginehost-project/enginehost-nscripter-plugin/releases/download/nscripter-onsyuri-v1-testing-run.53028006742/dev.enginehost.nscripter.onsyuri.v1.enginehost.tar.xz",
+       "size": 6939144,
+       "sha256": "9d1a79b8b658437d8bbe5e4d525c4098ee1c620ffbb2b5f3caad8578158e2d65"
+      },
+      {
+       "name": "enginehost-public-key.json",
+       "url": "https://github.com/Enginehost-project/enginehost-nscripter-plugin/releases/download/nscripter-onsyuri-v1-testing-run.53028006742/enginehost-public-key.json",
+       "size": 652,
+       "sha256": "98f98397b75eafc01266cbaaf3d722532d9458207013d4e3e5b311731ebf6f08"
+      },
+      {
+       "name": "enginehost-release.json",
+       "url": "https://github.com/Enginehost-project/enginehost-nscripter-plugin/releases/download/nscripter-onsyuri-v1-testing-run.53028006742/enginehost-release.json",
+       "size": 9091,
+       "sha256": "289bd8889ca56b083809f6a20bd65b958731bf4744525310dbebfe41b26e15ad"
+      },
+      {
+       "name": "enginehost-signing-certificate.pem",
+       "url": "https://github.com/Enginehost-project/enginehost-nscripter-plugin/releases/download/nscripter-onsyuri-v1-testing-run.53028006742/enginehost-signing-certificate.pem",
+       "size": 790,
+       "sha256": "e4439fa1b1312da4ae91cd354039d7ea324b26b27295dbdf8d9e224639e0eff6"
+      }
+     ]
+    },
+    {
      "tag": "nscripter-onsyuri-v1-unstable",
      "stream": "unstable",
      "prerelease": true,
@@ -18634,8 +19146,8 @@
    ],
    "envelopePack": {
     "path": "envelopes/droidtop__enginehost-nscripter-plugin.json",
-    "sha256": "bb18e1e02301deb62926b2b5c474a0075b151a7e3f857cc29aedac874d3a3ff2",
-    "size": 132906
+    "sha256": "d8f9d732dce9acd4e8b94c04bda17d3c6ac57b02c7d59ed9c84411ee4051430f",
+    "size": 151281
    }
   },
   {
@@ -18659,6 +19171,70 @@
     "MIICFjCCAbygAwIBAgIUQTgTv/w5RFwM88YDUKVv5YsaIk0wCgYIKoZIzj0EAwIwIjEgMB4GA1UEAwwXRW5naW5laG9zdCBTaWduaW5nIFJvb3QwHhcNMjYxMTAzMjM1MzE0WhcNMjkxMTAzMjM1MzE0WjAsMSowKAYDVQQDDCFkcm9pZHRvcC9lbmdpbmVob3N0LWxvdmUyZC1wbHVnaW4wWTATBgcqhkjOPQIBBggqhkjOPQMBBwNCAAShrwdqeuHQGJHaB/DiyVi/PpuOs/FqoDnyT2nJWj1SM4pzgC9DI/3mutOwDyfPCXMXgzeUImUk5rvrtw8bKzUKo4HFMIHCMAwGA1UdEwEB/wQCMAAwDgYDVR0PAQH/BAQDAgeAMCAGA1UdJQQZMBcGFWmC2rif2IDUorrXvtTi4OXihvRyATBABgNVHREEOTA3hjV1cm46ZHJvaWR0b3A6b3JpZ2luOmRyb2lkdG9wL2VuZ2luZWhvc3QtbG92ZTJkLXBsdWdpbjAdBgNVHQ4EFgQUA4kost6UMnAFFUpmWaxjJN9J38QwHwYDVR0jBBgwFoAUMPqLcEA12pylbZcwvioCgxSDpIkwCgYIKoZIzj0EAwIDSAAwRQIgEAHX3Nd9PCf9Dpi44VtrXjh4oSnP0geFfhlxOcNEKxICIQCYt3CqOSW+/zoNqjE6B8S33vuv/rLt6GXASG/5m0xkyg=="
    ],
    "releases": [
+    {
+     "tag": "love2d-11-v1-unstable-run.53027869499",
+     "stream": "unstable",
+     "prerelease": true,
+     "published_at": "2026-12-31T19:51:33Z",
+     "assets": [
+      {
+       "name": "dev.enginehost.love2d.11.v1.enginehost.tar.xz",
+       "url": "https://github.com/Enginehost-project/enginehost-love2d-plugin/releases/download/love2d-11-v1-unstable-run.53027869499/dev.enginehost.love2d.11.v1.enginehost.tar.xz",
+       "size": 17382088,
+       "sha256": "1076761334eb6ee289003c9a0feefed1e5d5f3135a2f7999db5fa73e6b678b94"
+      },
+      {
+       "name": "enginehost-public-key.json",
+       "url": "https://github.com/Enginehost-project/enginehost-love2d-plugin/releases/download/love2d-11-v1-unstable-run.53027869499/enginehost-public-key.json",
+       "size": 649,
+       "sha256": "abedb0516067188c9391c3ca90fce2e57840825bb713b049635170395ac4f23c"
+      },
+      {
+       "name": "enginehost-release.json",
+       "url": "https://github.com/Enginehost-project/enginehost-love2d-plugin/releases/download/love2d-11-v1-unstable-run.53027869499/enginehost-release.json",
+       "size": 5374,
+       "sha256": "e4ddc76be0afce646a20114c848a5b5d0ca246799a22426ca232e7a8a4e4b9f1"
+      },
+      {
+       "name": "enginehost-signing-certificate.pem",
+       "url": "https://github.com/Enginehost-project/enginehost-love2d-plugin/releases/download/love2d-11-v1-unstable-run.53027869499/enginehost-signing-certificate.pem",
+       "size": 786,
+       "sha256": "3daaa72232115036ffd553b8c34beafb0b34f3251485933b0a2c7538bd77ffd3"
+      }
+     ]
+    },
+    {
+     "tag": "love2d-11-v1-testing-run.53028745118",
+     "stream": "testing",
+     "prerelease": true,
+     "published_at": "2026-12-31T19:58:12Z",
+     "assets": [
+      {
+       "name": "dev.enginehost.love2d.11.v1.enginehost.tar.xz",
+       "url": "https://github.com/Enginehost-project/enginehost-love2d-plugin/releases/download/love2d-11-v1-testing-run.53028745118/dev.enginehost.love2d.11.v1.enginehost.tar.xz",
+       "size": 17381172,
+       "sha256": "7cacc9680cd22dc691cc6fa406eb062f94e35f2155c993b0197ff42da8411ef3"
+      },
+      {
+       "name": "enginehost-public-key.json",
+       "url": "https://github.com/Enginehost-project/enginehost-love2d-plugin/releases/download/love2d-11-v1-testing-run.53028745118/enginehost-public-key.json",
+       "size": 649,
+       "sha256": "abedb0516067188c9391c3ca90fce2e57840825bb713b049635170395ac4f23c"
+      },
+      {
+       "name": "enginehost-release.json",
+       "url": "https://github.com/Enginehost-project/enginehost-love2d-plugin/releases/download/love2d-11-v1-testing-run.53028745118/enginehost-release.json",
+       "size": 5373,
+       "sha256": "66012be0dc1cf11bef6ce2ca5f3a2c498498c5616b843717f4ac193f5252afea"
+      },
+      {
+       "name": "enginehost-signing-certificate.pem",
+       "url": "https://github.com/Enginehost-project/enginehost-love2d-plugin/releases/download/love2d-11-v1-testing-run.53028745118/enginehost-signing-certificate.pem",
+       "size": 786,
+       "sha256": "3daaa72232115036ffd553b8c34beafb0b34f3251485933b0a2c7538bd77ffd3"
+      }
+     ]
+    },
     {
      "tag": "love2d-11-v1-testing",
      "stream": "testing",
@@ -19194,8 +19770,8 @@
    ],
    "envelopePack": {
     "path": "envelopes/droidtop__enginehost-love2d-plugin.json",
-    "sha256": "37bb6cf479513d492a45cb950bba12adc57abe481bc0018a99321d58e96cdb3a",
-    "size": 105593
+    "sha256": "022bbff91969cd79ead9591648f3a04b03c70f7467bd1b371f5b9d3427743248",
+    "size": 116532
    }
   },
   {
@@ -19219,6 +19795,70 @@
     "MIICDzCCAbagAwIBAgIUAbv0sJ2Np+xLFYHsZYLw/8QckHQwCgYIKoZIzj0EAwIwIjEgMB4GA1UEAwwXRW5naW5laG9zdCBTaWduaW5nIFJvb3QwHhcNMjYxMTAzMjM1MzA1WhcNMjkxMTAzMjM1MzA1WjApMScwJQYDVQQDDB5kcm9pZHRvcC9lbmdpbmVob3N0LWFncy1wbHVnaW4wWTATBgcqhkjOPQIBBggqhkjOPQMBBwNCAASDlorIODHzy22RNcHLXRO3FHm/nFYjU8QZ+SCrHsLmYrTPYd+I1PkWro9lY2NMbt+PteoYIxTjZhF3f8qEPeDIo4HCMIG/MAwGA1UdEwEB/wQCMAAwDgYDVR0PAQH/BAQDAgeAMCAGA1UdJQQZMBcGFWmC2rif2IDUorrXvtTi4OXihvRyATA9BgNVHREENjA0hjJ1cm46ZHJvaWR0b3A6b3JpZ2luOmRyb2lkdG9wL2VuZ2luZWhvc3QtYWdzLXBsdWdpbjAdBgNVHQ4EFgQU9pvyhj09459YX4pnPJ/0d783vGMwHwYDVR0jBBgwFoAUMPqLcEA12pylbZcwvioCgxSDpIkwCgYIKoZIzj0EAwIDRwAwRAIgRN0pL4uVRXrXpNhCQ8b/a9EEloZuNXQSkJVIrWSe8WICIBXAhKCTDJMSYLt3ruvENp1424YGqIBUyzzhXg+fWlWw"
    ],
    "releases": [
+    {
+     "tag": "ags-3-v1-unstable-run.53027097154",
+     "stream": "unstable",
+     "prerelease": true,
+     "published_at": "2026-12-31T19:48:46Z",
+     "assets": [
+      {
+       "name": "dev.enginehost.ags.3.v1.enginehost.tar.xz",
+       "url": "https://github.com/Enginehost-project/enginehost-ags-plugin/releases/download/ags-3-v1-unstable-run.53027097154/dev.enginehost.ags.3.v1.enginehost.tar.xz",
+       "size": 17267508,
+       "sha256": "cb2cf8fb50031a7bbb5bcd85f2f94a20100648c22768e6b228e60a30859b08ad"
+      },
+      {
+       "name": "enginehost-public-key.json",
+       "url": "https://github.com/Enginehost-project/enginehost-ags-plugin/releases/download/ags-3-v1-unstable-run.53027097154/enginehost-public-key.json",
+       "size": 646,
+       "sha256": "490755ed0a896a1bc5df1624e422d93dfe18f4268f47ce97153a7a2b6a592680"
+      },
+      {
+       "name": "enginehost-release.json",
+       "url": "https://github.com/Enginehost-project/enginehost-ags-plugin/releases/download/ags-3-v1-unstable-run.53027097154/enginehost-release.json",
+       "size": 4838,
+       "sha256": "37b1ce979fc60d75be0383e626224a5ee8f73936938101870cca9caf96fb9b10"
+      },
+      {
+       "name": "enginehost-signing-certificate.pem",
+       "url": "https://github.com/Enginehost-project/enginehost-ags-plugin/releases/download/ags-3-v1-unstable-run.53027097154/enginehost-signing-certificate.pem",
+       "size": 774,
+       "sha256": "2f0cf97c4d6119477d057da723ef4c01c043c5dc2045668bc979ca1a0cbcd1ad"
+      }
+     ]
+    },
+    {
+     "tag": "ags-3-v1-testing-run.53028502125",
+     "stream": "testing",
+     "prerelease": true,
+     "published_at": "2026-12-31T19:57:44Z",
+     "assets": [
+      {
+       "name": "dev.enginehost.ags.3.v1.enginehost.tar.xz",
+       "url": "https://github.com/Enginehost-project/enginehost-ags-plugin/releases/download/ags-3-v1-testing-run.53028502125/dev.enginehost.ags.3.v1.enginehost.tar.xz",
+       "size": 17272084,
+       "sha256": "fa2b76874547acbd0ac00a05a046851e8c6716ba0812009b1ef65154ddce24e5"
+      },
+      {
+       "name": "enginehost-public-key.json",
+       "url": "https://github.com/Enginehost-project/enginehost-ags-plugin/releases/download/ags-3-v1-testing-run.53028502125/enginehost-public-key.json",
+       "size": 646,
+       "sha256": "490755ed0a896a1bc5df1624e422d93dfe18f4268f47ce97153a7a2b6a592680"
+      },
+      {
+       "name": "enginehost-release.json",
+       "url": "https://github.com/Enginehost-project/enginehost-ags-plugin/releases/download/ags-3-v1-testing-run.53028502125/enginehost-release.json",
+       "size": 4837,
+       "sha256": "8370b013e2a7aeb10e5f9e2e1f6755b6b1ab55b68cfe2b66f6476e34c1a5369e"
+      },
+      {
+       "name": "enginehost-signing-certificate.pem",
+       "url": "https://github.com/Enginehost-project/enginehost-ags-plugin/releases/download/ags-3-v1-testing-run.53028502125/enginehost-signing-certificate.pem",
+       "size": 774,
+       "sha256": "2f0cf97c4d6119477d057da723ef4c01c043c5dc2045668bc979ca1a0cbcd1ad"
+      }
+     ]
+    },
     {
      "tag": "ags-3-v1-testing",
      "stream": "testing",
@@ -19650,8 +20290,8 @@
    ],
    "envelopePack": {
     "path": "envelopes/droidtop__enginehost-ags-plugin.json",
-    "sha256": "190d4c37dc445b7abb4c22aad6330412d3dc8b4e74f3a320c5c77e1872e86d0c",
-    "size": 75719
+    "sha256": "ad1692a25e8c129b7ac40680fadd30e97e36d90328171330e9c228b6444c0bda",
+    "size": 85586
    }
   }
  ]
