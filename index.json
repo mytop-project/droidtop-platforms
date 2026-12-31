@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-31T15:26:34Z",
+ "generatedAt": "2026-12-31T15:27:39Z",
  "collections": {
   "engines": {
    "key": "engines",
@@ -2836,17 +2836,17 @@
   {
    "path": "players/daijishou-jaguar-ru-vastness-altmer-iratajaguar.json",
    "collection": "players",
-   "sha256": "726815b4e4a73acc8f92c57536eadc744e2823b5c1b66eecf2149c0e32a8f746"
+   "sha256": "9662928942e135b32f353ed148cfec0c2943e14416f8a4642c5f125c5747510c"
   },
   {
    "path": "players/daijishou-jaguarcd-ru-vastness-altmer-iratajaguar.json",
    "collection": "players",
-   "sha256": "4a930b4f942eb822bee36597d0b2ee43fe6e7b259193640c288ae248e59c3616"
+   "sha256": "e6a0d1adefb2c9d970398d0a23973efe4c6fe93ac3ac7b58d9f5bd31d685f09e"
   },
   {
    "path": "players/daijishou-lynx-com-explusalpha-lynxemu.json",
    "collection": "players",
-   "sha256": "17620c71dc7938dbaac89effe44991adb92785c1f138bc687fd979567417383a"
+   "sha256": "a46d16263e5ea6697d45550232c7b2b1b7270ccf96ccc8b73c2df0383ec24362"
   },
   {
    "path": "players/daijishou-ebook-com-foobnix-pdf-reader.json",
@@ -2881,87 +2881,62 @@
   {
    "path": "players/daijishou-tgcd-com-pceemu.json",
    "collection": "players",
-   "sha256": "168a83369feaf2e8245e09fb86de9eab6005b142322f3d84b4e458f4dfd2f5da"
+   "sha256": "09f1c2e294bc93f6486e86d91cbac2ef4593e4461becc5f0438248bb2f3a3ff7"
   },
   {
    "path": "players/daijishou-3ds-io-github-lime3ds-android.json",
    "collection": "players",
-   "sha256": "04e07c7783a03fd144ae283617b9eb3b205c75b5509d67f21b0e744f0c6c015b"
+   "sha256": "bd275a5fd1567c4da8338eea8c82bbc471e1a9d42c9d58a4084d3501538bf6ed"
   },
   {
    "path": "players/daijishou-3ds-io-github-borked3ds-android.json",
    "collection": "players",
-   "sha256": "f5ac334c9b8c29529b5246330e180888e9ede73f1478ddaf41d3855446faf232"
+   "sha256": "666c9b20667ff009f81644861c2cb3d328775cc960246819d2060c1f38f7f2eb"
   },
   {
    "path": "players/daijishou-3ds-org-citra-citra-emu.json",
    "collection": "players",
-   "sha256": "d153008336e39d39549318c632a4876241da7fb92fd3fb2cb7c0aec2656642d9"
+   "sha256": "5f46d861ea7bcb7605db634c3a22c6457a06db9e1757186db046b338f733cd7a"
   },
   {
    "path": "players/daijishou-3ds-org-citra-citra-emu-canary.json",
    "collection": "players",
-   "sha256": "6ed7b31596d536f2bb8dda8e2910f6f4f6d3d724fe4c92454299aec503c8e38f"
+   "sha256": "8186d9a85b879629ef86eea93a810344b08296333b8df8a5b2c0863d3d860dbe"
   },
   {
    "path": "players/daijishou-3ds-org-gamerytb-lemonade-canary.json",
    "collection": "players",
-   "sha256": "131ad3b07f325e832c63e1698928a77efa969410ee995372951ef457fb51dd6e"
+   "sha256": "a9a6e24749be85a643d0b88d1784f3edd04e453cea4340ee35621deda411ea8e"
   },
   {
    "path": "players/daijishou-3ds-io-github-lime3ds-android-2.json",
    "collection": "players",
-   "sha256": "5beb1f051543fa86705c1e88ff1ac1ebf9ed4849fa2e31a6c1851340dce57697"
+   "sha256": "bf50c9d2e51053364a9aa47ef24d10c2ed0ae072226e9f39b0e6f5bfe8988436"
   },
   {
    "path": "players/daijishou-3ds-io-github-mandarine3ds-mandarine.json",
    "collection": "players",
-   "sha256": "a7d9df50fe4f3eb14692a9aad71accd6ed0271d6d96bd9cdd989cbdcc68aae2f"
+   "sha256": "cc0d5d5dcdbaf079bbfbb54e242eee2e15e5e62c49fa25fcb685e8dd14f813e0"
   },
   {
    "path": "players/daijishou-3ds-com-antutu-abenchmark.json",
    "collection": "players",
-   "sha256": "5eac259b4a973da0610a119a813339d0b98545bbc1e7cb7765eda612b84601fd"
+   "sha256": "ad5ac7421da0a48540c18b505e04827b05a488dd43b6b3bc28f30af74d975d87"
   },
   {
    "path": "players/daijishou-3ds-com-antutu-abenchmark-2.json",
    "collection": "players",
-   "sha256": "c0e5cb52be9a0b8dcd118342570a9c993af1e14a5e3c3fa5d07303b4911a5e47"
+   "sha256": "64ca06291c49eaeb989af974ceb98b3d83ce663695b29b14c70ac3c43a962ede"
   },
   {
    "path": "players/daijishou-3ds-org-citra-emu.json",
    "collection": "players",
-   "sha256": "4805ca3e517c1ea73101584a81920f4bb977fde2c2260490a6dc9306acb1e983"
+   "sha256": "5db6d61bd7961b5a6c48ab07b68b7beccbccb2e03adf53927f981ca75979f33b"
   },
   {
    "path": "players/daijishou-3ds-org-citra-citra-emu-2.json",
    "collection": "players",
-   "sha256": "1800f7ff41fa285e0e8379bbe55b06d3f006f19d5117ef005353c5c90c956a18"
-  },
-  {
-   "path": "players/daijishou-ndsi-me-magnum-melonds.json",
-   "collection": "players",
-   "sha256": "4513cf92e3d8062562fcef6d5a6159f2bfd7badca5e0eec9dcb85120bf0b51b5"
-  },
-  {
-   "path": "players/daijishou-ndsi-com-dsemu-drastic.json",
-   "collection": "players",
-   "sha256": "c316ecc558d0a39ae60aa0e3a5521d8b05e8d029e702c38cbb60b775b15ab212"
-  },
-  {
-   "path": "players/daijishou-ndsi-me-magnum-melonds-nightly.json",
-   "collection": "players",
-   "sha256": "3327968a8db14542bd4ff3dac96f1f8664f7fa0f360c5ad87bdc46f3c0180c8e"
-  },
-  {
-   "path": "players/daijishou-ndsi-me-magnum-melonds-dev.json",
-   "collection": "players",
-   "sha256": "397f30a1449700347e2dfa2f65ab88ffa5764792213c069b72eb6944257dbc82"
-  },
-  {
-   "path": "players/daijishou-ndsi-com-hydra-noods.json",
-   "collection": "players",
-   "sha256": "e622f5e578276e60f2839eb82ac17c521f17b5fbd9ef7e234de668a46e7a588c"
+   "sha256": "300c408040216b4760f31d36e012d37420070a80bb56fccd0866ab8d3ad15bcd"
   },
   {
    "path": "players/daijishou-famicom-com-explusalpha-nesemu.json",
@@ -3019,11 +2994,6 @@
    "sha256": "3cd133158e94d5420cd0062c8e8a90cdb4964bd504bf6d067adba2f641ee83af"
   },
   {
-   "path": "players/daijishou-snesmsu1-com-explusalpha-snes9xplus.json",
-   "collection": "players",
-   "sha256": "bd1fe0426e0c0ef0d6bf0f1536fbaeaa53fea5e6741a8e170ca53fda6e12ef33"
-  },
-  {
    "path": "players/daijishou-switch-org-sudachi-sudachi-emu.json",
    "collection": "players",
    "sha256": "3952a0541cf53f2e2d70c1d4c01f1a6d8fc7cd45ec443c53ab6fb0015a85fbce"
@@ -3054,46 +3024,6 @@
    "sha256": "a31d9bb2591fc74229206785ca81e7c1e7a7bea2853da0307bed0fa47a7483f4"
   },
   {
-   "path": "players/daijishou-wiiware-org-dolphinemu-dolphinemu.json",
-   "collection": "players",
-   "sha256": "0617e2bd80ed49fd004c63877d7283422e8479ffe35e1f2f78c9fdb2749b16ef"
-  },
-  {
-   "path": "players/daijishou-wiiware-org-dolphinemu-dolphinemu-debug.json",
-   "collection": "players",
-   "sha256": "c531030a811bd44e66d1fa318f9173eb5d1b555e1676b12c956427dd452cfe67"
-  },
-  {
-   "path": "players/daijishou-wiiware-org-dolphinemu-handheld.json",
-   "collection": "players",
-   "sha256": "bb71cf5e8e79910b8344f6cfe9a1d0f3bbb1d861eda79fb4eb60889557a193fe"
-  },
-  {
-   "path": "players/daijishou-wiiware-org-mm-jr.json",
-   "collection": "players",
-   "sha256": "4adfe81e649f26d8fca6c6b6dcb6f9515c7354ba0bfc2070c66828dbeaff8c6b"
-  },
-  {
-   "path": "players/daijishou-wiiware-org-mm-j.json",
-   "collection": "players",
-   "sha256": "627f64a69fdefe95a0615ed799e2fe53b488801053ef0bfb99d42a8b81aa4981"
-  },
-  {
-   "path": "players/daijishou-wiiware-org-dolphinemu-mmjr.json",
-   "collection": "players",
-   "sha256": "26b85cd40a229e2301788e1ca7c99d5404b8fdee53106f3f5223635b3cf5f28d"
-  },
-  {
-   "path": "players/daijishou-wiiware-org-dolphinemu-mmjr3.json",
-   "collection": "players",
-   "sha256": "967c477b71ade881c8e7f414bd4846650f734162fc1bd28567d142dcc37d3cf1"
-  },
-  {
-   "path": "players/daijishou-wiiware-org-dolphin-ishiirukadark.json",
-   "collection": "players",
-   "sha256": "7fa961a7b081def1ed70767eaf66f4cef636db17cc9b9ea40af60c7a26114a16"
-  },
-  {
    "path": "players/daijishou-gamegear-it-dbtecno-pizzaboyscpro.json",
    "collection": "players",
    "sha256": "e2dc81ab1e5abc403f64f6dc4fee0a67aae1caf5d34328d418d07a78b401a118"
@@ -3106,12 +3036,12 @@
   {
    "path": "players/daijishou-master-com-explusalpha-mdemu.json",
    "collection": "players",
-   "sha256": "c34a4321b8d6215f950128f35f15e730af4ea35cc1c450f6bf6a852682cf5969"
+   "sha256": "654298f48e7481e8e76642f67c70631388b7573a0115df82978db05cc9f07757"
   },
   {
    "path": "players/daijishou-master-it-dbtecno-pizzaboyscpro.json",
    "collection": "players",
-   "sha256": "56cf17440508e3984cf5cd667e92278400dc3f1a667e88741d1748d7a686658c"
+   "sha256": "b7c57272f26dff6225ab31a90b1837ff1d72fd5e958c001e4ab2fb638a499ff0"
   },
   {
    "path": "players/daijishou-megadrive-com-explusalpha-mdemu.json",
@@ -3137,21 +3067,6 @@
    "path": "players/daijishou-ps3-aenu-aps3e.json",
    "collection": "players",
    "sha256": "7828f7073f9619fd3b537e1453eff5bfc42cb99da2ce41d5da775fd2912d0b1a"
-  },
-  {
-   "path": "players/daijishou-pspminis-org-ppsspp-ppsspp.json",
-   "collection": "players",
-   "sha256": "d3af7f5fb2ef517eda7f938d239683970b0654ebcdff82a748ffe325ec461237"
-  },
-  {
-   "path": "players/daijishou-pspminis-org-ppsspp-ppssppgold.json",
-   "collection": "players",
-   "sha256": "7ad8cdb36ba6e989110351c33e2fe7eb4e64b4362fa36b1c7c7a274388d83f38"
-  },
-  {
-   "path": "players/daijishou-pspminis-org-ppsspp-ppsspplegacy.json",
-   "collection": "players",
-   "sha256": "9c087e1e9307cf872d14a0042bae4d20ba1979a9f2094dbca553852204bab288"
   },
   {
    "path": "players/daijishou-videos-org-videolan-vlc.json",
@@ -3181,12 +3096,12 @@
   {
    "path": "players/daijishou-ws-com-explusalpha-swanemu.json",
    "collection": "players",
-   "sha256": "54d219393d602d137d5184e919c719d77ee435f213fe05eb60382f5346e48a8c"
+   "sha256": "c25aad5394c985180842da57d9823e8a07ea2c9d8f77a1411e8d0df62e9899de"
   },
   {
    "path": "players/daijishou-wsc-com-explusalpha-swanemu.json",
    "collection": "players",
-   "sha256": "d6f562e12d318fbb313dd03a43c15dd117eb981d7449930af89d8ff589025635"
+   "sha256": "00b2f0a73a7e4b8cfded7d878630b8573791d5f335a0cd15c81bf23e35e36f64"
   },
   {
    "path": "players/esde-adam-mame4droid-current.json",

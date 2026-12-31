@@ -1,9 +1,0 @@
-{
- "id": "daijishou-wiiware-org-dolphinemu-mmjr3",
- "systemId": "wiiware",
- "label": "wiiware - Dolphin mmjr3",
- "pkg": "org.dolphinemu.mmjr3",
- "argumentsTemplate": "-n org.dolphinemu.mmjr3/org.dolphinemu.dolphinemu.ui.main.MainActivity -a android.intent.action.VIEW -e AutoStartFile {file.uri}",
- "storagePathTemplate": "-n org.dolphinemu.mmjr3/org.dolphinemu.dolphinemu.ui.main.MainActivity -a android.intent.action.VIEW -e AutoStartFile {file.path}",
- "killPackageProcesses": false
-}

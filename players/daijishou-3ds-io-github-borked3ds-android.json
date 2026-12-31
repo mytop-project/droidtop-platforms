@@ -1,6 +1,6 @@
 {
  "id": "daijishou-3ds-io-github-borked3ds-android",
- "systemId": "3ds",
+ "systemId": "n3ds",
  "label": "3ds - Borked 3DS",
  "pkg": "io.github.borked3ds.android",
  "argumentsTemplate": "-n io.github.borked3ds.android/.activities.EmulationActivity -a android.intent.action.VIEW -d {file.uri} --activity-clear-task --activity-clear-top",

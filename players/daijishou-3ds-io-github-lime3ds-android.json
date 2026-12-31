@@ -1,6 +1,6 @@
 {
  "id": "daijishou-3ds-io-github-lime3ds-android",
- "systemId": "3ds",
+ "systemId": "n3ds",
  "label": "3ds - azahar",
  "pkg": "io.github.lime3ds.android",
  "argumentsTemplate": "-n io.github.lime3ds.android/org.citra.citra_emu.activities.EmulationActivity -a android.intent.action.VIEW -d {file.uri} --activity-clear-task --activity-clear-top",

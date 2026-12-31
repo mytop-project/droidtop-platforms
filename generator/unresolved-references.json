@@ -1,26 +1,12 @@
 {
  "comment": "Ids rows name that no collection here defines, reviewed and listed so the list can only shrink. generator/references.py fails a NEW one, and a listed one that now resolves or is no longer used. players.systemId: player rows whose systemId is no platform's or engine's id (droidtop looks players up by the exact system id, so it never offers these). players.compatibility: player rows that carry a compatibility recommendation for such a system. bios.systemId: Batocera BIOS sets whose id is no platform's id (droidtop looks BIOS sets up by the exact system id). Fix a row by giving it the id its platform really has, never by adding to this file without a reason in the commit.",
  "players.systemId": [
-  "3ds",
   "ebook",
-  "jaguar",
-  "jaguarcd",
-  "lynx",
-  "master",
   "moonlight",
-  "ndsi",
-  "pspminis",
-  "snesmsu1",
-  "tgcd",
   "vc4000",
-  "videos",
-  "wiiware",
-  "ws",
-  "wsc"
+  "videos"
  ],
- "players.compatibility": [
-  "daijishou-ndsi-me-magnum-melonds"
- ],
+ "players.compatibility": [],
  "bios.systemId": [
   "advision",
   "apfm1000",

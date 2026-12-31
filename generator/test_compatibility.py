@@ -14,7 +14,6 @@ FLYCAST_SOURCE = (
 )
 MELONDS_ROWS = {
     "esde-nds-melonds": "nds",
-    "daijishou-ndsi-me-magnum-melonds": "ndsi",
 }
 
 
