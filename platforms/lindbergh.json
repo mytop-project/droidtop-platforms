@@ -1,0 +1,10 @@
+{
+ "id": "lindbergh",
+ "name": "Sega Lindbergh",
+ "extensions": [
+  "game",
+  "squashfs"
+ ],
+ "retroArchCore": null,
+ "theme": "lindbergh"
+}

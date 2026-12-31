@@ -1,0 +1,10 @@
+{
+ "id": "tecmotps",
+ "name": "Tecmo TPS",
+ "extensions": [
+  "7z",
+  "zip"
+ ],
+ "retroArchCore": null,
+ "theme": "tecmotps"
+}

@@ -1,0 +1,9 @@
+{
+ "id": "namco3xx",
+ "name": "Namco 3xx",
+ "extensions": [
+  "squashfs"
+ ],
+ "retroArchCore": null,
+ "theme": "namco3xx"
+}

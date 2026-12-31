@@ -1,6 +1,6 @@
 {
  "version": 1,
- "source": "ES-DE es_systems.xml (linux), MIT -- regenerate with generator/from_esde_systems.py",
+ "source": "ES-DE es_systems.xml (linux), MIT -- regenerate with generator/from_esde_systems.py; systems ES-DE lacks from Batocera's es_systems.yml and emulator files (GPL) -- generator/from_batocera_systems.py",
  "platforms": [
   {
    "id": "3do",
@@ -3195,6 +3195,992 @@
    ],
    "retroArchCore": "fuse",
    "theme": "zxspectrum"
+  },
+  {
+   "id": "advision",
+   "name": "Entex Adventure Vision",
+   "extensions": [
+    "7z",
+    "bin",
+    "zip"
+   ],
+   "retroArchCore": null,
+   "theme": "advision"
+  },
+  {
+   "id": "apfm1000",
+   "name": "APF Electronics M-1000",
+   "extensions": [
+    "7z",
+    "bin",
+    "zip"
+   ],
+   "retroArchCore": null,
+   "theme": "apfm1000"
+  },
+  {
+   "id": "atom",
+   "name": "Acorn Computers Atom",
+   "extensions": [
+    "1dd",
+    "40t",
+    "7z",
+    "atm",
+    "bin",
+    "cqi",
+    "cqm",
+    "csw",
+    "d77",
+    "d88",
+    "dfi",
+    "dsk",
+    "hfe",
+    "imd",
+    "mfi",
+    "mfm",
+    "rom",
+    "tap",
+    "td0",
+    "uef",
+    "wav",
+    "zip"
+   ],
+   "retroArchCore": null,
+   "theme": "atom"
+  },
+  {
+   "id": "beena",
+   "name": "Sega Advanced Pico Beena",
+   "extensions": [
+    "7z",
+    "bin",
+    "zip"
+   ],
+   "retroArchCore": null,
+   "theme": "beena"
+  },
+  {
+   "id": "bennugd",
+   "name": "Bennu Game Development",
+   "extensions": [
+    "dat",
+    "dcb"
+   ],
+   "retroArchCore": null,
+   "theme": "bennugd"
+  },
+  {
+   "id": "bk",
+   "name": "Elektronika BK",
+   "extensions": [
+    "7z",
+    "bin",
+    "bkd",
+    "dsk",
+    "img",
+    "zip"
+   ],
+   "retroArchCore": null,
+   "theme": "bk"
+  },
+  {
+   "id": "c128",
+   "name": "Commodore 128",
+   "extensions": [
+    "7z",
+    "d64",
+    "d81",
+    "lnx",
+    "m3u",
+    "prg",
+    "zip"
+   ],
+   "retroArchCore": null,
+   "theme": "c128"
+  },
+  {
+   "id": "camplynx",
+   "name": "Camputers Lynx",
+   "extensions": [
+    "7z",
+    "ldf",
+    "tap",
+    "wav",
+    "zip"
+   ],
+   "retroArchCore": null,
+   "theme": "camplynx"
+  },
+  {
+   "id": "cassettevision",
+   "name": "Epoch Cassette Vision",
+   "extensions": [
+    "bin777",
+    "zip"
+   ],
+   "retroArchCore": null,
+   "theme": "cassettevision"
+  },
+  {
+   "id": "cave3rd",
+   "name": "Cave CV1000",
+   "extensions": [
+    "7z",
+    "zip"
+   ],
+   "retroArchCore": null,
+   "theme": "cave3rd"
+  },
+  {
+   "id": "cgenie",
+   "name": "EACA Colour Genie",
+   "extensions": [
+    "7z",
+    "cas",
+    "wav",
+    "zip"
+   ],
+   "retroArchCore": null,
+   "theme": "cgenie"
+  },
+  {
+   "id": "chihiro",
+   "name": "Sega Chihiro",
+   "extensions": [
+    "bin"
+   ],
+   "retroArchCore": null,
+   "theme": "chihiro"
+  },
+  {
+   "id": "colortvgame",
+   "name": "Nintendo Color TV-Game",
+   "extensions": [
+    "ctg"
+   ],
+   "retroArchCore": null,
+   "theme": "colortvgame"
+  },
+  {
+   "id": "commanderx16",
+   "name": "Commander X16",
+   "extensions": [
+    "bas",
+    "img",
+    "prg"
+   ],
+   "retroArchCore": null,
+   "theme": "commanderx16"
+  },
+  {
+   "id": "ctvboy",
+   "name": "Gakken Compact Vision TV Boy",
+   "extensions": [
+    "7z",
+    "bin",
+    "zip"
+   ],
+   "retroArchCore": null,
+   "theme": "ctvboy"
+  },
+  {
+   "id": "dice",
+   "name": "DICE",
+   "extensions": [
+    "dmy",
+    "zip"
+   ],
+   "retroArchCore": null,
+   "theme": "dice"
+  },
+  {
+   "id": "enterprise",
+   "name": "Enterprise",
+   "extensions": [
+    "128",
+    "bas",
+    "cas",
+    "cdt",
+    "com",
+    "dsk",
+    "dtf",
+    "img",
+    "tap",
+    "trn",
+    "tzx",
+    "zip"
+   ],
+   "retroArchCore": null,
+   "theme": "enterprise"
+  },
+  {
+   "id": "gaelco",
+   "name": "Gaelco",
+   "extensions": [
+    "7z",
+    "chd",
+    "zip"
+   ],
+   "retroArchCore": null,
+   "theme": "gaelco"
+  },
+  {
+   "id": "gamepock",
+   "name": "Epoch Game Pocket Computer",
+   "extensions": [
+    "7z",
+    "bin",
+    "zip"
+   ],
+   "retroArchCore": null,
+   "theme": "gamepock"
+  },
+  {
+   "id": "gametank",
+   "name": "GameTank",
+   "extensions": [
+    "gtr"
+   ],
+   "retroArchCore": null,
+   "theme": "gametank"
+  },
+  {
+   "id": "gb2players",
+   "name": "Nintendo Game Boy (2 players)",
+   "extensions": [
+    "7z",
+    "gb",
+    "gb2",
+    "gbc2",
+    "zip"
+   ],
+   "retroArchCore": null,
+   "theme": "gb2players"
+  },
+  {
+   "id": "gbc2players",
+   "name": "Nintendo Game Boy Color (2 players)",
+   "extensions": [
+    "7z",
+    "gb2",
+    "gbc",
+    "gbc2",
+    "zip"
+   ],
+   "retroArchCore": null,
+   "theme": "gbc2players"
+  },
+  {
+   "id": "gp32",
+   "name": "GamePark GP32",
+   "extensions": [
+    "7z",
+    "smc",
+    "zip"
+   ],
+   "retroArchCore": null,
+   "theme": "gp32"
+  },
+  {
+   "id": "hikaru",
+   "name": "Hikaru",
+   "extensions": [
+    "7z",
+    "zip"
+   ],
+   "retroArchCore": null,
+   "theme": "hikaru"
+  },
+  {
+   "id": "konami573",
+   "name": "Konami System 573",
+   "extensions": [
+    "7z",
+    "zip"
+   ],
+   "retroArchCore": null,
+   "theme": "konami573"
+  },
+  {
+   "id": "konamigq",
+   "name": "Konami GQ",
+   "extensions": [
+    "7z",
+    "zip"
+   ],
+   "retroArchCore": null,
+   "theme": "konamigq"
+  },
+  {
+   "id": "konamigv",
+   "name": "Konami GV",
+   "extensions": [
+    "7z",
+    "zip"
+   ],
+   "retroArchCore": null,
+   "theme": "konamigv"
+  },
+  {
+   "id": "konamitwinkle",
+   "name": "Konami Twinkle",
+   "extensions": [
+    "7z",
+    "zip"
+   ],
+   "retroArchCore": null,
+   "theme": "konamitwinkle"
+  },
+  {
+   "id": "laser310",
+   "name": "VTech Laser 310",
+   "extensions": [
+    "7z",
+    "cas",
+    "vz",
+    "wav",
+    "zip"
+   ],
+   "retroArchCore": null,
+   "theme": "laser310"
+  },
+  {
+   "id": "lindbergh",
+   "name": "Sega Lindbergh",
+   "extensions": [
+    "game",
+    "squashfs"
+   ],
+   "retroArchCore": null,
+   "theme": "lindbergh"
+  },
+  {
+   "id": "loopy",
+   "name": "Casio Loopy",
+   "extensions": [
+    "7z",
+    "bin",
+    "ic1",
+    "zip"
+   ],
+   "retroArchCore": null,
+   "theme": "loopy"
+  },
+  {
+   "id": "mc10",
+   "name": "Tandy Radio Shack MC-10",
+   "extensions": [
+    "7z",
+    "bin",
+    "cas",
+    "rom",
+    "wav",
+    "zip"
+   ],
+   "retroArchCore": null,
+   "theme": "mc10"
+  },
+  {
+   "id": "megadrive-msu",
+   "name": "Sega MSU-MD",
+   "extensions": [
+    "7z",
+    "md",
+    "squashfs",
+    "zip"
+   ],
+   "retroArchCore": null,
+   "theme": "megadrive-msu"
+  },
+  {
+   "id": "model1",
+   "name": "Model 1",
+   "extensions": [
+    "7z",
+    "zip"
+   ],
+   "retroArchCore": null,
+   "theme": "model1"
+  },
+  {
+   "id": "msx2+",
+   "name": "Microsoft MSX2+",
+   "extensions": [
+    "7z",
+    "cas",
+    "dsk",
+    "m3u",
+    "mx2",
+    "openmsx",
+    "rom",
+    "zip"
+   ],
+   "retroArchCore": null,
+   "theme": "msx2+"
+  },
+  {
+   "id": "mz2000",
+   "name": "Sharp MZ-2000",
+   "extensions": [
+    "7z",
+    "d88",
+    "dsk",
+    "m12",
+    "mzf",
+    "mzt",
+    "wav",
+    "zip"
+   ],
+   "retroArchCore": null,
+   "theme": "mz2000"
+  },
+  {
+   "id": "mz2500",
+   "name": "Sharp MZ-2500",
+   "extensions": [
+    "1dd",
+    "7z",
+    "cqi",
+    "cqm",
+    "d77",
+    "d88",
+    "dfi",
+    "dsk",
+    "hfe",
+    "imd",
+    "mfi",
+    "mfm",
+    "td0",
+    "zip"
+   ],
+   "retroArchCore": null,
+   "theme": "mz2500"
+  },
+  {
+   "id": "mz700",
+   "name": "Sharp MZ-700",
+   "extensions": [
+    "7z",
+    "m12",
+    "mzf",
+    "mzt",
+    "wav",
+    "zip"
+   ],
+   "retroArchCore": null,
+   "theme": "mz700"
+  },
+  {
+   "id": "mz800",
+   "name": "Sharp MZ-800",
+   "extensions": [
+    "7z",
+    "m12",
+    "mzf",
+    "mzt",
+    "wav",
+    "zip"
+   ],
+   "retroArchCore": null,
+   "theme": "mz800"
+  },
+  {
+   "id": "mz80k",
+   "name": "Sharp MZ-80K",
+   "extensions": [
+    "7z",
+    "m12",
+    "mzf",
+    "mzt",
+    "wav",
+    "zip"
+   ],
+   "retroArchCore": null,
+   "theme": "mz80k"
+  },
+  {
+   "id": "namco10",
+   "name": "Namco System 10",
+   "extensions": [
+    "7z",
+    "zip"
+   ],
+   "retroArchCore": null,
+   "theme": "namco10"
+  },
+  {
+   "id": "namco11",
+   "name": "Namco System 11",
+   "extensions": [
+    "7z",
+    "zip"
+   ],
+   "retroArchCore": null,
+   "theme": "namco11"
+  },
+  {
+   "id": "namco12",
+   "name": "Namco System 12",
+   "extensions": [
+    "7z",
+    "zip"
+   ],
+   "retroArchCore": null,
+   "theme": "namco12"
+  },
+  {
+   "id": "namco22",
+   "name": "Namco System 22",
+   "extensions": [
+    "7z",
+    "zip"
+   ],
+   "retroArchCore": null,
+   "theme": "namco22"
+  },
+  {
+   "id": "namco2x6",
+   "name": "Namco System 246/256",
+   "extensions": [
+    "acgame"
+   ],
+   "retroArchCore": null,
+   "theme": "namco2x6"
+  },
+  {
+   "id": "namco3xx",
+   "name": "Namco 3xx",
+   "extensions": [
+    "squashfs"
+   ],
+   "retroArchCore": null,
+   "theme": "namco3xx"
+  },
+  {
+   "id": "pc60",
+   "name": "NEC PC-6000",
+   "extensions": [
+    "1dd",
+    "2hd",
+    "7z",
+    "bin",
+    "cas",
+    "cqi",
+    "cqm",
+    "d77",
+    "d88",
+    "dfi",
+    "dsk",
+    "fdi",
+    "hdm",
+    "imd",
+    "mfi",
+    "mfm",
+    "p6",
+    "td0",
+    "xdf",
+    "zip"
+   ],
+   "retroArchCore": null,
+   "theme": "pc60"
+  },
+  {
+   "id": "pc80",
+   "name": "NEC PC-8001",
+   "extensions": [
+    "1dd",
+    "7z",
+    "bin",
+    "d77",
+    "d88",
+    "dsk",
+    "n80",
+    "zip"
+   ],
+   "retroArchCore": null,
+   "theme": "pc80"
+  },
+  {
+   "id": "pcw",
+   "name": "Amstrad PCW",
+   "extensions": [
+    "1dd",
+    "7z",
+    "86f",
+    "cqi",
+    "cqm",
+    "d77",
+    "d88",
+    "dfi",
+    "dsk",
+    "imd",
+    "m3u",
+    "mfi",
+    "mfm",
+    "td0",
+    "zip"
+   ],
+   "retroArchCore": null,
+   "theme": "pcw"
+  },
+  {
+   "id": "pdp1",
+   "name": "Digital Equipment Corporation PDP-1",
+   "extensions": [
+    "7z",
+    "drm",
+    "rim",
+    "tap",
+    "zip"
+   ],
+   "retroArchCore": null,
+   "theme": "pdp1"
+  },
+  {
+   "id": "pet",
+   "name": "Commodore PET",
+   "extensions": [
+    "7z",
+    "a0",
+    "b0",
+    "crt",
+    "d64",
+    "d81",
+    "m3u",
+    "prg",
+    "t64",
+    "tap",
+    "zip"
+   ],
+   "retroArchCore": null,
+   "theme": "pet"
+  },
+  {
+   "id": "pico",
+   "name": "Sega Pico",
+   "extensions": [
+    "7z",
+    "bin",
+    "md",
+    "zip"
+   ],
+   "retroArchCore": null,
+   "theme": "pico"
+  },
+  {
+   "id": "pv2000",
+   "name": "Casio PV-2000",
+   "extensions": [
+    "7z",
+    "bin",
+    "cas",
+    "zip"
+   ],
+   "retroArchCore": null,
+   "theme": "pv2000"
+  },
+  {
+   "id": "pyxel",
+   "name": "pyxel",
+   "extensions": [
+    "py",
+    "pyxapp"
+   ],
+   "retroArchCore": null,
+   "theme": "pyxel"
+  },
+  {
+   "id": "rawthrills",
+   "name": "Raw Thrills",
+   "extensions": [
+    "game",
+    "squashfs"
+   ],
+   "retroArchCore": null,
+   "theme": "rawthrills"
+  },
+  {
+   "id": "rx78",
+   "name": "Bandai RX-78",
+   "extensions": [
+    "7z",
+    "bin",
+    "zip"
+   ],
+   "retroArchCore": null,
+   "theme": "rx78"
+  },
+  {
+   "id": "sc3000",
+   "name": "Sega SC-3000",
+   "extensions": [
+    "7z",
+    "bin",
+    "bit",
+    "cas",
+    "sg",
+    "wav",
+    "zip"
+   ],
+   "retroArchCore": null,
+   "theme": "sc-3000"
+  },
+  {
+   "id": "segaai",
+   "name": "Sega AI Computer",
+   "extensions": [
+    "7z",
+    "bin",
+    "cas",
+    "flac",
+    "wav",
+    "zip"
+   ],
+   "retroArchCore": null,
+   "theme": "segaai"
+  },
+  {
+   "id": "sgb-msu1",
+   "name": "Nintendo Super Game Boy MSU1",
+   "extensions": [
+    "7z",
+    "gb",
+    "gbc",
+    "squashfs",
+    "zip"
+   ],
+   "retroArchCore": null,
+   "theme": "sgb-msu1"
+  },
+  {
+   "id": "singe",
+   "name": "Singe",
+   "extensions": [
+    "daphne",
+    "squashfs"
+   ],
+   "retroArchCore": null,
+   "theme": "singe"
+  },
+  {
+   "id": "snes-msu1",
+   "name": "Nintendo Super Disc System (MSU1)",
+   "extensions": [
+    "sfc",
+    "smc",
+    "squashfs"
+   ],
+   "retroArchCore": null,
+   "theme": "snes-msu1"
+  },
+  {
+   "id": "socrates",
+   "name": "VTech Socrates",
+   "extensions": [
+    "7z",
+    "bin",
+    "zip"
+   ],
+   "retroArchCore": null,
+   "theme": "socrates"
+  },
+  {
+   "id": "sv8000",
+   "name": "Bandai Super Vision 8000",
+   "extensions": [
+    "7z",
+    "bin",
+    "zip"
+   ],
+   "retroArchCore": null,
+   "theme": "sv8000"
+  },
+  {
+   "id": "systemsp",
+   "name": "Sega System SP",
+   "extensions": [
+    "7z",
+    "bin",
+    "dat",
+    "lst",
+    "zip"
+   ],
+   "retroArchCore": null,
+   "theme": "systemsp"
+  },
+  {
+   "id": "taitofx1",
+   "name": "Taito FX-1",
+   "extensions": [
+    "7z",
+    "zip"
+   ],
+   "retroArchCore": null,
+   "theme": "taitofx1"
+  },
+  {
+   "id": "taitognet",
+   "name": "Taito G-Net",
+   "extensions": [
+    "7z",
+    "chd",
+    "zip"
+   ],
+   "retroArchCore": null,
+   "theme": "taitognet"
+  },
+  {
+   "id": "tecmotps",
+   "name": "Tecmo TPS",
+   "extensions": [
+    "7z",
+    "zip"
+   ],
+   "retroArchCore": null,
+   "theme": "tecmotps"
+  },
+  {
+   "id": "tutor",
+   "name": "Tomy Tutor",
+   "extensions": [
+    "7z",
+    "bin",
+    "wav",
+    "zip"
+   ],
+   "retroArchCore": null,
+   "theme": "tutor"
+  },
+  {
+   "id": "tvc",
+   "name": "Videoton TVC",
+   "extensions": [
+    "cas",
+    "dsk",
+    "img",
+    "tap",
+    "zip"
+   ],
+   "retroArchCore": null,
+   "theme": "tvc"
+  },
+  {
+   "id": "tvgames",
+   "name": "Plug and Play TV Games",
+   "extensions": [
+    "7z",
+    "zip"
+   ],
+   "retroArchCore": null,
+   "theme": "tvgames"
+  },
+  {
+   "id": "vc4000",
+   "name": "Interton VC 4000",
+   "extensions": [
+    "7z",
+    "bin",
+    "pgm",
+    "rom",
+    "tvc",
+    "zip"
+   ],
+   "retroArchCore": null,
+   "theme": "vc4000"
+  },
+  {
+   "id": "vemulator",
+   "name": "Sega Dreamcast VMU",
+   "extensions": [
+    "bin",
+    "dci",
+    "vms"
+   ],
+   "retroArchCore": null,
+   "theme": "vemulator"
+  },
+  {
+   "id": "vgmplay",
+   "name": "Video Game Music Player",
+   "extensions": [
+    "7z",
+    "vgm",
+    "vgz",
+    "zip"
+   ],
+   "retroArchCore": null,
+   "theme": "vgmplay"
+  },
+  {
+   "id": "videopacplus",
+   "name": "Philips Videopac+ G7400",
+   "extensions": [
+    "7z",
+    "bin",
+    "zip"
+   ],
+   "retroArchCore": null,
+   "theme": "videopacplus"
+  },
+  {
+   "id": "vis",
+   "name": "Tandy Video Information System",
+   "extensions": [
+    "cdr",
+    "chd",
+    "cue",
+    "gdi",
+    "iso",
+    "nrg",
+    "toc"
+   ],
+   "retroArchCore": null,
+   "theme": "vis"
+  },
+  {
+   "id": "xegs",
+   "name": "Atari XE Game System",
+   "extensions": [
+    "7z",
+    "atr",
+    "bin",
+    "car",
+    "dsk",
+    "rom",
+    "xfd",
+    "zip"
+   ],
+   "retroArchCore": null,
+   "theme": "xegs"
+  },
+  {
+   "id": "zc210",
+   "name": "Zelda Classic",
+   "extensions": [
+    "qst"
+   ],
+   "retroArchCore": null,
+   "theme": "zeldac"
+  },
+  {
+   "id": "zn1",
+   "name": "Sony ZN-1",
+   "extensions": [
+    "7z",
+    "zip"
+   ],
+   "retroArchCore": null,
+   "theme": "zn1"
+  },
+  {
+   "id": "zn2",
+   "name": "Sony ZN-2",
+   "extensions": [
+    "7z",
+    "zip"
+   ],
+   "retroArchCore": null,
+   "theme": "zn2"
   }
  ]
 }

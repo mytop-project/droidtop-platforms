@@ -1,0 +1,10 @@
+{
+ "id": "bennugd",
+ "name": "Bennu Game Development",
+ "extensions": [
+  "dat",
+  "dcb"
+ ],
+ "retroArchCore": null,
+ "theme": "bennugd"
+}

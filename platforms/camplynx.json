@@ -1,0 +1,13 @@
+{
+ "id": "camplynx",
+ "name": "Camputers Lynx",
+ "extensions": [
+  "7z",
+  "ldf",
+  "tap",
+  "wav",
+  "zip"
+ ],
+ "retroArchCore": null,
+ "theme": "camplynx"
+}

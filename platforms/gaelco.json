@@ -1,0 +1,11 @@
+{
+ "id": "gaelco",
+ "name": "Gaelco",
+ "extensions": [
+  "7z",
+  "chd",
+  "zip"
+ ],
+ "retroArchCore": null,
+ "theme": "gaelco"
+}

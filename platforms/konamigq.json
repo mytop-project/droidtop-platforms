@@ -1,0 +1,10 @@
+{
+ "id": "konamigq",
+ "name": "Konami GQ",
+ "extensions": [
+  "7z",
+  "zip"
+ ],
+ "retroArchCore": null,
+ "theme": "konamigq"
+}

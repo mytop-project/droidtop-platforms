@@ -1,0 +1,11 @@
+{
+ "id": "advision",
+ "name": "Entex Adventure Vision",
+ "extensions": [
+  "7z",
+  "bin",
+  "zip"
+ ],
+ "retroArchCore": null,
+ "theme": "advision"
+}

@@ -1,0 +1,10 @@
+{
+ "id": "tvgames",
+ "name": "Plug and Play TV Games",
+ "extensions": [
+  "7z",
+  "zip"
+ ],
+ "retroArchCore": null,
+ "theme": "tvgames"
+}

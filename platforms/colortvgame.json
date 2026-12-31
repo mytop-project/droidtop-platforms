@@ -1,0 +1,9 @@
+{
+ "id": "colortvgame",
+ "name": "Nintendo Color TV-Game",
+ "extensions": [
+  "ctg"
+ ],
+ "retroArchCore": null,
+ "theme": "colortvgame"
+}

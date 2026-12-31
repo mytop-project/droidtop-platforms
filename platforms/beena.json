@@ -1,0 +1,11 @@
+{
+ "id": "beena",
+ "name": "Sega Advanced Pico Beena",
+ "extensions": [
+  "7z",
+  "bin",
+  "zip"
+ ],
+ "retroArchCore": null,
+ "theme": "beena"
+}

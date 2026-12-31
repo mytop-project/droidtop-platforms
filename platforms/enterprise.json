@@ -1,0 +1,20 @@
+{
+ "id": "enterprise",
+ "name": "Enterprise",
+ "extensions": [
+  "128",
+  "bas",
+  "cas",
+  "cdt",
+  "com",
+  "dsk",
+  "dtf",
+  "img",
+  "tap",
+  "trn",
+  "tzx",
+  "zip"
+ ],
+ "retroArchCore": null,
+ "theme": "enterprise"
+}

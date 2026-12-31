@@ -1,0 +1,22 @@
+{
+ "id": "mz2500",
+ "name": "Sharp MZ-2500",
+ "extensions": [
+  "1dd",
+  "7z",
+  "cqi",
+  "cqm",
+  "d77",
+  "d88",
+  "dfi",
+  "dsk",
+  "hfe",
+  "imd",
+  "mfi",
+  "mfm",
+  "td0",
+  "zip"
+ ],
+ "retroArchCore": null,
+ "theme": "mz2500"
+}

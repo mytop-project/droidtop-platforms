@@ -1,0 +1,9 @@
+{
+ "id": "chihiro",
+ "name": "Sega Chihiro",
+ "extensions": [
+  "bin"
+ ],
+ "retroArchCore": null,
+ "theme": "chihiro"
+}

@@ -1,0 +1,10 @@
+{
+ "id": "konamitwinkle",
+ "name": "Konami Twinkle",
+ "extensions": [
+  "7z",
+  "zip"
+ ],
+ "retroArchCore": null,
+ "theme": "konamitwinkle"
+}

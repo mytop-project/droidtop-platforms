@@ -1,0 +1,11 @@
+{
+ "id": "rx78",
+ "name": "Bandai RX-78",
+ "extensions": [
+  "7z",
+  "bin",
+  "zip"
+ ],
+ "retroArchCore": null,
+ "theme": "rx78"
+}

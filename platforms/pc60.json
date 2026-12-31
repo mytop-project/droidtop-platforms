@@ -1,0 +1,28 @@
+{
+ "id": "pc60",
+ "name": "NEC PC-6000",
+ "extensions": [
+  "1dd",
+  "2hd",
+  "7z",
+  "bin",
+  "cas",
+  "cqi",
+  "cqm",
+  "d77",
+  "d88",
+  "dfi",
+  "dsk",
+  "fdi",
+  "hdm",
+  "imd",
+  "mfi",
+  "mfm",
+  "p6",
+  "td0",
+  "xdf",
+  "zip"
+ ],
+ "retroArchCore": null,
+ "theme": "pc60"
+}

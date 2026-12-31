@@ -1,0 +1,13 @@
+{
+ "id": "pdp1",
+ "name": "Digital Equipment Corporation PDP-1",
+ "extensions": [
+  "7z",
+  "drm",
+  "rim",
+  "tap",
+  "zip"
+ ],
+ "retroArchCore": null,
+ "theme": "pdp1"
+}

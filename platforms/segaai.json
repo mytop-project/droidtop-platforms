@@ -1,0 +1,14 @@
+{
+ "id": "segaai",
+ "name": "Sega AI Computer",
+ "extensions": [
+  "7z",
+  "bin",
+  "cas",
+  "flac",
+  "wav",
+  "zip"
+ ],
+ "retroArchCore": null,
+ "theme": "segaai"
+}

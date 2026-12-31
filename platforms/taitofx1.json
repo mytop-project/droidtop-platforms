@@ -1,0 +1,10 @@
+{
+ "id": "taitofx1",
+ "name": "Taito FX-1",
+ "extensions": [
+  "7z",
+  "zip"
+ ],
+ "retroArchCore": null,
+ "theme": "taitofx1"
+}

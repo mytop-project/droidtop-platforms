@@ -1,0 +1,13 @@
+{
+ "id": "systemsp",
+ "name": "Sega System SP",
+ "extensions": [
+  "7z",
+  "bin",
+  "dat",
+  "lst",
+  "zip"
+ ],
+ "retroArchCore": null,
+ "theme": "systemsp"
+}

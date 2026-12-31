@@ -1,0 +1,14 @@
+{
+ "id": "mz700",
+ "name": "Sharp MZ-700",
+ "extensions": [
+  "7z",
+  "m12",
+  "mzf",
+  "mzt",
+  "wav",
+  "zip"
+ ],
+ "retroArchCore": null,
+ "theme": "mz700"
+}

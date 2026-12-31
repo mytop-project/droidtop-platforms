@@ -1,0 +1,9 @@
+{
+ "id": "gametank",
+ "name": "GameTank",
+ "extensions": [
+  "gtr"
+ ],
+ "retroArchCore": null,
+ "theme": "gametank"
+}

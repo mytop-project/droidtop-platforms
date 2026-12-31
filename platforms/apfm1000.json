@@ -1,0 +1,11 @@
+{
+ "id": "apfm1000",
+ "name": "APF Electronics M-1000",
+ "extensions": [
+  "7z",
+  "bin",
+  "zip"
+ ],
+ "retroArchCore": null,
+ "theme": "apfm1000"
+}

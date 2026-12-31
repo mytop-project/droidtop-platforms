@@ -1,0 +1,11 @@
+{
+ "id": "sv8000",
+ "name": "Bandai Super Vision 8000",
+ "extensions": [
+  "7z",
+  "bin",
+  "zip"
+ ],
+ "retroArchCore": null,
+ "theme": "sv8000"
+}

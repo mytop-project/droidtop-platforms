@@ -1,0 +1,9 @@
+{
+ "id": "namco2x6",
+ "name": "Namco System 246/256",
+ "extensions": [
+  "acgame"
+ ],
+ "retroArchCore": null,
+ "theme": "namco2x6"
+}

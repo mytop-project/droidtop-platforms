@@ -1,0 +1,12 @@
+{
+ "id": "pico",
+ "name": "Sega Pico",
+ "extensions": [
+  "7z",
+  "bin",
+  "md",
+  "zip"
+ ],
+ "retroArchCore": null,
+ "theme": "pico"
+}

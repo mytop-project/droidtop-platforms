@@ -39,10 +39,10 @@ ID_MAP = {
     "oricatmos": "oric",        # "Oric Atmos" -> "Tangerine Computer Systems Oric" (ES-DE's one Oric system)
     "trs80": "trs-80",          # "TRS-80" -> "Tandy TRS-80"
 }
-# Batocera keys deliberately left on their own id (generator/unresolved-references.json says why for each):
-# gsplus and videopacplus would merge into a set the platform already has (apple2gs, videopac), and droidtop checks
-# every file of a set, so one emulator's firmware would show as missing for another; xegs and msx2+ are a different
-# machine from the platform here; the rest have no platform here at all.
+# Every other Batocera key is its own platform: from_batocera_systems.py adds a platform for each Batocera system ES-DE
+# has no system for. gsplus is the one left over: it is not a Batocera system but the firmware of the GSplus emulator
+# for the Apple IIGS, and merging it into apple2gs would show one emulator's firmware as missing for another, since
+# droidtop checks every file of a set (generator/unresolved-references.json).
 
 
 def convert(systems):

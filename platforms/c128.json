@@ -1,0 +1,15 @@
+{
+ "id": "c128",
+ "name": "Commodore 128",
+ "extensions": [
+  "7z",
+  "d64",
+  "d81",
+  "lnx",
+  "m3u",
+  "prg",
+  "zip"
+ ],
+ "retroArchCore": null,
+ "theme": "c128"
+}

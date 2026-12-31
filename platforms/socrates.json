@@ -1,0 +1,11 @@
+{
+ "id": "socrates",
+ "name": "VTech Socrates",
+ "extensions": [
+  "7z",
+  "bin",
+  "zip"
+ ],
+ "retroArchCore": null,
+ "theme": "socrates"
+}

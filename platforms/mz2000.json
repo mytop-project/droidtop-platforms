@@ -1,0 +1,16 @@
+{
+ "id": "mz2000",
+ "name": "Sharp MZ-2000",
+ "extensions": [
+  "7z",
+  "d88",
+  "dsk",
+  "m12",
+  "mzf",
+  "mzt",
+  "wav",
+  "zip"
+ ],
+ "retroArchCore": null,
+ "theme": "mz2000"
+}

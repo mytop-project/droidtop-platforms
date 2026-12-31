@@ -1,0 +1,11 @@
+{
+ "id": "videopacplus",
+ "name": "Philips Videopac+ G7400",
+ "extensions": [
+  "7z",
+  "bin",
+  "zip"
+ ],
+ "retroArchCore": null,
+ "theme": "videopacplus"
+}

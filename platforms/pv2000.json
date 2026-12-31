@@ -1,0 +1,12 @@
+{
+ "id": "pv2000",
+ "name": "Casio PV-2000",
+ "extensions": [
+  "7z",
+  "bin",
+  "cas",
+  "zip"
+ ],
+ "retroArchCore": null,
+ "theme": "pv2000"
+}

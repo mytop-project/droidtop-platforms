@@ -1,0 +1,23 @@
+{
+ "id": "pcw",
+ "name": "Amstrad PCW",
+ "extensions": [
+  "1dd",
+  "7z",
+  "86f",
+  "cqi",
+  "cqm",
+  "d77",
+  "d88",
+  "dfi",
+  "dsk",
+  "imd",
+  "m3u",
+  "mfi",
+  "mfm",
+  "td0",
+  "zip"
+ ],
+ "retroArchCore": null,
+ "theme": "pcw"
+}

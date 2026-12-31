@@ -44,6 +44,8 @@ jobs:
       # tree the same shape and order, so a rerun reproduces what consumers bundle.
       - name: tree writers and dataset generators
         run: python3 -m unittest discover -s generator -p 'test_tree.py' -v
+      - name: Batocera system catalog reader
+        run: python3 -m unittest discover -s generator -p 'test_batocera_systems.py' -v
       # build.py --check above compares against what is committed; building twice from a clean checkout must also
       # give the same files (index.json's generatedAt aside), or a consumer pinning a commit could not reproduce it.
       - name: generated files are reproducible

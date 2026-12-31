@@ -1,0 +1,10 @@
+{
+ "id": "rawthrills",
+ "name": "Raw Thrills",
+ "extensions": [
+  "game",
+  "squashfs"
+ ],
+ "retroArchCore": null,
+ "theme": "rawthrills"
+}

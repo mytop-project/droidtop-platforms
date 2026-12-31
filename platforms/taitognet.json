@@ -1,0 +1,11 @@
+{
+ "id": "taitognet",
+ "name": "Taito G-Net",
+ "extensions": [
+  "7z",
+  "chd",
+  "zip"
+ ],
+ "retroArchCore": null,
+ "theme": "taitognet"
+}

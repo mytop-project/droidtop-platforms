@@ -1,0 +1,11 @@
+{
+ "id": "snes-msu1",
+ "name": "Nintendo Super Disc System (MSU1)",
+ "extensions": [
+  "sfc",
+  "smc",
+  "squashfs"
+ ],
+ "retroArchCore": null,
+ "theme": "snes-msu1"
+}

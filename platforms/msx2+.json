@@ -1,0 +1,16 @@
+{
+ "id": "msx2+",
+ "name": "Microsoft MSX2+",
+ "extensions": [
+  "7z",
+  "cas",
+  "dsk",
+  "m3u",
+  "mx2",
+  "openmsx",
+  "rom",
+  "zip"
+ ],
+ "retroArchCore": null,
+ "theme": "msx2+"
+}

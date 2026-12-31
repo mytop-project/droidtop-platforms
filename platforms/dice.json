@@ -1,0 +1,10 @@
+{
+ "id": "dice",
+ "name": "DICE",
+ "extensions": [
+  "dmy",
+  "zip"
+ ],
+ "retroArchCore": null,
+ "theme": "dice"
+}

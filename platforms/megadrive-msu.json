@@ -1,0 +1,12 @@
+{
+ "id": "megadrive-msu",
+ "name": "Sega MSU-MD",
+ "extensions": [
+  "7z",
+  "md",
+  "squashfs",
+  "zip"
+ ],
+ "retroArchCore": null,
+ "theme": "megadrive-msu"
+}

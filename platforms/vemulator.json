@@ -1,0 +1,11 @@
+{
+ "id": "vemulator",
+ "name": "Sega Dreamcast VMU",
+ "extensions": [
+  "bin",
+  "dci",
+  "vms"
+ ],
+ "retroArchCore": null,
+ "theme": "vemulator"
+}

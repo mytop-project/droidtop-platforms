@@ -1,0 +1,10 @@
+{
+ "id": "konami573",
+ "name": "Konami System 573",
+ "extensions": [
+  "7z",
+  "zip"
+ ],
+ "retroArchCore": null,
+ "theme": "konami573"
+}

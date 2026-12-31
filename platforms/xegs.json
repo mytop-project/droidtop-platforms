@@ -1,0 +1,16 @@
+{
+ "id": "xegs",
+ "name": "Atari XE Game System",
+ "extensions": [
+  "7z",
+  "atr",
+  "bin",
+  "car",
+  "dsk",
+  "rom",
+  "xfd",
+  "zip"
+ ],
+ "retroArchCore": null,
+ "theme": "xegs"
+}
